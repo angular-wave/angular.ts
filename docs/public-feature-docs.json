@@ -58,6 +58,7 @@
           "coverage": "canonical"
         },
         "on": { "page": "directives/advanced.md", "coverage": "canonical" },
+        "open": { "page": "directive/open.md", "coverage": "dedicated" },
         "options": { "page": "directives/forms.md", "coverage": "canonical" },
         "pointer-capture": {
           "page": "directive/pointer-capture.md",

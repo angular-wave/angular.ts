@@ -2874,17 +2874,7 @@ export class Scope {
       target[property] = storedValue;
 
       if (valueChanged) {
-        const listeners = this._watchers.get(property);
-
-        if (listeners) {
-          this._scheduleListener(listeners);
-        }
-
-        const foreignListeners = this._foreignListeners.get(property);
-
-        if (foreignListeners) {
-          this._scheduleListener(foreignListeners);
-        }
+        this._scheduleDirectAndForeignListeners(property);
 
         if (isArray(target)) {
           this._scheduleArrayOwnerListeners(target, proxy, property);
@@ -2919,17 +2909,7 @@ export class Scope {
         }
 
         if (valueChanged) {
-          const listeners = this._watchers.get(property);
-
-          if (listeners) {
-            this._scheduleListener(listeners);
-          }
-
-          const _foreignListeners = this._foreignListeners.get(property);
-
-          if (_foreignListeners) {
-            this._scheduleListener(_foreignListeners);
-          }
+          this._scheduleDirectAndForeignListeners(property);
 
           this._scheduleArrayOwnerListeners(target, proxy, property);
         }
@@ -2983,17 +2963,7 @@ export class Scope {
         }
 
         if (valueChanged) {
-          const listeners = this._watchers.get(property);
-
-          if (listeners) {
-            this._scheduleListener(listeners);
-          }
-
-          const _foreignListeners = this._foreignListeners.get(property);
-
-          if (_foreignListeners) {
-            this._scheduleListener(_foreignListeners);
-          }
+          this._scheduleDirectAndForeignListeners(property);
 
           this._checkListenersForAllKeys(rawValue as ScopeTarget);
 
@@ -3043,11 +3013,7 @@ export class Scope {
         target[property] = undefined;
 
         if (!called) {
-          const listeners = this._watchers.get(property);
-
-          if (listeners) {
-            this._scheduleListener(listeners);
-          }
+          this._scheduleDirectListeners(property);
         }
 
         return true;
@@ -3057,11 +3023,7 @@ export class Scope {
         this._destroyDisplacedValue(oldValue);
 
         target[property] = storedValue;
-        const listeners = this._watchers.get(property);
-
-        if (listeners) {
-          this._scheduleListener(listeners);
-        }
+        this._scheduleDirectListeners(property);
 
         if (isArray(target)) {
           this._scheduleArrayOwnerListeners(target, proxy, property);
@@ -4592,6 +4554,26 @@ export class Scope {
     });
   }
 
+  /** @internal Schedules this property's direct watchers, if any are registered. */
+  _scheduleDirectListeners(property: string): void {
+    const listeners = this._watchers.get(property);
+
+    if (listeners) {
+      this._scheduleListener(listeners);
+    }
+  }
+
+  /** @internal Schedules this property's direct and foreign (cross-scope) watchers, if any are registered. */
+  _scheduleDirectAndForeignListeners(property: string): void {
+    this._scheduleDirectListeners(property);
+
+    const foreignListeners = this._foreignListeners.get(property);
+
+    if (foreignListeners) {
+      this._scheduleListener(foreignListeners);
+    }
+  }
+
   /** @internal Queues listener notification for the next microtask, optionally filtering the list first. */
   _scheduleListener(
     listeners: Listener[],
@@ -5183,19 +5165,7 @@ export class Scope {
     const handler = new Scope(this);
     const proxy = new Proxy(child, handler as ProxyHandler<ng.Scope>);
 
-    handler._target = child;
-    handler._scopeTarget = child as ScopeTarget;
-    handler._proxy = proxy;
-
-    scopeProxyTargets.set(proxy as unknown as object, child as object);
-
-    if (this._children === EMPTY_SCOPE_CHILDREN) {
-      this._children = [];
-      this._propertyMap._children = this._children;
-    }
-    handler._parentIndex = this._children.length;
-    this._children.push(proxy);
-    (this._childTargets ??= new WeakMap()).set(child as object, proxy);
+    this._registerChildScopeProxy(handler, child, proxy, true);
 
     return proxy;
   }
@@ -5207,19 +5177,7 @@ export class Scope {
     const handler = new Scope(this);
     const proxy = new Proxy(child, handler as ProxyHandler<ng.Scope>);
 
-    handler._target = child;
-    handler._scopeTarget = child as ScopeTarget;
-    handler._proxy = proxy;
-
-    scopeProxyTargets.set(proxy as unknown as object, child as object);
-
-    if (this._children === EMPTY_SCOPE_CHILDREN) {
-      this._children = [];
-      this._propertyMap._children = this._children;
-    }
-    handler._parentIndex = this._children.length;
-    this._children.push(proxy);
-    (this._childTargets ??= new WeakMap()).set(child as object, proxy);
+    this._registerChildScopeProxy(handler, child, proxy, true);
 
     return proxy;
   }
@@ -5231,6 +5189,22 @@ export class Scope {
     const handler = new Scope(this, parentInstance);
     const proxy = new Proxy(child, handler as ProxyHandler<ng.Scope>);
 
+    this._registerChildScopeProxy(handler, child, proxy, false);
+
+    return proxy;
+  }
+
+  /**
+   * @internal Wires a newly created child scope's proxy/handler bookkeeping and appends it
+   * to this scope's children. Shared by new()/newIsolate()/transcluded(); only
+   * new()/newIsolate() track the child in _childTargets, matching their prior behavior.
+   */
+  _registerChildScopeProxy(
+    handler: Scope,
+    child: ng.Scope,
+    proxy: ng.Scope,
+    trackChildTarget: boolean,
+  ): void {
     handler._target = child;
     handler._scopeTarget = child as ScopeTarget;
     handler._proxy = proxy;
@@ -5241,11 +5215,13 @@ export class Scope {
       this._children = [];
       this._propertyMap._children = this._children;
     }
-    const childIndex = this._children.length;
-    handler._parentIndex = childIndex;
-    this._children[childIndex] = proxy;
 
-    return proxy;
+    handler._parentIndex = this._children.length;
+    this._children.push(proxy);
+
+    if (trackChildTarget) {
+      (this._childTargets ??= new WeakMap()).set(child as object, proxy);
+    }
   }
 
   /** @internal Registers a listener under a watched key on this scope. */
@@ -6338,58 +6314,16 @@ export class Scope {
       }
 
       if (!isFunction(newVal) && !isArray(newVal)) {
-        const hasForeignDependency =
-          listener._plannedForeignWatchDependency !== undefined ||
-          listener._foreignWatchDescriptors?.some(
-            (descriptor) => descriptor._dependency,
-          ) === true;
-
-        if (listener._dedupeUnchanged && !hasForeignDependency) {
-          if (
-            listener._hasLastValue &&
-            simpleCompare(listener._lastValue, newVal)
-          ) {
-            return;
-          }
-
-          listener._hasLastValue = true;
-          listener._lastValue = newVal;
-        }
-
-        if (_listenerContext === undefined) {
-          _listenerFn(newVal, _originalTarget);
-        } else {
-          _listenerFn(newVal, _originalTarget, _listenerContext);
-        }
+        this._deliverListenerValue(
+          listener,
+          newVal,
+          _originalTarget,
+          _listenerFn,
+          _listenerContext,
+        );
 
         return;
       }
-
-      const notify = (value: unknown): void => {
-        const hasForeignDependency =
-          listener._plannedForeignWatchDependency !== undefined ||
-          listener._foreignWatchDescriptors?.some(
-            (descriptor) => descriptor._dependency,
-          ) === true;
-
-        if (listener._dedupeUnchanged && !hasForeignDependency) {
-          if (
-            listener._hasLastValue &&
-            simpleCompare(listener._lastValue, value)
-          ) {
-            return;
-          }
-
-          listener._hasLastValue = true;
-          listener._lastValue = value;
-        }
-
-        if (_listenerContext === undefined) {
-          _listenerFn(value, _originalTarget);
-        } else {
-          _listenerFn(value, _originalTarget, _listenerContext);
-        }
-      };
 
       if (isFunction(newVal)) {
         if (!listener._invokeWatchFn && listener._watchProp) {
@@ -6411,9 +6345,47 @@ export class Scope {
         }
       }
 
-      notify(newVal);
+      this._deliverListenerValue(
+        listener,
+        newVal,
+        _originalTarget,
+        _listenerFn,
+        _listenerContext,
+      );
     } catch (err) {
       this._exceptionHandler(err);
+    }
+  }
+
+  /**
+   * @internal Applies dedupe-unchanged filtering and delivers a resolved watch value to its listener.
+   */
+  _deliverListenerValue(
+    listener: Listener,
+    value: unknown,
+    originalTarget: object | undefined,
+    listenerFn: InternalListenerFn,
+    listenerContext: unknown,
+  ): void {
+    const hasForeignDependency =
+      listener._plannedForeignWatchDependency !== undefined ||
+      listener._foreignWatchDescriptors?.some(
+        (descriptor) => descriptor._dependency,
+      ) === true;
+
+    if (listener._dedupeUnchanged && !hasForeignDependency) {
+      if (listener._hasLastValue && simpleCompare(listener._lastValue, value)) {
+        return;
+      }
+
+      listener._hasLastValue = true;
+      listener._lastValue = value;
+    }
+
+    if (listenerContext === undefined) {
+      listenerFn(value, originalTarget);
+    } else {
+      listenerFn(value, originalTarget, listenerContext);
     }
   }
 

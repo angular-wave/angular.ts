@@ -398,6 +398,19 @@ function rememberPendingAttributeMutation(
   pendingValues.push(value);
 }
 
+function copyOwnKeys(
+  source: Record<string, string>,
+  dest: Record<string, string>,
+): void {
+  const sourceKeys = keys(source);
+
+  for (let i = 0, l = sourceKeys.length; i < l; i++) {
+    const key = sourceKeys[i];
+
+    dest[key] = source[key];
+  }
+}
+
 /** @internal */
 export class CompileAttributeState {
   static $nonscope = true;
@@ -421,22 +434,11 @@ export class CompileAttributeState {
     this._originalAttributeNames = nullObject();
 
     if (stateToCopy) {
-      const attrKeys = keys(stateToCopy._attributeNames);
-
-      for (let i = 0, l = attrKeys.length; i < l; i++) {
-        const key = attrKeys[i];
-
-        this._attributeNames[key] = stateToCopy._attributeNames[key];
-      }
-
-      const sourceKeys = keys(stateToCopy._originalAttributeNames);
-
-      for (let i = 0, l = sourceKeys.length; i < l; i++) {
-        const key = sourceKeys[i];
-
-        this._originalAttributeNames[key] =
-          stateToCopy._originalAttributeNames[key];
-      }
+      copyOwnKeys(stateToCopy._attributeNames, this._attributeNames);
+      copyOwnKeys(
+        stateToCopy._originalAttributeNames,
+        this._originalAttributeNames,
+      );
     }
   }
 
@@ -960,9 +962,9 @@ export type StoredNodeLinkFn = StoredNodeLinkExecutor;
  */
 export interface NodeLinkPlan {
   /** @internal */
-  _nodeLinkFn: NodeLinkExecutor | StoredNodeLinkExecutor;
+  _nodeLinkFn: StoredNodeLinkExecutor;
   /** @internal */
-  _nodeLinkFnState?: unknown;
+  _nodeLinkFnState: NodeLinkState | DelayedTemplateLinkState;
   /** @internal */
   _terminal: boolean;
   /** @internal */
@@ -1610,8 +1612,8 @@ const EMPTY_ELEMENT_CONTROLLERS: ElementControllers = Object.freeze({});
 function readNormalizedElementAttribute(
   element: Element | Node | null | undefined,
   normalizedName: string,
+  hostElement: Element | null = getDirectiveHostElement(element),
 ): string | boolean | undefined {
-  const hostElement = getDirectiveHostElement(element);
   const attrElement = hostElement ?? element;
   const value = getNormalizedAttr(attrElement, normalizedName);
 
@@ -1635,7 +1637,7 @@ function readSourceElementAttribute(
     return attrElement.getAttribute(sourceName) ?? undefined;
   }
 
-  return readNormalizedElementAttribute(element, normalizedName);
+  return readNormalizedElementAttribute(element, normalizedName, hostElement);
 }
 
 export interface ControllersBoundTranscludeState {
@@ -1877,6 +1879,47 @@ type ControllerLifecycleInstance = UnknownRecord & {
 const LOWERCASE_N_CHAR_CODE = "n".charCodeAt(0);
 
 const LOWERCASE_G_CHAR_CODE = "g".charCodeAt(0);
+
+interface ParsedNgPrefixedAttrName {
+  _prefix: NgPrefixBinding;
+  _isNgAttr: boolean;
+  _strippedName: string;
+}
+
+/**
+ * Detects and strips an `ng{Attr|Prop|On|Observe|Window|Document}*` prefix off an
+ * already-normalized attribute name. `attrName` is the raw (non-normalized) attribute
+ * name the stripped result is derived from; `normalizedName` is its normalized form,
+ * used only to cheaply test for the `ng` prefix before running the full regexp.
+ */
+function parseNgPrefixedAttrName(
+  attrName: string,
+  normalizedName: string,
+): ParsedNgPrefixedAttrName | null {
+  const match =
+    normalizedName.charCodeAt(0) === LOWERCASE_N_CHAR_CODE &&
+    normalizedName.charCodeAt(1) === LOWERCASE_G_CHAR_CODE
+      ? NG_PREFIX_BINDING.exec(normalizedName)
+      : null;
+
+  if (!match) {
+    return null;
+  }
+
+  const prefix = match[1] as NgPrefixBinding;
+
+  const strippedName = attrName
+    .replace(PREFIX_REGEXP, "")
+    .toLowerCase()
+    .substring(4 + prefix.length)
+    .replace(/_(.)/g, (_match: string, letter: string) => uppercase(letter));
+
+  return {
+    _prefix: prefix,
+    _isNgAttr: prefix === "Attr",
+    _strippedName: strippedName,
+  };
+}
 
 const ISOLATE_BINDING_REGEXP = /^([@&]|[=<]())(\??)\s*([\w$]*)$/;
 
@@ -3408,6 +3451,80 @@ export class CompileRegistry {
         }
 
         /**
+         * Invokes a node's shared link executor with its compiled state.
+         */
+        function invokeNodeLinkPlan(
+          nodeLinkPlan: NodeLinkPlan,
+          childLinkExecutor: ChildLinkFn | TemplateLinkExecutor | null,
+          scope: Scope,
+          node: Node | Element,
+          boundTranscludeFn: BoundTranscludeFn | null,
+        ): void {
+          nodeLinkPlan._nodeLinkFn(
+            nodeLinkPlan._nodeLinkFnState,
+            childLinkExecutor,
+            scope,
+            node,
+            boundTranscludeFn,
+          );
+        }
+
+        /**
+         * Resolves (and, for a new isolate scope, assigns onto the node) the scope a
+         * node's link function should run against.
+         */
+        function deriveChildScope(
+          nodeLinkPlan: NodeLinkPlan,
+          scope: Scope,
+          node: Node,
+        ): Scope {
+          const childScope = nodeLinkPlan._newScope ? scope.new() : scope;
+
+          if (
+            nodeLinkPlan._newScope &&
+            node.nodeType === NodeType._ELEMENT_NODE
+          ) {
+            setScope(node, childScope);
+          }
+
+          return childScope;
+        }
+
+        /**
+         * Resolves the bound-transclude function a node's link function should receive,
+         * following the same precedence a node's own transclusion directive takes over
+         * one inherited from its parent, which in turn takes over the plan's fallback.
+         */
+        function deriveChildBoundTranscludeFn(
+          nodeLinkPlan: NodeLinkPlan,
+          scope: Scope,
+          parentBoundTranscludeFn: BoundTranscludeFn | null | undefined,
+          fallbackTranscludeFn: ChildTranscludeOrLinkFn | null | undefined,
+        ): BoundTranscludeFn | null {
+          if (nodeLinkPlan._transcludeOnThisElement) {
+            return createBoundTranscludeFn(
+              scope,
+              nodeLinkPlan._transclude as ng.TranscludeFn,
+              parentBoundTranscludeFn ?? null,
+            );
+          }
+
+          if (!nodeLinkPlan._templateOnThisElement && parentBoundTranscludeFn) {
+            return parentBoundTranscludeFn;
+          }
+
+          if (!parentBoundTranscludeFn && fallbackTranscludeFn) {
+            return createBoundTranscludeFn(
+              scope,
+              fallbackTranscludeFn as ng.TranscludeFn,
+              null,
+            );
+          }
+
+          return null;
+        }
+
+        /**
          * Runs node-level and child-level link functions for one compiled node list using precomputed mapping state.
          */
         function executeTemplateLinkMappings(
@@ -3440,57 +3557,23 @@ export class CompileRegistry {
           scope: Scope,
           _parentBoundTranscludeFn: BoundTranscludeFn | null,
         ): void {
-          let childScope: Scope;
-
-          let childBoundTranscludeFn: BoundTranscludeFn | null;
-
           if (nodeLinkPlan) {
-            childScope = nodeLinkPlan._newScope ? scope.new() : scope;
+            const childScope = deriveChildScope(nodeLinkPlan, scope, node);
 
-            if (nodeLinkPlan._transcludeOnThisElement) {
-              childBoundTranscludeFn = createBoundTranscludeFn(
-                scope,
-                nodeLinkPlan._transclude as ng.TranscludeFn,
-                _parentBoundTranscludeFn ?? null,
-              );
-            } else if (
-              !nodeLinkPlan._templateOnThisElement &&
-              _parentBoundTranscludeFn
-            ) {
-              childBoundTranscludeFn = _parentBoundTranscludeFn;
-            } else if (!_parentBoundTranscludeFn && plan._transcludeFn) {
-              childBoundTranscludeFn = createBoundTranscludeFn(
-                scope,
-                plan._transcludeFn as ng.TranscludeFn,
-                null,
-              );
-            } else {
-              childBoundTranscludeFn = null;
-            }
+            const childBoundTranscludeFn = deriveChildBoundTranscludeFn(
+              nodeLinkPlan,
+              scope,
+              _parentBoundTranscludeFn,
+              plan._transcludeFn,
+            );
 
-            if (
-              nodeLinkPlan._newScope &&
-              node.nodeType === NodeType._ELEMENT_NODE
-            ) {
-              setScope(node, childScope);
-            }
-
-            if (nodeLinkPlan._nodeLinkFnState !== undefined) {
-              (nodeLinkPlan._nodeLinkFn as StoredNodeLinkExecutor)(
-                nodeLinkPlan._nodeLinkFnState,
-                childLinkExecutor,
-                childScope,
-                node,
-                childBoundTranscludeFn,
-              );
-            } else {
-              (nodeLinkPlan._nodeLinkFn as NodeLinkExecutor)(
-                childLinkExecutor,
-                childScope,
-                node,
-                childBoundTranscludeFn,
-              );
-            }
+            invokeNodeLinkPlan(
+              nodeLinkPlan,
+              childLinkExecutor,
+              childScope,
+              node,
+              childBoundTranscludeFn,
+            );
           } else if (childLinkExecutor) {
             childLinkExecutor(scope, node.childNodes, _parentBoundTranscludeFn);
           }
@@ -3827,56 +3910,22 @@ export class CompileRegistry {
               const node = nodeList[index];
 
               if (nodeLinkPlan) {
-                const childScope = nodeLinkPlan._newScope ? scope.new() : scope;
-                let childBoundTranscludeFn: BoundTranscludeFn | null;
+                const childScope = deriveChildScope(nodeLinkPlan, scope, node);
 
-                if (nodeLinkPlan._transcludeOnThisElement) {
-                  childBoundTranscludeFn = createBoundTranscludeFn(
-                    scope,
-                    nodeLinkPlan._transclude as ng.TranscludeFn,
-                    _parentBoundTranscludeFn ?? null,
-                  );
-                } else if (
-                  !nodeLinkPlan._templateOnThisElement &&
-                  _parentBoundTranscludeFn
-                ) {
-                  childBoundTranscludeFn = _parentBoundTranscludeFn;
-                } else if (
-                  !_parentBoundTranscludeFn &&
-                  templatePlan._transcludeFn
-                ) {
-                  childBoundTranscludeFn = createBoundTranscludeFn(
-                    scope,
-                    templatePlan._transcludeFn as ng.TranscludeFn,
-                    null,
-                  );
-                } else {
-                  childBoundTranscludeFn = null;
-                }
+                const childBoundTranscludeFn = deriveChildBoundTranscludeFn(
+                  nodeLinkPlan,
+                  scope,
+                  _parentBoundTranscludeFn,
+                  templatePlan._transcludeFn,
+                );
 
-                if (
-                  nodeLinkPlan._newScope &&
-                  node.nodeType === NodeType._ELEMENT_NODE
-                ) {
-                  setScope(node, childScope);
-                }
-
-                if (nodeLinkPlan._nodeLinkFnState !== undefined) {
-                  (nodeLinkPlan._nodeLinkFn as StoredNodeLinkExecutor)(
-                    nodeLinkPlan._nodeLinkFnState,
-                    childLinkExecutor,
-                    childScope,
-                    node,
-                    childBoundTranscludeFn,
-                  );
-                } else {
-                  (nodeLinkPlan._nodeLinkFn as NodeLinkExecutor)(
-                    childLinkExecutor,
-                    childScope,
-                    node,
-                    childBoundTranscludeFn,
-                  );
-                }
+                invokeNodeLinkPlan(
+                  nodeLinkPlan,
+                  childLinkExecutor,
+                  childScope,
+                  node,
+                  childBoundTranscludeFn,
+                );
               } else if (childLinkExecutor) {
                 childLinkExecutor(
                   scope,
@@ -4119,26 +4168,14 @@ export class CompileRegistry {
 
           let nName = normalizeDirectiveName(name.toLowerCase());
 
-          const ngPrefixMatch =
-            nName.charCodeAt(0) === LOWERCASE_N_CHAR_CODE &&
-            nName.charCodeAt(1) === LOWERCASE_G_CHAR_CODE
-              ? NG_PREFIX_BINDING.exec(nName)
-              : null;
+          const parsedPrefix = parseNgPrefixedAttrName(name, nName);
 
-          let isNgAttr = false;
+          const isNgAttr = parsedPrefix?._isNgAttr === true;
 
-          if (ngPrefixMatch) {
-            const prefix = ngPrefixMatch[1] as NgPrefixBinding;
+          if (parsedPrefix) {
+            const prefix = parsedPrefix._prefix;
 
-            isNgAttr = prefix === "Attr";
-
-            name = name
-              .replace(PREFIX_REGEXP, "")
-              .toLowerCase()
-              .substring(4 + prefix.length)
-              .replace(/_(.)/g, (_match: string, letter: string) =>
-                uppercase(letter),
-              );
+            name = parsedPrefix._strippedName;
 
             if (
               prefix === "Prop" ||
@@ -4246,26 +4283,14 @@ export class CompileRegistry {
 
           let normalizedName = normalizeDirectiveName(name.toLowerCase());
 
-          const ngPrefixMatch =
-            normalizedName.charCodeAt(0) === LOWERCASE_N_CHAR_CODE &&
-            normalizedName.charCodeAt(1) === LOWERCASE_G_CHAR_CODE
-              ? NG_PREFIX_BINDING.exec(normalizedName)
-              : null;
+          const parsedPrefix = parseNgPrefixedAttrName(name, normalizedName);
 
-          let isNgAttr = false;
+          const isNgAttr = parsedPrefix?._isNgAttr === true;
 
-          if (ngPrefixMatch) {
-            const prefix = ngPrefixMatch[1] as NgPrefixBinding;
+          if (parsedPrefix) {
+            const prefix = parsedPrefix._prefix;
 
-            isNgAttr = prefix === "Attr";
-
-            name = name
-              .replace(PREFIX_REGEXP, "")
-              .toLowerCase()
-              .substring(4 + prefix.length)
-              .replace(/_(.)/g, (_match: string, letter: string) =>
-                uppercase(letter),
-              );
+            name = parsedPrefix._strippedName;
 
             if (
               prefix === "Prop" ||
@@ -5094,22 +5119,13 @@ export class CompileRegistry {
             );
           }
 
-          if (afterTemplateNodeLinkPlan._nodeLinkFnState !== undefined) {
-            (afterTemplateNodeLinkPlan._nodeLinkFn as StoredNodeLinkExecutor)(
-              afterTemplateNodeLinkPlan._nodeLinkFnState,
-              delayedState._afterTemplateChildLinkExecutor,
-              scope,
-              node,
-              childBoundTranscludeFn ?? null,
-            );
-          } else {
-            (afterTemplateNodeLinkPlan._nodeLinkFn as NodeLinkExecutor)(
-              delayedState._afterTemplateChildLinkExecutor,
-              scope,
-              node,
-              childBoundTranscludeFn ?? null,
-            );
-          }
+          invokeNodeLinkPlan(
+            afterTemplateNodeLinkPlan,
+            delayedState._afterTemplateChildLinkExecutor,
+            scope,
+            node,
+            childBoundTranscludeFn ?? null,
+          );
         }
 
         /**
@@ -5658,6 +5674,44 @@ export class CompileRegistry {
          * Reuses one implementation for the standard node-link path by passing all compile-time
          * state explicitly instead of closing over it in a per-node function.
          */
+        /**
+         * Runs one pre/post-link fn in "simple link" mode: the common case where the
+         * directive needs neither require, isolate scope, transclusion, nor attribute
+         * observation, so its link fn can be called directly instead of through the
+         * general invokeLinkFnRecord dispatch.
+         */
+        function runSimpleLinkFnRecord(
+          linkFnRecord: LinkFnRecord,
+          scope: Scope,
+          linkNode: Node | Element,
+          attrs: CompileAttributeState,
+          transcludeFn: unknown,
+        ): void {
+          try {
+            if (
+              linkFnRecord._linkCtx !== undefined &&
+              !linkFnRecord._require &&
+              !linkFnRecord._isolateScope &&
+              !transcludeFn &&
+              !hasLinkContextAttr(linkFnRecord._linkCtx)
+            ) {
+              linkFnRecord._fn(linkFnRecord._linkCtx, scope, linkNode);
+            } else {
+              invokeLinkFnRecord(
+                linkFnRecord,
+                undefined,
+                scope,
+                linkNode,
+                attrs,
+                undefined,
+                transcludeFn,
+              );
+            }
+          } catch (err) {
+            $exceptionHandler(err);
+          }
+        }
+
         function executeStoredNodeLinkPlan(
           nodeLinkState: NodeLinkState,
           childLinkExecutor:
@@ -5720,31 +5774,13 @@ export class CompileRegistry {
               i < ii;
               i++
             ) {
-              try {
-                const linkFnRecord = nodeLinkState._preLinkFns[i];
-
-                if (
-                  linkFnRecord._linkCtx !== undefined &&
-                  !linkFnRecord._require &&
-                  !linkFnRecord._isolateScope &&
-                  !transcludeFn &&
-                  !hasLinkContextAttr(linkFnRecord._linkCtx)
-                ) {
-                  linkFnRecord._fn(linkFnRecord._linkCtx, scope, linkNode);
-                } else {
-                  invokeLinkFnRecord(
-                    linkFnRecord,
-                    undefined,
-                    scope,
-                    linkNode,
-                    attrs,
-                    undefined,
-                    transcludeFn,
-                  );
-                }
-              } catch (err) {
-                $exceptionHandler(err);
-              }
+              runSimpleLinkFnRecord(
+                nodeLinkState._preLinkFns[i],
+                scope,
+                linkNode,
+                attrs,
+                transcludeFn,
+              );
             }
 
             if (childLinkExecutor) {
@@ -5756,31 +5792,13 @@ export class CompileRegistry {
             }
 
             for (let i = nodeLinkState._postLinkFns.length - 1; i >= 0; i--) {
-              try {
-                const linkFnRecord = nodeLinkState._postLinkFns[i];
-
-                if (
-                  linkFnRecord._linkCtx !== undefined &&
-                  !linkFnRecord._require &&
-                  !linkFnRecord._isolateScope &&
-                  !transcludeFn &&
-                  !hasLinkContextAttr(linkFnRecord._linkCtx)
-                ) {
-                  linkFnRecord._fn(linkFnRecord._linkCtx, scope, linkNode);
-                } else {
-                  invokeLinkFnRecord(
-                    linkFnRecord,
-                    undefined,
-                    scope,
-                    linkNode,
-                    attrs,
-                    undefined,
-                    transcludeFn,
-                  );
-                }
-              } catch (err) {
-                $exceptionHandler(err);
-              }
+              runSimpleLinkFnRecord(
+                nodeLinkState._postLinkFns[i],
+                scope,
+                linkNode,
+                attrs,
+                transcludeFn,
+              );
             }
 
             return;
@@ -6251,7 +6269,7 @@ export class CompileRegistry {
 
           let directiveValue: unknown;
 
-          let nodeLinkFn: NodeLinkExecutor | StoredNodeLinkExecutor | undefined;
+          let nodeLinkFn: StoredNodeLinkExecutor | undefined;
 
           let nodeLinkFnState:
             | NodeLinkState
@@ -6426,7 +6444,7 @@ export class CompileRegistry {
           // might be normal or delayed nodeLinkFn depending on if templateUrl is present
           return createNodeLinkPlan(
             nodeLinkFn,
-            nodeLinkFnState,
+            assertInvariantDefined(nodeLinkFnState),
             terminal,
             childTranscludeFn,
             hasTranscludeDirective,
@@ -6809,8 +6827,8 @@ export class CompileRegistry {
         }
 
         function createNodeLinkPlan(
-          nodeLinkFn: NodeLinkExecutor | StoredNodeLinkExecutor,
-          nodeLinkFnState: NodeLinkState | DelayedTemplateLinkState | undefined,
+          nodeLinkFn: StoredNodeLinkExecutor,
+          nodeLinkFnState: NodeLinkState | DelayedTemplateLinkState,
           terminal: boolean,
           transcludeFn: ChildTranscludeOrLinkFn | undefined,
           transcludeOnThisElement: boolean,

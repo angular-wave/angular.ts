@@ -94,6 +94,7 @@ export function checkProviderRegistrationTypes(
   registry.service(_http, wrongConstructorDependencies);
 
   const httpRecipe: RuntimeRegistrationRecipe<typeof _http> = {
+    /** @internal Registers a typed HTTP factory for the compile-time contract test. */
     _register(providers, name) {
       const canonicalName: typeof _http = name;
       void canonicalName;

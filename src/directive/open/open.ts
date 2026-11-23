@@ -14,7 +14,9 @@ const openError = createErrorFactory("ngOpen");
 interface NativeOpenBinding {
   _events: readonly string[];
   _overlay: boolean;
+  /** @internal Reads the element's native open state. */
   _read(): boolean;
+  /** @internal Applies the requested native open state. */
   _write(open: boolean): void;
 }
 
@@ -152,6 +154,7 @@ function createNativeOpenBinding(
       _events: ["toggle"],
       _overlay: true,
       _read: () => element.matches(":popover-open"),
+      /** @internal Applies the requested popover state. */
       _write(open) {
         if (open) element.showPopover();
         else element.hidePopover();
@@ -174,6 +177,7 @@ function createNativeOpenBinding(
       _events: ["toggle", "close"],
       _overlay: true,
       _read: () => dialog.open,
+      /** @internal Applies the requested dialog state. */
       _write(open) {
         if (!open) dialog.close();
         else if (modal) dialog.showModal();
@@ -188,6 +192,7 @@ function createNativeOpenBinding(
       _events: ["toggle"],
       _overlay: false,
       _read: () => details.open,
+      /** @internal Applies the requested details state. */
       _write(open) {
         details.open = open;
       },
