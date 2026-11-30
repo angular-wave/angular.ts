@@ -1,0 +1,111 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind summary
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface ProviderInjector
+ */
+
+module terlan.angular.declarations.types.core.di.internal_injector.ProviderInjector.
+
+/**
+ * Injector for providers
+ */
+pub opaque type ProviderInjector.
+
+pub (receiver: ProviderInjector) get[T](service_name: std.js.String.JsString): T.
+
+/**
+ * Invoke a function with optional context and locals.
+ *
+ * @param {Function|String|ng.AnnotatedFactory<any>} fn
+ * @param {*} [self]
+ * @param {Object} [locals]
+ * @param {string} [serviceName]
+ * @returns {*}
+ */
+pub (receiver: ProviderInjector) invoke[TResult](fn: std.js.Callable.VariadicFunction[std.js.Callable.NeverArguments, TResult] | terlan.angular.interfaces.AnnotatedFactory[std.js.Callable.VariadicFunction[std.js.Callable.NeverArguments, TResult]], self: std.core.Option[std.js.Unknown], locals: std.core.Option[std.js.Object | std.js.String.JsString], service_name: std.core.Option[std.js.String.JsString]): TResult.
+
+pub (receiver: ProviderInjector) invoke_overload_2[TInstance](fn: std.js.Callable.VariadicConstructorOf[std.js.Callable.AnyArguments, TInstance] | terlan.angular.declarations.types.core.di.internal_injector.AnnotatedInjectable[TInstance], self: std.core.Option[std.js.Unknown], locals: std.core.Option[std.js.Object | std.js.String.JsString], service_name: std.core.Option[std.js.String.JsString]): TInstance.
+
+pub (receiver: ProviderInjector) invoke_overload_3(fn: std.js.String.JsString | terlan.angular.declarations.types.core.di.internal_injector.InjectableFn[std.js.Unknown], self: std.core.Option[std.js.Unknown], locals: std.core.Option[std.js.Object | std.js.String.JsString], service_name: std.core.Option[std.js.String.JsString]): std.js.Unknown.
+
+/**
+ * Instantiate a type constructor with optional locals.
+ * @param {Function|ng.AnnotatedFactory<any>} type
+ * @param {*} [locals]
+ * @param {string} [serviceName]
+ */
+pub (receiver: ProviderInjector) instantiate[TInstance](type_: std.js.Callable.VariadicConstructorOf[std.js.Callable.AnyArguments, TInstance] | terlan.angular.declarations.types.core.di.internal_injector.AnnotatedInjectable[TInstance], locals: std.core.Option[std.js.Object], service_name: std.core.Option[std.js.String.JsString]): TInstance.
+
+pub (receiver: ProviderInjector) instantiate_overload_2(type_: terlan.angular.declarations.types.core.di.internal_injector.InjectableFn[std.js.Unknown], locals: std.core.Option[std.js.Object], service_name: std.core.Option[std.js.String.JsString]): std.js.Unknown.
+
+/**
+ * Invoke a function with optional context and locals.
+ *
+ * @param {Function|String|ng.AnnotatedFactory<any>} fn
+ * @param {*} [self]
+ * @param {Object} [locals]
+ * @param {string} [serviceName]
+ * @returns {*}
+ */
+pub (receiver: ProviderInjector) invoke_without_service_name[TResult](fn: std.js.Callable.VariadicFunction[std.js.Callable.NeverArguments, TResult] | terlan.angular.interfaces.AnnotatedFactory[std.js.Callable.VariadicFunction[std.js.Callable.NeverArguments, TResult]], self: std.core.Option[std.js.Unknown], locals: std.core.Option[std.js.Object | std.js.String.JsString]): TResult.
+
+/**
+ * Invoke a function with optional context and locals.
+ *
+ * @param {Function|String|ng.AnnotatedFactory<any>} fn
+ * @param {*} [self]
+ * @param {Object} [locals]
+ * @param {string} [serviceName]
+ * @returns {*}
+ */
+pub (receiver: ProviderInjector) invoke_without_locals_and_service_name[TResult](fn: std.js.Callable.VariadicFunction[std.js.Callable.NeverArguments, TResult] | terlan.angular.interfaces.AnnotatedFactory[std.js.Callable.VariadicFunction[std.js.Callable.NeverArguments, TResult]], self: std.core.Option[std.js.Unknown]): TResult.
+
+/**
+ * Invoke a function with optional context and locals.
+ *
+ * @param {Function|String|ng.AnnotatedFactory<any>} fn
+ * @param {*} [self]
+ * @param {Object} [locals]
+ * @param {string} [serviceName]
+ * @returns {*}
+ */
+pub (receiver: ProviderInjector) invoke_without_self_and_locals_and_service_name[TResult](fn: std.js.Callable.VariadicFunction[std.js.Callable.NeverArguments, TResult] | terlan.angular.interfaces.AnnotatedFactory[std.js.Callable.VariadicFunction[std.js.Callable.NeverArguments, TResult]]): TResult.
+
+pub (receiver: ProviderInjector) invoke_overload_2_without_service_name[TInstance](fn: std.js.Callable.VariadicConstructorOf[std.js.Callable.AnyArguments, TInstance] | terlan.angular.declarations.types.core.di.internal_injector.AnnotatedInjectable[TInstance], self: std.core.Option[std.js.Unknown], locals: std.core.Option[std.js.Object | std.js.String.JsString]): TInstance.
+
+pub (receiver: ProviderInjector) invoke_overload_2_without_locals_and_service_name[TInstance](fn: std.js.Callable.VariadicConstructorOf[std.js.Callable.AnyArguments, TInstance] | terlan.angular.declarations.types.core.di.internal_injector.AnnotatedInjectable[TInstance], self: std.core.Option[std.js.Unknown]): TInstance.
+
+pub (receiver: ProviderInjector) invoke_overload_2_without_self_and_locals_and_service_name[TInstance](fn: std.js.Callable.VariadicConstructorOf[std.js.Callable.AnyArguments, TInstance] | terlan.angular.declarations.types.core.di.internal_injector.AnnotatedInjectable[TInstance]): TInstance.
+
+pub (receiver: ProviderInjector) invoke_overload_3_without_service_name(fn: std.js.String.JsString | terlan.angular.declarations.types.core.di.internal_injector.InjectableFn[std.js.Unknown], self: std.core.Option[std.js.Unknown], locals: std.core.Option[std.js.Object | std.js.String.JsString]): std.js.Unknown.
+
+pub (receiver: ProviderInjector) invoke_overload_3_without_locals_and_service_name(fn: std.js.String.JsString | terlan.angular.declarations.types.core.di.internal_injector.InjectableFn[std.js.Unknown], self: std.core.Option[std.js.Unknown]): std.js.Unknown.
+
+pub (receiver: ProviderInjector) invoke_overload_3_without_self_and_locals_and_service_name(fn: std.js.String.JsString | terlan.angular.declarations.types.core.di.internal_injector.InjectableFn[std.js.Unknown]): std.js.Unknown.
+
+/**
+ * Instantiate a type constructor with optional locals.
+ * @param {Function|ng.AnnotatedFactory<any>} type
+ * @param {*} [locals]
+ * @param {string} [serviceName]
+ */
+pub (receiver: ProviderInjector) instantiate_without_service_name[TInstance](type_: std.js.Callable.VariadicConstructorOf[std.js.Callable.AnyArguments, TInstance] | terlan.angular.declarations.types.core.di.internal_injector.AnnotatedInjectable[TInstance], locals: std.core.Option[std.js.Object]): TInstance.
+
+/**
+ * Instantiate a type constructor with optional locals.
+ * @param {Function|ng.AnnotatedFactory<any>} type
+ * @param {*} [locals]
+ * @param {string} [serviceName]
+ */
+pub (receiver: ProviderInjector) instantiate_without_locals_and_service_name[TInstance](type_: std.js.Callable.VariadicConstructorOf[std.js.Callable.AnyArguments, TInstance] | terlan.angular.declarations.types.core.di.internal_injector.AnnotatedInjectable[TInstance]): TInstance.
+
+pub (receiver: ProviderInjector) instantiate_overload_2_without_service_name(type_: terlan.angular.declarations.types.core.di.internal_injector.InjectableFn[std.js.Unknown], locals: std.core.Option[std.js.Object]): std.js.Unknown.
+
+pub (receiver: ProviderInjector) instantiate_overload_2_without_locals_and_service_name(type_: terlan.angular.declarations.types.core.di.internal_injector.InjectableFn[std.js.Unknown]): std.js.Unknown.

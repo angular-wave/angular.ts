@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.services.log.log.LogLevel
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=12241297939122251910
+interface_hash=844773212315656406
+interface_doc_hash=844773212315656406
+deps=0

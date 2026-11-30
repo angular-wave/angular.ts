@@ -1,0 +1,32 @@
+module probe.TypedComponentRegistration.
+
+
+import probe.recipe.{ProbeConcreteDefinition, RecipeController}.
+import std.core.Option.{None, Some}.
+import std.js.Array.
+import terlan.angular.ng.{NgModule, RouterModule}.
+import terlan.angular.tuples.RestTail.
+
+import type probe.recipe.RecipeController.{RecipeController}.
+import type probe.recipe.ProbeConcreteDefinition.{ProbeConcreteDefinition}.
+import type std.js.String.{JsString}.
+import type terlan.angular.interfaces.ControllerConstructor.{ControllerConstructor}.
+import type terlan.angular.ng.NgModule.{NgModule}.
+import type terlan.angular.ng.RouterModule.{RouterModule}.
+
+pub register(app: NgModule): NgModule ->
+    app.component_overload_2("terlanTypedDefinition", definition()).
+
+pub register_routed[Routes](app: RouterModule[Routes]): NgModule ->
+    app.component_overload_2("terlanTypedRoutedDefinition", definition()).
+
+pub definition(): ProbeConcreteDefinition ->
+    let controller = RestTail.pack[JsString, ControllerConstructor[RecipeController]](
+        Array[JsString](), make_controller,
+    );
+    ProbeConcreteDefinition.from_template(
+        Some(controller), None, None, None, None, Some("<p>{{ $ctrl.label }}</p>"), None,
+    ).
+
+make_controller(): RecipeController ->
+    RecipeController.construct("typed", "Generated typed registration", None).

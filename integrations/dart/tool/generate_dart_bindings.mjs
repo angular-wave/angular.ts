@@ -164,7 +164,8 @@ export function generateBindings({
 export function collectBindingMetadata({
   repoRoot = resolve(dirname(new URL(import.meta.url).pathname), "../../.."),
   namespacePath = "@" + "types/namespace.d.ts",
-  overridesPath = "integrations/dart/tool/generator-overrides.json"
+  overridesPath = "integrations/dart/tool/generator-overrides.json",
+  includeNonFacadeTypes = false
 } = {}) {
   const { checker, overrides, sourceFile } = loadBindingInputs({
     repoRoot,
@@ -172,7 +173,7 @@ export function collectBindingMetadata({
     overridesPath
   });
 
-  return collectBindingTargets(checker, sourceFile, overrides).map((target) => {
+  const types = collectBindingTargets(checker, sourceFile, overrides).map((target) => {
     const members = target.publicProperties.map((property) => ({
       name: property.name,
       status: skipStatus(overrides, target.typeName, property.name) ?? "generated"
@@ -181,6 +182,7 @@ export function collectBindingMetadata({
     if (target.callSignatures.length > 0) {
       members.unshift({
         name: "call",
+        kind: "call",
         status: skipStatus(overrides, target.typeName, "call") ?? "generated"
       });
     }
@@ -190,6 +192,12 @@ export function collectBindingMetadata({
       members
     };
   });
+
+  if (!includeNonFacadeTypes) return types;
+  const byName = new Map(types.map((type) => [type.typeName, type]));
+  return collectNgTypeAliases(sourceFile).map(({ name }) =>
+    byName.get(name.text) ?? { typeName: name.text, members: [] }
+  );
 }
 
 export function collectReferencedTypeNames({

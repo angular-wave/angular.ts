@@ -1,0 +1,29 @@
+module probe.InlineComponentOptions.
+
+import terlan.angular.ng.{NgModule, RouterModule}.
+
+import type terlan.angular.ng.NgModule.{NgModule}.
+import type terlan.angular.ng.RouterModule.{RouterModule}.
+
+pub register(app: NgModule): NgModule ->
+    app.component("terlanInlineComponent", {
+        controller: controller,
+        bindings: {label: "@heading", onDone: "&done"},
+        template: "<p>{{ $ctrl.label }}</p>"
+    });
+    app.component("terlanInlineUnboundComponent", {
+        controller: controller,
+        template: "<p>{{ $ctrl.label }}</p>"
+    }).
+
+pub register_routed[Routes](app: RouterModule[Routes]): NgModule ->
+    app.component("terlanInlineRoutedComponent", {
+        controller: controller,
+        bindings: {label: "@heading"},
+        template: "<p>{{ $ctrl.label }}</p>"
+    }).
+
+controller(): {label: String, onDone: () -> String} ->
+    {label: "Controller default", onDone: done}.
+
+done(): String -> "done".

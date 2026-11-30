@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.directive.model.model.ModelValidationContext
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=3756403905393531860
+interface_hash=4911837940982377573
+interface_doc_hash=4911837940982377573
+deps=0

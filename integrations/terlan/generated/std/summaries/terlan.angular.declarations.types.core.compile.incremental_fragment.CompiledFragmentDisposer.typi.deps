@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.core.compile.incremental_fragment.CompiledFragmentDisposer
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=9195818274936703955
+interface_hash=5310988081514825046
+interface_doc_hash=5310988081514825046
+deps=0

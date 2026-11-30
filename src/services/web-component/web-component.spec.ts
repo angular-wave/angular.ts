@@ -58,7 +58,7 @@ describe("$webComponent", () => {
     await wait();
     await wait();
 
-    const elementScope = getScope(element);
+    const elementScope = defined(getScope(element));
 
     expect(defined(elementScope.parent).id).toBe(rootScope.id);
     expect(defined(element.shadowRoot).textContent).toContain(
@@ -241,7 +241,7 @@ describe("$webComponent", () => {
     app.appendChild(element);
     await wait();
     element.setAttribute("title", "changed");
-    const scope = getScope(element);
+    const scope = defined(getScope(element));
     element.remove();
     await wait();
     await wait();
@@ -291,7 +291,7 @@ describe("$webComponent", () => {
     await wait();
     await wait();
 
-    const scope = getScope(element);
+    const scope = defined(getScope(element));
 
     destroyWebComponentRuntimeState(state);
     destroyWebComponentRuntimeState(state);
@@ -402,7 +402,7 @@ describe("$webComponent", () => {
     await wait();
     await wait();
 
-    const scope = getScope(element);
+    const scope = defined(getScope(element));
 
     expect(instance(scope._handler, Scope)._destroyed).toBe(false);
 
@@ -433,7 +433,7 @@ describe("$webComponent", () => {
 
     await wait();
 
-    const scope = getScope(element);
+    const scope = defined(getScope(element));
 
     secondContainer.appendChild(element);
 
@@ -567,7 +567,7 @@ describe("$webComponent", () => {
     await wait();
 
     expect(element instanceof StatusCard).toBe(true);
-    expect<ng.Scope>(element.scope).toBe(getScope(element));
+    expect<ng.Scope>(element.scope).toBe(defined(getScope(element)));
     expect(element.injector.get<LabelService>("labelService").value).toBe(
       "ready",
     );

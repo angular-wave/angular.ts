@@ -1,0 +1,25 @@
+module probe.Tokens.
+
+import terlan.angular.literals.{PublicInjectionTokensScope, PublicInjectionTokensState}.
+import terlan.angular.ng.{Angular, InjectorService}.
+import terlan.angular.ng.AngularService.{tokens as service_tokens}.
+import type std.js.{Array}.
+import type std.js.Object.{Object as JsObject}.
+import type std.js.String.{JsString}.
+import type terlan.angular.interfaces.{PublicInjectionTokens}.
+import type terlan.angular.ng.{Angular, InjectorService}.
+
+pub runtime_tokens(runtime: Angular): PublicInjectionTokens ->
+    runtime.tokens().
+
+pub injected_tokens(injector: InjectorService[JsObject]): PublicInjectionTokens ->
+    service_tokens(injector.get_angular()).
+
+pub token_names(tokens: PublicInjectionTokens): {String, String} ->
+    {tokens.scope().as_string(), tokens.state().as_string()}.
+
+pub runtime_scope_attributes(runtime: Angular): Array[JsString] ->
+    runtime.scope_element().observed_attributes().
+
+pub injected_scope_attributes(injector: InjectorService[JsObject]): Array[JsString] ->
+    injector.get_angular().scope_element().observed_attributes().

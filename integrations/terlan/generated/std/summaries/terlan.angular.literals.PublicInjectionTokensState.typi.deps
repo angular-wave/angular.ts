@@ -1,0 +1,8 @@
+module=terlan.angular.literals.PublicInjectionTokensState
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=13408929384845698541
+interface_hash=6728282144188062636
+interface_doc_hash=6728282144188062636
+deps=0

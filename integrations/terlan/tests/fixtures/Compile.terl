@@ -1,0 +1,176 @@
+module probe.Compile.
+
+import std.js.Array.{ToArray}.
+
+import probe.recipe.{ConnectProbeWorker, RegisterProbeDirectiveChoice}.
+import std.core.Option.{None, Some, is_some, with_default}.
+import std.js.{Array, Number, Undefined, Unknown}.
+import std.js.Record.
+import std.js.Dom.Element.
+import std.js.Dom.{RequestCredentials, ServiceWorkerUpdateViaCache, WorkerType}.
+import terlan.angular.ng.{DirectiveFactoryFn, DirectivePrePost, InjectorService, LinkFn, NgModule, ParseService, RouterModule, Scope, ServiceWorkerConfig, WorkerConfig}.
+import terlan.angular.ng.{WasmLoadOptions, WasmResource}.
+
+import type probe.recipe.ProbeDirectiveChoice.{ProbeDirectiveChoice}.
+import type probe.recipe.ProbeDirectiveLink.{ProbeDirectiveLink}.
+import type probe.recipe.ProbeDirectiveObject.{ProbeDirectiveObject}.
+import type probe.recipe.ProbeWasmAbiExports.{ProbeWasmAbiExports}.
+import type std.js.{ArrayBuffer}.
+import type std.js.Array.{Array}.
+import type std.js.Callable.{NeverArguments, VariadicFunction}.
+import type std.js.Dom.{ChildNode, DocumentFragment, Element, HTMLElement, MessageEvent, Node, NodeList}.
+import type std.js.Dom.WebAssembly.{Exports, Imports, ImportValue, Instance, Module, ModuleImports}.
+import type std.js.Null.{Null}.
+import type std.js.Object.{Object as JsObject}.
+import type std.js.Promise.{Promise}.
+import type std.js.String.{JsString}.
+import type std.js.Undefined.{Undefined}.
+import type std.js.Unknown.{Unknown}.
+import type terlan.angular.ng.Directive.{Directive}.
+import type terlan.angular.ng.DirectiveFactoryFn.{DirectiveFactoryFn}.
+import type terlan.angular.ng.DirectiveLinkFn.{DirectiveLinkFn}.
+import type terlan.angular.ng.DirectivePrePost.{DirectivePrePost}.
+import type terlan.angular.ng.InjectorService.{InjectorService}.
+import type terlan.angular.ng.Model.{Model}.
+import type terlan.angular.ng.NgModule.{NgModule}.
+import type terlan.angular.ng.RouterModule.{RouterModule}.
+import type terlan.angular.ng.Scope.{Scope}.
+import type terlan.angular.ng.WasmBinding.{WasmBinding}.
+import type terlan.angular.ng.WasmResource.{WasmResource}.
+import type terlan.angular.ng.WasmService.{WasmService}.
+import type terlan.angular.ng.WasmSource.{WasmSource}.
+import type terlan.angular.ng.WorkerConfig.{WorkerConfig}.
+import type terlan.angular.ng.WorkerHandle.{WorkerHandle}.
+import type terlan.angular.ng.WorkerService.{WorkerService}.
+
+pub register_probe_directives(app: NgModule): NgModule ->
+    app.directive("terlanLinkProbe", () -> note_probe_link);
+    let annotated = ([
+        "probeLabel",
+        probe_link_with_label,
+    ]).to_array();
+    app.directive("terlanAnnotatedLink", annotated);
+    RegisterProbeDirectiveChoice.invoke(app, "terlanCompileProbe", () -> choose_directive(true)).
+
+pub register_routed_directive[Routes](app: RouterModule[Routes]): NgModule ->
+    app.directive("terlanRoutedLink", () -> routed_probe_link).
+
+pub call_directive_factory(factory: DirectiveFactoryFn[Unknown]): Directive[Unknown] | DirectiveLinkFn[Unknown] ->
+    factory.call().
+
+pub has_directive_controller(definition: Directive[Unknown]): Bool ->
+    definition.controller().is_some().
+
+pub register_probe_service_worker(app: NgModule): NgModule ->
+    let config = ServiceWorkerConfig.construct(
+        Some(true), None, Some("/worker-scope/"),
+        Some(WorkerType.classic()), Some(ServiceWorkerUpdateViaCache.none()),
+    );
+    app.service_worker("/probe-worker.js", Some(config)).
+
+pub register_probe_wasm(app: NgModule, name: String, source: WasmSource): NgModule ->
+    app.wasm(name, WasmLoadOptions.construct(source, None, None, Some(true))).
+
+pub wasm_options_with_bias(source: WasmSource, bias: ImportValue): WasmLoadOptions ->
+    let env = Record.from_entries[ImportValue]([{"bias", bias}]);
+    let imports = Record.from_entries[ModuleImports]([{"env", env}]);
+    WasmLoadOptions.construct(source, Some(imports), None, None).
+
+pub read_wasm_imports(options: WasmLoadOptions): Option[Imports] ->
+    options.imports().
+
+pub register_wasm_options(app: NgModule, name: String, options: WasmLoadOptions): NgModule ->
+    app.wasm(name, options).
+
+pub load_wasm_options(service: WasmService, options: WasmLoadOptions): WasmResource[Exports] ->
+    service.load[Exports](options).
+
+pub read_instance_exports(instance: Instance): Exports ->
+    instance.exports().
+
+pub read_abi_buffer(exports: ProbeWasmAbiExports): ArrayBuffer ->
+    exports.memory().buffer().
+
+pub probe_wasm_handles[TExports](resource: WasmResource[TExports]): {WasmSource, Module, Instance} ->
+    {resource.source(), resource.module_(), resource.instance()}.
+
+pub bind_wasm_scope[TExports](resource: WasmResource[TExports], scope: Scope): Promise[WasmBinding[Scope]] ->
+    resource.bind(scope, None).
+
+pub bind_wasm_model[TExports, Data](
+    resource: WasmResource[TExports],
+    model: Model[Data],
+): Promise[WasmBinding[Model[Data]]] ->
+    resource.bind_without_options(model).
+
+pub register_probe_worker(app: NgModule): NgModule ->
+    let config = WorkerConfig.from_restart_true[Unknown](
+        Some(RequestCredentials.same_origin()), Some("terlan-worker"), Some(WorkerType.classic()),
+        Some(decode_probe_worker), Some(Number.from_float(0.0)), Some(Number.from_float(1.0)),
+    );
+    app.worker("terlanWorker", "/probe-dedicated-worker.js", Some(config)).
+
+pub probe_worker_config_defaults(): {WorkerConfig[Unknown], WorkerConfig[Unknown]} ->
+    {
+        WorkerConfig.from_restart_false[Unknown](None, None, None, None),
+        WorkerConfig.without_restart[Unknown](None, None, None, None)
+    }.
+
+pub connect_probe_worker(factory: WorkerService): WorkerHandle[JsString, Bool] ->
+    let config = WorkerConfig.without_restart[Bool](None, Some("typed-worker"), None, Some(decode_typed_worker));
+    ConnectProbeWorker.invoke(factory, "/probe-dedicated-worker.js", Some(config)).
+
+decode_probe_worker(data: Unknown, _event: MessageEvent[Unknown]): Unknown ->
+    Unknown.from_bool(Unknown.as_string(data).with_default("") == "terlan-worker:ping").
+
+decode_typed_worker(data: Unknown, _event: MessageEvent[Unknown]): Bool ->
+    Unknown.as_string(data).with_default("") == "typed-worker:ping".
+
+choose_directive(use_compile: Bool): ProbeDirectiveChoice ->
+    if {
+        use_compile -> probe_directive_object();
+        true -> note_probe_link
+    }.
+
+probe_directive_object(): ProbeDirectiveObject ->
+    {compile: compile_probe_element}.
+
+compile_probe_element(element: Element): ProbeDirectiveLink ->
+    mark_compiled_probe(element.get_attribute("data-probe-label").with_default("Missing compile input")).
+
+mark_compiled_probe(label: JsString): ProbeDirectiveLink ->
+    (scope: Scope, _node: HTMLElement) -> scope.merge({terlanCompiled: label}).
+
+probe_link_with_label(label: String): DirectiveLinkFn[Unknown] ->
+    (scope: Scope, _element: HTMLElement) -> scope.merge({terlanAnnotated: label}).
+
+routed_probe_link(scope: Scope, _element: HTMLElement): Unit ->
+    scope.merge({terlanRouted: "Routed directive linked"}).
+
+pub link_probe(injector: InjectorService[JsObject], scope: Scope, markup: JsString): Array[Node] | ChildNode | Element | Node ->
+    LinkFn.call(compile_probe(injector, markup), scope, None, None).
+
+pub link_probe_with_clone(injector: InjectorService[JsObject], scope: Scope, markup: JsString): Array[Node] | ChildNode | Element | Node ->
+    LinkFn.call(compile_probe(injector, markup), scope, Some((
+        clone: Node | Array[Node] | NodeList | DocumentFragment | Null | Undefined,
+        linked_scope: Scope | Null | Undefined
+    ) -> note_probe_clone(scope, clone, linked_scope)), None).
+
+note_probe_clone(scope: Scope, clone: Node | Array[Node] | NodeList | DocumentFragment | Null | Undefined, linked_scope: Scope | Null | Undefined): Unknown ->
+    scope.merge({terlanClone: clone, terlanCloneScope: linked_scope});
+    Unknown.from_bool(true).
+
+compile_probe(injector: InjectorService[JsObject], markup: JsString): LinkFn ->
+    let compile = InjectorService.get_compile(injector);
+    compile(markup, Undefined.value(), Undefined.value(), Undefined.value(), Undefined.value()).
+
+pub evaluate_probe(injector: InjectorService[JsObject], context: Unknown, locals: JsObject | Undefined, assignment: Unknown): Unknown ->
+    let parse = InjectorService.get_parse(injector);
+    let evaluate = ParseService.call(parse, "answer + extra", None);
+    evaluate(context, locals, assignment).
+
+pub probe_pre(hooks: DirectivePrePost): Option[DirectiveLinkFn[Unknown]] ->
+    DirectivePrePost.pre(hooks).
+
+pub note_probe_link(scope: Scope, _element: HTMLElement): Unit ->
+    scope.merge({terlanLinked: "Terlan directive linked"}).

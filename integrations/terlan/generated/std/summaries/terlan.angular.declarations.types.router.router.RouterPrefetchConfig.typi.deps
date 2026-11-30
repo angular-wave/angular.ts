@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.router.router.RouterPrefetchConfig
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=15995872451078025215
+interface_hash=14878525359474231732
+interface_doc_hash=14878525359474231732
+deps=0

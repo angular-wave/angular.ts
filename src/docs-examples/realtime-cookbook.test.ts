@@ -191,7 +191,7 @@ test("WebSocket recipe sends, receives, and closes with its scope", async ({
   await expect(page.getByText("Welcome")).toBeVisible();
 
   const closeCalls = await fixture.evaluate(({ host, sockets }) => {
-    window.angular.getScope(host).destroy();
+    window.angular.getScope(host)?.destroy();
     return sockets[0].closeCalls;
   });
   await fixture.dispose();

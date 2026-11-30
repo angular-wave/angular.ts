@@ -1,0 +1,273 @@
+module probe.ViewChild.
+
+import std.js.Array.{ToArray}.
+
+import probe.recipe.{ComponentBindings, ProbeViewComponent, RecipeController, RegisterInferredComponent}.
+import probe.recipe.{ProbeButtonProperties, ProbeConcreteButtonProperties, ProbeFullscreenProperties}.
+import probe.recipe.{ProbeConcreteBindings, ProbeConcreteDefinition, RegisterConcreteDefinition}.
+import probe.recipe.RegisterInferredComponent.ComponentOptions.{from_view as inferred_view_options}.
+import std.core.Option.{None, Some, and_then, is_some, map, with_default}.
+import std.js.{Array, Undefined, Unknown}.
+import std.js.Dom.PointerEvent.
+import terlan.angular.{ProgrammaticViewAttributes, ProgrammaticViewLiteralProperties}.
+import terlan.angular.callbacks.ReceiverFunction1.
+import terlan.angular.interfaces.Controller.
+import terlan.angular.interfaces.ProgrammaticViewChild.
+import terlan.angular.interfaces.ProgrammaticViewContext.
+import terlan.angular.literals.BooleanTrue.
+import terlan.angular.literals.Number1.
+import terlan.angular.literals.{ProbeConcreteBindingsLabel, ProbeConcreteBindingsOnDone}.
+import terlan.angular.ng.ComponentDefinition.
+import terlan.angular.ng.{Angular, ComponentDefinitionDefault, NgModule, ProgrammaticViewProperties, ProgrammaticViewTag, ProgrammaticViewTags}.
+import terlan.angular.ng.NgModule.ComponentOptions.
+import terlan.angular.ng.{ControllerService, InjectorService}.
+import terlan.angular.records.{ControllerInstance, ControllerInstanceConstructor, DeferredControllerInitializer}.
+import terlan.angular.tuples.RestTail.
+
+import type std.js.BigInt.{BigInt}.
+import type std.js.Callable.{UndefinedOr}.
+import type std.js.Dom.{ChildNode, Element, Event, HTMLButtonElement, HTMLDivElement, HTMLElement, MathMLElement, Node, NodeListOf, PointerEvent, SVGCircleElement}.
+import type std.js.Number.{JsNumber}.
+import type std.js.Object.{Object as JsObject}.
+import type std.js.String.{JsString}.
+import type std.js.Undefined.{Undefined}.
+import type std.js.Unknown.{Unknown}.
+import type std.core.Option.{Option}.
+import type terlan.angular.callbacks.ReceiverFunction1.{ReceiverFunction1}.
+import type terlan.angular.interfaces.ProgrammaticViewChild.{ProgrammaticViewChild}.
+import type terlan.angular.interfaces.ProgrammaticViewContext.{ProgrammaticViewContext}.
+import type terlan.angular.interfaces.ControllerBindings.{ControllerBindings}.
+import type terlan.angular.interfaces.ControllerConstructor.{ControllerConstructor}.
+import type terlan.angular.ng.Angular.{Angular}.
+import type terlan.angular.ng.ComponentDefinition.{ComponentDefinition}.
+import type terlan.angular.ng.ComponentDefinitionDefault.{ComponentDefinitionDefault}.
+import type terlan.angular.ng.NgModule.{NgModule}.
+import type terlan.angular.ng.ProgrammaticView.{ProgrammaticView}.
+import type terlan.angular.ng.ProgrammaticViewDefault.{ProgrammaticViewDefault}.
+import type terlan.angular.ng.ProgrammaticViewProperties.{ProgrammaticViewProperties}.
+import type terlan.angular.ng.ProgrammaticViewTag.{ProgrammaticViewTag}.
+import type terlan.angular.ng.Scope.{Scope}.
+import type terlan.angular.tuples.RestTail.{RestTail}.
+import type probe.recipe.RecipeController.{RecipeController}.
+import type probe.recipe.ProbeConcreteBindings.{ProbeConcreteBindings}.
+import type probe.recipe.ProbeViewComponent.{ProbeViewComponent}.
+
+pub programmatic_tags(runtime: Angular): {HTMLDivElement, SVGCircleElement, MathMLElement} ->
+    let tags = runtime.tags();
+    let first = ProgrammaticViewChild.from_programmatic_view_primitive("Generated ");
+    let next = ProgrammaticViewChild.from_programmatic_view_primitive("tag");
+    let children = Array.as_readonly(([next]).to_array());
+    let empty = Array.as_readonly(Array[ProgrammaticViewChild]());
+    let html_node = tags.div_().call(Some(first), children);
+    let svg = tags.call();
+    let circle = svg.circle().call(None, empty);
+    let math = tags.call_overload_2();
+    {html_node, circle, math.mrow().call(None, empty)}.
+
+pub lookup_programmatic_tag(runtime: Angular, namespace: String): ProgrammaticViewTag[Element] | Undefined ->
+    runtime.tags().call_overload_3(namespace).get_string_index("sample").
+
+pub programmatic_button(runtime: Angular, read_title: () -> String, report: (String) -> Unit): HTMLButtonElement ->
+    let properties = ProbeButtonProperties.construct(
+        Some("Generated control"),
+        Some("ready"),
+        Some((event: PointerEvent) -> report_click(event, report)),
+        Some(read_title),
+    );
+    let child = ProgrammaticViewChild.from_programmatic_view_primitive("Typed event");
+    runtime.tags().button().call(Some(properties), Array.as_readonly(([child]).to_array())).
+
+report_click(event: PointerEvent, report: (String) -> Unit): Unknown ->
+    report(event.pointer_type());
+    Unknown.from_bool(true).
+
+pub programmatic_attributes(runtime: Angular, key: String, read_value: () -> String): HTMLButtonElement ->
+    let attributes = ProgrammaticViewAttributes.from_entries([{"aria-label", "Reactive control"}, {key, read_value}]);
+    let group = runtime.view().attrs(attributes);
+    let child = ProgrammaticViewChild.from_programmatic_view_primitive("Typed attributes");
+    runtime.tags().button().call(Some(group), Array.as_readonly(([child]).to_array())).
+
+pub programmatic_literal_properties(runtime: Angular, key: String): HTMLButtonElement ->
+    let properties = ProgrammaticViewLiteralProperties.from_entries([{key, Unknown.from_bool(true)}]);
+    let group = runtime.view().props(properties);
+    runtime.tags().button().call(Some(group), Array.as_readonly(Array[ProgrammaticViewChild]())).
+
+pub default_id_present(properties: ProgrammaticViewProperties): Bool ->
+    properties.id() != None.
+
+pub literal_node_options(): {ProgrammaticViewProperties, ProgrammaticViewProperties, JsNumber} ->
+    let kind = Number1.value();
+    let literal = ProgrammaticViewProperties.with_element_node(kind);
+    let reader = ProgrammaticViewProperties.with_element_node(() -> kind);
+    {literal, reader, kind.as_number()}.
+
+pub programmatic_disabled_button(runtime: Angular): HTMLButtonElement ->
+    let properties = ProbeConcreteButtonProperties.with_disabled(true);
+    runtime.tags().button().call(Some(properties), Array.as_readonly(Array[ProgrammaticViewChild]())).
+
+pub programmatic_role_button(runtime: Angular, role: String): HTMLButtonElement ->
+    let properties = ProbeConcreteButtonProperties.with_role(role);
+    runtime.tags().button().call(Some(properties), Array.as_readonly(Array[ProgrammaticViewChild]())).
+
+pub fullscreen_button(runtime: Angular, report: (Element, Event) -> Unknown): HTMLButtonElement ->
+    let handler = ReceiverFunction1.from_function(report);
+    let options = ProbeFullscreenProperties.construct(Some(handler), Some(handler));
+    runtime.tags().button().call(Some(options), Array.as_readonly(Array[ProgrammaticViewChild]())).
+
+pub call_fullscreen_handler(handler: ReceiverFunction1[Element, Event, Unknown], element: Element, event: Event): Unknown ->
+    handler.call_with_receiver(element, event).
+
+pub child_nodes_option(nodes: NodeListOf[ChildNode]): {ProgrammaticViewProperties, Bool} ->
+    let properties = ProgrammaticViewProperties.with_child_nodes(nodes);
+    {properties, properties.child_nodes() != None}.
+
+pub dynamic_attribute_button(runtime: Angular, key: String, value: String): {HTMLButtonElement, Bool} ->
+    let properties = ProbeConcreteButtonProperties.empty();
+    let missing = properties.get_data_index(key) == Undefined.value();
+    properties.set_data_index(key, value);
+    properties.set_aria_index("label", "Dynamic view control");
+    let matches = properties.get_data_index(key) == value;
+    let button = runtime.tags().button().call(Some(properties), Array.as_readonly(Array[ProgrammaticViewChild]()));
+    {button, missing and matches}.
+
+pub render_default_view(
+    view: ProgrammaticViewDefault,
+    context: ProgrammaticViewContext[Unknown, Undefined, Scope, Element],
+): ProgrammaticViewChild ->
+    view(context).
+
+pub render_open_view(
+    view: ProgrammaticView[Unknown, Undefined, Scope, HTMLElement],
+    context: ProgrammaticViewContext[Unknown, Undefined, Scope, HTMLElement],
+): ProgrammaticViewChild ->
+    view(context).
+
+pub register_programmatic_component(
+    app: NgModule,
+    name: String,
+    node: Node,
+    count: BigInt,
+    observe_host: (HTMLElement) -> Unit,
+): NgModule ->
+    let view = ((context: ProgrammaticViewContext[Controller, Undefined, Scope, HTMLElement]) ->
+        observe_host(ProgrammaticViewContext.host(context));
+        programmatic_children(node, count));
+    let options = ComponentOptions.from_view(Some(annotated_controller()), None, None, None, None, view);
+    NgModule.component(app, name, options).
+
+pub register_inferred_component(app: NgModule): NgModule ->
+    let options = inferred_view_options(
+        None, None, None, render_inferred_component, make_recipe_controller,
+        Some(ComponentBindings.construct()),
+    );
+    RegisterInferredComponent.invoke(app, "terlanInferredView", options).
+
+pub register_concrete_definition(app: NgModule): NgModule ->
+    let controller = RestTail.pack[JsString, ControllerConstructor[RecipeController]](
+        Array[JsString](), make_recipe_controller,
+    );
+    let options = ProbeConcreteDefinition.from_template(
+        Some(controller), None, Some(concrete_bindings("@heading", "&done")),
+        None, None, Some("<p>{{ $ctrl.label }}</p>"), None,
+    );
+    RegisterConcreteDefinition.invoke(app, "terlanConcreteDefinition", options).
+
+pub concrete_bindings(label: JsString, on_done: JsString): ProbeConcreteBindings ->
+    ProbeConcreteBindings.construct(
+        ProbeConcreteBindingsLabel.from_string(label),
+        None,
+        ProbeConcreteBindingsOnDone.from_string(on_done),
+    ).
+
+pub definition_bindings[ViewController, ViewScope, ViewElement](
+    definition: ComponentDefinition[ViewController, ViewScope, ViewElement],
+): Option[ControllerBindings[ViewController]] ->
+    definition.bindings().
+
+pub render_definition_view[ViewController, ViewScope, ViewElement](
+    definition: ComponentDefinition[ViewController, ViewScope, ViewElement],
+    context: ProgrammaticViewContext[ViewController, Undefined, ViewScope, ViewElement],
+): Option[ProgrammaticViewChild] ->
+    map(definition.view(), (render) -> render(context)).
+
+pub has_definition_controller[ViewController, ViewScope, ViewElement](
+    definition: ComponentDefinition[ViewController, ViewScope, ViewElement],
+): Bool ->
+    is_some(definition.controller()).
+
+pub render_component_view(
+    options: ProbeViewComponent,
+    context: ProgrammaticViewContext[RecipeController, Undefined, Scope, HTMLElement],
+): Option[ProgrammaticViewChild] ->
+    map(options.view(), (render) -> render(context)).
+
+pub standalone_definitions(): {ComponentDefinitionDefault, ComponentDefinitionDefault, ComponentDefinitionDefault} ->
+    let view = ComponentDefinitionDefault.from_view(
+        Some(annotated_controller()), None, None, None, None, render_annotated_controller,
+    );
+    let inline = ComponentDefinitionDefault.from_template(
+        None, None, None, None, None, Some("<p>Standalone inline template</p>"), None,
+    );
+    let external = ComponentDefinitionDefault.from_template_url(
+        None, None, None, None, None, "/standalone-template", None,
+    );
+    {view, inline, external}.
+
+pub rendering_modes(definition: ComponentDefinitionDefault): {Bool, Bool, Bool, Bool} ->
+    {
+        is_some(definition.view()),
+        is_some(definition.template_()),
+        is_some(definition.template_url()),
+        is_some(definition.controller()),
+    }.
+
+pub deferred_controller_snapshot(injector: InjectorService[JsObject]): {String, String, String} ->
+    let service = injector.get("$controller");
+    let initialize = service.call_with_later("deferredProbeController", Undefined.value(), BooleanTrue.value(), None);
+    let before = initialize.instance();
+    let scope_name = and_then(before.constructor_(), (metadata) -> metadata.scope_name());
+    let result = initialize.call(None);
+    {
+        scope_name.with_default("missing scope name"),
+        Unknown.as_string(result.get_string_index("label")).with_default("missing result"),
+        Unknown.as_string(initialize.instance().get_string_index("label")).with_default("missing instance"),
+    }.
+
+annotated_controller(): RestTail[JsString, ControllerConstructor[Controller]] ->
+    RestTail.pack[JsString, ControllerConstructor[Controller]](
+        (["probeLabel"]).to_array(), make_annotated_controller,
+    ).
+
+make_annotated_controller(label: JsString): UndefinedOr[Controller] ->
+    Controller.construct(Some(label), None, None, None, None, None).
+
+render_annotated_controller(
+    context: ProgrammaticViewContext[Controller, Undefined, Scope, HTMLElement],
+): ProgrammaticViewChild ->
+    ProgrammaticViewChild.from_programmatic_view_primitive(
+        context.controller().name().with_default("Missing injected controller"),
+    ).
+
+make_recipe_controller(): RecipeController ->
+    RecipeController.construct("inferred", "initial", None).
+
+render_inferred_component(
+    context: ProgrammaticViewContext[RecipeController, Undefined, Scope, HTMLElement],
+): ProgrammaticViewChild ->
+    let controller = ProgrammaticViewContext.controller(context);
+    ProgrammaticViewChild.from_programmatic_view_primitive(RecipeController.label(controller)).
+
+pub programmatic_children(node: Node, count: BigInt): ProgrammaticViewChild ->
+    let nested = ProgrammaticViewChild.from_readonly_array(Array.as_readonly(([
+        ProgrammaticViewChild.from_callback((() -> ProgrammaticViewChild.from_programmatic_view_primitive(count))),
+        ProgrammaticViewChild.from_undefined(),
+        ProgrammaticViewChild.from_node(node),
+    ]).to_array()));
+    ProgrammaticViewChild.from_readonly_array(Array.as_readonly(([
+        ProgrammaticViewChild.from_programmatic_view_primitive("Terlan view "),
+        ProgrammaticViewChild.from_null(),
+        nested,
+    ]).to_array())).
+
+pub read_programmatic_child(child: ProgrammaticViewChild): Option[ProgrammaticViewChild] ->
+    child.call().

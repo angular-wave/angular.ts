@@ -18,6 +18,10 @@ import type { StateRegistryRuntime } from "./state-registry.ts";
 import type { StateService } from "./state-service.ts";
 import type { Transition } from "../transition/transition.ts";
 import type { RouterConfig } from "../router.ts";
+import type {
+  NgModule,
+  RouterModule,
+} from "../../core/di/ng-module/ng-module.ts";
 
 type AppRouteMap = {
   "admin.users": {
@@ -336,6 +340,47 @@ type NamespaceInferredRouterTreeRoutesAlias = ng.RoutesOf<
   typeof inferredRouterTree
 >;
 type NamespaceInferredRouterTreeRoutes = NamespaceInferredRouterTreeRoutesAlias;
+
+type InferredRouterForest = RoutesOf<
+  readonly [
+    { name: "health"; url: "/health/{code:int}" },
+    typeof inferredRouterTree,
+  ]
+>;
+
+const forestRootParams: ParamsOf<InferredRouterForest, "health"> = {
+  code: 200,
+};
+const forestChildParams: ParamsOf<InferredRouterForest, "admin.users"> = {
+  page: 2,
+};
+// @ts-expect-error The forest exposes only declared route names.
+const unknownForestRoute: keyof InferredRouterForest = "unknown";
+// @ts-expect-error An empty forest exposes no route names.
+const emptyForestRoute: keyof RoutesOf<readonly []> = "unknown";
+
+type ForestWithParameterlessUrl = readonly [
+  { name: "home"; url: "/home" },
+  {
+    name: "detail";
+    url: "/detail/{id:int}";
+    resolve: { count: ["counter", (counter: unknown) => Promise<number>] };
+  },
+];
+declare const routeModule: NgModule;
+type ExtractModuleRoutes<T> =
+  T extends RouterModule<infer Routes> ? Routes : never;
+type RegisteredForest = ExtractModuleRoutes<
+  ReturnType<typeof routeModule.router<ForestWithParameterlessUrl>>
+>;
+const detailParams: ParamsOf<RegisteredForest, "detail"> = { id: 1 };
+const detailResolves: ResolvesOf<RegisteredForest, "detail"> = { count: 2 };
+// @ts-expect-error A parameterless URL preserves the other route's parameter type.
+const invalidDetailParams: ParamsOf<RegisteredForest, "detail"> = { id: false };
+const invalidDetailCount: ResolvesOf<RegisteredForest, "detail"> = {
+  // @ts-expect-error The annotated resolver produces a numeric count.
+  count: false,
+};
 
 type UuidParam = string & { readonly __uuid: unique symbol };
 type SlugParam = string & { readonly __slug: unique symbol };

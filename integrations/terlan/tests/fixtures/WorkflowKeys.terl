@@ -1,0 +1,54 @@
+module probe.WorkflowKeys.
+
+import terlan.angular.ng.Workflow.
+import type std.js.{Promise, Undefined}.
+import type std.js.String.{Literal}.
+import type std.js.Unknown.{Unknown}.
+import type terlan.angular.ng.{Workflow, WorkflowResult}.
+
+type Contract = {
+    data: {label: String},
+    commands: {
+        finish: {input: Bool | Undefined, output: String},
+        notify: {input: String, output: Bool}
+    },
+    state: String
+}.
+
+type Command = Literal[Atom["finish"]] | Literal[Atom["notify"]].
+
+pub run_flag(workflow: Workflow[Contract], command: Command, input: Bool): Promise[WorkflowResult[String | Bool]] ->
+    workflow.run(command, input).
+
+pub run_message(workflow: Workflow[Contract], command: Command, input: String): Promise[WorkflowResult[String | Bool]] ->
+    workflow.run(command, input).
+
+pub run_omitted(workflow: Workflow[Contract], command: Command): Promise[WorkflowResult[String | Bool]] ->
+    workflow.run(command).
+
+pub run_exact(workflow: Workflow[Contract], command: Literal[Atom["finish"]], input: Bool): Promise[WorkflowResult[String]] ->
+    workflow.run(command, input).
+
+type FallbackContract = {
+    data: {label: String},
+    commands: {
+        finish: Bool,
+        incomplete: {input: Bool},
+        typed: {input: Bool, output: String}
+    },
+    state: String
+}.
+
+type FallbackCommand = Literal[Atom["finish"]] | Literal[Atom["typed"]].
+
+pub run_fallback_omitted(workflow: Workflow[FallbackContract]): Promise[WorkflowResult[Unknown]] ->
+    workflow.run("finish").
+
+pub run_fallback_flag(workflow: Workflow[FallbackContract], input: Bool): Promise[WorkflowResult[Unknown]] ->
+    workflow.run("finish", input).
+
+pub run_fallback_value(workflow: Workflow[FallbackContract], command: FallbackCommand, input: Unknown): Promise[WorkflowResult[Unknown]] ->
+    workflow.run(command, input).
+
+pub run_incomplete(workflow: Workflow[FallbackContract], input: Unknown): Promise[WorkflowResult[Unknown]] ->
+    workflow.run("incomplete", input).

@@ -1,0 +1,8 @@
+module=terlan.angular.NativeConnectivityStatus
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=2267746719194475899
+interface_hash=9507969355004961979
+interface_doc_hash=9507969355004961979
+deps=0

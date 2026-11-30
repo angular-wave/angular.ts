@@ -1,0 +1,335 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind source
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface ProgrammaticViewProperties
+ */
+module terlan.angular.declarations.types.index.ProgrammaticViewProperties.
+
+import type std.core.{Option}.
+import type std.js.Dom.{AnimationEvent, ClipboardEvent, CompositionEvent, DragEvent, Event, EventListenerObject, FocusEvent, KeyboardEvent, MouseEvent, PointerEvent, ToggleEvent, TouchEvent, TransitionEvent, UIEvent}.
+import type std.js.{Unknown}.
+
+pub type ProgrammaticViewProperties[TElement] =
+      terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[TElement].
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onabort(): Option[((UIEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onanimationcancel(): Option[((AnimationEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onanimationend(): Option[((AnimationEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onanimationiteration(): Option[((AnimationEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onanimationstart(): Option[((AnimationEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onauxclick(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onbeforeinput(): Option[((std.js.Dom.InputEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onbeforematch(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onbeforetoggle(): Option[((ToggleEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onblur(): Option[((FocusEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) oncancel(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) oncanplay(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) oncanplaythrough(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onchange(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onclick(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onclose(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) oncompositionend(): Option[((CompositionEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) oncompositionstart(): Option[((CompositionEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) oncompositionupdate(): Option[((CompositionEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) oncontextlost(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) oncontextmenu(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) oncontextrestored(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) oncopy(): Option[((ClipboardEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) oncuechange(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) oncut(): Option[((ClipboardEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) ondblclick(): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) ondrag(): Option[((DragEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) ondragend(): Option[((DragEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) ondragenter(): Option[((DragEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) ondragleave(): Option[((DragEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) ondragover(): Option[((DragEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) ondragstart(): Option[((DragEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) ondrop(): Option[((DragEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) ondurationchange(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onemptied(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onended(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onerror(): Option[((std.js.Dom.ErrorEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onfocus(): Option[((FocusEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onfocusin(): Option[((FocusEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onfocusout(): Option[((FocusEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onformdata(): Option[((std.js.Dom.FormDataEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) ongotpointercapture(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) oninput(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) oninvalid(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onkeydown(): Option[((KeyboardEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onkeypress(): Option[((KeyboardEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onkeyup(): Option[((KeyboardEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onload(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onloadeddata(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onloadedmetadata(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onloadstart(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onlostpointercapture(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onmousedown(): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onmouseenter(): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onmouseleave(): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onmousemove(): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onmouseout(): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onmouseover(): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onmouseup(): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onpaste(): Option[((ClipboardEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onpause(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onplay(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onplaying(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onpointercancel(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onpointerdown(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onpointerenter(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onpointerleave(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onpointermove(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onpointerout(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onpointerover(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onpointerrawupdate(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onpointerup(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onprogress(): Option[((std.js.Dom.ProgressEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onratechange(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onreset(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onresize(): Option[((UIEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onscroll(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onscrollend(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onsecuritypolicyviolation(): Option[((std.js.Dom.SecurityPolicyViolationEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onseeked(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onseeking(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onselect(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onselectionchange(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onselectstart(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onslotchange(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onstalled(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onsubmit(): Option[((std.js.Dom.SubmitEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onsuspend(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) ontimeupdate(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) ontoggle(): Option[((ToggleEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) ontouchcancel(): Option[((TouchEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) ontouchend(): Option[((TouchEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) ontouchmove(): Option[((TouchEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) ontouchstart(): Option[((TouchEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) ontransitioncancel(): Option[((TransitionEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) ontransitionend(): Option[((TransitionEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) ontransitionrun(): Option[((TransitionEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) ontransitionstart(): Option[((TransitionEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onvolumechange(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onwaiting(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onwebkitanimationend(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onwebkitanimationiteration(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onwebkitanimationstart(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onwebkittransitionend(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties[TElement]) onwheel(): Option[((std.js.Dom.WheelEvent) -> Unknown) | EventListenerObject] ->
+    native.

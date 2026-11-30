@@ -1,0 +1,1222 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind summary
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-module @angular-wave/angular.ts
+ */
+
+module terlan.angular.Exports.
+
+
+/**
+ * Direct, tree-shakable factories for current HTML elements. Use `tag()` for legacy names.
+ */
+pub a(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLAnchorElement].
+
+pub abbr(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub address(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+/**
+ * Queue a post-render callback using the callback itself as the coalescing key.
+ */
+pub after_render(callback: terlan.angular.declarations.types.core.render.after_render.AfterRenderCallback, options: std.core.Option[terlan.angular.declarations.types.core.render.after_render.AfterRenderOptions]): std.core.Unit.
+
+/**
+ * Default browser entry point.
+ */
+pub angular(): terlan.angular.declarations.types.angular.Angular.
+
+pub area(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLAreaElement].
+
+pub article(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub aside(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+/**
+ * Forces the enclosed values to use DOM attribute semantics.
+ */
+pub attrs(values: terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewAttributes): terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup.
+
+pub audio(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLAudioElement].
+
+pub b(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub base(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLBaseElement].
+
+pub bdi(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub bdo(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub blockquote(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLQuoteElement].
+
+pub body(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLBodyElement].
+
+pub br(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLBRElement].
+
+pub button(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLButtonElement].
+
+pub canvas(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLCanvasElement].
+
+pub caption(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTableCaptionElement].
+
+pub cite(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub code(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub col(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTableColElement].
+
+pub colgroup(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTableColElement].
+
+/**
+ * Creates a tree-shakable AngularTS runtime from the requested composition.
+ */
+pub create_angular(options: std.core.Option[terlan.angular.declarations.types.runtime.index.AngularComposition]): terlan.angular.declarations.types.angular_runtime.AngularRuntime.
+
+pub data(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLDataElement].
+
+pub datalist(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLDataListElement].
+
+pub dd(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub define_workflow[TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}](config: terlan.angular.declarations.types.services.workflow.workflow.WorkflowConfig[TContract]): terlan.angular.declarations.types.services.workflow.workflow.WorkflowConfig[TContract].
+
+pub del(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLModElement].
+
+pub details(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLDetailsElement].
+
+pub dfn(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub dialog(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLDialogElement].
+
+pub div_(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLDivElement].
+
+pub dl(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLDListElement].
+
+pub dt(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub each[T](read: () -> (std.js.Iterable[T, std.js.Unknown, std.js.Unknown] | std.js.Null | std.js.Undefined), key: (T) -> (std.js.Number.JsNumber | std.js.String.JsString | std.js.Symbol), render: (terlan.angular.interfaces.ProgrammaticViewReader[T]) -> terlan.angular.interfaces.ProgrammaticViewChild): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticKeyedView.
+
+pub em(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub embed(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLEmbedElement].
+
+pub fieldset(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLFieldSetElement].
+
+pub figcaption(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub figure(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub footer(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub form(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLFormElement].
+
+pub h1(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLHeadingElement].
+
+pub h2(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLHeadingElement].
+
+pub h3(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLHeadingElement].
+
+pub h4(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLHeadingElement].
+
+pub h5(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLHeadingElement].
+
+pub h6(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLHeadingElement].
+
+pub head(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLHeadElement].
+
+pub header(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub hgroup(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub hr(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLHRElement].
+
+pub html_(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLHtmlElement].
+
+pub i(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub iframe(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLIFrameElement].
+
+pub img(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLImageElement].
+
+pub input(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLInputElement].
+
+pub ins(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLModElement].
+
+pub kbd(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub label(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLLabelElement].
+
+pub legend(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLLegendElement].
+
+pub li(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLLIElement].
+
+pub link(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLLinkElement].
+
+pub main(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub map(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLMapElement].
+
+pub mark(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub menu(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLMenuElement].
+
+pub meta(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLMetaElement].
+
+pub meter(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLMeterElement].
+
+pub nav(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub noscript(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub object(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLObjectElement].
+
+pub ol(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLOListElement].
+
+pub optgroup(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLOptGroupElement].
+
+pub option(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLOptionElement].
+
+pub output(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLOutputElement].
+
+pub p(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLParagraphElement].
+
+pub picture(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLPictureElement].
+
+pub pre(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLPreElement].
+
+pub progress(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLProgressElement].
+
+/**
+ * Assigns the enclosed values as literal DOM properties.
+ */
+pub props(values: terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewLiteralProperties): terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup.
+
+pub q(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLQuoteElement].
+
+/**
+ * Queue one post-render callback for an instance.
+ *
+ * Multiple calls for the same instance before the next render flush are
+ * coalesced into one callback. The callback runs after the current JavaScript
+ * turn, after AngularTS has applied synchronous DOM work, and after one browser
+ * animation frame gives layout a chance to settle.
+ */
+pub queue_after_render(instance: std.js.Object, callback: terlan.angular.declarations.types.core.render.after_render.AfterRenderCallback, options: std.core.Option[terlan.angular.declarations.types.core.render.after_render.AfterRenderOptions]): std.core.Unit.
+
+pub rp(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub rt(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub ruby(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub s(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub samp(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub script(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLScriptElement].
+
+pub search(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub section(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub select(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLSelectElement].
+
+pub slot(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLSlotElement].
+
+pub small(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub source(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLSourceElement].
+
+pub span(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLSpanElement].
+
+pub strong(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub style(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLStyleElement].
+
+pub sub(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub summary(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub sup(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub table(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTableElement].
+
+pub tag(name: std.js.String.JsString, args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub tags(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTags.
+
+pub tbody(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTableSectionElement].
+
+pub td(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTableCellElement].
+
+pub template_(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTemplateElement].
+
+pub textarea(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTextAreaElement].
+
+pub tfoot(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTableSectionElement].
+
+pub th(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTableCellElement].
+
+pub thead(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTableSectionElement].
+
+pub time(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTimeElement].
+
+pub title(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTitleElement].
+
+pub tr(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTableRowElement].
+
+pub track(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTrackElement].
+
+pub u(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub ul(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLUListElement].
+
+pub var_tag(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub video(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLVideoElement].
+
+pub wbr(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_a(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLAnchorElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_abbr(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_address(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_area(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLAreaElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_article(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_aside(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_audio(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLAudioElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_b(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_base(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLBaseElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_bdi(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_bdo(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_blockquote(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLQuoteElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_body(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLBodyElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_br(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLBRElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_button(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLButtonElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_canvas(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLCanvasElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_caption(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTableCaptionElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_cite(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_code(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_col(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTableColElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_colgroup(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTableColElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_data(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLDataElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_datalist(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLDataListElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_dd(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_del(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLModElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_details(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLDetailsElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_dfn(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_dialog(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLDialogElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_div(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLDivElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_dl(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLDListElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_dt(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_em(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_embed(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLEmbedElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_fieldset(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLFieldSetElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_figcaption(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_figure(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_footer(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_form(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLFormElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_h1(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLHeadingElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_h2(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLHeadingElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_h3(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLHeadingElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_h4(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLHeadingElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_h5(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLHeadingElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_h6(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLHeadingElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_head(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLHeadElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_header(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_hgroup(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_hr(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLHRElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_html(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLHtmlElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_i(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_iframe(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLIFrameElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_img(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLImageElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_input(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLInputElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_ins(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLModElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_kbd(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_label(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLLabelElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_legend(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLLegendElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_li(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLLIElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_link(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLLinkElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_main(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_map(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLMapElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_mark(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_menu(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLMenuElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_meta(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLMetaElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_meter(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLMeterElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_nav(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_noscript(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_object(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLObjectElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_ol(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLOListElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_optgroup(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLOptGroupElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_option(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLOptionElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_output(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLOutputElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_p(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLParagraphElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_picture(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLPictureElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_pre(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLPreElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_progress(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLProgressElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_q(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLQuoteElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_rp(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_rt(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_ruby(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_s(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_samp(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_script(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLScriptElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_search(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_section(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_select(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLSelectElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_slot(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLSlotElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_small(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_source(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLSourceElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_span(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLSpanElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_strong(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_style(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLStyleElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_sub(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_summary(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_sup(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_table(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTableElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_tbody(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTableSectionElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_td(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTableCellElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_template(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTemplateElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_textarea(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTextAreaElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_tfoot(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTableSectionElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_th(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTableCellElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_thead(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTableSectionElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_time(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTimeElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_title(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTitleElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_tr(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTableRowElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_track(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTrackElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_u(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_ul(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLUListElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_var(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_video(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLVideoElement.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_wbr(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_a(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGAElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_animate(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGAnimateElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_animate_motion(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGAnimateMotionElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_animate_transform(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGAnimateTransformElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_circle(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGCircleElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_clip_path(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGClipPathElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_defs(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGDefsElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_desc(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGDescElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_ellipse(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGEllipseElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_blend(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEBlendElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_color_matrix(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEColorMatrixElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_component_transfer(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEComponentTransferElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_composite(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFECompositeElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_convolve_matrix(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEConvolveMatrixElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_diffuse_lighting(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEDiffuseLightingElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_displacement_map(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEDisplacementMapElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_distant_light(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEDistantLightElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_drop_shadow(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEDropShadowElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_flood(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEFloodElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_func_a(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEFuncAElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_func_b(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEFuncBElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_func_g(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEFuncGElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_func_r(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEFuncRElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_gaussian_blur(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEGaussianBlurElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_image(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEImageElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_merge(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEMergeElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_merge_node(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEMergeNodeElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_morphology(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEMorphologyElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_offset(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEOffsetElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_point_light(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEPointLightElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_specular_lighting(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFESpecularLightingElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_spot_light(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFESpotLightElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_tile(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFETileElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_turbulence(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFETurbulenceElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_filter(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFilterElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_foreign_object(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGForeignObjectElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_g(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGGElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_image(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGImageElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_line(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGLineElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_linear_gradient(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGLinearGradientElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_marker(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGMarkerElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_mask(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGMaskElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_metadata(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGMetadataElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_mpath(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGMPathElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_path(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGPathElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_pattern(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGPatternElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_polygon(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGPolygonElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_polyline(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGPolylineElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_radial_gradient(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGRadialGradientElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_rect(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGRectElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_script(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGScriptElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_set(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGSetElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_stop(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGStopElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_style(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGStyleElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_svg(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGSVGElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_switch(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGSwitchElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_symbol(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGSymbolElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_text(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGTextElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_text_path(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGTextPathElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_title(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGTitleElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_tspan(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGTSpanElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_use(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGUseElement.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_view(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGViewElement.
+
+pub tag_ns_math_ml_annotation(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_annotation_xml(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_maction(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_math(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_merror(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_mfrac(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_mi(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_mmultiscripts(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_mn(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_mo(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_mover(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_mpadded(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_mphantom(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_mprescripts(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_mroot(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_mrow(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_ms(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_mspace(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_msqrt(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_mstyle(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_msub(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_msubsup(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_msup(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_mtable(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_mtd(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_mtext(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_mtr(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_munder(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_munderover(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub tag_ns_math_ml_semantics(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub define_workflow_overload_2[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.Exports.CheckDefineWorkflow1"], Atom["TArgument"], {TArgument}]](config: TArgument): std.js.TypeScript.Evaluate[Atom["terlan.angular.Exports.CheckDefineWorkflow1"], {TArgument}].

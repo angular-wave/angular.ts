@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.runtime.native_capability_contracts.NativeWindowDisplayFeature
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=2551254219740239862
+interface_hash=8675631357461906615
+interface_doc_hash=8675631357461906615
+deps=0

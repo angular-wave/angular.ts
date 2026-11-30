@@ -1,0 +1,373 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind source
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface Model
+ */
+module terlan.angular.declarations.types.core.app_context.app_context.Model.
+
+import type std.core.{Option, Unit}.
+import type std.js.Callable.{NeverArguments, VariadicFunction}.
+import type std.js.Number.{JsNumber}.
+import type std.js.String.{JsString}.
+import type std.js.{Array, Object, Symbol, Undefined, Unknown}.
+import type terlan.angular.declarations.types.core.app_context.app_context.{ModelSyncTarget}.
+import type terlan.angular.declarations.types.core.scope.scope.{ScopeEvent, ScopeProxy, ScopeTarget}.
+import type terlan.angular.interfaces.{AnnotatedFactory}.
+import type terlan.angular.ng.{Scope}.
+
+pub opaque type Model[T].
+
+pub (receiver: Model[T]) snapshot(): T ->
+    native.
+
+pub (receiver: Model[T]) restore(
+    snapshot: T,
+    options: Option[terlan.angular.declarations.types.core.app_context.app_context.ModelRestoreOptions],
+): Unit ->
+    native.
+
+pub (receiver: Model[T]) sync(
+    target_: VariadicFunction[NeverArguments, ModelSyncTarget[T]] | ModelSyncTarget[T] | AnnotatedFactory[VariadicFunction[NeverArguments, ModelSyncTarget[T]]],
+    options: Option[terlan.angular.declarations.types.core.app_context.app_context.ModelSyncOptions],
+): (() -> Unit) ->
+    native.
+
+pub (receiver: Model[T]) get_string_index(key: JsString): Unknown ->
+    native.
+
+pub (receiver: Model[T]) set_string_index(key: JsString, value: Unknown): Unit ->
+    native.
+
+pub (receiver: Model[T]) get_number_index(key: JsNumber): Unknown ->
+    native.
+
+pub (receiver: Model[T]) set_number_index(key: JsNumber, value: Unknown): Unit ->
+    native.
+
+pub (receiver: Model[T]) get_symbol_index(key: Symbol): Unknown ->
+    native.
+
+pub (receiver: Model[T]) set_symbol_index(key: Symbol, value: Unknown): Unit ->
+    native.
+
+pub (receiver: Model[T]) id(): JsNumber ->
+    native.
+
+pub (receiver: Model[T]) root(): Scope ->
+    native.
+
+pub (receiver: Model[T]) parent(): Option[Scope] ->
+    native.
+
+pub (receiver: Model[T]) scope_name(): Option[JsString] ->
+    native.
+
+/**
+ * Intercepts and handles property assignments on the target object. Scopeable
+ * objects are stored as raw model values and proxied lazily when read.
+ *
+ * @param target - The target object.
+ * @param property - The name of the property being set.
+ * @param value - The new value being assigned to the property.
+ * @param proxy - The proxy intercepting property access.
+ * @returns Returns true to indicate success of the operation.
+ */
+pub (receiver: Model[T]) set(target_: ScopeTarget, property: JsString, value: Unknown, proxy: ScopeProxy): Bool ->
+    native.
+
+/**
+ * Intercepts property access on the target object. It checks for specific
+ * properties (`watch` and `sync`) and binds their methods. For other properties,
+ * it returns the value directly.
+ *
+ * @param target - The target object.
+ * @param property - The name of the property being accessed.
+ * @param proxy - The proxy object being invoked.
+ * @returns The value of the property or a method if accessing `watch` or `sync`.
+ */
+pub (receiver: Model[T]) get(target_: ScopeTarget, property: JsNumber | JsString | Symbol, proxy: ScopeProxy): Unknown ->
+    native.
+
+/**
+ * @param target - The target object.
+ * @param property - The name of the property being deleted.
+ */
+pub (receiver: Model[T]) delete_property(target_: ScopeTarget, property: JsNumber | JsString | Symbol): Bool ->
+    native.
+
+/**
+ * Runs synchronous scope mutations as one batch. Listener notifications are
+ * queued while the callback runs and flushed once after the outermost batch
+ * exits. Mutations are not rolled back if the callback throws.
+ */
+pub (receiver: Model[T]) batch[T](fn: () -> T): T ->
+    native.
+
+/**
+ * Registers a watcher for a property along with a listener function. The listener
+ * function is invoked when changes to that property are detected.
+ *
+ * @param watchProp - An expression to be watched in the context of this model.
+ * @param [listenerFn] - A function to execute when changes are detected on watched context.
+ * @param [lazy] - A flag to indicate if the listener should be invoked immediately. Defaults to false.
+ * @returns A function to deregister the watcher, or undefined if no listener function is provided.
+ * @throws Error when `watchProp` is not a string expression.
+ */
+pub (receiver: Model[T]) watch(
+    watch_prop: JsString,
+    listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
+    lazy: Option[Bool],
+    direct_leaf: Option[Bool],
+    return_deregister: Option[Bool],
+    synchronous_initial: Option[Bool],
+    resolved_value: Option[Unknown],
+    has_resolved_value: Option[Bool],
+    listener_context: Option[Unknown],
+): Option[() -> Unit] ->
+    native.
+
+/**
+ * Creates a prototypically inherited child scope.
+ */
+pub (receiver: Model[T]) new(child_instance: Option[Scope]): Scope ->
+    native.
+
+/**
+ * Creates an isolate child scope that does not inherit watchable properties directly.
+ */
+pub (receiver: Model[T]) new_isolate(instance: Option[Scope]): Scope ->
+    native.
+
+/**
+ * Creates a transcluded child scope linked to this scope and an optional parent instance.
+ */
+pub (receiver: Model[T]) transcluded(parent_instance: Option[Scope]): Scope ->
+    native.
+
+/**
+ * Merges enumerable properties from the provided object into the current scope target.
+ */
+pub (receiver: Model[T]) merge(new_target: Object): Unit ->
+    native.
+
+/**
+ * Registers an event listener on this scope and returns a deregistration function.
+ */
+pub (receiver: Model[T]) on(
+    name: JsString,
+    listener: std.js.Callable.VariadicCallable[std.js.Callable.UnknownArguments],
+): (() -> Unit) ->
+    native.
+
+/**
+ * Emits an event upward through the scope hierarchy.
+ */
+pub (receiver: Model[T]) emit(name: JsString, args: Array[Unknown]): ScopeEvent ->
+    native.
+
+/**
+ * Broadcasts an event downward through the scope hierarchy.
+ */
+pub (receiver: Model[T]) broadcast(name: JsString, args: Array[Unknown]): ScopeEvent ->
+    native.
+
+/**
+ * Destroys this scope and its descendants.
+ */
+pub (receiver: Model[T]) destroy(): Unit ->
+    native.
+
+/**
+ * Searches this scope tree for a scope with the given id.
+ */
+pub (receiver: Model[T]) get_by_id(
+    id: JsNumber | JsString,
+): Option[terlan.angular.declarations.types.core.scope.scope.Scope] ->
+    native.
+
+/**
+ * Searches the scope tree for a scope registered under the provided name.
+ */
+pub (receiver: Model[T]) search_by_name(name: JsString): Option[Scope] ->
+    native.
+
+pub (receiver: Model[T]) restore_without_options(snapshot: T): Unit ->
+    native.
+
+pub (receiver: Model[T]) sync_without_options(
+    target_: VariadicFunction[NeverArguments, ModelSyncTarget[T]] | ModelSyncTarget[T] | AnnotatedFactory[VariadicFunction[NeverArguments, ModelSyncTarget[T]]],
+): (() -> Unit) ->
+    native.
+
+/**
+ * Registers a watcher for a property along with a listener function. The listener
+ * function is invoked when changes to that property are detected.
+ *
+ * @param watchProp - An expression to be watched in the context of this model.
+ * @param [listenerFn] - A function to execute when changes are detected on watched context.
+ * @param [lazy] - A flag to indicate if the listener should be invoked immediately. Defaults to false.
+ * @returns A function to deregister the watcher, or undefined if no listener function is provided.
+ * @throws Error when `watchProp` is not a string expression.
+ */
+pub (receiver: Model[T]) watch_without_listener_context(
+    watch_prop: JsString,
+    listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
+    lazy: Option[Bool],
+    direct_leaf: Option[Bool],
+    return_deregister: Option[Bool],
+    synchronous_initial: Option[Bool],
+    resolved_value: Option[Unknown],
+    has_resolved_value: Option[Bool],
+): Option[() -> Unit] ->
+    native.
+
+/**
+ * Registers a watcher for a property along with a listener function. The listener
+ * function is invoked when changes to that property are detected.
+ *
+ * @param watchProp - An expression to be watched in the context of this model.
+ * @param [listenerFn] - A function to execute when changes are detected on watched context.
+ * @param [lazy] - A flag to indicate if the listener should be invoked immediately. Defaults to false.
+ * @returns A function to deregister the watcher, or undefined if no listener function is provided.
+ * @throws Error when `watchProp` is not a string expression.
+ */
+pub (receiver: Model[T]) watch_without_has_resolved_value_and_listener_context(
+    watch_prop: JsString,
+    listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
+    lazy: Option[Bool],
+    direct_leaf: Option[Bool],
+    return_deregister: Option[Bool],
+    synchronous_initial: Option[Bool],
+    resolved_value: Option[Unknown],
+): Option[() -> Unit] ->
+    native.
+
+/**
+ * Registers a watcher for a property along with a listener function. The listener
+ * function is invoked when changes to that property are detected.
+ *
+ * @param watchProp - An expression to be watched in the context of this model.
+ * @param [listenerFn] - A function to execute when changes are detected on watched context.
+ * @param [lazy] - A flag to indicate if the listener should be invoked immediately. Defaults to false.
+ * @returns A function to deregister the watcher, or undefined if no listener function is provided.
+ * @throws Error when `watchProp` is not a string expression.
+ */
+pub (receiver: Model[T]) watch_without_resolved_value_and_has_resolved_value_and_listener_context(
+    watch_prop: JsString,
+    listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
+    lazy: Option[Bool],
+    direct_leaf: Option[Bool],
+    return_deregister: Option[Bool],
+    synchronous_initial: Option[Bool],
+): Option[() -> Unit] ->
+    native.
+
+/**
+ * Registers a watcher for a property along with a listener function. The listener
+ * function is invoked when changes to that property are detected.
+ *
+ * @param watchProp - An expression to be watched in the context of this model.
+ * @param [listenerFn] - A function to execute when changes are detected on watched context.
+ * @param [lazy] - A flag to indicate if the listener should be invoked immediately. Defaults to false.
+ * @returns A function to deregister the watcher, or undefined if no listener function is provided.
+ * @throws Error when `watchProp` is not a string expression.
+ */
+pub (receiver: Model[T]) watch_without_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
+    watch_prop: JsString,
+    listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
+    lazy: Option[Bool],
+    direct_leaf: Option[Bool],
+    return_deregister: Option[Bool],
+): Option[() -> Unit] ->
+    native.
+
+/**
+ * Registers a watcher for a property along with a listener function. The listener
+ * function is invoked when changes to that property are detected.
+ *
+ * @param watchProp - An expression to be watched in the context of this model.
+ * @param [listenerFn] - A function to execute when changes are detected on watched context.
+ * @param [lazy] - A flag to indicate if the listener should be invoked immediately. Defaults to false.
+ * @returns A function to deregister the watcher, or undefined if no listener function is provided.
+ * @throws Error when `watchProp` is not a string expression.
+ */
+pub (receiver: Model[T]) watch_without_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
+    watch_prop: JsString,
+    listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
+    lazy: Option[Bool],
+    direct_leaf: Option[Bool],
+): Option[() -> Unit] ->
+    native.
+
+/**
+ * Registers a watcher for a property along with a listener function. The listener
+ * function is invoked when changes to that property are detected.
+ *
+ * @param watchProp - An expression to be watched in the context of this model.
+ * @param [listenerFn] - A function to execute when changes are detected on watched context.
+ * @param [lazy] - A flag to indicate if the listener should be invoked immediately. Defaults to false.
+ * @returns A function to deregister the watcher, or undefined if no listener function is provided.
+ * @throws Error when `watchProp` is not a string expression.
+ */
+pub (receiver: Model[T]) watch_without_direct_leaf_and_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
+    watch_prop: JsString,
+    listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
+    lazy: Option[Bool],
+): Option[() -> Unit] ->
+    native.
+
+/**
+ * Registers a watcher for a property along with a listener function. The listener
+ * function is invoked when changes to that property are detected.
+ *
+ * @param watchProp - An expression to be watched in the context of this model.
+ * @param [listenerFn] - A function to execute when changes are detected on watched context.
+ * @param [lazy] - A flag to indicate if the listener should be invoked immediately. Defaults to false.
+ * @returns A function to deregister the watcher, or undefined if no listener function is provided.
+ * @throws Error when `watchProp` is not a string expression.
+ */
+pub (receiver: Model[T]) watch_without_lazy_and_direct_leaf_and_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
+    watch_prop: JsString,
+    listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
+): Option[() -> Unit] ->
+    native.
+
+/**
+ * Registers a watcher for a property along with a listener function. The listener
+ * function is invoked when changes to that property are detected.
+ *
+ * @param watchProp - An expression to be watched in the context of this model.
+ * @param [listenerFn] - A function to execute when changes are detected on watched context.
+ * @param [lazy] - A flag to indicate if the listener should be invoked immediately. Defaults to false.
+ * @returns A function to deregister the watcher, or undefined if no listener function is provided.
+ * @throws Error when `watchProp` is not a string expression.
+ */
+pub (receiver: Model[T]) watch_without_listener_fn_and_lazy_and_direct_leaf_and_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
+    watch_prop: JsString,
+): Option[() -> Unit] ->
+    native.
+
+/**
+ * Creates a prototypically inherited child scope.
+ */
+pub (receiver: Model[T]) new_without_child_instance(): Scope ->
+    native.
+
+/**
+ * Creates an isolate child scope that does not inherit watchable properties directly.
+ */
+pub (receiver: Model[T]) new_isolate_without_instance(): Scope ->
+    native.
+
+/**
+ * Creates a transcluded child scope linked to this scope and an optional parent instance.
+ */
+pub (receiver: Model[T]) transcluded_without_parent_instance(): Scope ->
+    native.

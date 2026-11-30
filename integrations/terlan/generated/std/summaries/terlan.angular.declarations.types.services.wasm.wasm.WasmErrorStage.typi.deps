@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.services.wasm.wasm.WasmErrorStage
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=10259816367836924455
+interface_hash=6040112918361078382
+interface_doc_hash=6040112918361078382
+deps=0

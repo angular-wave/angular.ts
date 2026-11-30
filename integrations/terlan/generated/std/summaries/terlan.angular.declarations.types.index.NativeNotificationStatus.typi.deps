@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.index.NativeNotificationStatus
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=7817281360720971799
+interface_hash=16367804037503138974
+interface_doc_hash=16367804037503138974
+deps=0

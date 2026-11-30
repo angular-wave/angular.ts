@@ -1,0 +1,8 @@
+module=terlan.angular.WorkflowSnapshot
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=2839778138950532291
+interface_hash=12617861667875498016
+interface_doc_hash=12617861667875498016
+deps=0

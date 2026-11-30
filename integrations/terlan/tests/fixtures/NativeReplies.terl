@@ -1,0 +1,29 @@
+module probe.NativeReplies.
+
+import std.core.Option.{None, Some}.
+import type std.core.Option.{Option}.
+import type std.js.Promise.{Promise}.
+import type std.js.String.{Literal}.
+import type terlan.angular.ng.{NativeCallOptions, NativeConnectivityStatus, NativeService, NativeWindowStatus}.
+import type terlan.angular.ng.{NativeNavigationRouteParameters, NativeNavigationRouteResult}.
+
+type Target = Literal[Atom["connectivity"]] | Literal[Atom["window"]].
+type Method = Literal[Atom["status"]] | Literal[Atom["watch"]].
+type Reply = NativeConnectivityStatus | NativeWindowStatus.
+
+pub status(service: NativeService, target: Target): Promise[Reply] ->
+    service.call(target, "status").
+
+pub status_options(service: NativeService, target: Target, options: NativeCallOptions): Promise[Reply] ->
+    service.call(target, "status", None, Some(options)).
+
+pub selected_status(service: NativeService, target: Target, method: Method): Promise[Reply] ->
+    service.call(target, method).
+
+type NavigationMethod = Literal[Atom["push"]] | Literal[Atom["replace"]].
+
+pub route(service: NativeService, method: NavigationMethod, payload: NativeNavigationRouteParameters): Promise[NativeNavigationRouteResult] ->
+    service.call("navigation", method, Some(payload)).
+
+pub route_optional(service: NativeService, method: NavigationMethod, payload: Option[NativeNavigationRouteParameters]): Promise[NativeNavigationRouteResult] ->
+    service.call("navigation", method, payload).

@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.services.exception.exception.ExceptionHandlerConfig
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=7826508344452624001
+interface_hash=2992340691091093826
+interface_doc_hash=2992340691091093826
+deps=0

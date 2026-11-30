@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.router.transition.interface.HookMatchCriterion
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=7701317443514957577
+interface_hash=4722561235278099938
+interface_doc_hash=4722561235278099938
+deps=0

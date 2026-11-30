@@ -1,0 +1,30 @@
+module probe.WorkflowRegistration.
+
+import std.js.Array.{ToArray}.
+
+import std.core.Option.{None, Some}.
+import std.js.{Array, Callable, Record}.
+import terlan.angular.interfaces.AnnotatedFactory.
+import terlan.angular.ng.{NgModule, RouterModule}.
+import terlan.angular.records.{NamedWorkflowDefinition, NamedWorkflowDefinitionCommands, NamedWorkflowDefinitionCommandsPending}.
+
+import type terlan.angular.ng.NgModule.{NgModule}.
+import type terlan.angular.ng.RouterModule.{RouterModule}.
+import type terlan.angular.records.NamedWorkflowDefinition.{NamedWorkflowDefinition}.
+
+pub register_workflows(app: NgModule): NgModule ->
+    app.workflow("terlanPlainWorkflow", definition("Plain workflow"));
+    app.workflow("terlanFactoryWorkflow", () -> definition("Factory workflow"));
+    let factory = AnnotatedFactory.pack((["probeLabel"]).to_array(), () -> definition("Annotated workflow"));
+    app.workflow("terlanAnnotatedWorkflow", factory).
+
+pub register_routed_workflow[Routes](app: RouterModule[Routes]): NgModule ->
+    app.workflow("terlanRoutedWorkflow", definition("Routed workflow")).
+
+definition(label: String): NamedWorkflowDefinition ->
+    let pending = NamedWorkflowDefinitionCommandsPending.construct("running", None);
+    let finish = NamedWorkflowDefinitionCommands.construct(
+        "idle", pending, Some(Callable.from_function(() -> label)), "done", "failed", None, None, None, None, None,
+    );
+    let commands = Record.from_entries([{"finish", finish}]);
+    NamedWorkflowDefinition.construct(None, "idle", Some({label: label}), commands, None, None, None).

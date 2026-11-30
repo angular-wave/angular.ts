@@ -1,0 +1,20 @@
+module probe.DirectiveLink.
+
+import std.core.Option.{Some, None}.
+import terlan.angular.ng.DirectiveLinkFn.
+
+import type std.js.{Unknown}.
+import type std.js.Dom.HTMLElement.{HTMLElement}.
+import type terlan.angular.ng.{DirectiveLinkFn, Scope, TranscludeFn}.
+
+pub call_link(link: DirectiveLinkFn[Unknown], scope: Scope, element: HTMLElement, transclude: TranscludeFn): Unit ->
+    link.call(scope, element, transclude).
+
+pub call_link_with_tail(link: DirectiveLinkFn[Unknown], scope: Scope, element: HTMLElement, transclude: TranscludeFn, tail: TranscludeFn): Unit ->
+    link.call(scope, element, transclude, Some(tail)).
+
+pub call_link_with_undefined(link: DirectiveLinkFn[Unknown], scope: Scope, element: HTMLElement, transclude: TranscludeFn): Unit ->
+    link.call(scope, element, transclude, None).
+
+pub call_link_typed(link: DirectiveLinkFn[TranscludeFn], scope: Scope, element: HTMLElement, transclude: TranscludeFn): Unit ->
+    link.call(scope, element, transclude).

@@ -1,0 +1,18 @@
+module probe.WorkerModelMessages.
+
+import std.core.Option.{None, Some, map, with_default}.
+import terlan.angular.literals.WorkerModelMessageType.
+import terlan.angular.ng.{ModelRestoreOptions, WorkerModelMessage}.
+
+import type terlan.angular.ng.WorkerModelMessage.{WorkerModelMessage}.
+
+type State = { label: String }.
+
+pub worker_message_kind(message: WorkerModelMessage[State]): String ->
+    message.type_().as_string().
+
+pub worker_model_reply(message: WorkerModelMessage[State]): WorkerModelMessage[State] ->
+    let update = message.as_type_angular_ts_worker_model_update();
+    let label = update.map((value) -> value.snapshot().label).with_default("ready");
+    let options = update.map((_value) -> ModelRestoreOptions.construct(Some("worker"), None));
+    WorkerModelMessage.from_type_angular_ts_worker_model_snapshot(message.channel(), {label: label}, options).

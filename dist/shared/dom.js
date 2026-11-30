@@ -327,7 +327,7 @@ function deleteCacheData(element, key) {
  * Gets the scope attached directly to an element.
  *
  * @param element - The DOM element to get data from.
- * @returns The scope stored on the element.
+ * @returns The scope stored on the element, or `undefined` when none is attached.
  */
 function getScope(element) {
     return getCacheData(element, SCOPE_KEY);

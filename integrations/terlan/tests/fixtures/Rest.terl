@@ -1,0 +1,50 @@
+module probe.Rest.
+
+import std.core.Option.{None, map, with_default}.
+import std.js.Unknown.
+import terlan.angular.literals.RestResponseSource.
+import terlan.angular.ng.{HttpMethod, HttpResponseStatus, RestBackend, RestCacheStore, RestRequest, RestResponse}.
+
+import type std.core.Option.{Option}.
+import type std.js.Null.{Null}.
+import type std.js.Number.{JsNumber}.
+import type std.js.Object.{Object as JsObject}.
+import type std.js.Promise.{Promise}.
+import type std.js.Unknown.{Unknown}.
+import type terlan.angular.ng.InjectorService.{InjectorService}.
+import type terlan.angular.ng.RestBackend.{RestBackend}.
+import type terlan.angular.ng.RestCacheStore.{RestCacheStore}.
+import type terlan.angular.ng.RestResponse.{RestResponse}.
+import type terlan.angular.ng.RestService.{RestService}.
+
+type Task = {title: String, done: Bool}.
+
+pub cache_task(store: RestCacheStore, key: String, task: Task): Promise[Unit] ->
+    store.set(key, {data: task}).
+
+pub request_rest_probe(backend: RestBackend): Promise[RestResponse[Unknown]] ->
+    let request = RestRequest.construct(HttpMethod.get(), "/probe-rest", None, None, None);
+    RestBackend.request[Unknown](backend, request).
+
+pub rest_probe_summary(response: RestResponse[Unknown]):
+    {String, Option[String], Option[JsNumber], Option[String]} ->
+    {
+        Unknown.as_string(response.data()).with_default(""),
+        response.source().map(RestResponseSource.as_string),
+        response.status(),
+        response.transport_status().map(HttpResponseStatus.as_string),
+    }.
+
+pub task_service(injector: InjectorService[JsObject]): RestService[Task, String] ->
+    injector.get_rest().call[Task, String]("/probe-rest-task", None, None).
+
+pub rename_rest_task(service: RestService[Task, String], id: String, title: String): Promise[Task | Null] ->
+    service.update(id, {title: title}).
+
+pub empty_rest_patch(service: RestService[Task, String], id: String): Promise[Task | Null] ->
+    service.update(id, {}).
+
+pub forward_rest_patch[T, Patch => std.js.Record.Partial[T]](
+    service: RestService[T, String], id: String, patch: Patch,
+): Promise[T | Null] ->
+    service.update(id, patch).

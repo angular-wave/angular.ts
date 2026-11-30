@@ -1,0 +1,8 @@
+module=terlan.angular.MachineSnapshot
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=3243254729135685822
+interface_hash=5447066964215429416
+interface_doc_hash=5447066964215429416
+deps=0

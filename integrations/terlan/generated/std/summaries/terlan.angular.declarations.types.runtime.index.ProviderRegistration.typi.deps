@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.runtime.index.ProviderRegistration
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=7028882071733945517
+interface_hash=6336354138881249151
+interface_doc_hash=6336354138881249151
+deps=0

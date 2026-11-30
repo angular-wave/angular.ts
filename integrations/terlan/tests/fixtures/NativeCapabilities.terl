@@ -1,0 +1,64 @@
+module probe.NativeCapabilities.
+
+import std.core.Option.{None, Some, is_some}.
+import type std.core.Option.{Option}.
+import type std.js.Promise.{Promise}.
+import type std.js.String.{Literal}.
+import type std.js.Unknown.{Unknown}.
+import type terlan.angular.ng.{
+    HttpResponse, NativeCallOptions, NativeClipboardContent, NativeClipboardWriteParameters,
+    NativeClipboardWriteResult, NativeCredentialResult, NativeEventHandler,
+    NativeNavigationChange, NativeNavigationPopResult, NativeService, NativeWindowStatus
+}.
+
+pub read(service: NativeService, options: NativeCallOptions): Promise[NativeClipboardContent] ->
+    service.call("clipboard", "read", None, Some(options)).
+
+pub write(service: NativeService, payload: NativeClipboardWriteParameters): Promise[NativeClipboardWriteResult] ->
+    service.call("clipboard", "write", Some(payload)).
+
+pub watch(service: NativeService, handler: NativeEventHandler[NativeNavigationChange]): () -> Unit ->
+    service.on("navigation", "change", handler).
+
+pub watch_url(service: NativeService, collect: (Option[String]) -> Unit): () -> Unit ->
+    service.on("navigation", "change", (event) -> case event.data() {
+        Some(payload) -> collect(payload.url());
+        None -> collect(None)
+    }).
+
+type Navigation = Literal[Atom["navigation"]].
+type Window = Literal[Atom["window"]].
+type EventTarget = Navigation | Window.
+type EventPayload = NativeNavigationChange | NativeWindowStatus.
+
+pub watch_union(service: NativeService, target: EventTarget, collect: (Option[EventPayload]) -> Unit): () -> Unit ->
+    service.on(target, "change", (event) -> collect(event.data())).
+
+pub read_http(response: HttpResponse[String]): String ->
+    response.data().
+
+pub lookup_credential(service: NativeService): Promise[NativeCredentialResult] ->
+    service.call("credentials", "get").
+
+pub is_password_credential(result: NativeCredentialResult): Bool ->
+    is_some(result.as_type_password()).
+
+pub pop(service: NativeService): Promise[NativeNavigationPopResult] ->
+    service.call("navigation", "pop").
+
+pub did_route(result: NativeNavigationPopResult): Bool ->
+    result.routed().
+
+type Clipboard = Literal[Atom["clipboard"]].
+type Read = Literal[Atom["read"]].
+
+pub selected_read(
+    select_service: () -> NativeService,
+    select_target: () -> Clipboard,
+    select_method: () -> Read,
+    select_options: () -> NativeCallOptions,
+): Promise[NativeClipboardContent] ->
+    select_service().call(select_target(), select_method(), None, Some(select_options())).
+
+pub dynamic_call(service: NativeService, target: String, method: String): Promise[Unknown] ->
+    service.call[Unknown](target, method).

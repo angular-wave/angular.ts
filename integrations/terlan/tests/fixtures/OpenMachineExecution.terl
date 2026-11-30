@@ -1,0 +1,70 @@
+module probe.OpenMachineExecution.
+
+import std.core.Option.{None, Some}.
+import std.js.Record.
+import terlan.angular.ng.{InjectorService, Machine, MachineService, MachineSendResult}.
+import probe.recipe.{ProbeMachineData, ProbeMachineState, ProbeOpenMachine, ProbeOpenMachineConfig, ProbeOpenUpdateContext}.
+import probe.recipe.{ProbeOpenOptionalMachine, ProbeOpenOptionalMachineConfig, ProbeOpenOptionalUpdateContext}.
+import probe.recipe.bindings.ProbeOpenMachineConfigStatesDoneOnGuardArgument1.
+import terlan.angular.records.{ProbeOpenMachineConfigStates, ProbeOpenMachineConfigStatesDone}.
+import terlan.angular.records.{ProbeOpenMachineConfigStatesIdle, ProbeOpenMachineConfigStatesIdleOn}.
+import terlan.angular.records.{ProbeOpenOptionalMachineConfigStates, ProbeOpenOptionalMachineConfigStatesDone}.
+import terlan.angular.records.{ProbeOpenOptionalMachineConfigStatesIdle, ProbeOpenOptionalMachineConfigStatesIdleOn}.
+import type std.core.Option.{Option}.
+import type std.js.Object.{Object as JsObject}.
+import type terlan.angular.ng.InjectorService.{InjectorService}.
+import type terlan.angular.ng.Machine.{Machine}.
+import type probe.recipe.{ProbeMachineState, ProbeOpenMachine, ProbeOpenOptionalMachine}.
+import type probe.recipe.{ProbeOpenUpdateContext, ProbeOpenOptionalUpdateContext}.
+import type probe.recipe.{ProbeOpenOptionalMachineContract}.
+import type probe.recipe.bindings.ProbeOpenMachineConfigStatesDoneOnGuardArgument1.{ProbeOpenMachineConfigStatesDoneOnGuardArgument1 as GuardContext}.
+
+required_guard(context: GuardContext): Bool ->
+    context.payload().
+
+payload_label(payload: Bool): String ->
+    if { payload -> "true"; true -> "false" }.
+
+required_update(context: ProbeOpenUpdateContext): Unit ->
+    context.data().set_label(payload_label(context.payload())).
+
+optional_update(context: ProbeOpenOptionalUpdateContext): Unit ->
+    let label = case context.payload() {
+        true -> "true";
+        false -> "false";
+        _ -> "omitted"
+    };
+    context.data().set_label(label).
+
+pub create_open_machine(injector: InjectorService[JsObject], event: String): ProbeOpenMachine ->
+    let transition = ProbeOpenMachineConfigStatesIdleOn.construct(
+        Some(required_guard), None, None, None, ProbeMachineState.done(), Some(required_update),
+    );
+    let idle = ProbeOpenMachineConfigStatesIdle.construct(Some(Record.from_entries([{event, transition}])));
+    let states = ProbeOpenMachineConfigStates.construct(ProbeOpenMachineConfigStatesDone.construct(None), idle);
+    let config = ProbeOpenMachineConfig.construct(None, ProbeMachineState.idle(), states, None, None, None, ProbeMachineData.construct("waiting"));
+    injector.get_machine().call(config).
+
+pub create_open_optional_machine(injector: InjectorService[JsObject], event: String): ProbeOpenOptionalMachine ->
+    let transition = ProbeOpenOptionalMachineConfigStatesIdleOn.construct(
+        None, None, None, None, ProbeMachineState.done(), Some(optional_update),
+    );
+    let idle = ProbeOpenOptionalMachineConfigStatesIdle.construct(Some(Record.from_entries([{event, transition}])));
+    let states = ProbeOpenOptionalMachineConfigStates.construct(ProbeOpenOptionalMachineConfigStatesDone.construct(None), idle);
+    let config = ProbeOpenOptionalMachineConfig.construct(None, ProbeMachineState.idle(), states, None, None, None, ProbeMachineData.construct("waiting"));
+    injector.get_machine().call(config).
+
+pub advance_open_machine(machine: ProbeOpenMachine, event: String, payload: Bool): {Bool, Bool, ProbeMachineState, String} ->
+    let allowed = machine.can(event, payload);
+    let result = machine.send(event, payload);
+    {allowed, result.ok(), machine.state(), machine.data().label()}.
+
+pub advance_open_optional_machine(machine: ProbeOpenOptionalMachine, event: String, payload: Option[Bool]): {Bool, Bool, ProbeMachineState, String} ->
+    let allowed = machine.can(event, payload);
+    let result = machine.send(event, payload);
+    {allowed, result.ok(), machine.state(), machine.data().label()}.
+
+pub advance_with_omitted_payload(machine: Machine[ProbeOpenOptionalMachineContract], event: String): {Bool, Bool, ProbeMachineState, String} ->
+    let allowed = machine.can(event);
+    let result = machine.send(event);
+    {allowed, result.ok(), machine.state(), machine.data().label()}.

@@ -1,0 +1,40 @@
+module probe.PolicyDictionary.
+
+import std.core.Option.{None, Some, and_then, is_some, map, with_default}.
+import std.js.Dom.RequestCredentials.
+import terlan.angular.literals.{RequestPolicyContextOperation, RequestPolicyContextTransport}.
+import terlan.angular.ng.SecurityPolicy.RequestPolicyContext.
+
+import type std.core.Option.{Option}.
+import type std.js.{Promise, Undefined, Unknown}.
+import type std.js.Number.{JsNumber}.
+import type std.js.Object.{Object as JsObject}.
+import type terlan.angular.ng.InjectorService.{InjectorService}.
+import type terlan.angular.ng.SecurityPolicy.{NavigationPolicyContext, RequestPolicyContext, SecurityPolicyContext, SecurityPolicyDecision}.
+
+pub request_with_credentials(url: String): RequestPolicyContext ->
+    RequestPolicyContext.construct(
+        RequestPolicyContextTransport.http(), "GET", url,
+        Some(RequestCredentials.include()), None, RequestPolicyContextOperation.request(),
+    ).
+
+pub check_request(injector: InjectorService[JsObject], context: RequestPolicyContext): SecurityPolicyDecision ->
+    injector.get_security().check(context).
+
+pub check_navigation(injector: InjectorService[JsObject], context: NavigationPolicyContext): Promise[SecurityPolicyDecision] ->
+    injector.get_security().check_overload_2(context).
+
+pub check_context(injector: InjectorService[JsObject], context: SecurityPolicyContext): SecurityPolicyDecision | Promise[SecurityPolicyDecision] ->
+    injector.get_security().check_overload_3(context).
+
+pub decision_summary(decision: SecurityPolicyDecision): {Bool, Option[JsNumber], Option[String], Option[Unknown | Undefined]} ->
+    {
+        decision.as_type_allow().is_some(),
+        decision.as_type_deny().and_then((denied) -> denied.status()),
+        decision.as_type_redirect().map((redirected) -> redirected.target_()),
+        decision.meta().map((meta) -> meta.get_string_index("source")),
+    }.
+
+pub target_summary(context: NavigationPolicyContext): {String | Undefined, Option[String]} ->
+    let target = context.to();
+    {target.params().map((params) -> params.get_string_index("id")).with_default("missing"), target.name()}.

@@ -1,0 +1,8 @@
+module=terlan.angular.ng.InterpolateService
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=270456892041073746
+interface_hash=9122718194552304000
+interface_doc_hash=9122718194552304000
+deps=0

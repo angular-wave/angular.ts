@@ -1,0 +1,8 @@
+module=terlan.angular.literals.StateTransitionErrorPolicyContextOperation
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=4536380020901483658
+interface_hash=13697831031147156518
+interface_doc_hash=13697831031147156518
+deps=0

@@ -1,0 +1,136 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind summary
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface TargetState
+ */
+
+module terlan.angular.declarations.types.router.state.target_state.TargetState.
+
+/**
+ * Encapsulate the target (destination) state/params/options of a [[Transition]].
+ *
+ * This class is frequently used to redirect a transition to a new destination.
+ *
+ * See:
+ *
+ * - [[HookResult]]
+ * - [[TransitionHookFn]]
+ * - [[TransitionService.onStart]]
+ *
+ * To create a `TargetState`, use [[StateService.target]].
+ *
+ * ---
+ *
+ * This class wraps:
+ *
+ * 1) an identifier for a state
+ * 2) a set of parameters
+ * 3) and transition options
+ * 4) the registered state object (the [[StateDeclaration]])
+ *
+ * Many ng-router APIs such as [[StateService.go]] take a [[StateOrName]] argument which can
+ * either be a *state object* (a [[StateDeclaration]] or [[StateObject]]) or a *state name* (a string).
+ * The `TargetState` class normalizes those options.
+ *
+ * A `TargetState` may be valid (the state being targeted exists in the registry)
+ * or invalid (the state being targeted is not registered).
+ */
+pub opaque type TargetState.
+
+/**
+ * The name of the state this object targets
+ */
+pub (receiver: TargetState) name(): terlan.angular.declarations.types.router.state.interface.StateOrName.
+
+/**
+ * The identifier used when creating this TargetState
+ */
+pub (receiver: TargetState) identifier(): terlan.angular.declarations.types.router.state.interface.StateOrName.
+
+/**
+ * The target parameter values
+ */
+pub (receiver: TargetState) params(): terlan.angular.declarations.types.router.params.interface.RawParams.
+
+/**
+ * The internal state declaration (if it was found)
+ */
+pub (receiver: TargetState) state(): std.core.Option[terlan.angular.declarations.types.router.state.interface.StateDeclaration].
+
+/**
+ * The target options
+ */
+pub (receiver: TargetState) options(): terlan.angular.declarations.types.router.transition.interface.TransitionOptions.
+
+/**
+ * True if the target state was found
+ */
+pub (receiver: TargetState) exists(): Bool.
+
+/**
+ * True if the object is valid
+ */
+pub (receiver: TargetState) valid(): Bool.
+
+/**
+ * If the object is invalid, returns the reason why
+ */
+pub (receiver: TargetState) error(): std.core.Option[std.js.String.JsString].
+
+pub (receiver: TargetState) to_string(): std.js.String.JsString.
+
+/**
+ * Returns a copy of this TargetState which targets a different state.
+ * The new TargetState has the same parameter values and transition options.
+ *
+ * @param {StateOrName} state The new state that should be targeted
+ * @returns {TargetState} A new TargetState instance which targets the desired state
+ */
+pub (receiver: TargetState) with_state(state: terlan.angular.declarations.types.router.state.interface.StateOrName): terlan.angular.declarations.types.router.state.target_state.TargetState.
+
+/**
+ * Returns a copy of this TargetState, using the specified parameter values.
+ *
+ * @param {RawParams} params the new parameter values to use
+ * @param {boolean} replace When false (default) the new parameter values will be merged with the current values.
+ *                When true the parameter values will be used instead of the current values.
+ * @returns {TargetState} A new TargetState instance which targets the same state with the desired parameters
+ */
+pub (receiver: TargetState) with_params(params: terlan.angular.declarations.types.router.params.interface.RawParams, replace: std.core.Option[Bool]): terlan.angular.declarations.types.router.state.target_state.TargetState.
+
+/**
+ * Returns a copy of this TargetState, using the specified Transition Options.
+ *
+ * @param {TransitionOptions} options the new options to use
+ * @param {boolean} replace When false (default) the new options will be merged with the current options.
+ *                When true the options will be used instead of the current options.
+ * @returns {TargetState} A new TargetState instance which targets the same state with the desired options
+ */
+pub (receiver: TargetState) with_options(options: terlan.angular.declarations.types.router.transition.interface.TransitionOptions, replace: std.core.Option[Bool]): terlan.angular.declarations.types.router.state.target_state.TargetState.
+
+/**
+ * Returns a copy of this TargetState, using the specified parameter values.
+ *
+ * @param {RawParams} params the new parameter values to use
+ * @param {boolean} replace When false (default) the new parameter values will be merged with the current values.
+ *                When true the parameter values will be used instead of the current values.
+ * @returns {TargetState} A new TargetState instance which targets the same state with the desired parameters
+ */
+pub (receiver: TargetState) with_params_without_replace(params: terlan.angular.declarations.types.router.params.interface.RawParams): terlan.angular.declarations.types.router.state.target_state.TargetState.
+
+/**
+ * Returns a copy of this TargetState, using the specified Transition Options.
+ *
+ * @param {TransitionOptions} options the new options to use
+ * @param {boolean} replace When false (default) the new options will be merged with the current options.
+ *                When true the options will be used instead of the current options.
+ * @returns {TargetState} A new TargetState instance which targets the same state with the desired options
+ */
+pub (receiver: TargetState) with_options_without_replace(options: terlan.angular.declarations.types.router.transition.interface.TransitionOptions): terlan.angular.declarations.types.router.state.target_state.TargetState.

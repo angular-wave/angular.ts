@@ -1,0 +1,17 @@
+<section>
+  <h1>Todo</h1>
+  <form ng-submit="add(newTodo)" data-event-prevent>
+    <input aria-label="Todo title" type="text" ng-model="newTodo" ng-required="true" ng-disabled="busy" />
+    <button type="submit" ng-disabled="busy">Add</button>
+  </form>
+  <ul aria-label="Tasks">
+    <li ng-repeat="todo in model.items" ng-class="{done: todo.done}">
+      <label>
+        <input type="checkbox" ng-checked="todo.done" ng-click="complete($index)" ng-disabled="busy" data-event-prevent />
+        <span>{{ todo.task }}</span>
+      </label>
+    </li>
+  </ul>
+  <button type="button" ng-click="archive()" ng-disabled="busy">Archive completed</button>
+  <p role="alert" ng-if="requestError">{{ requestError }}</p>
+</section>

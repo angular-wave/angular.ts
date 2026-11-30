@@ -1,0 +1,24 @@
+module probe.DirectiveFactoryShapes.
+
+import std.js.Array.{ToArray}.
+
+import std.js.Array.
+import terlan.angular.interfaces.DirectiveRestrict.
+import terlan.angular.ng.{NgModule, RouterModule}.
+
+import type terlan.angular.ng.NgModule.{NgModule}.
+import type terlan.angular.ng.RouterModule.{RouterModule}.
+
+pub register(app: NgModule): NgModule ->
+    app.directive("terlanPanel", () -> {template: "<strong>Generated directive</strong>"});
+    app.directive("terlanRestrictedPanel", () -> {
+        restrict: DirectiveRestrict.e(),
+        template: "<strong>Restricted directive</strong>"
+    });
+    let with_label = (["probeLabel", labelled]).to_array();
+    app.directive("terlanLabelledPanel", with_label).
+
+pub register_routed[Routes](app: RouterModule[Routes]): NgModule ->
+    app.directive("terlanRoutedPanel", () -> {template: "<strong>Routed directive</strong>"}).
+
+labelled(label: String): {template: String} -> {template: label}.

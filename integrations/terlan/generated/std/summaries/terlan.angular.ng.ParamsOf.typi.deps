@@ -1,0 +1,8 @@
+module=terlan.angular.ng.ParamsOf
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=882859911978649787
+interface_hash=14189083093631761934
+interface_doc_hash=14189083093631761934
+deps=0

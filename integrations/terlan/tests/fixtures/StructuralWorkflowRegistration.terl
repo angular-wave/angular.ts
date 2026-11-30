@@ -1,0 +1,25 @@
+module probe.StructuralWorkflowRegistration.
+
+
+import std.js.{Array, Record}.
+import terlan.angular.interfaces.AnnotatedFactory.
+import terlan.angular.ng.{NgModule, RouterModule}.
+
+import type std.js.String.{JsString}.
+import type std.js.Object.{Object}.
+import type terlan.angular.ng.NgModule.{NgModule}.
+import type terlan.angular.ng.RouterModule.{RouterModule}.
+
+pub register(app: NgModule): NgModule ->
+    let finish = {from: "idle", pending: "running", success: "done", failure: "failed", execute: execute};
+    let definition = {initial: "idle", data: {label: "Structural workflow"}, commands: Record.from_entries([{"finish", finish}])};
+    app.workflow("terlanStructuralWorkflow", definition);
+    app.workflow("terlanStructuralWorkflowFactory", () -> definition);
+    app.workflow("terlanStructuralWorkflowAnnotated", AnnotatedFactory.pack(Array[JsString](), () -> definition)).
+
+pub register_routed[Routes](app: RouterModule[Routes]): NgModule ->
+    let finish = {from: "idle", pending: "running", success: "done", failure: "failed", execute: execute};
+    let definition = {initial: "idle", data: {label: "Structural workflow"}, commands: {finish: finish}};
+    app.workflow("terlanStructuralWorkflowRouted", definition).
+
+execute(_context: Object): String -> "structural result".

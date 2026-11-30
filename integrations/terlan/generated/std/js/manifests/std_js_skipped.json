@@ -1,0 +1,2839 @@
+{
+  "generator": "terlc",
+  "generator_version": "0.0.10",
+  "input_manifest": "typescript-inputs.json",
+  "schema": "terlan.std.js.skipped-declarations.v1",
+  "skipped": [
+    {
+      "detail": "public re-export does not resolve uniquely to a supported type declaration",
+      "reason": "ts_bindgen.unresolved_export",
+      "source": "terlan.angular.event"
+    },
+    {
+      "detail": "unsupported type alias target Any",
+      "reason": "ts_bindgen.unsupported_any",
+      "source": "terlan.angular.interfaces.Dynamic"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.interfaces.PublicInjectionTokens"
+    },
+    {
+      "detail": "unsupported type alias target TemplateLiteral { strings: [\"\", \"\", \"\"], holes: [Named(\"TMode\"), Primitive(String)] }",
+      "reason": "ts_bindgen.complex_union",
+      "source": "terlan.angular.interfaces.ControllerBindingDeclaration"
+    },
+    {
+      "detail": "dependent record fields need a checked concrete application",
+      "reason": "ts_bindgen.unavailable_computed_record_fields",
+      "source": "terlan.angular.interfaces.ControllerBindings"
+    },
+    {
+      "detail": "exclusive record constructors require a checked concrete application",
+      "reason": "ts_bindgen.unsupported_record_input",
+      "source": "terlan.angular.interfaces.ComponentDefinition"
+    },
+    {
+      "detail": "unsupported type alias target RestCallback { rest: Named(\"TArgs\"), return_type: Primitive(Void), bivariant: true }",
+      "reason": "ts_bindgen.unsupported_callback_parameters",
+      "source": "terlan.angular.interfaces.BivariantDirectiveLinkFn"
+    },
+    {
+      "detail": "unsupported type alias target Any",
+      "reason": "ts_bindgen.unsupported_any",
+      "source": "terlan.angular.di.Dynamic"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.di.createInjector"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "Angular.constructor"
+    },
+    {
+      "detail": "unavailable base declaration std.js.Dom.EventTarget",
+      "reason": "ts_bindgen.unresolved_heritage",
+      "source": "Angular.extends"
+    },
+    {
+      "detail": "no checked value type for event",
+      "reason": "ts_bindgen.unresolved_value_type_query",
+      "source": "AngularView.event"
+    },
+    {
+      "detail": "Indexed { object: Named(\"std.js.Dom.HTMLElementTagNameMap\"), index: Named(\"Name\") }",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "AngularView.tag return"
+    },
+    {
+      "detail": "StringLiteral(\"http://www.w3.org/2000/svg\")",
+      "reason": "ts_bindgen.unsupported_literal_type",
+      "source": "AngularView.tagNS parameter namespaceUri"
+    },
+    {
+      "detail": "StringLiteral(\"http://www.w3.org/1998/Math/MathML\")",
+      "reason": "ts_bindgen.unsupported_literal_type",
+      "source": "AngularView.tagNS parameter namespaceUri#2"
+    },
+    {
+      "detail": "public re-export does not resolve uniquely to a supported type declaration",
+      "reason": "ts_bindgen.unresolved_export",
+      "source": "terlan.angular.declarations.types.angular.configureBuiltinRuntime"
+    },
+    {
+      "detail": "public re-export does not resolve uniquely to a supported type declaration",
+      "reason": "ts_bindgen.unresolved_export",
+      "source": "terlan.angular.declarations.types.angular.configureRuntimeInjectionTokens"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.angular_runtime.configureBuiltinRuntime"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.angular_runtime.configureRuntimeInjectionTokens"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "AngularRuntime.constructor"
+    },
+    {
+      "detail": "unavailable base declaration std.js.Dom.EventTarget",
+      "reason": "ts_bindgen.unresolved_heritage",
+      "source": "AngularRuntime.extends"
+    },
+    {
+      "detail": "opaque object binding preserves the type arguments; their declaration bound requires a checked producer",
+      "reason": "ts_bindgen.unsupported_generic_constraint",
+      "source": "terlan.angular.declarations.types.core.app_context.app_context.Model"
+    },
+    {
+      "detail": "unavailable base declaration T",
+      "reason": "ts_bindgen.unresolved_heritage",
+      "source": "Model.extends"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "Model.constructor"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "AppContext.constructor"
+    },
+    {
+      "detail": "Record([TsRecordField { name: \"name\", private_symbol: false, optional: true, readonly: false, ty: Primitive(String) }, TsRecordField { name: \"onInit\", private_symbol: false, optional: true, readonly: false, ty: Callback { params: [], return_type: Primitive(Void) } }, TsRecordField { name: \"onChanges\", private_symbol: false, optional: true, readonly: false, ty: Callback { params: [Generic { name: \"std.js.Record\", args: [Generic { name: \"terlan.angular.interfaces.ChangesObject\", args: [Named(\"std.js.Unknown\")] }] }], return_type: Primitive(Void) } }, TsRecordField { name: \"onDestroy\", private_symbol: false, optional: true, readonly: false, ty: Callback { params: [], return_type: Primitive(Void) } }, TsRecordField { name: \"postLink\", private_symbol: false, optional: true, readonly: false, ty: Callback { params: [], return_type: Primitive(Void) } }, TsRecordField { name: \"afterRender\", private_symbol: false, optional: true, readonly: false, ty: Callback { params: [], return_type: Primitive(Void) } }])",
+      "reason": "ts_bindgen.complex_union",
+      "source": "InternalDirective.view"
+    },
+    {
+      "detail": "unsupported type alias target StringRecord(Union([RestCallback { rest: Tuple([TsTupleElement { label: Some(\"instanceOverride\"), ty: Named(\"terlan.angular.declarations.types.core.compile.compile.ControllerLifecycleInstance\"), optional: true, rest: false }]), return_type: Unknown, bivariant: false }, Undefined]))",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.core.compile.compile.ElementControllers"
+    },
+    {
+      "detail": "unsupported type alias target Tuple([TsTupleElement { label: None, ty: Named(\"terlan.angular.declarations.types.core.scope.scope.Scope\"), optional: false, rest: false }, TsTupleElement { label: None, ty: Union([Named(\"std.js.Dom.Node\"), Named(\"std.js.Dom.Element\")]), optional: false, rest: false }, TsTupleElement { label: None, ty: Union([Named(\"terlan.angular.declarations.types.core.compile.compile.BoundTranscludeFn\"), Null, Undefined]), optional: false, rest: false }, TsTupleElement { label: None, ty: Union([Named(\"terlan.angular.declarations.types.core.compile.incremental_fragment.CompiledFragmentRecord\"), Null]), optional: false, rest: false }, TsTupleElement { label: None, ty: Union([Named(\"terlan.angular.declarations.types.core.compile.incremental_fragment.CompiledFragmentAsyncWork\"), Null]), optional: false, rest: false }])",
+      "reason": "ts_bindgen.unsupported_tuple_element",
+      "source": "terlan.angular.declarations.types.core.compile.compile.PendingTemplateLinkOperation"
+    },
+    {
+      "detail": "unsupported type alias target Intersection([Named(\"terlan.angular.declarations.types.core.compile.compile.UnknownRecord\"), Record([TsRecordField { name: \"_target\", private_symbol: false, optional: true, readonly: false, ty: Named(\"terlan.angular.declarations.types.core.compile.compile.UnknownRecord\") }, TsRecordField { name: \"onChanges\", private_symbol: false, optional: true, readonly: false, ty: Generic { name: \"std.js.Callable.VariadicCallable\", args: [Named(\"std.js.Callable.NeverArguments\")] } }, TsRecordField { name: \"onInit\", private_symbol: false, optional: true, readonly: false, ty: Generic { name: \"std.js.Callable.VariadicCallable\", args: [Named(\"std.js.Callable.NeverArguments\")] } }, TsRecordField { name: \"onDestroy\", private_symbol: false, optional: true, readonly: false, ty: Generic { name: \"std.js.Callable.VariadicCallable\", args: [Named(\"std.js.Callable.NeverArguments\")] } }, TsRecordField { name: \"postLink\", private_symbol: false, optional: true, readonly: false, ty: Generic { name: \"std.js.Callable.VariadicCallable\", args: [Named(\"std.js.Callable.NeverArguments\")] } }, TsRecordField { name: \"afterRender\", private_symbol: false, optional: true, readonly: false, ty: Generic { name: \"std.js.Callable.VariadicCallable\", args: [Named(\"std.js.Callable.NeverArguments\")] } }, TsRecordField { name: \"destroy\", private_symbol: false, optional: true, readonly: false, ty: Generic { name: \"std.js.Callable.VariadicCallable\", args: [Named(\"std.js.Callable.NeverArguments\")] } }, TsRecordField { name: \"_destroyed\", private_symbol: false, optional: true, readonly: false, ty: Primitive(Boolean) }])])",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.core.compile.compile.ControllerLifecycleInstance"
+    },
+    {
+      "detail": "ReadonlyArray(Generic { name: \"Readonly\", args: [StringRecord(Primitive(String))] })",
+      "reason": "ts_bindgen.complex_union",
+      "source": "CompileRegistry.getComponentBindings"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "CompileRegistry.constructor"
+    },
+    {
+      "detail": "computed record needs a checked JavaScript object representation",
+      "reason": "ts_bindgen.record_requires_binding",
+      "source": "CompiledFragmentRecordOptions.diagnostics"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.incremental_fragment.createPublicLinkCompiledFragmentRecord"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.incremental_fragment.createPublicLinkSingleNodeCompiledFragmentRecord"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.incremental_fragment.createCompiledFragmentRecord"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.incremental_fragment.createSingleNodeCompiledFragmentRecord"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.incremental_fragment.registerCompiledFragmentNode"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.incremental_fragment.registerCompiledFragmentNodes"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.incremental_fragment.getCompiledFragmentRecord"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.incremental_fragment.getCompiledFragmentRecordFromNodes"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.incremental_fragment.getCompiledFragmentRecordsFromNodes"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.incremental_fragment.snapshotCompiledFragmentNodes"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.incremental_fragment.findCompiledFragmentRecord"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.incremental_fragment.addCompiledFragmentChild"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.incremental_fragment.addCompiledFragmentDisposer"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.incremental_fragment.addCompiledFragmentAsyncWork"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.incremental_fragment.removeCompiledFragmentAsyncWork"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.incremental_fragment.scheduleCompiledFragmentDomWork"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.incremental_fragment.replaceCompiledFragmentNodes"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.incremental_fragment.markCompiledFragmentLinked"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.incremental_fragment.shouldRunCompiledFragmentCallback"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.incremental_fragment.disposeCompiledFragmentRecord"
+    },
+    {
+      "detail": "dependent record fields need a checked concrete application",
+      "reason": "ts_bindgen.unavailable_computed_record_fields",
+      "source": "terlan.angular.declarations.types.core.scope.scope.ScopeProxied"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.core.scope.scope.SCOPE_PROXY_BIND"
+    },
+    {
+      "detail": "only static identifier and string-literal property keys are supported",
+      "reason": "ts_bindgen.unsupported_property_key",
+      "source": "ScopeProxyBindable.property"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.scope.scope.getArrayMutationMeta"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.scope.scope.createScope"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.scope.scope.isNonScope"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "Scope.constructor"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.shared.utils.isProxySymbol"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.shouldHandleViewRetentionPause"
+    },
+    {
+      "detail": "unsupported type alias target Constructor(TsConstructorType { is_abstract: true, params: [TsTupleElement { label: Some(\"args\"), ty: Array(Never), optional: false, rest: true }], instance: Named(\"std.js.Unknown\") })",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.shared.utils.RuntimeConstructor"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isProxy"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.deProxy"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.nextUid"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.lowercase"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.lowercase#2"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.uppercase"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.uppercase#2"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isArrayLike"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isUndefined"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isDefined"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isArray"
+    },
+    {
+      "detail": "unsupported type alias target Constructor(TsConstructorType { is_abstract: true, params: [TsTupleElement { label: Some(\"args\"), ty: Array(Never), optional: false, rest: true }], instance: Named(\"T\") })",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.shared.utils.InstanceConstructor"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isInstanceOf"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isObject"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isString"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isNull"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isNullOrUndefined"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.notNullOrUndefined"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isNumber"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isDate"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isError"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isFunction"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.callFunction"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isRegExp"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isWindow"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isScope"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isFile"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isFormData"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isBlob"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isBoolean"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isPromiseLike"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.trim"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.trim#2"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.snakeCase"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.setHashKey"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.getHashKey"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.baseExtend"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.extend"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isNumberNaN"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.inherit"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.inherit#2"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.hasCustomToString"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.getNodeName"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.includes"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.arrayRemove"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.simpleCompare"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.equals"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.validateNotHasOwnPropertyName"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.stringify"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isValidObjectMaxDepth"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.concat"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.sliceArgs"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.bind"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.toJson"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.fromJson"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.fromJson#2"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.parseKeyValue"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.toKeyValue"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.tryDecodeURIComponent"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.encodeUriSegment"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.encodeUriQuery"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.shared.utils.ngAttrPrefixes"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.shallowCopy"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.assertInvariant"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.assertInvariantDefined"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.errorFormattingConfig"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "AngularTSError.constructor"
+    },
+    {
+      "detail": "unavailable base declaration terlan.angular.declarations.types.shared.utils.unresolved.Error",
+      "reason": "ts_bindgen.unresolved_heritage",
+      "source": "AngularTSError.extends"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.createErrorFactory"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.toDebugString"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.hashKey"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.mergeClasses"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.directiveNormalize"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.hasAnimate"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isObjectEmpty"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.hasOwn"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.deleteProperty"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.keys"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.values"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.arrayFrom"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.entries"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.entries#2"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.shared.utils.assign"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.shared.utils.createObject"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.callBackOnce"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.callBackAfterFirst"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.wait"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.startsWith"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.isArrowFunction"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.utils.nullObject"
+    },
+    {
+      "detail": "unsupported type alias target Any",
+      "reason": "ts_bindgen.unsupported_any",
+      "source": "terlan.angular.declarations.types.core.di.interface.Dynamic"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.core.di.interface.RegisteredValue"
+    },
+    {
+      "detail": "unsupported type alias target MappedRecord { key: \"Index\", keys: KeyOf(Named(\"Dependencies\")), remap: None, value: Conditional(TsConditionalType { check: Indexed { object: Named(\"Dependencies\"), index: Named(\"Index\") }, constraint: KeyOf(Named(\"terlan.angular.interfaces.InjectionTokenMap\")), then_type: Indexed { object: Named(\"terlan.angular.interfaces.InjectionTokenMap\"), index: Indexed { object: Named(\"Dependencies\"), index: Named(\"Index\") } }, else_type: Named(\"terlan.angular.declarations.types.core.di.interface.Dynamic\"), distribute_over: None }), inherits_optional: true, optionality: Preserve, readonly: Some(false) }",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.core.di.interface.DependencyValues"
+    },
+    {
+      "detail": "unsupported type alias target RestCallback { rest: Array(Named(\"terlan.angular.declarations.types.core.di.interface.Dynamic\")), return_type: Generic { name: \"terlan.angular.declarations.types.core.di.interface.RegisteredValue\", args: [NoInfer(Named(\"Name\"))] }, bivariant: false }",
+      "reason": "ts_bindgen.complex_union",
+      "source": "terlan.angular.declarations.types.core.di.interface.RegisteredFactory"
+    },
+    {
+      "detail": "unsupported type alias target Constructor(TsConstructorType { is_abstract: false, params: [TsTupleElement { label: Some(\"args\"), ty: Array(Named(\"terlan.angular.declarations.types.core.di.interface.Dynamic\")), optional: false, rest: true }], instance: Generic { name: \"terlan.angular.declarations.types.core.di.interface.RegisteredValue\", args: [NoInfer(Named(\"Name\"))] } })",
+      "reason": "ts_bindgen.complex_union",
+      "source": "terlan.angular.declarations.types.core.di.interface.RegisteredService"
+    },
+    {
+      "detail": "only closed required-field constraints can be represented as structural implications",
+      "reason": "ts_bindgen.unsupported_generic_constraint",
+      "source": "ProviderRegistry.factory"
+    },
+    {
+      "detail": "only closed required-field constraints can be represented as structural implications",
+      "reason": "ts_bindgen.unsupported_generic_constraint",
+      "source": "ProviderRegistry.service"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.di.interface.providerRegistration"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.di.interface.isProviderRegistrationCommand"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.core.di.internal_injector.providerSuffix"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "AbstractInjector.constructor"
+    },
+    {
+      "detail": "Indexed { object: Named(\"TServices\"), index: Named(\"TKey\") }",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "AbstractInjector.get return"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "ProviderInjector.constructor"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "ProviderInjector.constructor#2"
+    },
+    {
+      "detail": "Indexed { object: Named(\"std.js.Object\"), index: Named(\"TKey\") }",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "ProviderInjector.get return"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "InjectorService.constructor"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "InjectorService.constructor#2"
+    },
+    {
+      "detail": "Indexed { object: Intersection([Named(\"terlan.angular.interfaces.InjectionTokenMap\"), Named(\"TCustomServices\")]), index: Named(\"TKey\") }",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "InjectorService.get return"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.TrimBindingStart"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.CheckedControllerBindings"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.ControllerInstanceFromRecipe"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.ComponentRenderingOptions"
+    },
+    {
+      "detail": "unsupported type alias target Intersection([Record([TsRecordField { name: \"name\", private_symbol: false, optional: true, readonly: false, ty: Primitive(String) }, TsRecordField { name: \"restrict\", private_symbol: false, optional: true, readonly: false, ty: Named(\"terlan.angular.interfaces.DirectiveRestrict\") }, TsRecordField { name: \"compile\", private_symbol: false, optional: true, readonly: false, ty: Named(\"terlan.angular.interfaces.DirectiveCompileFn\") }, TsRecordField { name: \"view\", private_symbol: false, optional: true, readonly: false, ty: Generic { name: \"terlan.angular.interfaces.ProgrammaticView\", args: [Named(\"TController\"), Union([Named(\"terlan.angular.interfaces.Controller\"), Array(Named(\"terlan.angular.interfaces.Controller\")), Generic { name: \"std.js.Record\", args: [Named(\"terlan.angular.interfaces.Controller\")] }, Named(\"std.js.Undefined\")]), Named(\"terlan.angular.ng.Scope\"), Named(\"std.js.Dom.Element\")] } }, TsRecordField { name: \"controller\", private_symbol: false, optional: true, readonly: false, ty: Union([Primitive(String), Generic { name: \"terlan.angular.interfaces.Injectable\", args: [Generic { name: \"terlan.angular.interfaces.ControllerConstructor\", args: [Intersection([Named(\"TController\"), Named(\"terlan.angular.interfaces.Controller\")])] }] }, Tuple([TsTupleElement { label: None, ty: Array(Primitive(String)), optional: false, rest: true }, TsTupleElement { label: None, ty: Generic { name: \"terlan.angular.interfaces.ControllerConstructor\", args: [Intersection([Named(\"TController\"), Named(\"terlan.angular.interfaces.Controller\")])] }, optional: false, rest: false }])]) }, TsRecordField { name: \"controllerAs\", private_symbol: false, optional: true, readonly: false, ty: Primitive(String) }, TsRecordField { name: \"link\", private_symbol: false, optional: true, readonly: false, ty: Union([Generic { name: \"terlan.angular.interfaces.DirectiveLinkFn\", args: [Named(\"TController\")] }, Named(\"terlan.angular.interfaces.DirectivePrePost\")]) }, TsRecordField { name: \"priority\", private_symbol: false, optional: true, readonly: false, ty: Primitive(Number) }, TsRecordField { name: \"terminal\", private_symbol: false, optional: true, readonly: false, ty: Primitive(Boolean) }, TsRecordField { name: \"replace\", private_symbol: false, optional: true, readonly: false, ty: Primitive(Boolean) }, TsRecordField { name: \"require\", private_symbol: false, optional: true, readonly: false, ty: Union([Primitive(String), Array(Primitive(String)), Generic { name: \"std.js.Record\", args: [Primitive(String)] }]) }, TsRecordField { name: \"template\", private_symbol: false, optional: true, readonly: false, ty: Union([Primitive(String), Callback { params: [Named(\"std.js.Dom.HTMLElement\")], return_type: Primitive(String) }]) }, TsRecordField { name: \"templateNamespace\", private_symbol: false, optional: true, readonly: false, ty: Primitive(String) }, TsRecordField { name: \"templateUrl\", private_symbol: false, optional: true, readonly: false, ty: Union([Primitive(String), Callback { params: [Named(\"std.js.Dom.HTMLElement\")], return_type: Primitive(String) }]) }, TsRecordField { name: \"transclude\", private_symbol: false, optional: true, readonly: false, ty: Union([Primitive(Boolean), Primitive(String), Generic { name: \"std.js.Record\", args: [Primitive(String)] }]) }, TsRecordField { name: \"count\", private_symbol: false, optional: true, readonly: false, ty: Primitive(Number) }]), Conditional(TsConditionalType { check: Named(\"terlan.angular.ng.Controller\"), constraint: Named(\"TController\"), then_type: Pick { object: Generic { name: \"terlan.angular.ng.Directive\", args: [Named(\"TController\")] }, keys: Union([StringLiteral(\"bindToController\"), StringLiteral(\"scope\")]) }, else_type: Union([Record([TsRecordField { name: \"bindToController\", private_symbol: false, optional: false, readonly: false, ty: BooleanLiteral(true) }, TsRecordField { name: \"scope\", private_symbol: false, optional: true, readonly: false, ty: Union([Primitive(Boolean), UnionFilter { members: Indexed { object: Generic { name: \"terlan.angular.ng.Directive\", args: [Named(\"TController\")] }, index: StringLiteral(\"bindToController\") }, constraint: Primitive(Boolean), keep_matches: false }]) }]), Record([TsRecordField { name: \"bindToController\", private_symbol: false, optional: true, readonly: false, ty: UnionFilter { members: Indexed { object: Generic { name: \"terlan.angular.ng.Directive\", args: [Named(\"TController\")] }, index: StringLiteral(\"bindToController\") }, constraint: BooleanLiteral(true), keep_matches: false } }, TsRecordField { name: \"scope\", private_symbol: false, optional: true, readonly: false, ty: Indexed { object: Generic { name: \"terlan.angular.ng.Directive\", args: [Unknown] }, index: StringLiteral(\"scope\") } }])]), distribute_over: None })])",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.DirectiveRegistration"
+    },
+    {
+      "detail": "unsupported type alias target RestCallback { rest: Array(Never), return_type: Intersection([Named(\"TDefinition\"), Union([Generic { name: \"terlan.angular.declarations.types.core.di.ng_module.ng_module.DirectiveRegistration\", args: [Named(\"TController\")] }, MethodCallback { params: [Named(\"terlan.angular.ng.Scope\"), Named(\"std.js.Dom.HTMLElement\")], return_type: Primitive(Void) }, MethodCallback { params: [Named(\"terlan.angular.ng.Scope\"), Named(\"std.js.Dom.HTMLElement\"), Generic { name: \"terlan.angular.interfaces.TController\", args: [Named(\"TController\")] }, Union([Named(\"terlan.angular.ng.TranscludeFn\"), Named(\"std.js.Undefined\")])], return_type: Primitive(Void) }, MethodCallback { params: [Named(\"terlan.angular.ng.Scope\"), Named(\"std.js.Dom.HTMLElement\"), Named(\"terlan.angular.ng.TranscludeFn\")], return_type: Primitive(Void) }]), Generic { name: \"terlan.angular.declarations.types.core.di.ng_module.ng_module.CheckedDirectiveDefinition\", args: [NoInfer(Named(\"TDefinition\"))] }]), bivariant: false }",
+      "reason": "ts_bindgen.complex_union",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.DirectiveRegistrationFactory"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.CheckedDirectiveDefinition"
+    },
+    {
+      "detail": "dependent record fields need a checked concrete application",
+      "reason": "ts_bindgen.unavailable_computed_record_fields",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.InferredDirectiveRegistration"
+    },
+    {
+      "detail": "unsupported type alias target Indexed { object: MappedRecord { key: \"TState\", keys: KeyOf(Named(\"TStates\")), remap: None, value: Conditional(TsConditionalType { check: Indexed { object: Named(\"TStates\"), index: Named(\"TState\") }, constraint: Record([TsRecordField { name: \"on\", private_symbol: false, optional: true, readonly: false, ty: Infer { name: \"TOn\", bound: None } }]), then_type: StringKeys(Named(\"TOn\")), else_type: Never, distribute_over: None }), inherits_optional: true, optionality: Preserve, readonly: None }, index: KeyOf(Named(\"TStates\")) }",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.NamedMachineEventNames"
+    },
+    {
+      "detail": "unsupported type alias target KeyedRecord { keys: Generic { name: \"terlan.angular.declarations.types.core.di.ng_module.ng_module.NamedMachineEventNames\", args: [Named(\"TStates\")] }, value: Named(\"std.js.Unknown\") }",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.NamedMachineEvents"
+    },
+    {
+      "detail": "dependent record fields need a checked concrete application",
+      "reason": "ts_bindgen.unavailable_computed_record_fields",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.InferredNamedMachineConfig"
+    },
+    {
+      "detail": "unsupported type alias target computed record needs a checked JavaScript object representation",
+      "reason": "ts_bindgen.record_requires_binding",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.NamedEmptyData"
+    },
+    {
+      "detail": "dependent record fields need a checked concrete application",
+      "reason": "ts_bindgen.unavailable_computed_record_fields",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.NamedWorkflowConfig"
+    },
+    {
+      "detail": "dependent record fields need a checked concrete application",
+      "reason": "ts_bindgen.unavailable_computed_record_fields",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.NamedWorkflowSupervisorConfig"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.routerConfigKey"
+    },
+    {
+      "detail": "computed record needs a checked JavaScript object representation",
+      "reason": "ts_bindgen.record_requires_binding",
+      "source": "AngularConfigMap.$aria"
+    },
+    {
+      "detail": "unsupported type alias target NonNullable(Indexed { object: Named(\"terlan.angular.declarations.types.core.di.ng_module.ng_module.AngularConfigMap\"), index: Named(\"TKey\") })",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.AngularConfigFor"
+    },
+    {
+      "detail": "unsupported type alias target StringKeys(Named(\"TRouteMap\"))",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.RouteNameOf"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.RouteParentPrefix"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.LazyRouteGlobOf"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.RouterDeclarationFor"
+    },
+    {
+      "detail": "unsupported type alias target Indexed { object: MappedRecord { key: \"TKey\", keys: KeyOf(Named(\"TActual\")), remap: None, value: Conditional(TsConditionalType { check: Named(\"TKey\"), constraint: KeyOf(Named(\"TExpected\")), then_type: Conditional(TsConditionalType { check: Indexed { object: Named(\"TActual\"), index: Named(\"TKey\") }, constraint: Indexed { object: Named(\"TExpected\"), index: Named(\"TKey\") }, then_type: Never, else_type: Named(\"TKey\"), distribute_over: None }), else_type: Named(\"TKey\"), distribute_over: Some(\"TKey\") }), inherits_optional: true, optionality: Preserve, readonly: None }, index: KeyOf(Named(\"TActual\")) }",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.IncompatibleRecordKeys"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.RouteContractIsCompatible"
+    },
+    {
+      "detail": "unsupported type alias target Indexed { object: MappedRecord { key: \"TRouteName\", keys: UnionFilter { members: Intersection([KeyOf(Named(\"TDeclaredRoutes\")), KeyOf(Named(\"TRouteMap\"))]), constraint: Primitive(String), keep_matches: true }, remap: None, value: Conditional(TsConditionalType { check: Generic { name: \"terlan.angular.declarations.types.core.di.ng_module.ng_module.RouteContractIsCompatible\", args: [Named(\"TDeclaredRoutes\"), Named(\"TRouteMap\"), Named(\"TRouteName\")] }, constraint: BooleanLiteral(true), then_type: Never, else_type: Named(\"TRouteName\"), distribute_over: None }), inherits_optional: false, optionality: Preserve, readonly: None }, index: UnionFilter { members: Intersection([KeyOf(Named(\"TDeclaredRoutes\")), KeyOf(Named(\"TRouteMap\"))]), constraint: Primitive(String), keep_matches: true } }",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.IncompatibleRouterRouteNames"
+    },
+    {
+      "detail": "opaque object binding preserves the type arguments; their declaration bound requires a checked producer",
+      "reason": "ts_bindgen.unsupported_generic_constraint",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.RouterModule"
+    },
+    {
+      "detail": "operation requires a generated application proving its argument and result types",
+      "reason": "ts_bindgen.requires_method_application",
+      "source": "RouterModule.router"
+    },
+    {
+      "detail": "operation accepts generated record constructors; the general TypeScript signature remains incomplete",
+      "reason": "ts_bindgen.partial_record_union",
+      "source": "RouterModule.component"
+    },
+    {
+      "detail": "Intersection([Generic { name: \"terlan.angular.declarations.types.core.di.ng_module.ng_module.ComponentRenderingOptions\", args: [Generic { name: \"terlan.angular.interfaces.ComponentDefinition\", args: [Generic { name: \"terlan.angular.declarations.types.core.di.ng_module.ng_module.ControllerInstanceFromRecipe\", args: [Named(\"TRecipe\")] }, Named(\"terlan.angular.ng.Scope\"), Named(\"std.js.Dom.HTMLElement\")] }] }, Record([TsRecordField { name: \"controller\", private_symbol: false, optional: false, readonly: false, ty: Named(\"TRecipe\") }, TsRecordField { name: \"bindings\", private_symbol: false, optional: true, readonly: false, ty: Intersection([Named(\"TBindings\"), Generic { name: \"terlan.angular.declarations.types.core.di.ng_module.ng_module.CheckedControllerBindings\", args: [Generic { name: \"terlan.angular.declarations.types.core.di.ng_module.ng_module.ControllerInstanceFromRecipe\", args: [Named(\"TRecipe\")] }, Named(\"TBindings\")] }]) }])])",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "RouterModule.component parameter options"
+    },
+    {
+      "detail": "generic method constraints must not be erased",
+      "reason": "ts_bindgen.unsupported_generic_constraint",
+      "source": "RouterModule.directive"
+    },
+    {
+      "detail": "generic method constraints must not be erased",
+      "reason": "ts_bindgen.unsupported_generic_constraint",
+      "source": "RouterModule.machine"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "NgModule.constructor"
+    },
+    {
+      "detail": "operation accepts generated record constructors; the general TypeScript signature remains incomplete",
+      "reason": "ts_bindgen.partial_record_union",
+      "source": "NgModule.component"
+    },
+    {
+      "detail": "Intersection([Generic { name: \"terlan.angular.declarations.types.core.di.ng_module.ng_module.ComponentRenderingOptions\", args: [Generic { name: \"terlan.angular.interfaces.ComponentDefinition\", args: [Generic { name: \"terlan.angular.declarations.types.core.di.ng_module.ng_module.ControllerInstanceFromRecipe\", args: [Named(\"TRecipe\")] }, Named(\"terlan.angular.ng.Scope\"), Named(\"std.js.Dom.HTMLElement\")] }] }, Record([TsRecordField { name: \"controller\", private_symbol: false, optional: false, readonly: false, ty: Named(\"TRecipe\") }, TsRecordField { name: \"bindings\", private_symbol: false, optional: true, readonly: false, ty: Intersection([Named(\"TBindings\"), Generic { name: \"terlan.angular.declarations.types.core.di.ng_module.ng_module.CheckedControllerBindings\", args: [Generic { name: \"terlan.angular.declarations.types.core.di.ng_module.ng_module.ControllerInstanceFromRecipe\", args: [Named(\"TRecipe\")] }, Named(\"TBindings\")] }]) }])])",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "NgModule.component parameter options"
+    },
+    {
+      "detail": "generic method constraints must not be erased",
+      "reason": "ts_bindgen.unsupported_generic_constraint",
+      "source": "NgModule.directive"
+    },
+    {
+      "detail": "generic method constraints must not be erased",
+      "reason": "ts_bindgen.unsupported_generic_constraint",
+      "source": "NgModule.machine"
+    },
+    {
+      "detail": "operation requires a generated application proving its argument and result types",
+      "reason": "ts_bindgen.requires_method_application",
+      "source": "NgModule.router"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.directive.aria.aria.ngDisabledAriaDirective"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.directive.aria.aria.$inject"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.directive.aria.aria.ngShowAriaDirective"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.directive.aria.aria.$inject#2"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.directive.aria.aria.ngMessagesAriaDirective"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.directive.aria.aria.ngClickAriaDirective"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.directive.aria.aria.$inject#3"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.directive.aria.aria.ngRequiredAriaDirective"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.directive.aria.aria.$inject#4"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.directive.aria.aria.ngCheckedAriaDirective"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.directive.aria.aria.$inject#5"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.directive.aria.aria.ngValueAriaDirective"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.directive.aria.aria.$inject#6"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.directive.aria.aria.ngHideAriaDirective"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.directive.aria.aria.$inject#7"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.directive.aria.aria.ngReadonlyAriaDirective"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.directive.aria.aria.$inject#8"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.directive.aria.aria.ngModelAriaDirective"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.directive.aria.aria.$inject#9"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.directive.aria.aria.ngDblclickAriaDirective"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.directive.aria.aria.$inject#10"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._angular"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._scope"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._element"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._anchorScroll"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._animate"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._aria"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._compile"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._cookie"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._controller"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._document"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._eventBus"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._exceptionHandler"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._filter"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._htmlCanvas"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._http"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._httpParamSerializer"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._interpolate"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._location"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._log"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._machine"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._native"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._parse"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._rest"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._rootScope"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._rootElement"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._state"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._stateRegistry"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._storage"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._security"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._serviceWorker"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._stream"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._sse"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._templateCache"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._templateRequest"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._transitions"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._window"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._webComponent"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._webTransport"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._websocket"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._worker"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._wasm"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._workflow"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._workflowSupervisor"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens._injector"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.injection_tokens.$injectTokens"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "RouterRuntimeState.constructor"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "ParamType.constructor"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "ArrayParamType.constructor"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "ArrayParamType.constructor#2"
+    },
+    {
+      "detail": "unsupported type alias target StringRecord(Union([Named(\"terlan.angular.declarations.types.router.state.state_object.StateObject\"), Named(\"terlan.angular.declarations.types.router.state.interface.BuiltStateDeclaration\")]))",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.StateStore"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouterResolvedRouteName"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouterResolveReturn"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.TrimLeft"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.TrimRight"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.WidenLiteral"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouterParamTypeDefinitionValue"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouterParamValueForType"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouterParamArrayValue"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouterParamDeclarationValue"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.NormalizeUrlParamName"
+    },
+    {
+      "detail": "unsupported type alias target MappedRecord { key: \"TKey\", keys: Generic { name: \"terlan.angular.declarations.types.router.state.interface.NormalizeUrlParamName\", args: [Named(\"TName\")] }, remap: None, value: Named(\"TValue\"), inherits_optional: false, optionality: Preserve, readonly: None }",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.UrlParamRecord"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouterUrlBraceParam"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouterUrlBraceParams"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.ReadColonParamName"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouterUrlColonParams"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouterUrlPath"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouterUrlPathWithoutBraceParams"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouterUrlQuery"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouterUrlQuerySegmentParam"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouterUrlQueryParams"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.Simplify"
+    },
+    {
+      "detail": "unsupported type alias target Intersection([Omit { object: Named(\"TUrlParams\"), keys: KeyOf(Named(\"TExplicitParams\")) }, Named(\"TExplicitParams\")])",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.MergeRouteParams"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouterTreeUrlParams"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouterTreeExplicitParams"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouterTreeParams"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouterTreeResolves"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouterTreeRouteEntry"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.UnionToIntersection"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouterTreeChildrenRouteMap"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouterTreeChildren"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouterTreeRouteMap"
+    },
+    {
+      "detail": "dependent record fields need a checked concrete application",
+      "reason": "ts_bindgen.unavailable_computed_record_fields",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouteMapFromTree"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.RouteMapFromForest"
+    },
+    {
+      "detail": "unavailable base declaration Promise",
+      "reason": "ts_bindgen.unresolved_heritage",
+      "source": "TransitionPromise.extends"
+    },
+    {
+      "detail": "unsupported type alias target Intersection([Union([Primitive(String), Named(\"terlan.angular.declarations.types.router.state.interface.StateDeclaration\")]), Union([Named(\"terlan.angular.declarations.types.router.state.interface.StateDeclaration\"), Null])])",
+      "reason": "ts_bindgen.complex_union",
+      "source": "terlan.angular.declarations.types.router.state.interface.BuiltStateDeclaration"
+    },
+    {
+      "detail": "unsupported type alias target Constructor(TsConstructorType { is_abstract: false, params: [], instance: Named(\"terlan.angular.declarations.types.router.state.interface.StateDeclaration\") })",
+      "reason": "ts_bindgen.complex_union",
+      "source": "terlan.angular.declarations.types.router.state.interface.StateDeclarationInput"
+    },
+    {
+      "detail": "unsupported type alias target StringLiteral(\"registered\")",
+      "reason": "ts_bindgen.unsupported_literal_type",
+      "source": "terlan.angular.declarations.types.router.state.interface.StateRegistryListener"
+    },
+    {
+      "detail": "unsupported type alias target Indexed { object: ValueQuery(\"DefType\"), index: Union([StringLiteral(\"_PATH\"), StringLiteral(\"_SEARCH\"), StringLiteral(\"_CONFIG\")]) }",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.params.param.DefTypeValue"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.router.params.param.DefType"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "Param.constructor"
+    },
+    {
+      "detail": "StringLiteral(\"model\")",
+      "reason": "ts_bindgen.unsupported_literal_type",
+      "source": "Param.value parameter source"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "Param.values"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "Param.changed"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "Param.equals"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "Param.validates"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "ParamFactory.constructor"
+    },
+    {
+      "detail": "unsupported type alias target Intersection([ProjectedRecord([TsRecordField { name: \"any\", private_symbol: false, optional: false, readonly: false, ty: Named(\"terlan.angular.declarations.types.router.params.param_type.ParamType\") }, TsRecordField { name: \"bool\", private_symbol: false, optional: false, readonly: false, ty: Named(\"terlan.angular.declarations.types.router.params.param_type.ParamType\") }, TsRecordField { name: \"date\", private_symbol: false, optional: false, readonly: false, ty: Named(\"terlan.angular.declarations.types.router.params.param_type.ParamType\") }, TsRecordField { name: \"hash\", private_symbol: false, optional: false, readonly: false, ty: Named(\"terlan.angular.declarations.types.router.params.param_type.ParamType\") }, TsRecordField { name: \"int\", private_symbol: false, optional: false, readonly: false, ty: Named(\"terlan.angular.declarations.types.router.params.param_type.ParamType\") }, TsRecordField { name: \"json\", private_symbol: false, optional: false, readonly: false, ty: Named(\"terlan.angular.declarations.types.router.params.param_type.ParamType\") }, TsRecordField { name: \"path\", private_symbol: false, optional: false, readonly: false, ty: Named(\"terlan.angular.declarations.types.router.params.param_type.ParamType\") }, TsRecordField { name: \"query\", private_symbol: false, optional: false, readonly: false, ty: Named(\"terlan.angular.declarations.types.router.params.param_type.ParamType\") }, TsRecordField { name: \"string\", private_symbol: false, optional: false, readonly: false, ty: Named(\"terlan.angular.declarations.types.router.params.param_type.ParamType\") }]), Generic { name: \"std.js.Record\", args: [Union([Named(\"terlan.angular.declarations.types.router.params.param_type.ParamType\"), Named(\"std.js.Undefined\")])] }])",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.params.param_types.ParamTypeMap"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "Resolvable.constructor"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "Resolvable.fromData"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "ResolveContext.constructor"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "PathNode.constructor"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "StateObject.isStateDeclaration"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "StateObject.isState"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "StateObject.constructor"
+    },
+    {
+      "detail": "dependent record fields need a checked concrete application",
+      "reason": "ts_bindgen.unavailable_computed_record_fields",
+      "source": "terlan.angular.declarations.types.router.transition.transition.DefaultTransitionRouteContract"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.services.cache.cache.isCacheStrategy"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.services.cache.cache.executeCacheStrategy"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "Location.constructor"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "CookieService.constructor"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "EventBus.constructor"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.services.html_canvas.html_canvas.htmlCanvasRuntimeDisabledMessage"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.services.html_canvas.html_canvas.htmlCanvasRuntimeUnsupportedMessage"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.services.html_canvas.html_canvas.getHtmlCanvasRuntimeSupport"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.services.html_canvas.html_canvas.validateHtmlCanvasConfigInactive"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.services.html_canvas.html_canvas.normalizeHtmlCanvasConfig"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.services.html_canvas.html_canvas.requireHtmlCanvasRuntimeSupport"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "NativeHtmlCanvasService.constructor"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "HttpError.constructor"
+    },
+    {
+      "detail": "unavailable base declaration terlan.angular.declarations.types.services.http.http.unresolved.Error",
+      "reason": "ts_bindgen.unresolved_heritage",
+      "source": "HttpError.extends"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.services.http.http.defaultHttpResponseTransform"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.services.http.http.http"
+    },
+    {
+      "detail": "unsupported type alias target computed record needs a checked JavaScript object representation",
+      "reason": "ts_bindgen.record_requires_binding",
+      "source": "terlan.angular.declarations.types.services.machine_.machine_.MachineNoEvents"
+    },
+    {
+      "detail": "unsupported type alias target StringKeys(Named(\"TEvents\"))",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.services.machine_.machine_.MachineEventName"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.services.machine_.machine_.MachineSendPayload"
+    },
+    {
+      "detail": "dependent record fields need a checked concrete application",
+      "reason": "ts_bindgen.unavailable_computed_record_fields",
+      "source": "terlan.angular.declarations.types.services.machine_.machine_.MachineReadonlyMachine"
+    },
+    {
+      "detail": "dependent record fields need a checked concrete application",
+      "reason": "ts_bindgen.unavailable_computed_record_fields",
+      "source": "terlan.angular.declarations.types.services.machine_.machine_.MachineEventTransitionConfig"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.services.machine_.machine_.MachineStateTransitionMap"
+    },
+    {
+      "detail": "Indexed { object: Named(\"TContract\"), index: StringLiteral(\"data\") }",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "MachineStateDefinition.on"
+    },
+    {
+      "detail": "dependent record fields need a checked concrete application",
+      "reason": "ts_bindgen.unavailable_computed_record_fields",
+      "source": "terlan.angular.declarations.types.services.machine_.machine_.MachineStateMap"
+    },
+    {
+      "detail": "unsupported type alias target Indexed { object: MappedRecord { key: \"TState\", keys: KeyOf(Named(\"TStates\")), remap: None, value: Conditional(TsConditionalType { check: Indexed { object: Named(\"TStates\"), index: Named(\"TState\") }, constraint: Record([TsRecordField { name: \"on\", private_symbol: false, optional: true, readonly: false, ty: Infer { name: \"TOn\", bound: None } }]), then_type: StringKeys(Named(\"TOn\")), else_type: Never, distribute_over: None }), inherits_optional: true, optionality: Preserve, readonly: None }, index: KeyOf(Named(\"TStates\")) }",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.services.machine_.machine_.MachineEventNamesFromStates"
+    },
+    {
+      "detail": "unsupported type alias target KeyedRecord { keys: Generic { name: \"terlan.angular.declarations.types.services.machine_.machine_.MachineEventNamesFromStates\", args: [Named(\"TStates\")] }, value: Named(\"std.js.Unknown\") }",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.services.machine_.machine_.MachineEventsFromStates"
+    },
+    {
+      "detail": "dependent record fields need a checked concrete application",
+      "reason": "ts_bindgen.unavailable_computed_record_fields",
+      "source": "terlan.angular.declarations.types.services.machine_.machine_.InferredMachineConfig"
+    },
+    {
+      "detail": "unsupported type alias target computed record needs a checked JavaScript object representation",
+      "reason": "ts_bindgen.record_requires_binding",
+      "source": "terlan.angular.declarations.types.services.machine_.machine_.MachineEmptyData"
+    },
+    {
+      "detail": "dependent record fields need a checked concrete application",
+      "reason": "ts_bindgen.unavailable_computed_record_fields",
+      "source": "terlan.angular.declarations.types.services.machine_.machine_.MachineDataConfig"
+    },
+    {
+      "detail": "dependent record fields need a checked concrete application",
+      "reason": "ts_bindgen.unavailable_computed_record_fields",
+      "source": "terlan.angular.declarations.types.services.machine_.machine_.MachineConfig"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.services.machine_.machine_.MachineDataOf"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.services.machine_.machine_.MachineEventsOf"
+    },
+    {
+      "detail": "unsupported type alias target StringKeys(Generic { name: \"terlan.angular.declarations.types.services.machine_.machine_.MachineEventsOf\", args: [Named(\"TMachine\")] })",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.services.machine_.machine_.MachineEventNamesOf"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.services.machine_.machine_.MachineStatesOf"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.services.machine_.machine_.MachineGlobalTransitionHook"
+    },
+    {
+      "detail": "unsupported type alias target Partial(KeyedRecord { keys: Named(\"TState\"), value: Generic { name: \"terlan.angular.declarations.types.services.machine_.machine_.MachineGlobalTransitionHook\", args: [Named(\"TData\"), Named(\"TEvents\"), Named(\"TState\")] } })",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.services.machine_.machine_.MachineStateHooks"
+    },
+    {
+      "detail": "record constructors require a checked application of the declared bounds",
+      "reason": "ts_bindgen.unsupported_record_input",
+      "source": "terlan.angular.declarations.types.services.machine_.machine_.MachineSendResult"
+    },
+    {
+      "detail": "indexed payloads with a raw JavaScript representation are supported",
+      "reason": "ts_bindgen.partial_indexed_payload",
+      "source": "Machine.send"
+    },
+    {
+      "detail": "indexed payloads with a raw JavaScript representation are supported",
+      "reason": "ts_bindgen.partial_indexed_payload",
+      "source": "Machine.can"
+    },
+    {
+      "detail": "Intersection([Record([TsRecordField { name: \"data\", private_symbol: false, optional: false, readonly: false, ty: Named(\"TData\") }]), Generic { name: \"terlan.angular.declarations.types.services.machine_.machine_.InferredMachineConfig\", args: [Named(\"TData\"), Named(\"TStates\")] }])",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "MachineService.call_signature parameter config"
+    },
+    {
+      "detail": "Intersection([Record([TsRecordField { name: \"data\", private_symbol: false, optional: true, readonly: false, ty: Undefined }]), Generic { name: \"terlan.angular.declarations.types.services.machine_.machine_.InferredMachineConfig\", args: [ProjectedRecord([]), Named(\"TStates\")] }])",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "MachineService.call_signature parameter config#2"
+    },
+    {
+      "detail": "generic method constraints must not be erased",
+      "reason": "ts_bindgen.unsupported_generic_constraint",
+      "source": "NativeService.call"
+    },
+    {
+      "detail": "generic method constraints must not be erased",
+      "reason": "ts_bindgen.unsupported_generic_constraint",
+      "source": "NativeService.on"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.services.native_.native_.createNativeService"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.services.rest.rest.createRestCacheKey"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "CachedRestBackend.constructor"
+    },
+    {
+      "detail": "static fields need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "RestService.$nonscope"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "RestService.constructor"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "HttpRestBackend.constructor"
+    },
+    {
+      "detail": "only property members are supported in record type literals",
+      "reason": "ts_bindgen.unsupported_record_member",
+      "source": "ServiceWorkerRouterRelay.handleFetch"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.services.service_worker.service_worker.createServiceWorkerRouterRelay"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "ServiceWorkerError.constructor"
+    },
+    {
+      "detail": "unavailable base declaration terlan.angular.declarations.types.services.service_worker.service_worker.unresolved.Error",
+      "reason": "ts_bindgen.unresolved_heritage",
+      "source": "ServiceWorkerError.extends"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.services.storage.storage.createPersistentProxy"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.services.wasm.wasm.WASM_SCOPE_IMPORT_NAMESPACE"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "WasmError.constructor"
+    },
+    {
+      "detail": "unavailable base declaration terlan.angular.declarations.types.services.wasm.wasm.unresolved.Error",
+      "reason": "ts_bindgen.unresolved_heritage",
+      "source": "WasmError.extends"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.services.wasm.wasm.WasmAbiError"
+    },
+    {
+      "detail": "unsupported type alias target Indexed { object: ValueQuery(\"WasmAbiError\"), index: KeyOf(ValueQuery(\"WasmAbiError\")) }",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.services.wasm.wasm.WasmAbiErrorCode"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.services.wasm.wasm.WasmAbi"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "ScopeElement.observedAttributes"
+    },
+    {
+      "detail": "unavailable base declaration std.js.Dom.HTMLElement",
+      "reason": "ts_bindgen.unresolved_heritage",
+      "source": "ScopeElement.extends"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.directive.realtime.protocol.SwapMode"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.directive.realtime.protocol.isRealtimeProtocolMessage"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.directive.realtime.protocol.getRealtimeProtocolContent"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "WorkerError.constructor"
+    },
+    {
+      "detail": "unavailable base declaration terlan.angular.declarations.types.services.worker.worker.unresolved.Error",
+      "reason": "ts_bindgen.unresolved_heritage",
+      "source": "WorkerError.extends"
+    },
+    {
+      "detail": "unsupported type alias target computed record needs a checked JavaScript object representation",
+      "reason": "ts_bindgen.record_requires_binding",
+      "source": "terlan.angular.declarations.types.services.workflow.workflow.WorkflowNoCommands"
+    },
+    {
+      "detail": "unsupported type alias target computed record needs a checked JavaScript object representation",
+      "reason": "ts_bindgen.record_requires_binding",
+      "source": "terlan.angular.declarations.types.services.workflow.workflow.WorkflowEmptyData"
+    },
+    {
+      "detail": "unsupported type alias target computed record needs a checked JavaScript object representation",
+      "reason": "ts_bindgen.record_requires_binding",
+      "source": "terlan.angular.declarations.types.services.workflow.workflow.DefaultWorkflowContract"
+    },
+    {
+      "detail": "unsupported type alias target StringKeys(Named(\"TCommands\"))",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.services.workflow.workflow.WorkflowCommandName"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.services.workflow.workflow.WorkflowCommandInput"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.services.workflow.workflow.WorkflowCommandOutput"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.services.workflow.workflow.WorkflowCommandInputArgs"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.services.workflow.workflow.WorkflowLifecycleTargetState"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.services.workflow.workflow.WorkflowCommandStates"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.services.workflow.workflow.WorkflowStateFromDefinition"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.services.workflow.workflow.WorkflowFromDefinition"
+    },
+    {
+      "detail": "unsupported type alias target StringKeys(Named(\"TWorkflows\"))",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorWorkflowName"
+    },
+    {
+      "detail": "dependent record fields need a checked concrete application",
+      "reason": "ts_bindgen.unavailable_computed_record_fields",
+      "source": "terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorSnapshotMap"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.services.workflow.workflow.WORKFLOW_CONTRACT"
+    },
+    {
+      "detail": "dependent record fields need a checked concrete application",
+      "reason": "ts_bindgen.unavailable_computed_record_fields",
+      "source": "terlan.angular.declarations.types.services.workflow.workflow.WorkflowCommandConfig"
+    },
+    {
+      "detail": "dependent record fields need a checked concrete application",
+      "reason": "ts_bindgen.unavailable_computed_record_fields",
+      "source": "terlan.angular.declarations.types.services.workflow.workflow.WorkflowConfig"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.services.workflow.workflow.WorkflowDataFromDefinition"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.services.workflow.workflow.WorkflowCommandMapFromDefinition"
+    },
+    {
+      "detail": "indexed payloads with a raw JavaScript representation are supported",
+      "reason": "ts_bindgen.partial_indexed_payload",
+      "source": "Workflow.run"
+    },
+    {
+      "detail": "generic method constraints must not be erased",
+      "reason": "ts_bindgen.unsupported_generic_constraint",
+      "source": "WorkflowService.call_signature"
+    },
+    {
+      "detail": "dependent record fields need a checked concrete application",
+      "reason": "ts_bindgen.unavailable_computed_record_fields",
+      "source": "terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorConfig"
+    },
+    {
+      "detail": "Indexed { object: Named(\"TWorkflows\"), index: Named(\"TWorkflowName\") }",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "WorkflowSupervisor.workflow return"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.services.workflow.workflow.createWorkflowSupervisor"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.shared.dom.FUTURE_PARENT_ELEMENT_KEY"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.shared.dom.Cache"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.shared.dom.BOOLEAN_ATTR"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.kebabToCamel"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.snakeToCamel"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.createDocumentFragment"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.removeElementData"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.isTextNode"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.addElementDisposer"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.dealoc"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.getAllCacheData"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.setAllCacheData"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.setCacheData"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.getCacheData"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.setTranscludedHostElement"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.getTranscludedHostElement"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.hasTranscludedHostElements"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.cloneTranscludedHostElements"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.getDirectiveHostElement"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.deleteCacheData"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.getScope"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.setScope"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.setIsolateScope"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.getController"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.getInheritedData"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.removeElement"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.startingTag"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.getBlockNodes"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.getBooleanAttrName"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.getNormalizedAttr"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.getNormalizedAttrName"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.hasNormalizedAttr"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.setNormalizedAttr"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.getInjector"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.createElementFromHTML"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.createNodelistFromHTML"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.emptyElement"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.domInsert"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.animatedomInsert"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.getBaseHref"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.shared.dom.extractElementNode"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.core.compile.programmatic_view.PROGRAMMATIC_VIEW_MARKER"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.core.compile.programmatic_view.PROGRAMMATIC_VIEW_TEMPLATE"
+    },
+    {
+      "detail": "opaque object binding preserves the type arguments; their declaration bound requires a checked producer",
+      "reason": "ts_bindgen.unsupported_generic_constraint",
+      "source": "terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties"
+    },
+    {
+      "detail": "other mapped fields require an unresolved key domain",
+      "reason": "ts_bindgen.partial_mapped_object",
+      "source": "ProgrammaticViewProperties.mapped_fields"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.core.compile.programmatic_view.attributeGroup"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.core.compile.programmatic_view.propertyGroup"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.programmatic_view.event"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.core.compile.programmatic_view.keyedProgrammaticView"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.programmatic_view.materializeProgrammaticView"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.programmatic_view.createProgrammaticDirectiveCompile"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.core.compile.programmatic_view.createProgrammaticComponentCompile"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.compile.programmatic_view.sanitizeProgrammaticSrcset"
+    },
+    {
+      "detail": "unavailable base declaration std.js.Dom.KeyframeAnimationOptions",
+      "reason": "ts_bindgen.unresolved_heritage",
+      "source": "AnimationOptions.extends"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "AnimationHandle.constructor"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.controller.controller.identifierForController"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.directive.canvas.canvas.ngCanvasDirective"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.directive.canvas.canvas.$inject"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.directive.geolocation.geolocation.geolocationDirective"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.directive.model.model.ngModelError"
+    },
+    {
+      "detail": "static fields need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "NgModelController.$nonscope"
+    },
+    {
+      "detail": "static fields need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "NgModelController.$inject"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "NgModelController.constructor"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.directive.model.model.ngModelDirective"
+    },
+    {
+      "detail": "unsupported type alias target Intersection([Pick { object: Generic { name: \"terlan.angular.declarations.types.directive.model.model.NgModelController\", args: [Named(\"std.js.Unknown\"), Named(\"std.js.Unknown\")] }, keys: Union([StringLiteral(\"controlName\"), StringLiteral(\"valid\"), StringLiteral(\"invalid\"), StringLiteral(\"dirty\"), StringLiteral(\"pristine\"), StringLiteral(\"touched\"), StringLiteral(\"untouched\"), StringLiteral(\"error\"), StringLiteral(\"pending\"), StringLiteral(\"validity\"), StringLiteral(\"validationMessage\"), StringLiteral(\"validate\"), StringLiteral(\"setValidity\"), StringLiteral(\"setNativeValidity\"), StringLiteral(\"setCustomValidity\"), StringLiteral(\"setDirty\"), StringLiteral(\"setTouched\"), StringLiteral(\"render\"), StringLiteral(\"isEmpty\"), StringLiteral(\"rollbackViewValue\"), StringLiteral(\"commitViewValue\"), StringLiteral(\"setPristine\"), StringLiteral(\"setUntouched\")]) }, Named(\"terlan.angular.declarations.types.directive.form.form.FormControlLifecycle\")])",
+      "reason": "ts_bindgen.complex_union",
+      "source": "terlan.angular.declarations.types.directive.form.form.FormControlController"
+    },
+    {
+      "detail": "ReadonlyArray(Named(\"terlan.angular.declarations.types.directive.form.form.FormControlController\"))",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "ParentFormController.getControls return"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.directive.form.form.nullFormCtrl"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.directive.form.form.PENDING_CLASS"
+    },
+    {
+      "detail": "static fields need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "FormController.$nonscope"
+    },
+    {
+      "detail": "static fields need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "FormController.$inject"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "FormController.constructor"
+    },
+    {
+      "detail": "ReadonlyArray(Named(\"terlan.angular.declarations.types.directive.form.form.FormControlController\"))",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "FormController.getControls return"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.directive.form.form.formDirective"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.directive.form.form.ngFormDirective"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.directive.form.form.cachedToggleClass"
+    },
+    {
+      "detail": "static fields need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "ModelOptions.$nonscope"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "ModelOptions.constructor"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.directive.model_options.model_options.defaultModelOptions"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.directive.model_options.model_options.ngModelOptionsDirective"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.filters.collection.keysFilter"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.filters.collection.valuesFilter"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.filters.collection.entriesFilter"
+    },
+    {
+      "detail": "unsupported type alias target Any",
+      "reason": "ts_bindgen.unsupported_any",
+      "source": "terlan.angular.declarations.types.filters.filter.Dynamic"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.filters.filter.filterFilter"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.filters.number.numberFilter"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.filters.number.currencyFilter"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.filters.number.percentFilter"
+    },
+    {
+      "detail": "public re-export does not resolve uniquely to a supported type declaration",
+      "reason": "ts_bindgen.unresolved_export",
+      "source": "terlan.angular.declarations.types.index.event"
+    },
+    {
+      "detail": "top-level variables and constructors are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_variable",
+      "source": "terlan.angular.declarations.types.core.render.after_render.AFTER_RENDER_EVENT_SCHEDULER_KEY"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.core.render.after_render.queueScopedAfterRender"
+    },
+    {
+      "detail": "top-level functions are not emitted yet",
+      "reason": "ts_bindgen.unsupported_top_level_function",
+      "source": "terlan.angular.declarations.types.runtime.custom_ng.registerComposedNgModule"
+    },
+    {
+      "detail": "class constructors and static methods need constructor-side bindings",
+      "reason": "ts_bindgen.unsupported_class_static_or_constructor",
+      "source": "StateRegistryRuntime.constructor"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.state_service.RequiredRouteParamKeys"
+    },
+    {
+      "detail": "unsupported type alias target conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "terlan.angular.declarations.types.router.state.state_service.RouteParamArgs"
+    },
+    {
+      "detail": "opaque object binding preserves the type arguments; their declaration bound requires a checked producer",
+      "reason": "ts_bindgen.unsupported_generic_constraint",
+      "source": "terlan.angular.declarations.types.router.state.state_service.StateService"
+    },
+    {
+      "detail": "supports raw record arguments and checks when they may be omitted",
+      "reason": "ts_bindgen.partial_conditional_tuple",
+      "source": "StateService.go"
+    },
+    {
+      "detail": "conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "StateService.go parameter to"
+    },
+    {
+      "detail": "supports raw record arguments and checks when they may be omitted",
+      "reason": "ts_bindgen.partial_conditional_tuple",
+      "source": "StateService.prefetch"
+    },
+    {
+      "detail": "conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "StateService.prefetch parameter stateOrName"
+    },
+    {
+      "detail": "supports raw record arguments and checks when they may be omitted",
+      "reason": "ts_bindgen.partial_conditional_tuple",
+      "source": "StateService.href"
+    },
+    {
+      "detail": "conditional type requires a proven extends test",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "StateService.href parameter stateOrName"
+    },
+    {
+      "detail": "generic method constraints must not be erased",
+      "reason": "ts_bindgen.unsupported_generic_constraint",
+      "source": "Exports.defineWorkflow"
+    },
+    {
+      "detail": "the declared value needs a raw JavaScript representation",
+      "reason": "ts_bindgen.unsupported_module_value",
+      "source": "Exports.nativeCapabilities"
+    },
+    {
+      "detail": "Indexed { object: Named(\"std.js.Dom.HTMLElementTagNameMap\"), index: Named(\"Name\") }",
+      "reason": "ts_bindgen.unsupported_type",
+      "source": "Exports.tag return"
+    },
+    {
+      "detail": "StringLiteral(\"http://www.w3.org/2000/svg\")",
+      "reason": "ts_bindgen.unsupported_literal_type",
+      "source": "Exports.tagNS parameter namespaceUri"
+    },
+    {
+      "detail": "StringLiteral(\"http://www.w3.org/1998/Math/MathML\")",
+      "reason": "ts_bindgen.unsupported_literal_type",
+      "source": "Exports.tagNS parameter namespaceUri#2"
+    },
+    {
+      "detail": "Record([TsRecordField { name: \"name\", private_symbol: false, optional: true, readonly: false, ty: Primitive(String) }, TsRecordField { name: \"onInit\", private_symbol: false, optional: true, readonly: false, ty: Callback { params: [], return_type: Primitive(Void) } }, TsRecordField { name: \"onChanges\", private_symbol: false, optional: true, readonly: false, ty: Callback { params: [Generic { name: \"std.js.Record\", args: [Generic { name: \"terlan.angular.interfaces.ChangesObject\", args: [Named(\"std.js.Unknown\")] }] }], return_type: Primitive(Void) } }, TsRecordField { name: \"onDestroy\", private_symbol: false, optional: true, readonly: false, ty: Callback { params: [], return_type: Primitive(Void) } }, TsRecordField { name: \"postLink\", private_symbol: false, optional: true, readonly: false, ty: Callback { params: [], return_type: Primitive(Void) } }, TsRecordField { name: \"afterRender\", private_symbol: false, optional: true, readonly: false, ty: Callback { params: [], return_type: Primitive(Void) } }])",
+      "reason": "ts_bindgen.complex_union",
+      "source": "DirectiveDefault.view"
+    },
+    {
+      "detail": "unsupported type alias target computed record needs a checked JavaScript object representation",
+      "reason": "ts_bindgen.record_requires_binding",
+      "source": "terlan.angular.ng.WorkflowDefault"
+    },
+    {
+      "detail": "unsupported type alias target computed record needs a checked JavaScript object representation",
+      "reason": "ts_bindgen.record_requires_binding",
+      "source": "terlan.angular.ng.WorkflowCommandContextDefault"
+    },
+    {
+      "detail": "unsupported type alias target computed record needs a checked JavaScript object representation",
+      "reason": "ts_bindgen.record_requires_binding",
+      "source": "terlan.angular.ng.WorkflowCommandDefinitionDefault"
+    },
+    {
+      "detail": "unsupported type alias target computed record needs a checked JavaScript object representation",
+      "reason": "ts_bindgen.record_requires_binding",
+      "source": "terlan.angular.ng.WorkflowSnapshotDefault"
+    },
+    {
+      "detail": "alias references unavailable types terlan.angular.declarations.types.core.compile.compile.ControllerLifecycleInstance",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "terlan.angular.declarations.types.core.compile.compile.ControllerInstanceRef"
+    },
+    {
+      "detail": "alias references unavailable types terlan.angular.declarations.types.core.compile.compile.PendingTemplateLinkOperation",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "terlan.angular.declarations.types.core.compile.compile.DelayedTemplateLinkQueueEntry"
+    },
+    {
+      "detail": "alias references unavailable types terlan.angular.declarations.types.core.di.ng_module.ng_module.RouteNameOf, terlan.angular.declarations.types.core.di.ng_module.ng_module.RouteParentPrefix, terlan.angular.declarations.types.core.di.ng_module.ng_module.RouteNameOf",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.LazyRoutePrefixOf"
+    },
+    {
+      "detail": "alias references unavailable types terlan.angular.declarations.types.core.di.ng_module.ng_module.LazyRouteGlobOf",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "terlan.angular.declarations.types.core.di.ng_module.ng_module.LazyRoutePrefix"
+    },
+    {
+      "detail": "alias references unavailable types terlan.angular.declarations.types.router.state.interface.TrimLeft, terlan.angular.declarations.types.router.state.interface.TrimRight",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "terlan.angular.declarations.types.router.state.interface.Trim"
+    },
+    {
+      "detail": "alias references unavailable types Readonly",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "terlan.angular.declarations.types.services.machine_.machine_.MachineEventTransitionGuardContext"
+    },
+    {
+      "detail": "alias references unavailable types terlan.angular.declarations.types.directive.form.form.FormControlController",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "terlan.angular.declarations.types.directive.form.form.ValidityOwner"
+    },
+    {
+      "detail": "alias references unavailable types terlan.angular.declarations.types.services.machine_.machine_.MachineEventTransitionGuardContext",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "terlan.angular.declarations.types.services.machine_.machine_.MachineEventTransitionGuard"
+    },
+    {
+      "detail": "member directive references unavailable type terlan.angular.declarations.types.core.di.ng_module.ng_module.DirectiveRegistrationFactory",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "NgModule.directive#2"
+    },
+    {
+      "detail": "member directive references unavailable type terlan.angular.declarations.types.core.di.ng_module.ng_module.DirectiveRegistrationFactory",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "RouterModule.directive#2"
+    },
+    {
+      "detail": "member directive references unavailable type terlan.angular.declarations.types.core.di.ng_module.ng_module.DirectiveRegistrationFactory",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "RouterModule.directive#3"
+    },
+    {
+      "detail": "member directive references unavailable type terlan.angular.declarations.types.core.di.ng_module.ng_module.DirectiveRegistrationFactory",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "NgModule.directive#3"
+    },
+    {
+      "detail": "member _state references unavailable type terlan.angular.declarations.types.router.state.interface.BuiltStateDeclaration",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "InternalStateDeclaration._state"
+    },
+    {
+      "detail": "member location references unavailable type terlan.angular.declarations.types.router.params.param.DefTypeValue",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "Param.location"
+    },
+    {
+      "detail": "member _paramTypes references unavailable type terlan.angular.declarations.types.router.params.param_types.ParamTypeMap",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "UrlParamConfig._paramTypes"
+    },
+    {
+      "detail": "member subContext references unavailable type terlan.angular.declarations.types.router.state.interface.BuiltStateDeclaration",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "ResolveContext.subContext"
+    },
+    {
+      "detail": "member location references unavailable type terlan.angular.declarations.types.router.params.param.DefTypeValue",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "Param.location#2"
+    },
+    {
+      "detail": "member enter references unavailable type terlan.angular.declarations.types.services.machine_.machine_.MachineStateHooks",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "MachineHooks.enter"
+    },
+    {
+      "detail": "member exit references unavailable type terlan.angular.declarations.types.services.machine_.machine_.MachineStateHooks",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "MachineHooks.exit"
+    },
+    {
+      "detail": "member transition references unavailable type terlan.angular.declarations.types.services.machine_.machine_.MachineGlobalTransitionHook",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "MachineHooks.transition"
+    },
+    {
+      "detail": "member error_code references unavailable type terlan.angular.declarations.types.services.wasm.wasm.WasmAbiErrorCode",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "WasmScopeAbiImports.error_code"
+    },
+    {
+      "detail": "member addControl references unavailable type terlan.angular.declarations.types.directive.form.form.FormControlController",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "ParentFormController.addControl"
+    },
+    {
+      "detail": "member removeControl references unavailable type terlan.angular.declarations.types.directive.form.form.FormControlController",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "ParentFormController.removeControl"
+    },
+    {
+      "detail": "member setValidity references unavailable type terlan.angular.declarations.types.directive.form.form.FormControlController",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "ParentFormController.setValidity"
+    },
+    {
+      "detail": "member setNativeValidity references unavailable type terlan.angular.declarations.types.directive.form.form.FormControlController",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "ParentFormController.setNativeValidity"
+    },
+    {
+      "detail": "member error references unavailable type terlan.angular.declarations.types.directive.form.form.FormControlController",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "FormController.error"
+    },
+    {
+      "detail": "member pending references unavailable type terlan.angular.declarations.types.directive.form.form.FormControlController",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "FormController.pending"
+    },
+    {
+      "detail": "member addControl references unavailable type terlan.angular.declarations.types.directive.form.form.FormControlController",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "FormController.addControl"
+    },
+    {
+      "detail": "member removeControl references unavailable type terlan.angular.declarations.types.directive.form.form.FormControlController",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "FormController.removeControl"
+    },
+    {
+      "detail": "member setValidity references unavailable type terlan.angular.declarations.types.directive.form.form.FormControlController",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "FormController.setValidity"
+    },
+    {
+      "detail": "member setNativeValidity references unavailable type terlan.angular.declarations.types.directive.form.form.FormControlController",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "FormController.setNativeValidity"
+    },
+    {
+      "detail": "member onStatesChanged references unavailable type terlan.angular.declarations.types.router.state.interface.StateRegistryListener",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "StateRegistryRuntime.onStatesChanged"
+    },
+    {
+      "detail": "member register references unavailable type terlan.angular.declarations.types.router.state.interface.StateDeclarationInput",
+      "reason": "ts_bindgen.unresolved_type_reference",
+      "source": "StateRegistryRuntime.register"
+    }
+  ],
+  "target_profile": "js.browser"
+}

@@ -1,0 +1,8 @@
+module=terlan.angular.ng.WorkflowCommandDefinition.WorkflowLifecycleContext
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=175424466285153011
+interface_hash=14596020776310108112
+interface_doc_hash=14596020776310108112
+deps=0

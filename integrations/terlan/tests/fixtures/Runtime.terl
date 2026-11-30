@@ -1,0 +1,425 @@
+module probe.Runtime.
+
+import std.js.Array.{ToArray}.
+
+import probe.recipe.{ProbeClassValueHost, ProbeFieldLookup, ProbeForest, ProbeInjector, ProbeRouteLabel, ProjectedRoute, UnknownProjectedRoute}.
+import std.core.Option.{None, Some, is_some, with_default}.
+import std.js.Callable.{from_function, from_function_with_any_arguments, from_rest_function}.
+import std.js.{Array, Map, Null, Number, ReadonlyArray, Record, Undefined, Unknown}.
+import terlan.angular.declarations.types.router.params.interface.PartialParamTypeDefinition.
+import terlan.angular.ng.NgModule.AngularConfigMap.
+import terlan.angular.ng.{RouterConfig, RouterModuleDeclaration, StateDeclaration}.
+import terlan.angular.interfaces.AnnotatedFactory.
+import terlan.angular.ng.{ClassMap, ModelValidators, NgModelController}.
+import terlan.angular.ng.{Angular, InjectorService, LocationService, NgModule, RouterModule, Scope, ScopeEvent, StateRegistryService}.
+import terlan.angular.ng.{HttpMethod, HttpRequestConfig, HttpResponse, HttpResponseStatus, HttpService}.
+import terlan.angular.ng.{RouteContract, RouteMap}.
+
+import type probe.recipe.NestedProbeRouteRegistered.{NestedProbeRouteRegistered}.
+import type probe.recipe.PredeclaredRoutes.{PredeclaredRoutes}.
+import type probe.recipe.ProbeClassValueHost.{ProbeClassValueHost}.
+import type probe.recipe.ProbeFieldLookup.{ProbeFieldLookup}.
+import type probe.recipe.ProbeGenericFieldLookup.{ProbeGenericFieldLookup}.
+import type probe.recipe.ProbeForest.{ProbeForest}.
+import type probe.recipe.ProbeInjector.{ProbeInjector}.
+import type probe.recipe.ProbeRouteEnabled.{ProbeRouteEnabled}.
+import type probe.recipe.ProbeRouteHighlight.{ProbeRouteHighlight}.
+import type probe.recipe.ProbeRouteId.{ProbeRouteId}.
+import type probe.recipe.ProbeRouteLabel.{ProbeRouteLabel}.
+import type probe.recipe.ProbeRouteRegistered.{ProbeRouteRegistered}.
+import type probe.recipe.ProbeRouteScore.{ProbeRouteScore}.
+import type probe.recipe.ProbeRouterConfig.{ProbeRouterConfig}.
+import type probe.recipe.ProjectedRouteId.{ProjectedRouteId}.
+import type probe.recipe.RegisteredRoutes.{RegisteredRoutes}.
+import type probe.recipe.State.{State}.
+import type std.core.Option.{Option}.
+import type std.js.Array.{Array}.
+import type std.js.Callable.{UndefinedOr}.
+import type std.js.Null.{Null}.
+import type std.js.Number.{JsNumber}.
+import type std.js.Object.{Object as JsObject}.
+import type std.js.Promise.{Promise}.
+import type std.js.Record.{Record}.
+import type std.js.RegExp.{RegExp}.
+import type std.js.String.{JsString}.
+import type std.js.Symbol.{Symbol}.
+import type std.js.Undefined.{Undefined}.
+import type std.js.Unknown.{Unknown}.
+import type terlan.angular.ng.RouterModuleDeclaration.{RouterModuleDeclaration}.
+import type terlan.angular.di.ModuleLike.{ModuleLike}.
+import type terlan.angular.ng.Angular.{Angular}.
+import type terlan.angular.ng.ClassMap.{ClassMap}.
+import type terlan.angular.ng.ClassValue.{ClassValue}.
+import type terlan.angular.ng.HttpResponse.{HttpResponse}.
+import type terlan.angular.ng.InjectorService.{InjectorService}.
+import type terlan.angular.ng.ListenerFn.{ListenerFn}.
+import type terlan.angular.ng.ModelParser.{ModelParser}.
+import type terlan.angular.ng.NgModelController.{NgModelController}.
+import type terlan.angular.ng.NgModule.{NgModule}.
+import type terlan.angular.ng.RouterModule.{RouterModule}.
+import type terlan.angular.ng.RouteContract.{RouteContract}.
+import type terlan.angular.ng.RouteMap.{RouteMap}.
+import type terlan.angular.ng.Scope.{Scope}.
+import type terlan.angular.ng.ScopeEvent.{ScopeEvent}.
+import type terlan.angular.ng.SseConnection.{SseConnection}.
+import type terlan.angular.ng.SseService.{SseService}.
+import type terlan.angular.ng.StateRegistryService.{StateRegistryService}.
+import type terlan.angular.ng.TemplateCacheService.{TemplateCacheService}.
+import type terlan.angular.ng.Validator.{Validator}.
+
+pub struct LocalServices { probeState: State, probeRegisteredSse: SseConnection }.
+pub struct LocalLookupFields { label: String, enabled: Bool }.
+
+/**
+ * Creates a named Angular module with the given module dependencies.
+ */
+pub create_module(runtime: Angular, name: String, dependencies: List[String]): NgModule ->
+    Angular.create_module(
+        runtime,
+        name,
+        dependencies.to_array(),
+        None,
+    ).
+
+/**
+ * Retrieves an existing module by name.
+ */
+pub get_module(runtime: Angular, name: String): NgModule ->
+    Angular.get_module(runtime, name).
+
+/**
+ * Destroys the root scope of a bootstrapped application and its descendants.
+ */
+pub destroy_root_scope(runtime: Angular): Unit ->
+    Scope.destroy(Angular.root_scope(runtime)).
+
+pub invoke_probe_validator(validator: Validator, value: Unknown): Bool ->
+    validator(value).
+
+pub invoke_probe_listener(listener: ListenerFn): Bool ->
+    listener(Unknown.from_bool(true), Undefined.value()) == Unit.
+
+pub parse_probe_model(parser: ModelParser[JsString, JsString], value: JsString): JsString | Undefined ->
+    parser(value).
+
+pub publish_probe_classes(scope: Scope): {ClassMap, ClassValue} ->
+    let classes = Record.from_entries[Bool | Null | Undefined]([]);
+    ClassMap.set_string_index(classes, "terlan-active", true);
+    ClassMap.set_string_index(classes, "terlan-null", Null.value());
+    ClassMap.set_string_index(classes, "terlan-undefined", Undefined.value());
+    let values = ([
+        "terlan-list", classes, Null.value(), Undefined.value()
+    ]).to_array().as_readonly();
+    scope.merge({probeClasses: values});
+    {classes, values}.
+
+pub pass_class_value(host: ProbeClassValueHost): ClassValue ->
+    host.write(host.read());
+    host.value().
+
+pub probe_class_flags(classes: ClassMap): {Bool | Null | Undefined, Bool | Null | Undefined, Bool | Null | Undefined} ->
+    {
+        ClassMap.get_string_index(classes, "terlan-active"),
+        ClassMap.get_string_index(classes, "terlan-null"),
+        ClassMap.get_string_index(classes, "terlan-undefined"),
+    }.
+
+pub make_probe_route_contract(params: Record[Unknown]): RouteContract ->
+    RouteContract.construct(Some(params), None).
+
+pub probe_route_map(contract: RouteContract): RouteMap ->
+    let routes = Record.from_entries[RouteContract]([]);
+    RouteMap.set_string_index(routes, "terlanProbeRoute", contract);
+    routes.
+
+pub lookup_probe_route(routes: RouteMap, name: JsString): RouteContract | Undefined ->
+    RouteMap.get_string_index(routes, name).
+
+pub probe_route_fields(contract: RouteContract): {Option[Record[Unknown]], Option[Record[Unknown]]} ->
+    {RouteContract.params(contract), RouteContract.resolves(contract)}.
+
+pub install_probe_validator(controller: NgModelController[JsString, JsString]): Unit ->
+    let validators = controller.validators();
+    ModelValidators.set_string_index(validators, "terlan", validate_probe).
+
+validate_probe(model: JsString | Undefined, view: JsString | Undefined): Unknown ->
+    Unknown.from_bool(view == "valid").
+
+pub probe_validator(controller: NgModelController[JsString, JsString], name: String): UndefinedOr[(JsString | Undefined, JsString | Undefined) -> Unknown] ->
+    ModelValidators.get_string_index(controller.validators(), name).
+
+pub watch_probe_value(scope: Scope, on_change: (String, JsObject | Undefined) -> Unit): Option[() -> Unit] ->
+    scope.watch(
+        "probeWatch",
+        Some((value: Unknown, target: JsObject | Undefined) ->
+            on_change(Unknown.as_string(value).with_default(""), target)),
+        None, None, None, Some(true), None, None, None,
+    ).
+
+pub read_probe_value(scope: Scope): Option[() -> Unit] ->
+    scope.watch("probeWatch", None, None, None, None, None, None, None, None).
+
+pub set_probe_value(scope: Scope, value: String): Unit ->
+    scope.merge({probeWatch: value}).
+
+pub stop_probe_listener(stop: () -> Unit): Bool ->
+    stop() == Unit.
+
+pub new_probe_scope(scope: Scope): Scope ->
+    scope.new(None).
+
+pub write_probe_indexes(scope: Scope, key: Symbol, value: Unknown): Unit ->
+    scope.set_string_index("probeIndex", value);
+    scope.set_number_index(Number.from_float(23.0), value);
+    scope.set_symbol_index(key, value).
+
+pub read_probe_indexes(scope: Scope, key: Symbol): {Unknown, Unknown, Unknown} ->
+    {
+        scope.get_string_index("probeIndex"),
+        scope.get_number_index(Number.from_float(23.0)),
+        scope.get_symbol_index(key),
+    }.
+
+pub on_probe_event(scope: Scope, observe: (Array[Unknown]) -> Unit): () -> Unit ->
+    scope.on("probePulse", from_rest_function(observe)).
+
+pub emit_probe_event(scope: Scope, args: Array[Unknown]): ScopeEvent ->
+    scope.emit("probePulse", args).
+
+pub broadcast_probe_event(scope: Scope, args: Array[Unknown]): ScopeEvent ->
+    scope.broadcast("probePulse", args).
+
+pub read_probe_event_target(
+    event: ScopeEvent,
+    handler: Scope,
+    proxy: Scope,
+    key: JsString | JsNumber | Symbol,
+): Unknown ->
+    handler.get(event.target_scope(), key, proxy).
+
+pub update_probe_event_target(
+    event: ScopeEvent,
+    handler: Scope,
+    proxy: Scope,
+    value: Unknown,
+): {Bool, Unknown, Bool, Bool} ->
+    let target = event.target_scope();
+    let assigned = handler.set(target, "terlanScopeTarget", value, proxy);
+    let stored = handler.get(target, "terlanScopeTarget", proxy);
+    let deleted = handler.delete_property(target, "terlanScopeTarget");
+    {assigned, stored, deleted, is_some(event.current_scope())}.
+
+pub start_injector(runtime: Angular, name: String, configure: () -> Unit): InjectorService[JsObject] ->
+    Angular.injector(runtime, ([
+        name, from_function_with_any_arguments(configure)
+    ]).to_array()).
+
+pub has_service(injector: InjectorService[JsObject], name: String): Bool ->
+    InjectorService.has(injector, name).
+
+pub sse_service(injector: InjectorService[JsObject]): SseService ->
+    InjectorService.get_sse(injector).
+
+pub request_probe_response(injector: InjectorService[JsObject]): Promise[HttpResponse[Unknown]] ->
+    let http = InjectorService.get_http(injector);
+    HttpService.get[Unknown](http, "/probe-http", None).
+
+pub probe_response_summary(response: HttpResponse[Unknown]): {String, String, String} ->
+    let method = response.config().method();
+    let transport_status = response.transport_status();
+    {
+        HttpMethod.as_string(method),
+        HttpResponseStatus.as_string(transport_status),
+        Unknown.as_string(response.data()).with_default(""),
+    }.
+
+pub expected_probe_response(): {String, String} ->
+    {HttpMethod.as_string(HttpMethod.get()), HttpResponseStatus.as_string(HttpResponseStatus.complete())}.
+
+pub registered_events(injector: ProbeInjector): SseConnection ->
+    ProbeInjector.get_probe_registered_sse(injector).
+
+pub registered_events_by_name(injector: InjectorService[JsObject], name: JsString): SseConnection ->
+    injector.get(name).
+
+pub probe_state_label(injector: ProbeInjector): String ->
+    let state = injector.get("probeState");
+    state.label.
+
+pub local_state_label(injector: InjectorService[LocalServices]): String ->
+    injector.get("probeState").label.
+
+pub close_registered_by_local_map(injector: InjectorService[LocalServices]): Unit ->
+    injector.get("probeRegisteredSse").close().
+
+pub probe_lookup_fields(lookup: ProbeFieldLookup): {String, Bool} ->
+    {lookup.read_field("label"), lookup.read_field("enabled")}.
+
+pub probe_generic_lookup_fields(lookup: ProbeGenericFieldLookup[LocalLookupFields]): {String, Bool} ->
+    {lookup.read_field("label"), lookup.read_field("enabled")}.
+
+pub install_route(app: NgModule): NgModule ->
+    let factory = AnnotatedFactory.pack(
+        (["$stateRegistry", "$templateCache"]).to_array(),
+        from_function(register_route),
+    );
+    NgModule.run(app, factory).
+
+probe_template_url(): JsString -> "/cached-probe-route.html".
+
+probe_template(): String -> "<h2>Route from Terlan</h2>".
+
+register_route(registry: StateRegistryService, cache: TemplateCacheService): Unit ->
+    Map.set(cache, probe_template_url(), probe_template());
+    let route = StateDeclaration.construct(
+        "terlanProbeRoute",
+        None,
+        None,
+        Some("/terlan-probe-route"),
+        None,
+        None,
+        None,
+        None,
+        None,
+        Some(probe_template_url()),
+    );
+    StateRegistryService.register(registry, route);
+    Unit.
+
+pub has_cached_probe_template(injector: InjectorService[JsObject]): Bool ->
+    let cache = InjectorService.get_template_cache(injector);
+    case Map.get(cache, probe_template_url()) {
+        Some(markup) -> markup == probe_template();
+        None -> false
+    }.
+
+pub has_probe_route(injector: InjectorService[JsObject]): ProbeRouteRegistered ->
+    has_registered_route(injector, "terlanProbeRoute").
+
+pub probe_route_forest(resolve: (ProbeRouteScore) -> Promise[ProbeRouteScore]): ProbeForest ->
+    ProbeForest.construct(((label: Unknown) -> resolve(route_score(label)))).
+
+pub register_probe_forest(app: NgModule, forest: ProbeForest): RouterModule[RegisteredRoutes] ->
+    NgModule.router(app, forest).
+
+pub register_route_with_computed_map(app: NgModule): String ->
+    let routed = NgModule.router(app, UnknownProjectedRoute.construct());
+    routed_module_name(routed).
+
+pub create_typed_dependency(runtime: Angular, name: String): RouterModule[PredeclaredRoutes] ->
+    let app = runtime.create_module_overload_2[PredeclaredRoutes](name, None, None);
+    RouterModule.router(app, ProjectedRoute.construct()).
+
+pub get_typed_dependency(runtime: Angular, name: String): RouterModule[PredeclaredRoutes] ->
+    runtime.get_module_overload_2[PredeclaredRoutes](name).
+
+pub register_typed_lazy_dependency(
+    app: RouterModule[PredeclaredRoutes],
+    route: StateDeclaration,
+): RouterModule[PredeclaredRoutes] ->
+    app.lazy_state("projectedRoute.**", (_target, _injector) -> route).
+
+pub configure_probe_router(app: NgModule, flag_pattern: RegExp, label_pattern: RegExp): NgModule ->
+    let config = AngularConfigMap.construct();
+    AngularConfigMap.set_router(config, Some(probe_router_config(flag_pattern, label_pattern)));
+    NgModule.config(app, config).
+
+probe_router_config(flag_pattern: RegExp, label_pattern: RegExp): ProbeRouterConfig ->
+    let router = RouterConfig.construct(None, Some(true), None, None, None, None, None, None, None);
+    let flag = PartialParamTypeDefinition.construct(
+        Some(flag_pattern), None, None, None,
+        Some((raw: Unknown) -> matches_route_flag(raw)),
+        Some((raw: Unknown) -> encode_route_flag(raw)),
+        Some((raw: JsString) -> decode_route_flag(raw)),
+        None,
+    );
+    let label = PartialParamTypeDefinition.construct(
+        Some(label_pattern), None, None, None,
+        Some((raw: Unknown) -> matches_route_label(raw)), None, None, None,
+    );
+    RouterConfig.set_param_types(router, Some(Record.from_entries([
+        {"probeFlag", flag},
+        {"probeLabel", label},
+    ])));
+    router.
+
+pub tree_has_one_child(tree: RouterModuleDeclaration): Bool ->
+    case RouterModuleDeclaration.children(tree) {
+        Some(children) -> Number.to_float(ReadonlyArray.length(children)) == 1.0;
+        None -> false
+    }.
+
+pub routed_module_name[Routes](routed: RouterModule[Routes]): String ->
+    RouterModule.name(routed).
+
+pub has_nested_probe_route(injector: InjectorService[JsObject]): NestedProbeRouteRegistered ->
+    has_registered_route(injector, "typedTree.details").
+
+pub has_aux_probe_route(injector: InjectorService[JsObject]): Bool ->
+    has_registered_route(injector, "typedAux").
+
+pub has_projected_route(injector: InjectorService[JsObject]): Bool ->
+    has_registered_route(injector, "projectedRoute").
+
+pub visit_projected_route(injector: InjectorService[JsObject], id: ProjectedRouteId): Unit ->
+    let path = "/projected-route/" + Number.to_string(id);
+    LocationService.set_url(InjectorService.get_location(injector), path);
+    Unit.
+
+matches_route_flag(raw: Unknown): Bool ->
+    case Unknown.as_bool(raw) {
+        Some(_) -> true;
+        None -> false
+    }.
+
+encode_route_flag(raw: Unknown): std.js.Array[JsString] | JsString ->
+    case Unknown.as_bool(raw) {
+        Some(true) -> "yes";
+        _ -> "no"
+    }.
+
+decode_route_flag(raw: JsString): Unknown ->
+    Unknown.from_bool(raw == "yes").
+
+pub matches_route_label(raw: Unknown): Bool ->
+    case Unknown.as_string(raw) {
+        Some(_) -> true;
+        None -> false
+    }.
+
+route_score(label: Unknown): ProbeRouteScore ->
+    let injected = case Unknown.as_string(label) {
+        Some(value) -> value == "Terlan lifecycle works";
+        None -> false
+    };
+    Number.from_float(case injected { true -> 7.0; false -> 0.0 }).
+
+pub visit_nested_probe_route(injector: InjectorService[JsObject], id: ProbeRouteId, enabled: ProbeRouteEnabled, label: ProbeRouteLabel, include_highlight: Bool): Unit ->
+    let query = case include_highlight {
+        true -> highlight_query(Some(true));
+        false -> highlight_query(None)
+    };
+    let flag = case enabled { true -> "yes"; false -> "no" };
+    let path = "/TYPED-TREE/details/" + Number.to_string(id) + "/" + flag + "/" + route_label_text(label) + query;
+    LocationService.set_url(InjectorService.get_location(injector), path);
+    Unit.
+
+pub route_label_text(label: ProbeRouteLabel): String ->
+    ProbeRouteLabel.as_string(label).
+
+highlight_query(highlight: ProbeRouteHighlight): String ->
+    case highlight {
+        Some(true) -> "?highlight=1";
+        Some(false) -> "?highlight=0";
+        None -> ""
+    }.
+
+has_registered_route(injector: InjectorService[JsObject], name: String): Bool ->
+    let registry = InjectorService.get_state_registry(injector);
+    case StateRegistryService.get_state(registry, name, None) {
+        Some(route) -> StateDeclaration.name(route) == name;
+        None -> false
+    }.
+
+pub injector_service(injector: InjectorService[JsObject]): InjectorService[JsObject] ->
+    InjectorService.get_injector(injector).

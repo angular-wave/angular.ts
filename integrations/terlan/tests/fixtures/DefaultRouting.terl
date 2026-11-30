@@ -1,0 +1,19 @@
+module probe.DefaultRouting.
+
+import std.core.Option.{None}.
+import terlan.angular.ng.{InjectorService, StateServiceDefault}.
+import type std.js.{Promise, Undefined}.
+import type std.js.Object.{Object as JsObject}.
+import type terlan.angular.ng.{InjectorService, StateDeclaration, StateServiceDefault}.
+
+pub default_state(injector: InjectorService[JsObject]): StateServiceDefault ->
+    injector.get_state().
+
+pub navigate(state: StateServiceDefault, name: String): Promise[StateDeclaration | Undefined] ->
+    state.go(name, None, None).as_promise().
+
+pub prefetch(state: StateServiceDefault, name: String): Promise[Unit] ->
+    state.prefetch(name, None, None).
+
+pub route_href(state: StateServiceDefault, name: String): Option[String] ->
+    state.href(name, None, None).

@@ -1,0 +1,8 @@
+module=terlan.angular.ng.CanvasFrame
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=16761663786407644673
+interface_hash=14096651437579477265
+interface_doc_hash=14096651437579477265
+deps=0

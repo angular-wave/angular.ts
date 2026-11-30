@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.router.transition.transition.Transition
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=4809969630447957246
+interface_hash=18414036975937243086
+interface_doc_hash=18414036975937243086
+deps=0

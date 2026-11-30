@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.services.wasm.wasm.WasmSource
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=11050208052771875221
+interface_hash=12783036322926251420
+interface_doc_hash=12783036322926251420
+deps=0

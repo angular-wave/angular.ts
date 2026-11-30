@@ -35,7 +35,8 @@ scope;
 
 [`angular.getScope()`](../../../typedoc/classes/Angular.html#getscope) returns
 the [`Scope`](../../../typedoc/classes/Scope.html) attached to that compiled
-element. Read the same properties used by its template:
+element, or `undefined` when the element has no attached scope. Read the same
+properties used by its template:
 
 <!-- tested-by: src/angular.spec.ts, src/directive/scope/scope.spec.ts -->
 

@@ -1,0 +1,8 @@
+module=terlan.angular.records.RedirectToResult
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=1786713609004484002
+interface_hash=13872696650126787157
+interface_doc_hash=13872696650126787157
+deps=0

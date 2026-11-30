@@ -113,8 +113,9 @@ const routerRuntimeRegistration = {
             _injector,
             _location,
             _rootElement,
+            // Initialize the public registry before using the router-owned internals.
             _stateRegistry,
-            (templateRequest, compile, controller, rootScope, injector, location, rootElement, stateRegistry) => {
+            (templateRequest, compile, controller, rootScope, injector, location, rootElement) => {
                 const templateFactory = routerRuntime.createTemplateFactory(templateRequest, injector);
                 const viewService = routerRuntime.createViewService({
                     templateFactory,
@@ -123,7 +124,7 @@ const routerRuntimeRegistration = {
                     rootScope,
                     injector,
                 });
-                return stateService._initRuntime(injector, location, stateRegistry, rootScope, viewService, rootElement);
+                return stateService._initRuntime(injector, location, routerRuntime.stateRegistry, rootScope, viewService, rootElement);
             },
         ]);
         return stateService;

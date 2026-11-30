@@ -1,0 +1,82 @@
+module todo_server.Http.
+
+import std.core.Option.{with_default}.
+import std.core.Result.{Ok, Err, is_ok}.
+import std.core.String.{trim}.
+import std.data.Json.
+import std.http.{Request, Response, Router, Session}.
+
+import type std.data.Json.{Json}.
+import type std.http.Request.{Request}.
+import type std.http.Response.{Response}.
+import type std.http.Router.{Router}.
+
+pub router(): Router ->
+    Router()
+        .get("/api/todos", load)
+        .put("/api/todos", replace).
+
+load(request: Request): Response ->
+    let session = Session.current(request);
+    let snapshot = session.get("todos").with_default(initial_snapshot().to_string());
+    Session.with_response(snapshot_response(snapshot), session).
+
+replace(request: Request): Response ->
+    case request.body_json() {
+        Ok(snapshot) ->
+            if {
+                valid_snapshot(snapshot) -> save(request, snapshot.to_string());
+                true -> invalid_snapshot()
+            };
+        Err(_) -> invalid_snapshot()
+    }.
+
+save(request: Request, snapshot: String): Response ->
+    let session = Session.current(request);
+    session.set("todos", snapshot);
+    Session.with_response(snapshot_response(snapshot), session).
+
+snapshot_response(snapshot: String): Response ->
+    Response.json_text(snapshot).with_header("Cache-Control", "no-store").
+
+invalid_snapshot(): Response ->
+    Response.json(Json.object().put("error", Json.string("Invalid Todo snapshot")), 400)
+        .with_header("Cache-Control", "no-store").
+
+initial_snapshot(): Json ->
+    Json.object().put("items", Json.array()
+        .push(item("Learn AngularTS"))
+        .push(item("Build a Terlan app"))).
+
+item(task: String): Json ->
+    Json.object().put("task", Json.string(task)).put("done", Json.bool(false)).
+
+valid_snapshot(snapshot: Json): Bool ->
+    case snapshot.get("items") {
+        Ok(items) ->
+            case items.length() {
+                Ok(count) -> valid_items(items, 0, count);
+                Err(_) -> false
+            };
+        Err(_) -> false
+    }.
+
+valid_items(items: Json, index: Int, count: Int): Bool ->
+    if {
+        index == count -> true;
+        true ->
+            case items.at(index) {
+                Ok(value) -> valid_item(value) and valid_items(items, index + 1, count);
+                Err(_) -> false
+            }
+    }.
+
+valid_item(value: Json): Bool ->
+    case {value.get("task"), value.get("done")} {
+        {Ok(task), Ok(done)} ->
+            case task.as_string() {
+                Ok(title) -> trim(title) != "" and done.as_bool().is_ok();
+                Err(_) -> false
+            };
+        _ -> false
+    }.

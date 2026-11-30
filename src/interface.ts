@@ -282,7 +282,7 @@ export interface ChangesObject<T = unknown> {
   /** New value of the binding */
   currentValue: T;
   /** Whether this is the first change */
-  isFirstChange: () => boolean;
+  firstChange: boolean;
 }
 
 /**
@@ -311,7 +311,7 @@ export interface OnChanges {
   /**
    * Called whenever one-way bindings are updated. The onChangesObj is a hash whose keys are the names of the bound
    * properties that have changed, and the values are a {@link ChangesObject} object of the form
-   * { currentValue, previousValue, isFirstChange() }. Use this hook to trigger updates within a component such as
+   * { currentValue, firstChange }. Use this hook to trigger updates within a component such as
    * cloning the bound value to prevent accidental mutation of the outer value.
    */
   onChanges(onChangesObj: OnChangesObject): void;
@@ -377,7 +377,7 @@ export type Controller = object & {
   /**
    * Called whenever one-way bindings are updated. The onChangesObj is a hash whose keys are the names of the bound
    * properties that have changed, and the values are a {@link ChangesObject} object of the form
-   * { currentValue, previousValue, isFirstChange() }. Use this hook to trigger updates within a component such as
+   * { currentValue, firstChange }. Use this hook to trigger updates within a component such as
    * cloning the bound value to prevent accidental mutation of the outer value.
    */
   onChanges?: (changes: OnChangesObject) => void;

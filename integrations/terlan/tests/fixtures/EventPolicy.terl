@@ -1,0 +1,22 @@
+module probe.EventPolicy.
+
+import std.core.Option.{None, Some}.
+import terlan.angular.literals.EventDeliveryPolicyDecisionType.
+import terlan.angular.ng.{EventBusService, EventDeliveryPolicyContext, NativeCapabilityName}.
+import type terlan.angular.literals.{EventDeliveryPolicyDecisionType}.
+import type terlan.angular.ng.{EventBusService, EventDeliveryPolicyContext, NativeCapabilityName}.
+
+decide(context: EventDeliveryPolicyContext): EventDeliveryPolicyDecisionType ->
+    if {
+        context.topic() == "policy-blocked" -> EventDeliveryPolicyDecisionType.drop();
+        true -> EventDeliveryPolicyDecisionType.deliver()
+    }.
+
+pub install_policy(bus: EventBusService): Unit ->
+    bus.set_delivery_policy(Some(decide)).
+
+pub reset_policy(bus: EventBusService): Unit ->
+    bus.set_delivery_policy(None).
+
+pub files_capability(): NativeCapabilityName ->
+    NativeCapabilityName.files().

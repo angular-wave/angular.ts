@@ -1,0 +1,37 @@
+module probe.Stream.
+
+import probe.recipe.{ProbeLineStreamOptions, ProbeTextStreamOptions}.
+import std.core.Option.{None, Some}.
+import terlan.angular.ng.StreamService.
+import type probe.recipe.{ProbeJsonLinesOptions, ProbeStreamValue}.
+import type std.js.{Array, ArrayBuffer, Promise, Uint8Array, Unknown}.
+import type std.js.Dom.{ReadableStream}.
+import type terlan.angular.ng.{StreamService}.
+
+type ByteStream = ReadableStream[Uint8Array[ArrayBuffer]].
+
+pub consume_stream_text(service: StreamService, input: ByteStream, on_chunk: (String) -> Unit): Promise[Unit] ->
+    let options = ProbeTextStreamOptions.construct(Some(on_chunk), None);
+    service.consume_text(input, Some(options)).
+
+pub read_stream_text(service: StreamService, input: ByteStream): Promise[String] ->
+    service.read_text(input, None).
+
+pub read_stream_if_bytes(service: StreamService, input: Unknown): Option[Promise[String]] ->
+    case service.is_readable_stream(input) {
+        Some(stream) -> Some(service.read_text(stream, None));
+        None -> None
+    }.
+
+pub read_stream_lines(service: StreamService, input: ByteStream, separator: String, on_line: (String) -> Unit): Promise[Array[String]] ->
+    let options = ProbeLineStreamOptions.construct(Some(separator), Some(on_line), None);
+    service.read_lines(input, Some(options)).
+
+pub read_stream_json_lines(service: StreamService, input: ByteStream, options: ProbeJsonLinesOptions): Promise[Array[ProbeStreamValue]] ->
+    service.read_json_lines(input, Some(options)).
+
+pub consume_stream_json_lines(service: StreamService, input: ByteStream, options: ProbeJsonLinesOptions): Promise[Unit] ->
+    service.consume_json_lines(input, Some(options)).
+
+pub stream_value_label(value: ProbeStreamValue): String ->
+    value.label.

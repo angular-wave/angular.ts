@@ -1879,9 +1879,8 @@ base class GeneratedNgController extends GeneratedNgFacade {
 
   /// Called whenever one-way bindings are updated. The onChangesObj is a hash whose keys are the
   /// names of the bound properties that have changed, and the values are a ChangesObject object of
-  /// the form { currentValue, previousValue, isFirstChange() }. Use this hook to trigger updates
-  /// within a component such as cloning the bound value to prevent accidental mutation of the outer
-  /// value.
+  /// the form { currentValue, firstChange }. Use this hook to trigger updates within a component such
+  /// as cloning the bound value to prevent accidental mutation of the outer value.
   Object? get onChanges =>
       unsafe.jsToDart<Object?>(raw.getProperty('onChanges'.toJS));
 

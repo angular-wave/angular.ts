@@ -1,0 +1,8 @@
+module=terlan.angular.NativeBridgeAdapter
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=12968854235622997179
+interface_hash=16915269413748791567
+interface_doc_hash=16915269413748791567
+deps=0

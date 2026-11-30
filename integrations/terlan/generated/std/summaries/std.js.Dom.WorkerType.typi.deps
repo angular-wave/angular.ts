@@ -1,0 +1,8 @@
+module=std.js.Dom.WorkerType
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=17226877740663447634
+interface_hash=14174571771408600599
+interface_doc_hash=14174571771408600599
+deps=0

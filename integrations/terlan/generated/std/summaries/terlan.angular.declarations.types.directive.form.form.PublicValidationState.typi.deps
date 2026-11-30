@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.directive.form.form.PublicValidationState
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=5512416572425409133
+interface_hash=6020155398066884320
+interface_doc_hash=6020155398066884320
+deps=0

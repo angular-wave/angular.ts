@@ -1,0 +1,142 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind summary
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface ProgrammaticViewTagsCallResult1
+ */
+
+module terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTagsCallResult1.
+
+pub opaque type ProgrammaticViewTagsCallResult1.
+
+pub (receiver: ProgrammaticViewTagsCallResult1) a(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGAElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) animate(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGAnimateElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) animate_motion(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGAnimateMotionElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) animate_transform(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGAnimateTransformElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) circle(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGCircleElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) clip_path(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGClipPathElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) defs(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGDefsElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) desc(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGDescElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) ellipse(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGEllipseElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_blend(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFEBlendElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_color_matrix(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFEColorMatrixElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_component_transfer(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFEComponentTransferElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_composite(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFECompositeElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_convolve_matrix(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFEConvolveMatrixElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_diffuse_lighting(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFEDiffuseLightingElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_displacement_map(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFEDisplacementMapElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_distant_light(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFEDistantLightElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_drop_shadow(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFEDropShadowElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_flood(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFEFloodElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_func_a(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFEFuncAElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_func_b(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFEFuncBElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_func_g(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFEFuncGElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_func_r(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFEFuncRElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_gaussian_blur(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFEGaussianBlurElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_image(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFEImageElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_merge(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFEMergeElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_merge_node(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFEMergeNodeElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_morphology(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFEMorphologyElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_offset(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFEOffsetElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_point_light(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFEPointLightElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_specular_lighting(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFESpecularLightingElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_spot_light(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFESpotLightElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_tile(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFETileElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) fe_turbulence(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFETurbulenceElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) filter(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGFilterElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) foreign_object(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGForeignObjectElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) g(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGGElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) image(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGImageElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) line(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGLineElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) linear_gradient(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGLinearGradientElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) marker(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGMarkerElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) mask(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGMaskElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) metadata(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGMetadataElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) mpath(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGMPathElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) path(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGPathElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) pattern(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGPatternElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) polygon(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGPolygonElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) polyline(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGPolylineElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) radial_gradient(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGRadialGradientElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) rect(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGRectElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) script(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGScriptElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) set(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGSetElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) stop(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGStopElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) style(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGStyleElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) svg(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGSVGElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) switch(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGSwitchElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) symbol(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGSymbolElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) text(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGTextElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) text_path(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGTextPathElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) title(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGTitleElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) tspan(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGTSpanElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) use(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGUseElement].
+
+pub (receiver: ProgrammaticViewTagsCallResult1) view(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.SVGViewElement].

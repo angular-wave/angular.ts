@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.index.NativeNavigationBridgeChange.PhaseCancelled
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=7767874295034354789
+interface_hash=9049205584749228537
+interface_doc_hash=9049205584749228537
+deps=0

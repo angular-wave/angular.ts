@@ -1,0 +1,700 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind source
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface NgModule
+ */
+module terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.
+
+import type std.core.{Option, Unit}.
+import type std.js.Callable.{AnyArguments, NeverArguments, UndefinedOr, VariadicCallable, VariadicConstructor, VariadicFunction}.
+import type std.js.Dom.{Element, HTMLElement, URL}.
+import type std.js.Record.{ObjectLike, StringKeyed}.
+import type std.js.String.{JsString}.
+import type std.js.{Array, Object, Record, Undefined, Unknown}.
+import type terlan.angular.declarations.types.core.di.ng_module.ng_module.{NamedWorkflowConfig, NamedWorkflowSupervisorConfig, StoreCreator}.
+import type terlan.angular.declarations.types.services.machine_.machine_.{MachineConfig}.
+import type terlan.angular.declarations.types.services.rest.rest.{EntityClass, RestOptions}.
+import type terlan.angular.declarations.types.services.sse.sse.{SseConfig}.
+import type terlan.angular.declarations.types.services.wasm.wasm.{WasmLoadOptions}.
+import type terlan.angular.declarations.types.services.websocket.websocket.{WebSocketConfig}.
+import type terlan.angular.declarations.types.services.webtransport.webtransport.{WebTransportConfig}.
+import type terlan.angular.declarations.types.services.worker.worker.{WorkerConfig}.
+import type terlan.angular.declarations.types.services.workflow.workflow.{WorkflowConfig}.
+import type terlan.angular.interfaces.{AnnotatedFactory, Controller, Directive, TController}.
+import type terlan.angular.ng.{Scope, StorageType, TranscludeFn}.
+
+/**
+ * Modules are collections of application configuration information for components:
+ * controllers, directives, filters, etc. They provide recipes for the injector
+ * to do the actual instantiation. A module itself has no behaviour but only state.
+ * A such, it acts as a data structure between the Angular instance and the injector service.
+ */
+pub opaque type NgModule.
+
+pub (receiver: NgModule) name(): JsString ->
+    native.
+
+/**
+ * @param {string} name
+ * @param {unknown} object - Allows undefined
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) value(
+    name: JsString,
+    object: Unknown,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * @param {string} name
+ * @param {Object|string|number} object
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) constant(
+    name: JsString,
+    object: std.js.Number.JsNumber | Object | JsString,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Declare built-in AngularTS service configuration during the config phase.
+ *
+ * @param config - Built-in config map.
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) config(
+    config: terlan.angular.declarations.types.core.di.ng_module.ng_module.AngularConfigMap,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * @param {ng.Injectable<(...args: unknown[]) => unknown>} block
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) run(
+    block: VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Registers a component, inferring controller properties for binding checks
+ * and programmatic view context. Literal `&` bindings require callable
+ * properties; untyped controllers remain permissive.
+ *
+ * @param name - Component name normalized from its HTML element name.
+ * @param options - Controller, bindings, and one rendering definition.
+ * @returns This module for chained registrations.
+ */
+pub (receiver: NgModule) component(
+    name: JsString,
+    options: terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.ComponentOptions,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Registers a component, inferring controller properties for binding checks
+ * and programmatic view context. Literal `&` bindings require callable
+ * properties; untyped controllers remain permissive.
+ *
+ * @param name - Component name normalized from its HTML element name.
+ * @param options - Controller, bindings, and one rendering definition.
+ * @returns This module for chained registrations.
+ */
+pub (receiver: NgModule) component_overload_2[TController => terlan.angular.ng.Controller](
+    name: JsString,
+    options: terlan.angular.interfaces.ComponentDefinition[TController, Scope, HTMLElement],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * @param {string} name
+ * @param {ng.Injectable<(...args: unknown[]) => unknown>} providerFunction
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) factory(
+    name: JsString,
+    provider_function: VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * @param {string} name
+ * @param {ng.Injectable<(...args: unknown[]) => unknown>} serviceFunction
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) service(
+    name: JsString,
+    service_function: VariadicCallable[NeverArguments] | VariadicConstructor[AnyArguments] | AnnotatedFactory[VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicCallable[NeverArguments]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * @param {string} name
+ * @param {ng.ProviderDefinition} providerType
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) provider(
+    name: JsString,
+    provider_type: VariadicCallable[AnyArguments] | VariadicConstructor[AnyArguments] | AnnotatedFactory[VariadicCallable[AnyArguments]] | {get: VariadicCallable[AnyArguments] | AnnotatedFactory[VariadicCallable[AnyArguments]]},
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * @param {string} name
+ * @param {ng.Injectable<(...args: unknown[]) => unknown>} decorFn
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) decorator(
+    name: JsString,
+    decor_fn: VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Registers a directive factory, checking controller binding names and literal
+ * `&` callbacks against its controller type. With `bindToController: true`,
+ * the checks apply to `scope` bindings. Other scope bindings stay independent.
+ *
+ * @param name - Directive name normalized from its HTML element or attribute.
+ * @param directiveFactory - Plain or dependency-annotated directive factory.
+ * @returns This module for chained registrations.
+ */
+pub (receiver: NgModule) directive(
+    name: JsString,
+    directive_factory: Array[VariadicFunction[NeverArguments, ((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Directive[Unknown, Array[Controller] | Record[Controller] | Undefined | Controller, Scope, Element]] | JsString] | VariadicFunction[NeverArguments, ((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Directive[Unknown, Array[Controller] | Record[Controller] | Undefined | Controller, Scope, Element]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * @param {string} name
+ * @param {ng.Injectable<(...args: unknown[]) => unknown>} animationFactory
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) animation(
+    name: JsString,
+    animation_factory: VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * @param {string} name
+ * @param {ng.FilterFactory} filterFn
+ * @return {NgModule}
+ */
+pub (receiver: NgModule) filter(
+    name: JsString,
+    filter_fn: VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * The $controller service is used by Angular to create new controllers.
+ * Named controllers are stored in the owning runtime's controller registry.
+ *
+ * @param {string} name Controller name
+ * @param {ng.Injectable<ng.ControllerConstructor>} ctlFn Controller constructor fn (optionally decorated with DI annotations in the array notation)
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) controller(
+    name: JsString,
+    ctl_fn: std.js.Callable.VariadicConstructorOf[AnyArguments, terlan.angular.ng.Controller] | VariadicFunction[AnyArguments, UndefinedOr[terlan.angular.ng.Controller]] | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[terlan.angular.ng.Controller]] | VariadicFunction[AnyArguments, terlan.angular.ng.Controller]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Register a named reactive model as an injectable app-owned service.
+ *
+ * The model is created lazily by the owning `AppContext` when the service is
+ * first injected. Models are shared across every root scope managed by the
+ * same `AppContext`; they are not children of `$rootScope`.
+ *
+ * Assign an injected model to a controller or scope property to bind it in a
+ * template. DOM interpolation, `ng-bind`, directive expressions, nested
+ * object reads, and array length reads update when the app model changes.
+ * Mutating the model proxy schedules every affected observer.
+ *
+ * The injected `Model<T>` value is proxy-backed. It exposes scope-proxy
+ * methods such as `watch`, `batch`, `merge`, `on`, `emit`, `broadcast`,
+ * and `destroy`, plus `snapshot`, `restore`, and `sync` for model
+ * lifecycle and synchronization.
+ *
+ * Prefer the factory form for nontrivial initial state:
+ *
+ * ```ts
+ * app.model("user", () => ({ name: "John", authenticated: false }));
+ * ```
+ *
+ * @param {string} name - Injectable model name.
+ * @param {Object|Function|Array} initial - Plain object state or an
+ * injectable factory that returns plain object state.
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) model[T](
+    name: JsString,
+    initial: terlan.angular.declarations.types.core.di.ng_module.ng_module.ModelInitializer[T],
+)[StringKeyed[T]]: terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+pub (receiver: NgModule) machine_[TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}](
+    name: JsString,
+    config: (() -> MachineConfig[TContract]) | MachineConfig[TContract] | AnnotatedFactory[() -> MachineConfig[TContract]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Register a named workflow as an injectable service.
+ *
+ * The workflow is created by `$workflow` when the named service is requested.
+ * Workflow behavior remains local to its `WorkflowConfig`; the provider does
+ * not apply global workflow defaults.
+ *
+ * @param {string} name - Injectable name.
+ * @param {WorkflowConfig|ng.Injectable} config - Workflow configuration
+ * or a resolvable config factory.
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) workflow[TDefinition => terlan.angular.declarations.types.core.di.ng_module.ng_module.NamedWorkflowDefinition](
+    name: JsString,
+    config: (() -> TDefinition) | TDefinition | AnnotatedFactory[() -> TDefinition],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+pub (receiver: NgModule) workflow_overload_2[TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}](
+    name: JsString,
+    config: (() -> NamedWorkflowConfig[TContract]) | (() -> WorkflowConfig[TContract]) | NamedWorkflowConfig[TContract] | WorkflowConfig[TContract] | AnnotatedFactory[() -> NamedWorkflowConfig[TContract]] | AnnotatedFactory[() -> WorkflowConfig[TContract]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Register a named workflow supervisor as an injectable service.
+ *
+ * The supervisor is created when the named service is requested. It composes
+ * existing workflow configs or workflow instances and keeps persistence and
+ * recovery policy local to the supervisor config.
+ *
+ * @param name - Injectable name.
+ * @param config - Supervisor configuration or a resolvable config factory.
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) workflow_supervisor[TWorkflows](
+    name: JsString,
+    config: (() -> NamedWorkflowSupervisorConfig[TWorkflows]) | NamedWorkflowSupervisorConfig[TWorkflows] | AnnotatedFactory[() -> NamedWorkflowSupervisorConfig[TWorkflows]],
+)[StringKeyed[TWorkflows]]: terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Register a module-owned router state tree during module configuration.
+ *
+ * Child state names are relative to their parent unless they contain a dot.
+ * Each route is queued for the composed router runtime, so module router
+ * trees compose with `lazyState(...)` and inherited route policies.
+ * {@link RouterModuleDeclaration} is the only public registration contract.
+ * Pass one declaration or a readonly forest; the route map is inferred from
+ * the exact literal. To declare the route map explicitly, parameterize
+ * `createModule<TRouteMap>(...)` instead of `router(...)`.
+ *
+ * @param declaration - Router tree root declaration.
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) router[TDeclaration, BindingOutput](
+    declaration: TDeclaration,
+)[std.js.Callable.TypeScriptMethod[Atom["terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.router"], NgModule, TDeclaration, BindingOutput]]: BindingOutput ->
+    native.
+
+/**
+ * Register a lazy router state namespace during module configuration.
+ *
+ * Lazy route declarations use the same composed router runtime as static
+ * module routes.
+ *
+ * @param prefix - State name prefix to load on demand.
+ * @param loader - Loader invoked by the router when a transition targets the prefix.
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) lazy_state(
+    prefix: JsString,
+    loader: terlan.angular.declarations.types.router.state.interface.LazyStateLoader,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Register a named WebAssembly module as an injectable resource.
+ *
+ * The actual loading is delegated to the `$wasm` service, so custom
+ * runtimes can decide whether WebAssembly support is included.
+ *
+ * @param {string} name - Injectable name used to access the resource.
+ * @param config - Module source and imports, optionally produced by DI.
+ *
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) wasm(
+    name: JsString,
+    config: VariadicFunction[NeverArguments, WasmLoadOptions] | WasmLoadOptions | AnnotatedFactory[VariadicFunction[NeverArguments, WasmLoadOptions]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Register a named Web Worker connection as an injectable service.
+ *
+ * The actual connection is delegated to the `$worker` provider, so worker
+ * support remains provider-driven instead of directive-driven.
+ *
+ * @param {string} name - Injectable name.
+ * @param {string|URL|ng.Injectable<(...args: never[]) => string|URL>}
+ *   [scriptPath] Worker script URL, optionally produced by DI.
+ * @param {WorkerConfig|ng.Injectable<(...args: never[]) => WorkerConfig>}
+ *   [config] Worker connection options, optionally produced by DI.
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) worker(
+    name: JsString,
+    script_path: VariadicFunction[NeverArguments, URL | JsString] | URL | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, URL | JsString]],
+    config: Option[VariadicFunction[NeverArguments, WorkerConfig[Unknown]] | WorkerConfig[Unknown] | AnnotatedFactory[VariadicFunction[NeverArguments, WorkerConfig[Unknown]]]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Configure the singleton `$serviceWorker` for this application.
+ */
+pub (receiver: NgModule) service_worker(
+    script_url: URL | JsString,
+    config: Option[terlan.angular.declarations.types.services.service_worker.service_worker.ServiceWorkerConfig],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Register a persistent object store as an injectable service.
+ *
+ * Store construction is delegated to the internal provider registry, which
+ * creates the service through the injector and persists it through the
+ * selected backend.
+ *
+ * @param {string} name - Service name.
+ * @param {Function|Object} ctor - Constructor, factory, or object to persist.
+ * @param {ng.StorageType} type - Storage backend type.
+ * @param {StorageLike & PersistentStoreConfig} [backendOrConfig] - Custom backend or persistence options.
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) store(
+    name: JsString,
+    ctor: Object | StoreCreator,
+    type_: StorageType,
+    backend_or_config: Option[std.js.Intersection[terlan.angular.declarations.types.services.storage.storage.StorageLike, terlan.angular.declarations.types.services.storage.storage.PersistentStoreConfig]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Register a REST resource as an injectable service.
+ *
+ * The resource factory is delegated to the injected `$rest` service, keeping
+ * REST support configurable by custom runtimes.
+ *
+ * @template T, ID
+ * @param {string} name - Service name.
+ * @param {string} url - Base URL or URI template.
+ * @param {ng.EntityClass<T>} [entityClass] - Optional constructor for mapping JSON.
+ * @param {RestOptions|ng.Injectable<(...args: never[]) => RestOptions>} [options]
+ *   Optional RestService options, optionally produced by DI.
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) rest[T](
+    name: JsString,
+    url: JsString,
+    entity_class: Option[EntityClass[T]],
+    options: Option[VariadicFunction[NeverArguments, RestOptions] | RestOptions | AnnotatedFactory[VariadicFunction[NeverArguments, RestOptions]]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Register a pre-configured SSE connection as an injectable service.
+ *
+ * The connection is created by `$sse` when the named service is requested.
+ *
+ * @param {string} name - Injectable name.
+ * @param {string} url - SSE endpoint.
+ * @param {SseConfig|ng.Injectable<(...args: never[]) => SseConfig>} [config]
+ *   SSE connection options, optionally produced by DI.
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) sse(
+    name: JsString,
+    url: JsString,
+    config: Option[VariadicFunction[NeverArguments, SseConfig] | SseConfig | AnnotatedFactory[VariadicFunction[NeverArguments, SseConfig]]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Register a pre-configured WebSocket connection as an injectable service.
+ *
+ * The connection is created by `$websocket` when the named service is
+ * requested.
+ *
+ * @param {string} name - Injectable name.
+ * @param {string} url - WebSocket endpoint.
+ * @param {WebSocketConfig|ng.Injectable<(...args: never[]) => WebSocketConfig>}
+ *   [config] WebSocket connection options, optionally produced by DI.
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) websocket(
+    name: JsString,
+    url: JsString,
+    config: Option[VariadicFunction[NeverArguments, WebSocketConfig] | WebSocketConfig | AnnotatedFactory[VariadicFunction[NeverArguments, WebSocketConfig]]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Register a pre-configured WebTransport connection as an injectable service.
+ *
+ * The connection is created by `$webTransport` when the named service is
+ * requested.
+ *
+ * @param {string} name - Injectable name.
+ * @param {string} url - WebTransport endpoint.
+ * @param {WebTransportConfig|ng.Injectable<(...args: never[]) => WebTransportConfig>}
+ *   [config] WebTransport connection options, optionally produced by DI.
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) web_transport(
+    name: JsString,
+    url: JsString,
+    config: Option[VariadicFunction[NeverArguments, WebTransportConfig] | WebTransportConfig | AnnotatedFactory[VariadicFunction[NeverArguments, WebTransportConfig]]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Register an options-backed application host custom element.
+ *
+ * The definition is installed when the module runs. The host element is a
+ * native custom element backed by an AngularTS child scope.
+ *
+ * @param {string} name - Custom element tag name.
+ * @param {AppComponentOptions} options - App component options.
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) app_component[T](
+    name: JsString,
+    options: terlan.angular.declarations.types.services.web_component.web_component.AppComponentOptions[T],
+)[ObjectLike[T]]: terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Register a user-authored native custom element backed by an AngularTS scope.
+ *
+ * The element class must extend `ScopeElement`. Its static template, shadow,
+ * scope, inputs, and isolate properties configure the AngularTS wiring.
+ *
+ * @param {string} name - Custom element tag name.
+ * @param {ScopeElementConstructor} elementClass - Custom element class.
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) web_component[T](
+    name: JsString,
+    element_class: terlan.angular.declarations.types.services.web_component.web_component.ScopeElementConstructor[T],
+)[ObjectLike[T]]: terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+pub (receiver: NgModule) component_overload_3[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.CheckComponent"], Atom["TArgument"], {TArgument}]](
+    name: JsString,
+    options: TArgument,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Register a named reactive state machine as an injectable service.
+ *
+ * The machine is created by `$machine` when the named service is requested.
+ * The returned instance is not tied to any one scope lifetime; it registers
+ * with AngularTS scope proxies when assigned to a controller or scope.
+ *
+ * @param {string} name - Injectable name.
+ * @param {ng.MachineConfig|ng.Injectable} config - Machine configuration
+ * or a resolvable config factory.
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) machine__overload_2[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.CheckMachine"], Atom["TArgument"], {TArgument}]](
+    name: JsString,
+    config: TArgument,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Register a named reactive state machine as an injectable service.
+ *
+ * The machine is created by `$machine` when the named service is requested.
+ * The returned instance is not tied to any one scope lifetime; it registers
+ * with AngularTS scope proxies when assigned to a controller or scope.
+ *
+ * @param {string} name - Injectable name.
+ * @param {ng.MachineConfig|ng.Injectable} config - Machine configuration
+ * or a resolvable config factory.
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) machine__overload_3[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.CheckFactoryMachine"], Atom["TArgument"], {TArgument}]](
+    name: JsString,
+    config: TArgument,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Registers a directive factory, checking controller binding names and literal
+ * `&` callbacks against its controller type. With `bindToController: true`,
+ * the checks apply to `scope` bindings. Other scope bindings stay independent.
+ *
+ * @param name - Directive name normalized from its HTML element or attribute.
+ * @param directiveFactory - Plain or dependency-annotated directive factory.
+ * @returns This module for chained registrations.
+ */
+pub (receiver: NgModule) directive_overload_2[TFactoryResult => terlan.angular.records.DirectiveFactoryResult](
+    name: JsString,
+    directive_factory: Array[VariadicFunction[NeverArguments, TFactoryResult] | JsString] | VariadicFunction[NeverArguments, TFactoryResult],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Register a named Web Worker connection as an injectable service.
+ *
+ * The actual connection is delegated to the `$worker` provider, so worker
+ * support remains provider-driven instead of directive-driven.
+ *
+ * @param {string} name - Injectable name.
+ * @param {string|URL|ng.Injectable<(...args: never[]) => string|URL>}
+ *   [scriptPath] Worker script URL, optionally produced by DI.
+ * @param {WorkerConfig|ng.Injectable<(...args: never[]) => WorkerConfig>}
+ *   [config] Worker connection options, optionally produced by DI.
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) worker_without_config(
+    name: JsString,
+    script_path: VariadicFunction[NeverArguments, URL | JsString] | URL | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, URL | JsString]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Configure the singleton `$serviceWorker` for this application.
+ */
+pub (receiver: NgModule) service_worker_without_config(
+    script_url: URL | JsString,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Register a persistent object store as an injectable service.
+ *
+ * Store construction is delegated to the internal provider registry, which
+ * creates the service through the injector and persists it through the
+ * selected backend.
+ *
+ * @param {string} name - Service name.
+ * @param {Function|Object} ctor - Constructor, factory, or object to persist.
+ * @param {ng.StorageType} type - Storage backend type.
+ * @param {StorageLike & PersistentStoreConfig} [backendOrConfig] - Custom backend or persistence options.
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) store_without_backend_or_config(
+    name: JsString,
+    ctor: Object | StoreCreator,
+    type_: StorageType,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Register a REST resource as an injectable service.
+ *
+ * The resource factory is delegated to the injected `$rest` service, keeping
+ * REST support configurable by custom runtimes.
+ *
+ * @template T, ID
+ * @param {string} name - Service name.
+ * @param {string} url - Base URL or URI template.
+ * @param {ng.EntityClass<T>} [entityClass] - Optional constructor for mapping JSON.
+ * @param {RestOptions|ng.Injectable<(...args: never[]) => RestOptions>} [options]
+ *   Optional RestService options, optionally produced by DI.
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) rest_without_options[T](
+    name: JsString,
+    url: JsString,
+    entity_class: Option[EntityClass[T]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Register a REST resource as an injectable service.
+ *
+ * The resource factory is delegated to the injected `$rest` service, keeping
+ * REST support configurable by custom runtimes.
+ *
+ * @template T, ID
+ * @param {string} name - Service name.
+ * @param {string} url - Base URL or URI template.
+ * @param {ng.EntityClass<T>} [entityClass] - Optional constructor for mapping JSON.
+ * @param {RestOptions|ng.Injectable<(...args: never[]) => RestOptions>} [options]
+ *   Optional RestService options, optionally produced by DI.
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) rest_without_entity_class_and_options[T](
+    name: JsString,
+    url: JsString,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Register a pre-configured SSE connection as an injectable service.
+ *
+ * The connection is created by `$sse` when the named service is requested.
+ *
+ * @param {string} name - Injectable name.
+ * @param {string} url - SSE endpoint.
+ * @param {SseConfig|ng.Injectable<(...args: never[]) => SseConfig>} [config]
+ *   SSE connection options, optionally produced by DI.
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) sse_without_config(
+    name: JsString,
+    url: JsString,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Register a pre-configured WebSocket connection as an injectable service.
+ *
+ * The connection is created by `$websocket` when the named service is
+ * requested.
+ *
+ * @param {string} name - Injectable name.
+ * @param {string} url - WebSocket endpoint.
+ * @param {WebSocketConfig|ng.Injectable<(...args: never[]) => WebSocketConfig>}
+ *   [config] WebSocket connection options, optionally produced by DI.
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) websocket_without_config(
+    name: JsString,
+    url: JsString,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.
+
+/**
+ * Register a pre-configured WebTransport connection as an injectable service.
+ *
+ * The connection is created by `$webTransport` when the named service is
+ * requested.
+ *
+ * @param {string} name - Injectable name.
+ * @param {string} url - WebTransport endpoint.
+ * @param {WebTransportConfig|ng.Injectable<(...args: never[]) => WebTransportConfig>}
+ *   [config] WebTransport connection options, optionally produced by DI.
+ * @returns {NgModule}
+ */
+pub (receiver: NgModule) web_transport_without_config(
+    name: JsString,
+    url: JsString,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    native.

@@ -1,0 +1,88 @@
+module probe.CapabilityResult.
+
+import std.core.Option.{and_then, map}.
+import std.js.{Null, Number}.
+import terlan.angular.literals.{BooleanTrue, NativeNavigationBridgeChangeMethod, NativeNavigationBridgeChangePhase, NativeNavigationBridgeChangeReason}.
+import terlan.angular.ng.{NativeCapabilityEventMap, NativeCapabilityMethodMap, NativeCredentialResult, NativeNavigationBridgeChange, NativeNavigationChange, NativeNavigationPopResult}.
+import terlan.angular.ng.NativeCredentialResult.TypePassword.
+import terlan.angular.ng.NativeNavigationBridgeChange.PhaseCancelled.
+import terlan.angular.ng.NativeNavigationPopResult.RoutedFalse.
+import terlan.angular.records.{NativeCapabilityMethodMapCredentials, NativeCapabilityMethodMapNavigation}.
+
+import type std.core.Option.{Option}.
+import type terlan.angular.ng.NativeCapabilityEventMap.{NativeCapabilityEventMap}.
+import type terlan.angular.ng.NativeCapabilityMethodMap.{NativeCapabilityMethodMap}.
+import type terlan.angular.ng.NativeCredentialResult.{NativeCredentialResult}.
+import type terlan.angular.ng.NativeCredentialResult.TypePassword.{TypePassword}.
+import type terlan.angular.ng.NativeNavigationBridgeChange.{NativeNavigationBridgeChange}.
+import type terlan.angular.ng.NativeNavigationChange.{NativeNavigationChange}.
+import type terlan.angular.ng.NativeNavigationPlatformChange.{NativeNavigationPlatformChange}.
+import type terlan.angular.ng.NativeNavigationPopResult.{NativeNavigationPopResult}.
+
+pub completed_bridge(): NativeNavigationBridgeChange ->
+    NativeNavigationBridgeChange.from_phase_completed(
+        Number.from_float(17.0), NativeNavigationBridgeChangeMethod.deep_link(), Null.value(), "/target",
+    ).
+
+pub bridge_snapshot(event: NativeNavigationBridgeChange): {String, String, Option[String], Option[String]} ->
+    {
+        event.phase().as_string(),
+        event.method().as_string(),
+        event.from_(),
+        event.url(),
+    }.
+
+pub navigation_change(events: NativeCapabilityEventMap): NativeNavigationChange ->
+    let navigation = events.navigation();
+    navigation.change.
+
+pub bridge_event(event: NativeNavigationChange): Option[NativeNavigationBridgeChange] ->
+    event.as_native_navigation_bridge_change().
+
+pub platform_event(event: NativeNavigationChange): Option[NativeNavigationPlatformChange] ->
+    event.as_native_navigation_platform_change().
+
+pub navigation_url(event: NativeNavigationChange): Option[String] ->
+    event.url().
+
+pub cancellation_reason(event: NativeNavigationBridgeChange): Option[String] ->
+    event.as_phase_cancelled().map(PhaseCancelled.reason).map(NativeNavigationBridgeChangeReason.as_string).
+
+pub cancellation_from_map(events: NativeCapabilityEventMap): Option[String] ->
+    let navigation = events.navigation();
+    navigation.change.as_native_navigation_bridge_change().and_then(cancellation_reason).
+
+pub routed_pop(methods: NativeCapabilityMethodMap): Bool ->
+    let pop = methods.navigation().pop();
+    let result = pop.result;
+    result.routed().
+
+pub outcome_flags(methods: NativeCapabilityMethodMap): {Bool, Bool} ->
+    let clear = methods.credentials().clear();
+    let push = methods.navigation().push();
+    {clear.result.cleared().as_bool(), push.result.routed().as_bool()}.
+
+pub accepted_flag(): Bool ->
+    BooleanTrue.value().as_bool().
+
+pub blocked_location(pop: NativeNavigationPopResult): Option[String] ->
+    pop.as_routed_false().and_then(RoutedFalse.previous_location).
+
+pub password_result(id: String, password: String): NativeCredentialResult ->
+    NativeCredentialResult.from_type_password(id, password).
+
+pub fallback_credential(kind: String): NativeCredentialResult ->
+    NativeCredentialResult.from_type(kind).
+
+pub credential_kind(credential: NativeCredentialResult): String ->
+    credential.type_().
+
+pub checked_password(credential: NativeCredentialResult): Option[TypePassword] ->
+    credential.as_type_password().
+
+pub password_text(credential: NativeCredentialResult): Option[String] ->
+    credential.as_type_password().map(TypePassword.password).
+
+pub credential_output(methods: NativeCapabilityMethodMap): NativeCredentialResult ->
+    let get = methods.credentials().get();
+    get.result.

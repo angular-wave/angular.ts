@@ -1,0 +1,435 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind test
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface ProgrammaticViewTags
+ */
+module terlan.angular.ProgrammaticViewTagsTest.
+
+import type std.js.Dom.{HTMLElement, HTMLHeadingElement, HTMLModElement, HTMLQuoteElement, HTMLTableCellElement, HTMLTableColElement, HTMLTableSectionElement}.
+import type terlan.angular.ProgrammaticViewTags.
+import type terlan.angular.declarations.types.core.compile.programmatic_view.{ProgrammaticViewTag}.
+
+pub a_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLAnchorElement] ->
+    receiver.a().
+
+pub abbr_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.abbr().
+
+pub address_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.address().
+
+pub area_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLAreaElement] ->
+    receiver.area().
+
+pub article_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.article().
+
+pub aside_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.aside().
+
+pub audio_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLAudioElement] ->
+    receiver.audio().
+
+pub b_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.b().
+
+pub base_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLBaseElement] ->
+    receiver.base().
+
+pub bdi_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.bdi().
+
+pub bdo_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.bdo().
+
+pub blockquote_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLQuoteElement] ->
+    receiver.blockquote().
+
+pub body_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLBodyElement] ->
+    receiver.body().
+
+pub br_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLBRElement] ->
+    receiver.br().
+
+pub button_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLButtonElement] ->
+    receiver.button().
+
+pub canvas_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLCanvasElement] ->
+    receiver.canvas().
+
+pub caption_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLTableCaptionElement] ->
+    receiver.caption().
+
+pub cite_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.cite().
+
+pub code_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.code().
+
+pub col_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLTableColElement] ->
+    receiver.col().
+
+pub colgroup_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLTableColElement] ->
+    receiver.colgroup().
+
+pub data_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLDataElement] ->
+    receiver.data().
+
+pub datalist_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLDataListElement] ->
+    receiver.datalist().
+
+pub dd_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.dd().
+
+pub del_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLModElement] ->
+    receiver.del().
+
+pub details_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLDetailsElement] ->
+    receiver.details().
+
+pub dfn_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.dfn().
+
+pub dialog_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLDialogElement] ->
+    receiver.dialog().
+
+pub div__typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLDivElement] ->
+    receiver.div_().
+
+pub dl_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLDListElement] ->
+    receiver.dl().
+
+pub dt_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.dt().
+
+pub em_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.em().
+
+pub embed_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLEmbedElement] ->
+    receiver.embed().
+
+pub fieldset_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLFieldSetElement] ->
+    receiver.fieldset().
+
+pub figcaption_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.figcaption().
+
+pub figure_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.figure().
+
+pub footer_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.footer().
+
+pub form_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLFormElement] ->
+    receiver.form().
+
+pub h1_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLHeadingElement] ->
+    receiver.h1().
+
+pub h2_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLHeadingElement] ->
+    receiver.h2().
+
+pub h3_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLHeadingElement] ->
+    receiver.h3().
+
+pub h4_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLHeadingElement] ->
+    receiver.h4().
+
+pub h5_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLHeadingElement] ->
+    receiver.h5().
+
+pub h6_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLHeadingElement] ->
+    receiver.h6().
+
+pub head_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLHeadElement] ->
+    receiver.head().
+
+pub header_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.header().
+
+pub hgroup_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.hgroup().
+
+pub hr_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLHRElement] ->
+    receiver.hr().
+
+pub html__typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLHtmlElement] ->
+    receiver.html_().
+
+pub i_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.i().
+
+pub iframe_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLIFrameElement] ->
+    receiver.iframe().
+
+pub img_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLImageElement] ->
+    receiver.img().
+
+pub input_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLInputElement] ->
+    receiver.input().
+
+pub ins_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLModElement] ->
+    receiver.ins().
+
+pub kbd_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.kbd().
+
+pub label_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLLabelElement] ->
+    receiver.label().
+
+pub legend_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLLegendElement] ->
+    receiver.legend().
+
+pub li_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLLIElement] ->
+    receiver.li().
+
+pub link_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLLinkElement] ->
+    receiver.link().
+
+pub main_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.main().
+
+pub map_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLMapElement] ->
+    receiver.map().
+
+pub mark_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.mark().
+
+pub menu_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLMenuElement] ->
+    receiver.menu().
+
+pub meta_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLMetaElement] ->
+    receiver.meta().
+
+pub meter_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLMeterElement] ->
+    receiver.meter().
+
+pub nav_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.nav().
+
+pub noscript_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.noscript().
+
+pub object_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLObjectElement] ->
+    receiver.object().
+
+pub ol_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLOListElement] ->
+    receiver.ol().
+
+pub optgroup_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLOptGroupElement] ->
+    receiver.optgroup().
+
+pub option_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLOptionElement] ->
+    receiver.option().
+
+pub output_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLOutputElement] ->
+    receiver.output().
+
+pub p_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLParagraphElement] ->
+    receiver.p().
+
+pub picture_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLPictureElement] ->
+    receiver.picture().
+
+pub pre_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLPreElement] ->
+    receiver.pre().
+
+pub progress_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLProgressElement] ->
+    receiver.progress().
+
+pub q_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLQuoteElement] ->
+    receiver.q().
+
+pub rp_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.rp().
+
+pub rt_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.rt().
+
+pub ruby_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.ruby().
+
+pub s_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.s().
+
+pub samp_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.samp().
+
+pub script_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLScriptElement] ->
+    receiver.script().
+
+pub search_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.search().
+
+pub section_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.section().
+
+pub select_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLSelectElement] ->
+    receiver.select().
+
+pub slot_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLSlotElement] ->
+    receiver.slot().
+
+pub small_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.small().
+
+pub source_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLSourceElement] ->
+    receiver.source().
+
+pub span_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLSpanElement] ->
+    receiver.span().
+
+pub strong_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.strong().
+
+pub style_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLStyleElement] ->
+    receiver.style().
+
+pub sub_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.sub().
+
+pub summary_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.summary().
+
+pub sup_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.sup().
+
+pub table_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLTableElement] ->
+    receiver.table().
+
+pub tbody_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLTableSectionElement] ->
+    receiver.tbody().
+
+pub td_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLTableCellElement] ->
+    receiver.td().
+
+pub template__typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLTemplateElement] ->
+    receiver.template_().
+
+pub textarea_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLTextAreaElement] ->
+    receiver.textarea().
+
+pub tfoot_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLTableSectionElement] ->
+    receiver.tfoot().
+
+pub th_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLTableCellElement] ->
+    receiver.th().
+
+pub thead_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLTableSectionElement] ->
+    receiver.thead().
+
+pub time_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLTimeElement] ->
+    receiver.time().
+
+pub title_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLTitleElement] ->
+    receiver.title().
+
+pub tr_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLTableRowElement] ->
+    receiver.tr().
+
+pub track_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLTrackElement] ->
+    receiver.track().
+
+pub u_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.u().
+
+pub ul_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLUListElement] ->
+    receiver.ul().
+
+pub var_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.var().
+
+pub video_typechecks(
+    receiver: ProgrammaticViewTags,
+): ProgrammaticViewTag[std.js.Dom.HTMLVideoElement] ->
+    receiver.video().
+
+pub wbr_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[HTMLElement] ->
+    receiver.wbr().
+
+pub call_typechecks(
+    receiver: ProgrammaticViewTags,
+): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTagsCallResult1 ->
+    receiver.call().
+
+pub call_overload_2_typechecks(
+    receiver: ProgrammaticViewTags,
+): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTagsCallResult2 ->
+    receiver.call_overload_2().
+
+pub call_overload_3_typechecks(
+    receiver: ProgrammaticViewTags,
+    argument_1: std.js.String.JsString,
+): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTagsCallResult3 ->
+    receiver.call_overload_3(argument_1).

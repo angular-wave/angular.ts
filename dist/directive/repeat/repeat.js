@@ -504,14 +504,14 @@ function ngRepeatDirective($injector) {
                 const createTranscludedScope = () => $scope.transcluded();
                 $scope.watch(rhs, (collection) => {
                     swap();
-                    let index = 0;
+                    let index;
                     previousNode = repeatElement;
                     let nextNode;
                     const nextBlockMap = nullObject();
                     let key;
                     let value;
                     let trackById;
-                    let collectionKeys = [];
+                    let collectionKeys;
                     let block;
                     let elementsToRemove;
                     if (aliasAs) {

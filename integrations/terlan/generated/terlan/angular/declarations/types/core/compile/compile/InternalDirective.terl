@@ -1,0 +1,170 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind source
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface InternalDirective
+ */
+module terlan.angular.declarations.types.core.compile.compile.InternalDirective.
+
+import type std.core.{Option, Unit}.
+import type std.js.Callable.{AnyArguments, UndefinedOr, VariadicConstructorOf, VariadicFunction}.
+import type std.js.Dom.{HTMLElement}.
+import type std.js.Number.{JsNumber}.
+import type std.js.String.{JsString}.
+import type std.js.{Array, Record, Undefined, Unknown}.
+import type terlan.angular.declarations.types.core.compile.compile.{ChildTranscludeOrLinkFn}.
+import type terlan.angular.interfaces.{AnnotatedFactory, Controller, ControllerConstructor, DirectivePrePost, DirectiveRestrict, TController}.
+import type terlan.angular.ng.{Scope, TranscludeFn}.
+import type terlan.angular.tuples.{RestTail}.
+
+/**
+ * An internal augmentation of a directive definition object (DDO) used by the compiler.
+ */
+pub opaque type InternalDirective.
+
+pub (receiver: InternalDirective) name(): JsString ->
+    native.
+
+pub (receiver: InternalDirective) priority(): JsNumber ->
+    native.
+
+pub (receiver: InternalDirective) index(): Option[JsNumber] ->
+    native.
+
+pub (receiver: InternalDirective) template_namespace(): Option[JsString] ->
+    native.
+
+/**
+ * Restrict option: 'A' and/or 'E'. Defaults to 'EA' if not defined
+ */
+pub (receiver: InternalDirective) restrict(): Option[DirectiveRestrict] ->
+    native.
+
+/**
+ * Compile function for the directive
+ */
+pub (receiver: InternalDirective) compile(): Option[(HTMLElement, Undefined | ChildTranscludeOrLinkFn) -> (((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Undefined | DirectivePrePost)] ->
+    native.
+
+/**
+ * Controller constructor or injectable string name
+ */
+pub (receiver: InternalDirective) controller(): Option[VariadicConstructorOf[AnyArguments, Controller] | VariadicFunction[AnyArguments, UndefinedOr[Controller]] | JsString | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[Controller]] | VariadicFunction[AnyArguments, Controller]] | RestTail[JsString, ControllerConstructor[Controller]]] ->
+    native.
+
+/**
+ * Alias name for the controller in templates
+ */
+pub (receiver: InternalDirective) controller_as(): Option[JsString] ->
+    native.
+
+/**
+ * Bind attributes to controller properties. Known controller types restrict
+ * binding names and require callable properties for `&` callbacks.
+ * `true` uses the bindings declared in `scope`; `false` leaves them on the scope.
+ */
+pub (receiver: InternalDirective) bind_to_controller(): Option[Bool | Record[JsString]] ->
+    native.
+
+/**
+ * Link function(s) executed during linking
+ */
+pub (receiver: InternalDirective) link(): Option[((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | DirectivePrePost] ->
+    native.
+
+/**
+ * Stops further directive processing if true
+ */
+pub (receiver: InternalDirective) terminal(): Option[Bool] ->
+    native.
+
+/**
+ * Replaces the element with the template if true
+ */
+pub (receiver: InternalDirective) replace(): Option[Bool] ->
+    native.
+
+/**
+ * Required controllers for the directive
+ */
+pub (receiver: InternalDirective) require(): Option[Array[JsString] | Record[JsString] | JsString] ->
+    native.
+
+/**
+ * Scope configuration (`true`, `false`, or object for isolate scope)
+ */
+pub (receiver: InternalDirective) scope(): Option[Bool | Record[JsString]] ->
+    native.
+
+/**
+ * Inline template
+ */
+pub (receiver: InternalDirective) template_(): Option[((HTMLElement) -> JsString) | JsString] ->
+    native.
+
+/**
+ * Template URL for loading from server
+ */
+pub (receiver: InternalDirective) template_url(): Option[((HTMLElement) -> JsString) | JsString] ->
+    native.
+
+/**
+ * Enables transclusion or configures named slots
+ */
+pub (receiver: InternalDirective) transclude(): Option[Bool | Record[JsString] | JsString] ->
+    native.
+
+/**
+ * Currently only used by view directive
+ */
+pub (receiver: InternalDirective) count(): Option[JsNumber] ->
+    native.
+
+pub construct(
+    name: JsString,
+    priority: JsNumber,
+    index: Option[JsNumber],
+    template_namespace: Option[JsString],
+    restrict: Option[DirectiveRestrict],
+    controller: Option[JsString],
+    controller_as: Option[JsString],
+    bind_to_controller: Option[Bool | Record[JsString]],
+    terminal: Option[Bool],
+    replace: Option[Bool],
+    require: Option[Record[JsString] | JsString],
+    scope: Option[Bool | Record[JsString]],
+    template_: Option[JsString],
+    template_url: Option[JsString],
+    transclude: Option[Bool | Record[JsString] | JsString],
+    count: Option[JsNumber],
+): InternalDirective ->
+    native.
+
+pub construct_2(
+    name: JsString,
+    priority: JsNumber,
+    index: Option[JsNumber],
+    template_namespace: Option[JsString],
+    restrict: Option[DirectiveRestrict],
+    compile: Option[(HTMLElement, Undefined | ChildTranscludeOrLinkFn) -> (((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Undefined | DirectivePrePost)],
+    view: Option[(terlan.angular.interfaces.ProgrammaticViewContext[Unknown, Array[Controller] | Record[Controller] | Undefined | Controller, Scope, std.js.Dom.Element]) -> terlan.angular.interfaces.ProgrammaticViewChild],
+    controller: Option[VariadicConstructorOf[AnyArguments, Controller] | VariadicFunction[AnyArguments, UndefinedOr[Controller]] | JsString | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[Controller]] | VariadicFunction[AnyArguments, Controller]] | RestTail[JsString, ControllerConstructor[Controller]]],
+    controller_as: Option[JsString],
+    bind_to_controller: Option[Bool | Record[JsString]],
+    link: Option[((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | DirectivePrePost],
+    terminal: Option[Bool],
+    replace: Option[Bool],
+    require: Option[Array[JsString] | Record[JsString] | JsString],
+    scope: Option[Bool | Record[JsString]],
+    template_: Option[((HTMLElement) -> JsString) | JsString],
+    template_url: Option[((HTMLElement) -> JsString) | JsString],
+    transclude: Option[Bool | Record[JsString] | JsString],
+    count: Option[JsNumber],
+): InternalDirective ->
+    native.

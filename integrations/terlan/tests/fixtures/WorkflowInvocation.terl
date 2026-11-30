@@ -1,0 +1,105 @@
+module probe.WorkflowInvocation.
+
+import probe.recipe.{ProbeWorkflow, ProbeWorkflowSnapshot, RunProbeOptionalWorkflow, RunProbeWorkflow}.
+import std.core.Option.{None, Some}.
+import terlan.angular.literals.{RunProbeOptionalWorkflowCommand, RunProbeWorkflowCommand}.
+import terlan.angular.ng.{Workflow, WorkflowSnapshot}.
+import terlan.angular.records.WorkflowLifecycleTarget.
+
+import type probe.recipe.{ProbeOptionalWorkflow, ProbeWorkflow, ProbeWorkflowCommandContract, ProbeWorkflowContract, ProbeWorkflowSnapshot, ProbeWorkflowState}.
+import type std.core.Option.{Option}.
+import type std.js.{Promise, ReadonlyArray}.
+import type std.js.Number.{JsNumber}.
+import type std.js.Record.{Record}.
+import type std.js.Undefined.{Undefined}.
+import type std.js.String.{JsString}.
+import type terlan.angular.ng.{WorkflowCommandContext, WorkflowCommandDefinition}.
+import type terlan.angular.ng.Workflow.{Workflow}.
+import type terlan.angular.ng.WorkflowCommandDefinition.{WorkflowFailureContext, WorkflowLifecycleContext, WorkflowLifecycleTarget as Transition, WorkflowSuccessContext}.
+import type terlan.angular.ng.WorkflowResult.{WorkflowResult}.
+
+type LifecycleContext = WorkflowLifecycleContext[ProbeWorkflowContract, String].
+type SuccessContext = WorkflowSuccessContext[ProbeWorkflowContract, String, String].
+type FailureContext = WorkflowFailureContext[ProbeWorkflowContract, String].
+type PendingTransition = Transition[ProbeWorkflowState, LifecycleContext].
+type SuccessTransition = Transition[ProbeWorkflowState, SuccessContext].
+type FailureTransition = Transition[ProbeWorkflowState, FailureContext].
+
+pub run_finish(workflow: ProbeWorkflow, input: String): Promise[WorkflowResult[JsString]] ->
+    RunProbeWorkflow.invoke(workflow, RunProbeWorkflowCommand.finish(), input).
+
+pub execute_definition(
+    definition: WorkflowCommandDefinition[ProbeWorkflowContract, ProbeWorkflowCommandContract],
+    context: WorkflowCommandContext[ProbeWorkflowContract, String],
+): Option[String | Promise[String]] ->
+    definition.execute().map((command) -> command.call(context)).
+
+pub definition_from(
+    definition: WorkflowCommandDefinition[ProbeWorkflowContract, ProbeWorkflowCommandContract],
+): ProbeWorkflowState | ReadonlyArray[ProbeWorkflowState] ->
+    definition.from_().
+
+pub set_definition_from(
+    definition: WorkflowCommandDefinition[ProbeWorkflowContract, ProbeWorkflowCommandContract],
+    states: ProbeWorkflowState | ReadonlyArray[ProbeWorkflowState],
+): Unit ->
+    definition.set_from_(states).
+
+pub set_definition_idle(
+    definition: WorkflowCommandDefinition[ProbeWorkflowContract, ProbeWorkflowCommandContract],
+): Unit ->
+    definition.set_from_("idle").
+
+pub configure_lifecycle(
+    definition: WorkflowCommandDefinition[ProbeWorkflowContract, ProbeWorkflowCommandContract],
+    to: ProbeWorkflowState,
+    update: (SuccessContext) -> Unit,
+): Unit ->
+    definition.set_pending("running");
+    definition.set_success(WorkflowLifecycleTarget.construct(to, Some(update)));
+    definition.set_failure("failed");
+    definition.set_cancelled(None);
+    definition.set_timeout(Some(to)).
+
+pub lifecycle_transitions(
+    definition: WorkflowCommandDefinition[ProbeWorkflowContract, ProbeWorkflowCommandContract],
+): {PendingTransition, SuccessTransition, FailureTransition, Option[FailureTransition], Option[FailureTransition]} ->
+    {definition.pending(), definition.success(), definition.failure(), definition.cancelled(), definition.timeout()}.
+
+pub lifecycle_success(context: SuccessContext): {String, String} ->
+    {context.input(), context.output()}.
+
+pub workflow_result_status(result: WorkflowResult[JsString]): String ->
+    result.status().as_string().
+
+pub run_optional(workflow: ProbeOptionalWorkflow, input: Option[Bool]): Promise[WorkflowResult[JsString]] ->
+    RunProbeOptionalWorkflow.invoke(workflow, RunProbeOptionalWorkflowCommand.finish(), input).
+
+pub workflow_view(workflow: ProbeWorkflow): {ProbeWorkflowState, String} ->
+    {workflow.state(), workflow.data().label}.
+
+pub workflow_snapshot_view(workflow: ProbeWorkflow): {ProbeWorkflowState, String} ->
+    let snapshot = workflow.snapshot();
+    {snapshot.state(), snapshot.data().label}.
+
+pub workflow_contract_view(workflow: Workflow[ProbeWorkflowContract]): {ProbeWorkflowState, String, ProbeWorkflowState, String} ->
+    let snapshot = workflow.snapshot();
+    {workflow.state(), workflow.data().label, snapshot.state(), snapshot.data().label}.
+
+pub workflow_can_finish(workflow: Workflow[ProbeWorkflowContract]): Bool ->
+    workflow.can("finish").
+
+pub cancel_workflow_finish(workflow: Workflow[ProbeWorkflowContract]): JsNumber ->
+    workflow.cancel_command("finish").
+
+pub run_keyed(workflow: Workflow[ProbeWorkflowContract], input: String): Promise[WorkflowResult[JsString]] ->
+    workflow.run("finish", input).
+
+type OpenWorkflowContract = {
+    data: {label: JsString},
+    state: ProbeWorkflowState,
+    commands: Record[{input: Bool | Undefined, output: JsString}]
+}.
+
+pub run_keyed_without_input(workflow: Workflow[OpenWorkflowContract], command: String): Promise[WorkflowResult[JsString]] ->
+    workflow.run(command).

@@ -1,0 +1,94 @@
+module probe.WorkflowSupervisor.
+
+
+import probe.recipe.{ProbeSupervisorConfig, ProbeSupervisorSnapshot, ProbeWorkflowSnapshot, ProbeWorkflowSupervisor, RegisterProbeSupervisorConfig}.
+import probe.recipe.ProbeWorkflowKey.
+import std.core.Option.{None, Some, is_some}.
+import std.js.Array.
+import terlan.angular.interfaces.AnnotatedFactory.
+import type probe.recipe.{ProbeSupervisorConfig, ProbeSupervisorSnapshot, ProbeSupervisorWorkflows, ProbeWorkflow, ProbeWorkflowConfig, ProbeWorkflowKey, ProbeWorkflowState, ProbeWorkflowSupervisor}.
+import type std.core.{Option}.
+import type std.js.{Promise, Undefined}.
+import type std.js.Number.{JsNumber}.
+import type std.js.String.{JsString}.
+import type std.js.ReadonlyRecord.{ReadonlyRecord}.
+import type std.js.Record.{Record}.
+import type terlan.angular.ng.{NgModule, Workflow, WorkflowSupervisor, WorkflowSupervisorPersistence, WorkflowSupervisorPersistenceConfig, WorkflowSupervisorService}.
+
+type AlternateContract = {
+    data: {count: JsNumber},
+    state: String,
+    commands: {step: {input: JsNumber, output: JsNumber}}
+}.
+
+type WorkflowChoice = ProbeWorkflowConfig | Workflow[AlternateContract].
+
+pub create_without_storage(factory: WorkflowSupervisorService, id: String, primary: ProbeWorkflow, secondary: ProbeWorkflowConfig): ProbeWorkflowSupervisor ->
+    let config = ProbeSupervisorConfig.without_persistence(id, {primary: primary, secondary: secondary});
+    factory.call(config).
+
+pub create_with_indexeddb(factory: WorkflowSupervisorService, id: String, primary: ProbeWorkflow, secondary: ProbeWorkflowConfig, recover: Bool): ProbeWorkflowSupervisor ->
+    let config = ProbeSupervisorConfig.from_persistence_indexeddb(id, {primary: primary, secondary: secondary}, None, Some(recover));
+    factory.call(config).
+
+pub create_with_indexeddb_config(factory: WorkflowSupervisorService, id: String, primary: ProbeWorkflow, secondary: ProbeWorkflowConfig, storage: WorkflowSupervisorPersistenceConfig, recover: Bool): ProbeWorkflowSupervisor ->
+    let config = ProbeSupervisorConfig.from_persistence_workflow_supervisor_persistence_config(id, {primary: primary, secondary: secondary}, storage, Some(false), Some(recover));
+    factory.call(config).
+
+pub create_with_adapter(factory: WorkflowSupervisorService, id: String, primary: ProbeWorkflow, secondary: ProbeWorkflowConfig, adapter: WorkflowSupervisorPersistence[ProbeSupervisorSnapshot], recover: Bool): ProbeWorkflowSupervisor ->
+    let config = ProbeSupervisorConfig.from_persistence_workflow_supervisor_persistence(id, {primary: primary, secondary: secondary}, adapter, None, Some(recover));
+    factory.call(config).
+
+pub register_supervisors(app: NgModule, primary: ProbeWorkflow, secondary: ProbeWorkflowConfig): NgModule ->
+    let workflows = {primary: primary, secondary: secondary};
+    let direct = RegisterProbeSupervisorConfig.without_persistence(workflows, None);
+    let configured = RegisterProbeSupervisorConfig.without_persistence(workflows, Some("terlanSupervisorConfigured"));
+    let direct_module = app.workflow_supervisor("terlanSupervisorDirect", direct);
+    let factory_module = direct_module.workflow_supervisor("terlanSupervisorFactory", () -> configured);
+    let annotated = AnnotatedFactory.pack(Array[JsString](), () -> direct);
+    factory_module.workflow_supervisor("terlanSupervisorAnnotated", annotated).
+
+pub configuration_view(config: ProbeSupervisorConfig): {String, ProbeSupervisorWorkflows, Bool, Option[Bool], Option[Bool]} ->
+    {config.id(), config.workflows(), is_some(config.persistence()), config.auto_persist(), config.auto_recover()}.
+
+pub primary_workflow(supervisor: WorkflowSupervisor[ProbeSupervisorWorkflows]): ProbeWorkflow ->
+    supervisor.workflow("primary").
+
+pub secondary_workflow(supervisor: WorkflowSupervisor[ProbeSupervisorWorkflows]): ProbeWorkflow ->
+    supervisor.workflow("secondary").
+
+pub alternate_workflow(supervisor: WorkflowSupervisor[{primary: ProbeWorkflow, alternate: Workflow[AlternateContract]}]): Workflow[AlternateContract] ->
+    supervisor.workflow("alternate").
+
+pub lookup_keys(): {ProbeWorkflowKey, ProbeWorkflowKey} ->
+    {ProbeWorkflowKey.primary(), ProbeWorkflowKey.alternate()}.
+
+pub workflow_by_key(supervisor: WorkflowSupervisor[{primary: ProbeWorkflow, alternate: Workflow[AlternateContract]}], key: ProbeWorkflowKey): ProbeWorkflow | Workflow[AlternateContract] ->
+    supervisor.workflow(key).
+
+pub selected_workflow(supervisor: WorkflowSupervisor[{selected: WorkflowChoice}]): ProbeWorkflow | Workflow[AlternateContract] ->
+    supervisor.workflow("selected").
+
+pub workflow_by_name(supervisor: WorkflowSupervisor[Record[WorkflowChoice]], key: String): ProbeWorkflow | Workflow[AlternateContract] ->
+    supervisor.workflow(key).
+
+pub readonly_workflow_by_name(supervisor: WorkflowSupervisor[ReadonlyRecord[WorkflowChoice]], key: String): ProbeWorkflow | Workflow[AlternateContract] ->
+    supervisor.workflow(key).
+
+pub snapshot(supervisor: ProbeWorkflowSupervisor): ProbeSupervisorSnapshot ->
+    supervisor.snapshot().
+
+pub snapshot_view(snapshot: ProbeSupervisorSnapshot): {String, ProbeWorkflowState, String, ProbeWorkflowState, String} ->
+    let workflows = snapshot.workflows();
+    let primary = workflows.primary;
+    let secondary = workflows.secondary;
+    {snapshot.id(), primary.state(), primary.data().label, secondary.state(), secondary.data().label}.
+
+pub persist(supervisor: ProbeWorkflowSupervisor): Promise[ProbeSupervisorSnapshot] ->
+    supervisor.persist().
+
+pub ready(supervisor: ProbeWorkflowSupervisor): Promise[ProbeSupervisorSnapshot | Undefined] ->
+    supervisor.ready().
+
+pub recover(supervisor: ProbeWorkflowSupervisor): Promise[ProbeSupervisorSnapshot | Undefined] ->
+    supervisor.recover().

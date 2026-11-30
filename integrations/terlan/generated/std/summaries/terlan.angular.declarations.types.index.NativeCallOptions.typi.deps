@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.index.NativeCallOptions
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=17146464938516347394
+interface_hash=12945085289162857072
+interface_doc_hash=12945085289162857072
+deps=0

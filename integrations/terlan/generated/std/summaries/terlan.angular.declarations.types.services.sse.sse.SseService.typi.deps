@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.services.sse.sse.SseService
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=15578297689500979326
+interface_hash=13064224107400199691
+interface_doc_hash=13064224107400199691
+deps=0

@@ -1,0 +1,8 @@
+module=terlan.angular.literals.CurrencyFilterOptionsCurrencyDisplay
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=14530307491765813833
+interface_hash=4742687822460558753
+interface_doc_hash=4742687822460558753
+deps=0

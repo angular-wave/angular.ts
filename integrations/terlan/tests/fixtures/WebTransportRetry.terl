@@ -1,0 +1,33 @@
+module probe.WebTransportRetry.
+
+import std.core.Option.{None, Some}.
+import terlan.angular.ng.{WebTransportConfig, WebTransportRetryDelay, WebTransportService}.
+
+import type std.core.{Option}.
+import type std.js.{Unknown}.
+import type std.js.Number.{JsNumber}.
+import type terlan.angular.ng.{WebTransportConfig, WebTransportConnection, WebTransportRetryDelay, WebTransportService}.
+
+pub from_number(delay: JsNumber): WebTransportRetryDelay ->
+    delay.
+
+pub from_callback(callback: (JsNumber, Unknown) -> JsNumber): WebTransportRetryDelay ->
+    callback.
+
+pub read_delay(config: WebTransportConfig): Option[WebTransportRetryDelay] ->
+    config.retry_delay().
+
+pub as_number(delay: WebTransportRetryDelay): Option[JsNumber] ->
+    delay.as_number().
+
+pub call_retries(delay: WebTransportRetryDelay, attempt: JsNumber): Option[JsNumber] ->
+    delay.call(attempt).
+
+pub call_with_error(delay: WebTransportRetryDelay, attempt: JsNumber, error: Unknown): Option[JsNumber] ->
+    delay.call(attempt, Some(error)).
+
+pub call_with_undefined(delay: WebTransportRetryDelay, attempt: JsNumber): Option[JsNumber] ->
+    delay.call(attempt, None).
+
+pub connect(service: WebTransportService, url: String, config: WebTransportConfig): WebTransportConnection ->
+    service.call(url, Some(config)).

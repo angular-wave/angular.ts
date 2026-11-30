@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.router.resolve.resolve_context.ResolvedToken
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=4811243088887181627
+interface_hash=9427404386037155603
+interface_doc_hash=9427404386037155603
+deps=0

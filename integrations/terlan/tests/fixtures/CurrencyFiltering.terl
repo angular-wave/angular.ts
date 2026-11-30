@@ -1,0 +1,18 @@
+module probe.CurrencyFiltering.
+
+import std.core.Option.{None, Some, with_default}.
+import std.js.Number.
+import terlan.angular.literals.CurrencyFilterOptionsCurrencyDisplay.
+import terlan.angular.ng.CurrencyFilterOptions.
+
+import type terlan.angular.ng.CurrencyFilterOptions.{CurrencyFilterOptions}.
+
+pub currency_options(currency: String): CurrencyFilterOptions ->
+    let digits = Number.from_float(2.0);
+    CurrencyFilterOptions.construct(
+        None, Some(currency), Some(CurrencyFilterOptionsCurrencyDisplay.code()),
+        Some(false), None, Some(digits), Some(digits), None, None,
+    ).
+
+pub configured_currency(options: CurrencyFilterOptions): String ->
+    options.currency().with_default("USD").

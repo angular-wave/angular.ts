@@ -1,0 +1,8 @@
+module=terlan.angular.interfaces.ControllerBindingWhitespace
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=6484688422575514610
+interface_hash=5747131170458447917
+interface_doc_hash=5747131170458447917
+deps=0

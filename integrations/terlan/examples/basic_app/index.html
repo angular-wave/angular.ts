@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AngularTS Terlan Todo</title>
+    <style>
+      body { font: 1rem system-ui, sans-serif; margin: 2rem auto; max-width: 36rem; padding: 0 1rem; }
+      form, label { display: flex; align-items: center; gap: .5rem; }
+      form input { flex: 1; min-width: 0; }
+      input, button { font: inherit; }
+      ul { list-style: none; padding: 0; }
+      li { margin: .5rem 0; }
+      .done span { text-decoration: line-through; }
+    </style>
+  </head>
+  <body>
+    <main id="app"><todo-list></todo-list></main>
+    <script type="importmap">
+      { "imports": { "@angular-wave/angular.ts": "./angular-ts.esm.js" } }
+    </script>
+    <script type="module">
+      import { start } from "./js/modules/todo/Main.js";
+
+      start(document.getElementById("app"));
+    </script>
+  </body>
+</html>

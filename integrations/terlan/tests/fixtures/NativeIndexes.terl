@@ -1,0 +1,34 @@
+module probe.NativeIndexes.
+
+import type std.js.{Undefined}.
+import type terlan.angular.ng.{NativeCapabilityEventName, NativeCapabilityEventPayload, NativeCapabilityMethodContract, NativeCapabilityMethodName, NativeCapabilityParameters, NativeCapabilityResult, NativeFileUploadParameters, NativeFileUploadProgress, NativeFileUploadResult}.
+
+type FileMethods = NativeCapabilityMethodName[Atom["files"]].
+type SharedMethods = NativeCapabilityMethodName[Atom["files"] | Atom["media"]].
+type SharedEvents = NativeCapabilityEventName[Atom["files"] | Atom["media"]].
+type UploadContract = NativeCapabilityMethodContract[Atom["files"], Atom["upload"]].
+type ProgressPayload = NativeCapabilityEventPayload[Atom["files"], Atom["progress"]].
+
+pub upload_method(): FileMethods ->
+    Atom["upload"].
+
+pub shared_method(input: SharedMethods): Atom["status"] ->
+    input.
+
+pub shared_events(input: SharedEvents): Never ->
+    input.
+
+pub upload_params(value: UploadContract): NativeFileUploadParameters ->
+    value.parameters.
+
+pub progress(value: ProgressPayload): NativeFileUploadProgress ->
+    value.
+
+pub typed_upload_parameters(value: NativeCapabilityParameters[Atom["files"], Atom["upload"]]): NativeFileUploadParameters ->
+    value.
+
+pub typed_upload_result(value: NativeCapabilityResult[Atom["files"], Atom["upload"]]): NativeFileUploadResult ->
+    value.
+
+pub platform_status_input(value: NativeCapabilityParameters[Atom["platform"], Atom["status"]]): Undefined ->
+    value.

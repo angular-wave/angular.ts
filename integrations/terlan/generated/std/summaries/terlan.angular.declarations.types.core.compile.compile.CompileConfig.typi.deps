@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.core.compile.compile.CompileConfig
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=12750629522733690555
+interface_hash=17742970520665423256
+interface_doc_hash=17742970520665423256
+deps=0

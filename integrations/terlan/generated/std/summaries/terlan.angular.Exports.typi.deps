@@ -1,0 +1,8 @@
+module=terlan.angular.Exports
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=14965592192697746383
+interface_hash=1518364283258476813
+interface_doc_hash=1518364283258476813
+deps=0

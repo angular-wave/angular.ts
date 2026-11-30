@@ -64,7 +64,8 @@ describe("ngScopeDirective", () => {
 
     const element = $compile('<div ng-scope="x"></div>')(scope);
 
-    expect(window.angular.getScope(element)).toBe(scope); // same scope
-    expect(window.angular.getScope(element).testVal).toBe(42);
+    const attached = window.angular.getScope(element);
+    expect(attached).toBe(scope);
+    expect(attached?.testVal).toBe(42);
   });
 });

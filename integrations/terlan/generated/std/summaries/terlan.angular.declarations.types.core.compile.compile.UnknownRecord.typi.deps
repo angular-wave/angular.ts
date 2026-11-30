@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.core.compile.compile.UnknownRecord
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=598972665210187301
+interface_hash=458925855246891812
+interface_doc_hash=458925855246891812
+deps=0

@@ -1,0 +1,8 @@
+module=terlan.angular.WorkflowResult.OkFalse
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=2026778501580075933
+interface_hash=9894235663703147704
+interface_doc_hash=9894235663703147704
+deps=0

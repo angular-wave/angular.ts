@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.router.router.RouterRelayConfig
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=8667663133086521393
+interface_hash=3031890156626172326
+interface_doc_hash=3031890156626172326
+deps=0

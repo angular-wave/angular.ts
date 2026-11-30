@@ -79,6 +79,7 @@ import { applyWebTransportConfiguration, destroyWebTransportRuntimeConfiguration
 import { applyWebSocketConfiguration, destroyWebSocketRuntimeConfiguration, createWebSocketService, createWebSocketRuntimeConfiguration } from './services/websocket/websocket.js';
 import { destroyWorkerRuntimeState, createWorkerService, createWorkerRuntimeState } from './services/worker/worker.js';
 import { entries } from './shared/utils.js';
+export { ngOpenDirective } from './directive/open/open.js';
 export { getNormalizedAttr, getNormalizedAttrName, hasNormalizedAttr } from './shared/dom.js';
 
 /**
@@ -570,7 +571,12 @@ const serviceWorkerRuntimeRegistration = {
             _exceptionHandler,
             _security,
             (log, $exceptionHandler, security) => {
-                service = createServiceWorkerService(context.platform.window.navigator.serviceWorker, { log, exceptionHandler: $exceptionHandler, configuration, security });
+                service = createServiceWorkerService(context.platform.window.navigator.serviceWorker, {
+                    log,
+                    exceptionHandler: $exceptionHandler,
+                    configuration,
+                    security,
+                });
                 if (destroyed)
                     destroyServiceWorkerService(service);
                 return service;

@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorPersistenceConfig
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=11890815123641359385
+interface_hash=13984844069958834585
+interface_doc_hash=13984844069958834585
+deps=0

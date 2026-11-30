@@ -1,0 +1,8 @@
+module=terlan.angular.interfaces.DirectiveController
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=5118770853241661755
+interface_hash=7750831365116448955
+interface_doc_hash=7750831365116448955
+deps=0

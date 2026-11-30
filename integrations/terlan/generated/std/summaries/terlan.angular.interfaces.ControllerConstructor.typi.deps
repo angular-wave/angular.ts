@@ -1,0 +1,8 @@
+module=terlan.angular.interfaces.ControllerConstructor
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=8090337627086135206
+interface_hash=15136741919501441827
+interface_doc_hash=15136741919501441827
+deps=0

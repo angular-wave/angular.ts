@@ -1,0 +1,15 @@
+module probe.ComponentOverloads.
+
+import terlan.angular.ng.{NgModule, RouterModule}.
+
+import type probe.recipe.{ProbeConcreteDefinition, RecipeController}.
+import type terlan.angular.ng.{NgModule, RouterModule}.
+
+pub register(app: NgModule, name: String, options: ProbeConcreteDefinition): NgModule ->
+    app.component(name, options).
+
+pub register_explicit(app: NgModule, name: String, options: ProbeConcreteDefinition): NgModule ->
+    app.component[RecipeController](name, options).
+
+pub register_named[Routes](app: RouterModule[Routes], make_options: () -> ProbeConcreteDefinition, make_name: () -> String): NgModule ->
+    app.component(options = make_options(), name = make_name()).

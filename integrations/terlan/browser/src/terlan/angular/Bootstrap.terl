@@ -1,0 +1,24 @@
+module terlan.angular.Bootstrap.
+
+import std.js.Array.{ToArray}.
+
+import std.core.Option.{Some}.
+import std.js.Array.
+import terlan.angular.ng.Angular.
+
+import type std.js.Dom.{HTMLDocument, HTMLElement}.
+import type std.js.Object.{Object as JsObject}.
+import type std.js.String.{JsString}.
+import type terlan.angular.di.ModuleLike.{ModuleLike}.
+import type terlan.angular.ng.Angular.{Angular}.
+import type terlan.angular.ng.InjectorService.{InjectorService}.
+
+/**
+ * Bootstraps Angular on a selector, element, or document.
+ */
+pub bootstrap(
+    runtime: Angular,
+    root: JsString | HTMLElement | HTMLDocument,
+    modules: List[ModuleLike],
+): InjectorService[JsObject] ->
+    Angular.bootstrap(runtime, root, Some(modules.to_array())).

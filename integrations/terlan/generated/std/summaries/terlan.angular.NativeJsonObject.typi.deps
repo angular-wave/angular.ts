@@ -1,0 +1,8 @@
+module=terlan.angular.NativeJsonObject
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=10608533459224483286
+interface_hash=4195710828192503765
+interface_doc_hash=4195710828192503765
+deps=0

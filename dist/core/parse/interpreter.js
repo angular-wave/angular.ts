@@ -1116,7 +1116,7 @@ function getPathLogical(ast) {
  */
 function findConstantAndWatchExpressions(ast, $filter, parentIsPure) {
     let allConstants;
-    let argsToWatch = [];
+    let argsToWatch;
     let isFilter;
     let decoratedLeft;
     let decoratedRight;

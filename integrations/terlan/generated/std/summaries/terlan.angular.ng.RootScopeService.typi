@@ -1,0 +1,247 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind summary
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface RootScopeService
+ */
+
+module terlan.angular.ng.RootScopeService.
+
+pub type RootScopeService =
+    terlan.angular.declarations.types.core.scope.scope.Scope.
+
+pub (receiver: RootScopeService) get_string_index(key: std.js.String.JsString): std.js.Unknown.
+
+pub (receiver: RootScopeService) set_string_index(key: std.js.String.JsString, value: std.js.Unknown): std.core.Unit.
+
+pub (receiver: RootScopeService) get_number_index(key: std.js.Number.JsNumber): std.js.Unknown.
+
+pub (receiver: RootScopeService) set_number_index(key: std.js.Number.JsNumber, value: std.js.Unknown): std.core.Unit.
+
+pub (receiver: RootScopeService) get_symbol_index(key: std.js.Symbol): std.js.Unknown.
+
+pub (receiver: RootScopeService) set_symbol_index(key: std.js.Symbol, value: std.js.Unknown): std.core.Unit.
+
+pub (receiver: RootScopeService) id(): std.js.Number.JsNumber.
+
+pub (receiver: RootScopeService) root(): terlan.angular.ng.Scope.
+
+pub (receiver: RootScopeService) parent(): std.core.Option[terlan.angular.ng.Scope].
+
+pub (receiver: RootScopeService) scope_name(): std.core.Option[std.js.String.JsString].
+
+/**
+ * Intercepts and handles property assignments on the target object. Scopeable
+ * objects are stored as raw model values and proxied lazily when read.
+ *
+ * @param target - The target object.
+ * @param property - The name of the property being set.
+ * @param value - The new value being assigned to the property.
+ * @param proxy - The proxy intercepting property access.
+ * @returns Returns true to indicate success of the operation.
+ */
+pub (receiver: RootScopeService) set(target_: terlan.angular.ng.RootScopeService.ScopeTarget, property: std.js.String.JsString, value: std.js.Unknown, proxy: terlan.angular.declarations.types.core.scope.scope.ScopeProxy): Bool.
+
+/**
+ * Intercepts property access on the target object. It checks for specific
+ * properties (`watch` and `sync`) and binds their methods. For other properties,
+ * it returns the value directly.
+ *
+ * @param target - The target object.
+ * @param property - The name of the property being accessed.
+ * @param proxy - The proxy object being invoked.
+ * @returns The value of the property or a method if accessing `watch` or `sync`.
+ */
+pub (receiver: RootScopeService) get(target_: terlan.angular.ng.RootScopeService.ScopeTarget, property: std.js.Number.JsNumber | std.js.String.JsString | std.js.Symbol, proxy: terlan.angular.declarations.types.core.scope.scope.ScopeProxy): std.js.Unknown.
+
+/**
+ * @param target - The target object.
+ * @param property - The name of the property being deleted.
+ */
+pub (receiver: RootScopeService) delete_property(target_: terlan.angular.ng.RootScopeService.ScopeTarget, property: std.js.Number.JsNumber | std.js.String.JsString | std.js.Symbol): Bool.
+
+/**
+ * Runs synchronous scope mutations as one batch. Listener notifications are
+ * queued while the callback runs and flushed once after the outermost batch
+ * exits. Mutations are not rolled back if the callback throws.
+ */
+pub (receiver: RootScopeService) batch[T](fn: () -> T): T.
+
+/**
+ * Registers a watcher for a property along with a listener function. The listener
+ * function is invoked when changes to that property are detected.
+ *
+ * @param watchProp - An expression to be watched in the context of this model.
+ * @param [listenerFn] - A function to execute when changes are detected on watched context.
+ * @param [lazy] - A flag to indicate if the listener should be invoked immediately. Defaults to false.
+ * @returns A function to deregister the watcher, or undefined if no listener function is provided.
+ * @throws Error when `watchProp` is not a string expression.
+ */
+pub (receiver: RootScopeService) watch(watch_prop: std.js.String.JsString, listener_fn: std.core.Option[(std.js.Unknown, std.js.Object | std.js.Undefined) -> std.core.Unit], lazy: std.core.Option[Bool], direct_leaf: std.core.Option[Bool], return_deregister: std.core.Option[Bool], synchronous_initial: std.core.Option[Bool], resolved_value: std.core.Option[std.js.Unknown], has_resolved_value: std.core.Option[Bool], listener_context: std.core.Option[std.js.Unknown]): std.core.Option[() -> std.core.Unit].
+
+/**
+ * Creates a prototypically inherited child scope.
+ */
+pub (receiver: RootScopeService) new(child_instance: std.core.Option[terlan.angular.ng.Scope]): terlan.angular.ng.Scope.
+
+/**
+ * Creates an isolate child scope that does not inherit watchable properties directly.
+ */
+pub (receiver: RootScopeService) new_isolate(instance: std.core.Option[terlan.angular.ng.Scope]): terlan.angular.ng.Scope.
+
+/**
+ * Creates a transcluded child scope linked to this scope and an optional parent instance.
+ */
+pub (receiver: RootScopeService) transcluded(parent_instance: std.core.Option[terlan.angular.ng.Scope]): terlan.angular.ng.Scope.
+
+/**
+ * Merges enumerable properties from the provided object into the current scope target.
+ */
+pub (receiver: RootScopeService) merge(new_target: std.js.Object): std.core.Unit.
+
+/**
+ * Registers an event listener on this scope and returns a deregistration function.
+ */
+pub (receiver: RootScopeService) on(name: std.js.String.JsString, listener: std.js.Callable.VariadicCallable[std.js.Callable.UnknownArguments]): (() -> std.core.Unit).
+
+/**
+ * Emits an event upward through the scope hierarchy.
+ */
+pub (receiver: RootScopeService) emit(name: std.js.String.JsString, args: std.js.Array[std.js.Unknown]): terlan.angular.declarations.types.core.scope.scope.ScopeEvent.
+
+/**
+ * Broadcasts an event downward through the scope hierarchy.
+ */
+pub (receiver: RootScopeService) broadcast(name: std.js.String.JsString, args: std.js.Array[std.js.Unknown]): terlan.angular.declarations.types.core.scope.scope.ScopeEvent.
+
+/**
+ * Destroys this scope and its descendants.
+ */
+pub (receiver: RootScopeService) destroy(): std.core.Unit.
+
+/**
+ * Searches this scope tree for a scope with the given id.
+ */
+pub (receiver: RootScopeService) get_by_id(id: std.js.Number.JsNumber | std.js.String.JsString): std.core.Option[terlan.angular.declarations.types.core.scope.scope.Scope].
+
+/**
+ * Searches the scope tree for a scope registered under the provided name.
+ */
+pub (receiver: RootScopeService) search_by_name(name: std.js.String.JsString): std.core.Option[terlan.angular.ng.Scope].
+
+/**
+ * Registers a watcher for a property along with a listener function. The listener
+ * function is invoked when changes to that property are detected.
+ *
+ * @param watchProp - An expression to be watched in the context of this model.
+ * @param [listenerFn] - A function to execute when changes are detected on watched context.
+ * @param [lazy] - A flag to indicate if the listener should be invoked immediately. Defaults to false.
+ * @returns A function to deregister the watcher, or undefined if no listener function is provided.
+ * @throws Error when `watchProp` is not a string expression.
+ */
+pub (receiver: RootScopeService) watch_without_listener_context(watch_prop: std.js.String.JsString, listener_fn: std.core.Option[(std.js.Unknown, std.js.Object | std.js.Undefined) -> std.core.Unit], lazy: std.core.Option[Bool], direct_leaf: std.core.Option[Bool], return_deregister: std.core.Option[Bool], synchronous_initial: std.core.Option[Bool], resolved_value: std.core.Option[std.js.Unknown], has_resolved_value: std.core.Option[Bool]): std.core.Option[() -> std.core.Unit].
+
+/**
+ * Registers a watcher for a property along with a listener function. The listener
+ * function is invoked when changes to that property are detected.
+ *
+ * @param watchProp - An expression to be watched in the context of this model.
+ * @param [listenerFn] - A function to execute when changes are detected on watched context.
+ * @param [lazy] - A flag to indicate if the listener should be invoked immediately. Defaults to false.
+ * @returns A function to deregister the watcher, or undefined if no listener function is provided.
+ * @throws Error when `watchProp` is not a string expression.
+ */
+pub (receiver: RootScopeService) watch_without_has_resolved_value_and_listener_context(watch_prop: std.js.String.JsString, listener_fn: std.core.Option[(std.js.Unknown, std.js.Object | std.js.Undefined) -> std.core.Unit], lazy: std.core.Option[Bool], direct_leaf: std.core.Option[Bool], return_deregister: std.core.Option[Bool], synchronous_initial: std.core.Option[Bool], resolved_value: std.core.Option[std.js.Unknown]): std.core.Option[() -> std.core.Unit].
+
+/**
+ * Registers a watcher for a property along with a listener function. The listener
+ * function is invoked when changes to that property are detected.
+ *
+ * @param watchProp - An expression to be watched in the context of this model.
+ * @param [listenerFn] - A function to execute when changes are detected on watched context.
+ * @param [lazy] - A flag to indicate if the listener should be invoked immediately. Defaults to false.
+ * @returns A function to deregister the watcher, or undefined if no listener function is provided.
+ * @throws Error when `watchProp` is not a string expression.
+ */
+pub (receiver: RootScopeService) watch_without_resolved_value_and_has_resolved_value_and_listener_context(watch_prop: std.js.String.JsString, listener_fn: std.core.Option[(std.js.Unknown, std.js.Object | std.js.Undefined) -> std.core.Unit], lazy: std.core.Option[Bool], direct_leaf: std.core.Option[Bool], return_deregister: std.core.Option[Bool], synchronous_initial: std.core.Option[Bool]): std.core.Option[() -> std.core.Unit].
+
+/**
+ * Registers a watcher for a property along with a listener function. The listener
+ * function is invoked when changes to that property are detected.
+ *
+ * @param watchProp - An expression to be watched in the context of this model.
+ * @param [listenerFn] - A function to execute when changes are detected on watched context.
+ * @param [lazy] - A flag to indicate if the listener should be invoked immediately. Defaults to false.
+ * @returns A function to deregister the watcher, or undefined if no listener function is provided.
+ * @throws Error when `watchProp` is not a string expression.
+ */
+pub (receiver: RootScopeService) watch_without_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(watch_prop: std.js.String.JsString, listener_fn: std.core.Option[(std.js.Unknown, std.js.Object | std.js.Undefined) -> std.core.Unit], lazy: std.core.Option[Bool], direct_leaf: std.core.Option[Bool], return_deregister: std.core.Option[Bool]): std.core.Option[() -> std.core.Unit].
+
+/**
+ * Registers a watcher for a property along with a listener function. The listener
+ * function is invoked when changes to that property are detected.
+ *
+ * @param watchProp - An expression to be watched in the context of this model.
+ * @param [listenerFn] - A function to execute when changes are detected on watched context.
+ * @param [lazy] - A flag to indicate if the listener should be invoked immediately. Defaults to false.
+ * @returns A function to deregister the watcher, or undefined if no listener function is provided.
+ * @throws Error when `watchProp` is not a string expression.
+ */
+pub (receiver: RootScopeService) watch_without_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(watch_prop: std.js.String.JsString, listener_fn: std.core.Option[(std.js.Unknown, std.js.Object | std.js.Undefined) -> std.core.Unit], lazy: std.core.Option[Bool], direct_leaf: std.core.Option[Bool]): std.core.Option[() -> std.core.Unit].
+
+/**
+ * Registers a watcher for a property along with a listener function. The listener
+ * function is invoked when changes to that property are detected.
+ *
+ * @param watchProp - An expression to be watched in the context of this model.
+ * @param [listenerFn] - A function to execute when changes are detected on watched context.
+ * @param [lazy] - A flag to indicate if the listener should be invoked immediately. Defaults to false.
+ * @returns A function to deregister the watcher, or undefined if no listener function is provided.
+ * @throws Error when `watchProp` is not a string expression.
+ */
+pub (receiver: RootScopeService) watch_without_direct_leaf_and_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(watch_prop: std.js.String.JsString, listener_fn: std.core.Option[(std.js.Unknown, std.js.Object | std.js.Undefined) -> std.core.Unit], lazy: std.core.Option[Bool]): std.core.Option[() -> std.core.Unit].
+
+/**
+ * Registers a watcher for a property along with a listener function. The listener
+ * function is invoked when changes to that property are detected.
+ *
+ * @param watchProp - An expression to be watched in the context of this model.
+ * @param [listenerFn] - A function to execute when changes are detected on watched context.
+ * @param [lazy] - A flag to indicate if the listener should be invoked immediately. Defaults to false.
+ * @returns A function to deregister the watcher, or undefined if no listener function is provided.
+ * @throws Error when `watchProp` is not a string expression.
+ */
+pub (receiver: RootScopeService) watch_without_lazy_and_direct_leaf_and_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(watch_prop: std.js.String.JsString, listener_fn: std.core.Option[(std.js.Unknown, std.js.Object | std.js.Undefined) -> std.core.Unit]): std.core.Option[() -> std.core.Unit].
+
+/**
+ * Registers a watcher for a property along with a listener function. The listener
+ * function is invoked when changes to that property are detected.
+ *
+ * @param watchProp - An expression to be watched in the context of this model.
+ * @param [listenerFn] - A function to execute when changes are detected on watched context.
+ * @param [lazy] - A flag to indicate if the listener should be invoked immediately. Defaults to false.
+ * @returns A function to deregister the watcher, or undefined if no listener function is provided.
+ * @throws Error when `watchProp` is not a string expression.
+ */
+pub (receiver: RootScopeService) watch_without_listener_fn_and_lazy_and_direct_leaf_and_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(watch_prop: std.js.String.JsString): std.core.Option[() -> std.core.Unit].
+
+/**
+ * Creates a prototypically inherited child scope.
+ */
+pub (receiver: RootScopeService) new_without_child_instance(): terlan.angular.ng.Scope.
+
+/**
+ * Creates an isolate child scope that does not inherit watchable properties directly.
+ */
+pub (receiver: RootScopeService) new_isolate_without_instance(): terlan.angular.ng.Scope.
+
+/**
+ * Creates a transcluded child scope linked to this scope and an optional parent instance.
+ */
+pub (receiver: RootScopeService) transcluded_without_parent_instance(): terlan.angular.ng.Scope.

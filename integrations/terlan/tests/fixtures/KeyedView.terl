@@ -1,0 +1,30 @@
+module probe.KeyedView.
+
+import std.js.Array.{ToArray}.
+
+import std.js.{Array, Iterable}.
+import terlan.angular.interfaces.ProgrammaticViewChild.
+import terlan.angular.ng.Angular.
+
+import type std.js.Array.{Array}.
+import type std.js.Dom.{HTMLElement}.
+import type terlan.angular.ng.Angular.{Angular}.
+
+type Item = { id: String, label: String }.
+
+render(runtime: Angular, item: () -> Item): ProgrammaticViewChild ->
+    let label = ProgrammaticViewChild.from_callback(
+        () -> ProgrammaticViewChild.from_programmatic_view_primitive(item().label),
+    );
+    let span = runtime.view().tag("span", Array.as_readonly(([label]).to_array()));
+    ProgrammaticViewChild.from_node(span).
+
+pub create(runtime: Angular, read: () -> Array[Item]): HTMLElement ->
+    let view = runtime.view();
+    let keyed = view.each(
+        () -> Iterable.from_array(read()),
+        (item: Item) -> item.id,
+        (item: () -> Item) -> render(runtime, item),
+    );
+    let child = ProgrammaticViewChild.from_callback(keyed.as_callback());
+    view.tag("section", Array.as_readonly(([child]).to_array())).

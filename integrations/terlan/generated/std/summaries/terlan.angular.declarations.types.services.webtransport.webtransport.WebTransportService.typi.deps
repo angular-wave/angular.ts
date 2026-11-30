@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.services.webtransport.webtransport.WebTransportService
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=10124780832832758557
+interface_hash=7447169047675153351
+interface_doc_hash=7447169047675153351
+deps=0

@@ -1,0 +1,111 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind summary
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface WasmScopeAbiImports
+ */
+
+module terlan.angular.declarations.types.services.wasm.wasm.WasmScopeAbiImports.
+
+/**
+ * Imports exposed to a language-neutral Wasm client.
+ */
+pub opaque type WasmScopeAbiImports.
+
+/**
+ * Resolves a scope name to a numeric scope handle.
+ */
+pub (receiver: WasmScopeAbiImports) scope_resolve(name_ptr: std.js.Number.JsNumber, name_len: std.js.Number.JsNumber): std.js.Number.JsNumber.
+
+/**
+ * Returns a host-owned result buffer handle containing JSON for a scope path.
+ */
+pub (receiver: WasmScopeAbiImports) scope_get(scope_handle: std.js.Number.JsNumber, path_ptr: std.js.Number.JsNumber, path_len: std.js.Number.JsNumber): std.js.Number.JsNumber.
+
+/**
+ * Writes a JSON payload into a scope path. Returns `1` on success.
+ */
+pub (receiver: WasmScopeAbiImports) scope_set(scope_handle: std.js.Number.JsNumber, path_ptr: std.js.Number.JsNumber, path_len: std.js.Number.JsNumber, value_ptr: std.js.Number.JsNumber, value_len: std.js.Number.JsNumber): std.js.Number.JsNumber.
+
+/**
+ * Applies an atomic JSON transaction. Returns `1` on success.
+ */
+pub (receiver: WasmScopeAbiImports) scope_apply(scope_handle: std.js.Number.JsNumber, transaction_ptr: std.js.Number.JsNumber, transaction_len: std.js.Number.JsNumber): std.js.Number.JsNumber.
+
+/**
+ * Returns a host-owned result buffer containing raw bytes for a scope path.
+ */
+pub (receiver: WasmScopeAbiImports) scope_get_binary(scope_handle: std.js.Number.JsNumber, path_ptr: std.js.Number.JsNumber, path_len: std.js.Number.JsNumber): std.js.Number.JsNumber.
+
+/**
+ * Writes raw bytes and JSON-encoded write options into a scope path.
+ */
+pub (receiver: WasmScopeAbiImports) scope_set_binary(scope_handle: std.js.Number.JsNumber, path_ptr: std.js.Number.JsNumber, path_len: std.js.Number.JsNumber, value_ptr: std.js.Number.JsNumber, value_len: std.js.Number.JsNumber, options_ptr: std.js.Number.JsNumber, options_len: std.js.Number.JsNumber): std.js.Number.JsNumber.
+
+/**
+ * Deletes a scope path. Returns `1` on success.
+ */
+pub (receiver: WasmScopeAbiImports) scope_delete(scope_handle: std.js.Number.JsNumber, path_ptr: std.js.Number.JsNumber, path_len: std.js.Number.JsNumber): std.js.Number.JsNumber.
+
+/**
+ * Runs queued Wasm scope bridge callbacks. Returns `1` on success.
+ */
+pub (receiver: WasmScopeAbiImports) scope_sync(scope_handle: std.js.Number.JsNumber): std.js.Number.JsNumber.
+
+/**
+ * Watches a scope path and returns a watch handle.
+ */
+pub (receiver: WasmScopeAbiImports) scope_watch(scope_handle: std.js.Number.JsNumber, path_ptr: std.js.Number.JsNumber, path_len: std.js.Number.JsNumber): std.js.Number.JsNumber.
+
+/**
+ * Removes a watch handle. Returns `1` on success.
+ */
+pub (receiver: WasmScopeAbiImports) scope_unwatch(watch_handle: std.js.Number.JsNumber): std.js.Number.JsNumber.
+
+/**
+ * Unbinds a scope handle without destroying the AngularTS scope.
+ */
+pub (receiver: WasmScopeAbiImports) scope_unbind(scope_handle: std.js.Number.JsNumber): std.js.Number.JsNumber.
+
+/**
+ * Creates an element and consumes its child view handles.
+ */
+pub (receiver: WasmScopeAbiImports) view_tag(namespace_ptr: std.js.Number.JsNumber, namespace_len: std.js.Number.JsNumber, name_ptr: std.js.Number.JsNumber, name_len: std.js.Number.JsNumber, properties_ptr: std.js.Number.JsNumber, properties_len: std.js.Number.JsNumber, children_ptr: std.js.Number.JsNumber, children_len: std.js.Number.JsNumber): terlan.angular.declarations.types.services.wasm.wasm.WasmViewHandle.
+
+/**
+ * Creates a text-node view handle.
+ */
+pub (receiver: WasmScopeAbiImports) view_text(value_ptr: std.js.Number.JsNumber, value_len: std.js.Number.JsNumber): terlan.angular.declarations.types.services.wasm.wasm.WasmViewHandle.
+
+/**
+ * Releases an unconsumed view handle. Returns `1` on success.
+ */
+pub (receiver: WasmScopeAbiImports) view_release(view_handle: terlan.angular.declarations.types.services.wasm.wasm.WasmViewHandle): std.js.Number.JsNumber.
+
+/**
+ * Returns the guest pointer for a host-owned result buffer.
+ */
+pub (receiver: WasmScopeAbiImports) buffer_ptr(buffer_handle: std.js.Number.JsNumber): std.js.Number.JsNumber.
+
+/**
+ * Returns the byte length for a host-owned result buffer.
+ */
+pub (receiver: WasmScopeAbiImports) buffer_len(buffer_handle: std.js.Number.JsNumber): std.js.Number.JsNumber.
+
+/**
+ * Releases a host-owned result buffer and its guest-memory allocation.
+ */
+pub (receiver: WasmScopeAbiImports) buffer_free(buffer_handle: std.js.Number.JsNumber): std.core.Unit.
+
+/**
+ * Clears the last guest-call failure.
+ */
+pub (receiver: WasmScopeAbiImports) error_clear(): std.core.Unit.
+
+pub with_members[BindingTarget](binding_target: BindingTarget, scope_resolve: (std.js.Number.JsNumber, std.js.Number.JsNumber) -> std.js.Number.JsNumber, scope_get: (std.js.Number.JsNumber, std.js.Number.JsNumber, std.js.Number.JsNumber) -> std.js.Number.JsNumber, scope_set: (std.js.Number.JsNumber, std.js.Number.JsNumber, std.js.Number.JsNumber, std.js.Number.JsNumber, std.js.Number.JsNumber) -> std.js.Number.JsNumber, scope_apply: (std.js.Number.JsNumber, std.js.Number.JsNumber, std.js.Number.JsNumber) -> std.js.Number.JsNumber, scope_get_binary: (std.js.Number.JsNumber, std.js.Number.JsNumber, std.js.Number.JsNumber) -> std.js.Number.JsNumber, scope_set_binary: (std.js.Number.JsNumber, std.js.Number.JsNumber, std.js.Number.JsNumber, std.js.Number.JsNumber, std.js.Number.JsNumber, std.js.Number.JsNumber, std.js.Number.JsNumber) -> std.js.Number.JsNumber, scope_delete: (std.js.Number.JsNumber, std.js.Number.JsNumber, std.js.Number.JsNumber) -> std.js.Number.JsNumber, scope_sync: (std.js.Number.JsNumber) -> std.js.Number.JsNumber, scope_watch: (std.js.Number.JsNumber, std.js.Number.JsNumber, std.js.Number.JsNumber) -> std.js.Number.JsNumber, scope_unwatch: (std.js.Number.JsNumber) -> std.js.Number.JsNumber, scope_unbind: (std.js.Number.JsNumber) -> std.js.Number.JsNumber, view_tag: (std.js.Number.JsNumber, std.js.Number.JsNumber, std.js.Number.JsNumber, std.js.Number.JsNumber, std.js.Number.JsNumber, std.js.Number.JsNumber, std.js.Number.JsNumber, std.js.Number.JsNumber) -> terlan.angular.declarations.types.services.wasm.wasm.WasmViewHandle, view_text: (std.js.Number.JsNumber, std.js.Number.JsNumber) -> terlan.angular.declarations.types.services.wasm.wasm.WasmViewHandle, view_release: (terlan.angular.declarations.types.services.wasm.wasm.WasmViewHandle) -> std.js.Number.JsNumber, buffer_ptr: (std.js.Number.JsNumber) -> std.js.Number.JsNumber, buffer_len: (std.js.Number.JsNumber) -> std.js.Number.JsNumber, buffer_free: (std.js.Number.JsNumber) -> std.core.Unit, error_clear: () -> std.core.Unit): BindingTarget.

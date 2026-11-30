@@ -1,0 +1,171 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind test
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface RouterConfig
+ */
+module terlan.angular.declarations.types.router.router.RouterConfigTest.
+
+import type std.core.Unit.{Unit}.
+import type std.core.{Option}.
+import type std.js.Number.{JsNumber}.
+import type std.js.String.{JsString}.
+import type std.js.{Record, Undefined}.
+import type terlan.angular.declarations.types.router.params.interface.{PartialParamTypeDefinition}.
+import type terlan.angular.declarations.types.router.router.{RouterConfig, RouterFocusConfig, RouterPrefetchConfig, RouterRelayConfig, RouterScrollConfig}.
+import type terlan.angular.declarations.types.router.state.interface.{RedirectToResult, StateErrorBoundaryPolicy, StateRetentionPolicyDeclaration, StateRetryPolicy, StateTransitionFallbackTarget, StateTransitionLoadingPolicy}.
+
+pub strict_typechecks(receiver: RouterConfig): Option[Bool] ->
+    receiver.strict().
+
+pub case_insensitive_typechecks(receiver: RouterConfig): Option[Bool] ->
+    receiver.case_insensitive().
+
+pub default_squash_typechecks(receiver: RouterConfig): Option[Bool | JsString] ->
+    receiver.default_squash().
+
+pub param_types_typechecks(receiver: RouterConfig): Option[Record[PartialParamTypeDefinition]] ->
+    receiver.param_types().
+
+pub scroll_typechecks(receiver: RouterConfig): Option[RouterScrollConfig] ->
+    receiver.scroll().
+
+pub focus_typechecks(receiver: RouterConfig): Option[RouterFocusConfig] ->
+    receiver.focus().
+
+pub prefetch_typechecks(receiver: RouterConfig): Option[RouterPrefetchConfig] ->
+    receiver.prefetch().
+
+pub prefetch_delay_typechecks(receiver: RouterConfig): Option[JsNumber] ->
+    receiver.prefetch_delay().
+
+pub relay_typechecks(receiver: RouterConfig): Option[Bool | RouterRelayConfig] ->
+    receiver.relay().
+
+pub view_transitions_typechecks(receiver: RouterConfig): Option[Bool] ->
+    receiver.view_transitions().
+
+pub loading_typechecks(
+    receiver: RouterConfig,
+): Option[Bool | JsString | StateTransitionLoadingPolicy] ->
+    receiver.loading().
+
+pub retry_typechecks(receiver: RouterConfig): Option[Bool | JsNumber | StateRetryPolicy] ->
+    receiver.retry().
+
+pub fallback_to_typechecks(receiver: RouterConfig): Option[StateTransitionFallbackTarget] ->
+    receiver.fallback_to().
+
+pub error_boundary_typechecks(
+    receiver: RouterConfig,
+): Option[JsString | RedirectToResult | StateErrorBoundaryPolicy] ->
+    receiver.error_boundary().
+
+pub retention_typechecks(receiver: RouterConfig): Option[StateRetentionPolicyDeclaration] ->
+    receiver.retention().
+
+pub construct_typechecks(
+    strict: Option[Bool],
+    case_insensitive: Option[Bool],
+    default_squash: Option[Bool | JsString],
+    prefetch_delay: Option[JsNumber],
+    relay: Option[Bool],
+    view_transitions: Option[Bool],
+    loading: Option[Bool | JsString],
+    retry: Option[Bool | JsNumber],
+    error_boundary: Option[JsString],
+): RouterConfig ->
+    terlan.angular.declarations.types.router.router.RouterConfig.construct(
+        strict,
+        case_insensitive,
+        default_squash,
+        prefetch_delay,
+        relay,
+        view_transitions,
+        loading,
+        retry,
+        error_boundary,
+    ).
+
+pub construct_2_typechecks(
+    strict: Option[Bool],
+    case_insensitive: Option[Bool],
+    default_squash: Option[Bool | JsString],
+    param_types: Option[Record[PartialParamTypeDefinition]],
+    scroll: Option[RouterScrollConfig],
+    focus: Option[RouterFocusConfig],
+    prefetch: Option[RouterPrefetchConfig],
+    prefetch_delay: Option[JsNumber],
+    relay: Option[Bool | RouterRelayConfig],
+    view_transitions: Option[Bool],
+    loading: Option[Bool | JsString | Undefined | StateTransitionLoadingPolicy],
+    retry: Option[Bool | JsNumber | Undefined | StateRetryPolicy],
+    fallback_to: Option[Undefined | StateTransitionFallbackTarget],
+    error_boundary: Option[JsString | Undefined | RedirectToResult | StateErrorBoundaryPolicy],
+    retention: Option[StateRetentionPolicyDeclaration],
+): RouterConfig ->
+    terlan.angular.declarations.types.router.router.RouterConfig.construct_2(
+        strict,
+        case_insensitive,
+        default_squash,
+        param_types,
+        scroll,
+        focus,
+        prefetch,
+        prefetch_delay,
+        relay,
+        view_transitions,
+        loading,
+        retry,
+        fallback_to,
+        error_boundary,
+        retention,
+    ).
+
+pub set_strict_typechecks(receiver: RouterConfig, value: Option[Bool]): Unit ->
+    terlan.angular.declarations.types.router.router.RouterConfig.set_strict(receiver, value).
+
+pub set_case_insensitive_typechecks(receiver: RouterConfig, value: Option[Bool]): Unit ->
+    terlan.angular.declarations.types.router.router.RouterConfig.set_case_insensitive(
+        receiver,
+        value,
+    ).
+
+pub set_default_squash_typechecks(receiver: RouterConfig, value: Option[Bool | JsString]): Unit ->
+    terlan.angular.declarations.types.router.router.RouterConfig.set_default_squash(receiver, value).
+
+pub set_param_types_typechecks(
+    receiver: RouterConfig,
+    value: Option[Record[PartialParamTypeDefinition]],
+): Unit ->
+    terlan.angular.declarations.types.router.router.RouterConfig.set_param_types(receiver, value).
+
+pub set_scroll_typechecks(receiver: RouterConfig, value: Option[RouterScrollConfig]): Unit ->
+    terlan.angular.declarations.types.router.router.RouterConfig.set_scroll(receiver, value).
+
+pub set_focus_typechecks(receiver: RouterConfig, value: Option[RouterFocusConfig]): Unit ->
+    terlan.angular.declarations.types.router.router.RouterConfig.set_focus(receiver, value).
+
+pub set_prefetch_delay_typechecks(receiver: RouterConfig, value: Option[JsNumber]): Unit ->
+    terlan.angular.declarations.types.router.router.RouterConfig.set_prefetch_delay(receiver, value).
+
+pub set_relay_typechecks(receiver: RouterConfig, value: Option[Bool | RouterRelayConfig]): Unit ->
+    terlan.angular.declarations.types.router.router.RouterConfig.set_relay(receiver, value).
+
+pub set_view_transitions_typechecks(receiver: RouterConfig, value: Option[Bool]): Unit ->
+    terlan.angular.declarations.types.router.router.RouterConfig.set_view_transitions(
+        receiver,
+        value,
+    ).
+
+pub set_retention_typechecks(
+    receiver: RouterConfig,
+    value: Option[StateRetentionPolicyDeclaration],
+): Unit ->
+    terlan.angular.declarations.types.router.router.RouterConfig.set_retention(receiver, value).

@@ -1,0 +1,8 @@
+module=terlan.angular.ng.ScopeElementConstructor
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=6973791741463786371
+interface_hash=16601360985765668393
+interface_doc_hash=16601360985765668393
+deps=0

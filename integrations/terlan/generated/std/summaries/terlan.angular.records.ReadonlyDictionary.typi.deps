@@ -1,0 +1,8 @@
+module=terlan.angular.records.ReadonlyDictionary
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=4118948593380837044
+interface_hash=1336863021135967634
+interface_doc_hash=1336863021135967634
+deps=0

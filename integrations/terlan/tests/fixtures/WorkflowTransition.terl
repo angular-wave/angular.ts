@@ -1,0 +1,88 @@
+module probe.WorkflowTransition.
+
+import std.js.Array.{ToArray}.
+
+import probe.recipe.{ProbePendingContext, ProbeWorkflowCommand, ProbeWorkflowConfig, ProbeWorkflowExecuteContext, ProbeWorkflowState}.
+import terlan.angular.records.{ProbeWorkflowConfigCommands, ProbeWorkflowConfigData}.
+import terlan.angular.records.ProbePendingTransition.{construct}.
+import std.core.Option.{None, Some}.
+import std.js.Array.
+import terlan.angular.interfaces.AnnotatedFactory.
+import terlan.angular.ng.{NgModule, RouterModule}.
+import type probe.recipe.{ProbeOptionalWorkflowDataContext, ProbePendingContext, ProbePendingTransition, ProbeWorkflowConfig, ProbeWorkflowExecuteContext, ProbeWorkflowNoteContext}.
+import type std.core.Option.{Option}.
+import type std.js.{Null, Promise}.
+import type std.js.String.{JsString}.
+import type terlan.angular.ng.NgModule.{NgModule}.
+import type terlan.angular.ng.RouterModule.{RouterModule}.
+
+pub pending_state(): ProbePendingTransition ->
+    ProbeWorkflowState.running().
+
+pub pending_record(): ProbePendingTransition ->
+    construct(ProbeWorkflowState.running(), None).
+
+pub pending_callback(notify: (String, String) -> Unit): ProbePendingTransition ->
+    construct(ProbeWorkflowState.running(), Some((context: ProbePendingContext) ->
+        notify(context.input(), context.data().label)
+    )).
+
+pub workflow_command_label(context: ProbeWorkflowExecuteContext): String ->
+    context.data().get("label").
+
+pub workflow_optional_fields(
+    context: ProbeOptionalWorkflowDataContext,
+): {Option[JsString], Option[Bool], Option[JsString | Null]} ->
+    let data = context.data();
+    {data.get_optional("note"), data.get_optional("enabled"), data.get_optional("reason")}.
+
+pub workflow_note(context: ProbeWorkflowNoteContext): String ->
+    context.data().get_optional("note").with_default("missing").
+
+workflow_config(
+    name: String,
+    pending: ProbePendingTransition,
+    execute: (String) -> (String | Promise[String]),
+    array_from: Bool,
+): ProbeWorkflowConfig ->
+    let idle = ProbeWorkflowState.idle();
+    let states = if {
+        array_from -> ([idle]).to_array().as_readonly();
+        true -> idle
+    };
+    let finish = ProbeWorkflowCommand.construct(
+        states, pending,
+        Some((context: ProbeWorkflowExecuteContext) -> execute(context.input())),
+        ProbeWorkflowState.done(), ProbeWorkflowState.failed(),
+        None, None, None, None, None,
+    );
+    let data = ProbeWorkflowConfigData.construct(name);
+    let commands = ProbeWorkflowConfigCommands.construct(finish);
+    ProbeWorkflowConfig.construct(None, name, idle, None, None, data, commands).
+
+pub register_workflow(
+    app: NgModule,
+    name: String,
+    pending: ProbePendingTransition,
+    execute: (String) -> (String | Promise[String]),
+    array_from: Bool,
+    mode: String,
+): {NgModule, ProbeWorkflowConfig} ->
+    let config = workflow_config(name, pending, execute, array_from);
+    let registered = if {
+        mode == "factory" -> app.workflow_overload_2(name, () -> config);
+        mode == "annotated" ->
+            let factory = AnnotatedFactory.pack(Array[JsString](), () -> config);
+            app.workflow_overload_2(name, factory);
+        true -> app.workflow_overload_2(name, config)
+    };
+    {registered, config}.
+
+pub register_routed_workflow[Routes](
+    app: RouterModule[Routes],
+    name: String,
+    pending: ProbePendingTransition,
+    execute: (String) -> (String | Promise[String]),
+): {NgModule, ProbeWorkflowConfig} ->
+    let config = workflow_config(name, pending, execute, false);
+    {app.workflow_overload_2(name, config), config}.

@@ -1,0 +1,137 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind summary
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface FormController
+ */
+
+module terlan.angular.declarations.types.directive.form.form.FormController.
+
+/**
+ * @property dirty True if user has already interacted with the form.
+ * @property valid True if all containing groups and controls are valid.
+ * @property invalid True if at least one containing control or group is invalid.
+ * @property submitted True if user has submitted the form even if its invalid.
+ *
+ * @property pending An object hash, containing references to controls or groups with
+ *  pending validators, where:
+ *
+ *  - keys are validations tokens (error names).
+ *  - values are arrays of controls or forms that have a pending validator for the given error name.
+ *
+ * @property error An object hash, containing references to controls or groups with failing
+ *  validators, where:
+ *
+ *  - keys are AngularTS/custom validation tokens (error names),
+ *  - values are arrays of controls or forms that have a failing validator for the given error name.
+ *
+ * `FormController` keeps track of all its controls and logical groups as well as the state of them,
+ * such as custom validity or dirty/pristine state.
+ *
+ * Each {@link ng.directive:form form} directive creates an instance
+ * of `FormController`.
+ */
+pub opaque type FormController.
+
+pub (receiver: FormController) control_name(): terlan.angular.declarations.types.directive.form.form.ControlName.
+
+pub (receiver: FormController) dirty(): Bool.
+
+pub (receiver: FormController) pristine(): Bool.
+
+pub (receiver: FormController) valid(): std.core.Option[Bool].
+
+pub (receiver: FormController) invalid(): std.core.Option[Bool].
+
+pub (receiver: FormController) submitted(): Bool.
+
+pub (receiver: FormController) target_(): terlan.angular.declarations.types.directive.form.form.FormControlTarget.
+
+/**
+ * Rollback all form controls pending updates to the `modelValue`.
+ *
+ * Updates may be pending by a debounced event or because the input is waiting for a some future
+ * event defined in `ng-model-options`. This method is typically needed by the reset button of
+ * a form that uses `ng-model-options` to pend updates.
+ */
+pub (receiver: FormController) rollback_view_value(): std.core.Unit.
+
+/**
+ * Commit all form controls pending updates to the `modelValue`.
+ *
+ * Updates may be pending by a debounced event or because the input is waiting for a some future
+ * event defined in `ng-model-options`. This method is rarely needed as `NgModelController`
+ * usually handles calling this in response to input events.
+ */
+pub (receiver: FormController) commit_view_value(): std.core.Unit.
+
+/**
+ * Sets the form to a dirty state.
+ *
+ * This method can be called to add the 'ng-dirty' class and set the form to a dirty
+ * state (ng-dirty class). This method will also propagate to parent forms.
+ */
+pub (receiver: FormController) set_dirty(): std.core.Unit.
+
+/**
+ * Sets the form to its pristine state.
+ *
+ * This method sets the form's `pristine` state to true, the `dirty` state to false, removes
+ * the `ng-dirty` class and adds the `ng-pristine` class. Additionally, it sets the `submitted`
+ * state to false.
+ *
+ * This method will also propagate to all the controls contained in this form.
+ *
+ * Setting a form back to a pristine state is often useful when we want to 'reuse' a form after
+ * saving or resetting it.
+ */
+pub (receiver: FormController) set_pristine(): std.core.Unit.
+
+/**
+ * Sets the form to its untouched state.
+ *
+ * This method can be called to remove the 'ng-touched' class and set the form controls to their
+ * untouched state (ng-untouched class).
+ *
+ * Setting a form controls back to their untouched state is often useful when setting the form
+ * back to its pristine state.
+ */
+pub (receiver: FormController) set_untouched(): std.core.Unit.
+
+/**
+ * Sets the form to its `submitted` state. This will also set `submitted` on all child and
+ * parent forms of the form.
+ */
+pub (receiver: FormController) set_submitted(): std.core.Unit.
+
+/**
+ * Change the validity state of the form, and notify the parent form (if any).
+ *
+ * Application developers will rarely need to call this method directly. It is used internally, by
+ * {@link ngModel.NgModelController#setValidity NgModelController.setValidity()}, to propagate a
+ * control's validity state to the parent `FormController`.
+ *
+ * @param validationErrorKey - Name of the validator. The `validationErrorKey` will be
+ *        assigned to either `error[validationErrorKey]` or `pending[validationErrorKey]` (for
+ *        unfulfilled `asyncValidators`), so that it is available for data-binding. The
+ *        `validationErrorKey` should be in camelCase and will get converted into dash-case for
+ *        class name. Example: `myError` will result in `ng-valid-my-error` and
+ *        `ng-invalid-my-error` classes and can be bound to as `{{ someForm.error.myError }}`.
+ * @param state - Whether the current state is valid (true), invalid (false), pending
+ *        (undefined),  or skipped (null). Pending is used for unfulfilled `asyncValidators`.
+ *        Skipped is used by AngularTS when validators do not run because of parse errors and when
+ *        `asyncValidators` do not run because any of the `validators` failed.
+ * @param controller - The controller whose validity state is
+ *        triggering the change.
+ */
+pub (receiver: FormController) set_validity(validation_error_key: std.js.String.JsString, state: terlan.angular.declarations.types.directive.form.form.PublicValidationState): std.core.Unit.
+
+pub (receiver: FormController) set_native_validity(state: std.core.Option[std.core.Option[Bool]]): std.core.Unit.
+
+pub (receiver: FormController) set_native_validity_without_state(): std.core.Unit.

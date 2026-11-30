@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.core.di.ng_module.ng_module.StoreFactory
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=11826890785347441125
+interface_hash=14889737386933694016
+interface_doc_hash=14889737386933694016
+deps=0

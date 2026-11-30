@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.core.di.ng_module.ng_module.NamedConstructorInjectable
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=15300404246432480824
+interface_hash=17850800978420197611
+interface_doc_hash=17850800978420197611
+deps=0

@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.core.di.internal_injector.Callable
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=10426427596954594395
+interface_hash=2740735196912336495
+interface_doc_hash=2740735196912336495
+deps=0

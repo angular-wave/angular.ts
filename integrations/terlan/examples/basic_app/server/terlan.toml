@@ -1,0 +1,16 @@
+[package]
+name = "angular-ts-todo-server"
+version = "0.1.0"
+namespace = "todo_server"
+
+[build]
+source_roots = ["src"]
+artifact = "terlan-vm"
+
+[web.assets]
+directory = "assets"
+
+[server.tls]
+mode = "internal"
+server_name = "127.0.0.1"
+trust_local = false

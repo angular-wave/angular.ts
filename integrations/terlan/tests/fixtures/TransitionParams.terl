@@ -1,0 +1,42 @@
+module probe.TransitionParams.
+
+import type std.js.Number.{JsNumber}.
+import type std.js.Record.{Record}.
+import type std.js.Unknown.{Unknown}.
+import type std.js.String.{Literal}.
+import type terlan.angular.ng.Transition.{Transition}.
+
+type FromParams = {id: JsNumber}.
+type ToParams = {flag: Bool}.
+type Routes = {terlanOwnRoute: {params: FromParams}, west: {params: ToParams}}.
+type Names = {
+    from: Literal[Atom["terlanOwnRoute"]],
+    to: Literal[Atom["west"]]
+}.
+
+pub from_params(transition: Transition[Routes, Names]): FromParams ->
+    transition.params("from").
+
+pub to_params(transition: Transition[Routes, Names]): ToParams ->
+    transition.params("to").
+
+pub default_params(transition: Transition[Routes, Names]): ToParams ->
+    transition.params().
+
+pub broad_params(transition: Transition[Routes, Names], path: String): Record[Unknown] ->
+    transition.params(path).
+
+type FromKey = Literal[Atom["from"]].
+type ToKey = Literal[Atom["to"]].
+
+pub from_key(transition: Transition[Routes, Names], key: FromKey): FromParams ->
+    transition.params(key).
+
+pub to_key(transition: Transition[Routes, Names], key: ToKey): ToParams ->
+    transition.params(key).
+
+pub computed_key(select_transition: () -> Transition[Routes, Names], select_key: () -> FromKey): FromParams ->
+    select_transition().params(select_key()).
+
+pub mixed_key(transition: Transition[Routes, Names], key: FromKey | ToKey): Record[Unknown] ->
+    transition.params(key).

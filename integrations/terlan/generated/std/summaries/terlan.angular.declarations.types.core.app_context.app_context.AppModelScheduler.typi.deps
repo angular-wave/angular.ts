@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.core.app_context.app_context.AppModelScheduler
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=14610958739119602237
+interface_hash=16446298617180563701
+interface_doc_hash=16446298617180563701
+deps=0

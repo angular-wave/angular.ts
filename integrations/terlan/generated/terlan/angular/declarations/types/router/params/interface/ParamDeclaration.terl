@@ -1,0 +1,355 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind source
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface ParamDeclaration
+ */
+module terlan.angular.declarations.types.router.params.interface.ParamDeclaration.
+
+import type std.core.Unit.{Unit}.
+import type std.core.{Option}.
+import type std.js.String.{JsString}.
+import type std.js.{Unknown}.
+import type terlan.angular.declarations.types.router.params.param_type.{ParamType}.
+import type terlan.angular.literals.{ParamDeclarationArray}.
+
+/**
+ * Configuration for a single Parameter
+ *
+ * In a [[StateDeclaration.params]], each `ParamDeclaration`
+ * defines how a single State Parameter should work.
+ *
+ * #### Example:
+ * ```js
+ * var mystate = {
+ *   template: '<div ng-view/>',
+ *   controller: function() {}
+ *   url: '/mystate/:start?{count:int}',
+ *   params: {
+ *     start: { // <-- ParamDeclaration for `start`
+ *       type: 'date',
+ *       value: new Date(), // <-- Default value
+ *       squash: true,
+ *     },
+ *
+ *     nonUrlParam: { // <-- ParamDeclaration for 'nonUrlParam'
+ *      type: "int",
+ *      array: true,
+ *      value: []
+ *     },
+ *
+ *     count: 0, // <-- Default value for 'param1'
+ *               // (shorthand ParamDeclaration.value)
+ *   }
+ * }
+ * ```
+ */
+pub opaque type ParamDeclaration.
+
+/**
+ * The default value for this parameter.
+ *
+ * Specifies the default value for this parameter.
+ * This implicitly sets this parameter as optional.
+ *
+ * When the router routes to a state and no value is specified for this parameter in the URL or transition,
+ * the default value will be used instead.
+ * If value is a function, it will be injected and invoked, and the return value used.
+ *
+ * Note:  `value: undefined` is treated as though **no default value was specified**, while `value: null` is treated
+ * as **"the default value is null"**.
+ *
+ * ```
+ * // define default values for param1 and param2
+ * params: {
+ *   param1: {
+ *     value: "defaultValue"
+ *   },
+ *   param2: {
+ *     value: "param2Default;
+ *   }
+ * }
+ * ```
+ *
+ * ### Shorthand Declaration
+ *
+ * If you only want to set the default value of the parameter, you may use a shorthand syntax.
+ * In the params map, instead mapping the param name to a full parameter configuration object, simply set map it
+ * to the default parameter value, e.g.:
+ * ```
+ * // Normal (non-shorthand) default value syntax
+ * params: {
+ *   param1: {
+ *     value: "defaultValue"
+ *   },
+ *   param2: {
+ *     value: "param2Default"
+ *   }
+ * }
+ *
+ * // Shorthand default value syntax
+ * params: {
+ *   param1: "defaultValue",
+ *   param2: "param2Default"
+ * }
+ * ```
+ *
+ * This defines a default value for the parameter.
+ * If a parameter value is `undefined`, this default value will be used instead
+ *
+ * ---
+ *
+ * Default: `undefined`
+ */
+pub (receiver: ParamDeclaration) value(): Option[Unknown] ->
+    native.
+
+/**
+ * The parameter's type
+ *
+ * Specifies the [[ParamType]] of the parameter.
+ * Parameter types control the encoding/decoding of parameter values.
+ *
+ * Set this property to the name of parameter's type.
+ * The type must be one of the built-in types.
+ *
+ * Supported built-in types are `string`, `path`, `query`, `hash`, `int`, `bool`, `date`, `json`, and `any`.
+ *
+ * ---
+ *
+ * Default:
+ * - Path parameters (`/:fooParam`): `path`
+ * - Query parameters (`?queryParam`): `query`
+ * - Non-url parameters (`param: { foo: null }`): `any`
+ */
+pub (receiver: ParamDeclaration) type_(): Option[JsString | ParamType] ->
+    native.
+
+/**
+ * The parameter's `array` mode
+ *
+ * Explicitly specifies the array mode of a query parameter. Path parameters
+ * are always treated as single values.
+ *
+ * - If `false`, the parameter value will be treated (encoded/decoded) as a single value
+ * - If `true`, a query parameter value will be treated (encoded/decoded) as an array of values.
+ * - If `auto` (for query parameters only), if multiple values for a single parameter are present
+ * in the URL (e.g.: /foo?bar=1&bar=2&bar=3) then the values are mapped to an array (e.g.:
+ * `{ foo: [ '1', '2', '3' ] }`). However, if only one value is present (e.g.: /foo?bar=1)
+ * then the value is treated as single value (e.g.: { foo: '1' }).
+ *
+ * If you specified a [[type]] for a query parameter, the value will be treated
+ * as an array of the specified [[ParamType]].
+ *
+ * #### Example:
+ * ```js
+ * {
+ *   name: 'foo',
+ *   url: '/foo?arrayParam',
+ *   params: {
+ *     arrayParam: { array: true }
+ *   }
+ * }
+ *
+ * // After the transition, URL should be '/foo?arrayParam=1&arrayParam=2&arrayParam=3'
+ * $state.go("foo", { arrayParam: [ 1, 2, 3 ] });
+ * ```
+ *
+ * @default `false` for path parameters, such as `url: '/foo/:pathParam'`
+ * @default `auto` for query parameters, such as `url: '/foo?queryParam'`
+ * @default `true` for query parameters if the parameter name ends in `[]`, such as `url: '/foo?implicitArrayParam[]'`
+ */
+pub (receiver: ParamDeclaration) array(): Option[Bool | ParamDeclarationArray] ->
+    native.
+
+/**
+ * Squash mode: omit default parameter values in URL
+ *
+ * Configures how a default parameter value is represented in the URL when the current parameter value
+ * is the same as the default value.
+ *
+ * There are three squash settings:
+ *
+ * - `false`: The parameter's default value is not squashed. It is encoded and included in the URL
+ * - `true`: The parameter's default value is omitted from the URL.
+ *    If the parameter is preceeded and followed by slashes in the state's url declaration, then one of those slashes are omitted.
+ *    This can allow for cleaner looking URLs.
+ * - `"&lt;arbitrary string&gt;"`: The parameter's default value is replaced with an arbitrary
+ *    placeholder of your choice.
+ *
+ * #### Example:
+ * ```js
+ * {
+ *   name: 'mystate',
+ *   url: '/mystate/:myparam',
+ *   params: {
+ *     myparam: 'defaultParamValue'
+ *     squash: true
+ *   }
+ * }
+ *
+ * // URL will be `/mystate/`
+ * $state.go('mystate', { myparam: 'defaultParamValue' });
+ *
+ * // URL will be `/mystate/someOtherValue`
+ * $state.go('mystate', { myparam: 'someOtherValue' });
+ * ```
+ *
+ * #### Example:
+ * ```js
+ * {
+ *   name: 'mystate2',
+ *   url: '/mystate2/:myparam2',
+ *   params: {
+ *     myparam2: 'defaultParamValue'
+ *     squash: "~"
+ *   }
+ * }
+ *
+ * // URL will be `/mystate/~`
+ * $state.go('mystate', { myparam2: 'defaultParamValue' });
+ *
+ * // URL will be `/mystate/someOtherValue`
+ * $state.go('mystate', { myparam2: 'someOtherValue' });
+ * ```
+ *
+ * Default: If squash is not set, it uses the configured default squash value. (See [[defaultSquash]]())
+ */
+pub (receiver: ParamDeclaration) squash(): Option[Bool | JsString] ->
+    native.
+
+/**
+ * Dynamic flag
+ *
+ * When `dynamic` is `true`, changes to the parameter value will not cause the state to be entered/exited.
+ * The resolves will not be re-fetched, nor will views be reloaded.
+ *
+ * Normally, if a parameter value changes, the state which declared that the parameter will be reloaded (entered/exited).
+ * When a parameter is `dynamic`, a transition still occurs, but it does not cause the state to exit/enter.
+ *
+ * This can be useful to build UI where the component updates itself when the param values change.
+ * A common scenario where this is useful is searching/paging/sorting.
+ *
+ * ---
+ *
+ * Default: `false`
+ */
+pub (receiver: ParamDeclaration) dynamic(): Option[Bool] ->
+    native.
+
+/**
+ * Disables url-encoding of parameter values
+ *
+ * When `true`, parameter values are not url-encoded.
+ * This is commonly used to allow "slug" urls, with a parameter value including non-semantic slashes.
+ *
+ * #### Example:
+ * ```js
+ * url: '/product/:slug',
+ * params: {
+ *   slug: { type: 'string', raw: true }
+ * }
+ * ```
+ *
+ * This allows a URL parameter of `{ slug: 'camping/tents/awesome_tent' }`
+ * to serialize to `/product/camping/tents/awesome_tent`
+ * instead of `/product/camping%2Ftents%2Fawesome_tent`.
+ *
+ * ---
+ *
+ * ### Decoding warning
+ *
+ * The decoding behavior of raw parameters is not defined.
+ * For example, given a url template such as `/:raw1/:raw2`
+ * the url `/foo/bar/baz/qux/`, there is no way to determine which slashes belong to which params.
+ *
+ * It's generally safe to use a raw parameter at the end of a path, like '/product/:slug'.
+ * However, beware of the characters you allow in your raw parameter values.
+ * Avoid unencoded characters that could disrupt normal URL parsing, such as `?` and `#`.
+ *
+ * ---
+ *
+ * Default: `false`
+ */
+pub (receiver: ParamDeclaration) raw(): Option[Bool] ->
+    native.
+
+/**
+ * Enables/disables inheriting of this parameter's value
+ *
+ * When a transition is run with [[TransitionOptions.inherit]] set to
+ * `true`, the current param values are inherited in the new transition.
+ * However, parameters values which have `inherit: false` set  will *not be inherited*.
+ *
+ * #### Example state :
+ * ```js
+ * var fooState = {
+ *   name: 'foo',
+ *   url: '/:fooId?mode&refresh',
+ *   params: {
+ *     refresh: { inherit: false }
+ *   }
+ * }
+ *
+ * // Set fooId to 123
+ * $state.go('fooState', { fooId: 1234, mode: 'list', refresh: true });
+ * ```
+ *
+ * In the component:
+ * `mode: 'list' is inherited, but refresh: true is not inherited.
+ * // The param values are thus: `{ fooId: 4567, mode: 'list' }`
+ * ```
+ * <a ng-state="'foo'" ng-state-params="{ fooId: 4567 }">4567</a>
+ * ```
+ *
+ * ---
+ *
+ * Default: `true`
+ */
+pub (receiver: ParamDeclaration) inherit(): Option[Bool] ->
+    native.
+
+pub construct(
+    type_: Option[JsString],
+    array: Option[Bool],
+    squash: Option[Bool | JsString],
+    dynamic: Option[Bool],
+    raw: Option[Bool],
+    inherit: Option[Bool],
+): ParamDeclaration ->
+    native.
+
+pub construct_2(
+    value: Option[Unknown],
+    type_: Option[JsString | ParamType],
+    array: Option[Bool | ParamDeclarationArray],
+    squash: Option[Bool | JsString],
+    dynamic: Option[Bool],
+    raw: Option[Bool],
+    inherit: Option[Bool],
+): ParamDeclaration ->
+    native.
+
+pub (receiver: ParamDeclaration) set_type_(value: Option[JsString | ParamType]): Unit ->
+    native.
+
+pub (receiver: ParamDeclaration) set_array(value: Option[Bool | ParamDeclarationArray]): Unit ->
+    native.
+
+pub (receiver: ParamDeclaration) set_squash(value: Option[Bool | JsString]): Unit ->
+    native.
+
+pub (receiver: ParamDeclaration) set_dynamic(value: Option[Bool]): Unit ->
+    native.
+
+pub (receiver: ParamDeclaration) set_raw(value: Option[Bool]): Unit ->
+    native.
+
+pub (receiver: ParamDeclaration) set_inherit(value: Option[Bool]): Unit ->
+    native.

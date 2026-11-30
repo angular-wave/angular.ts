@@ -1,0 +1,17 @@
+module terlan.angular.Runtime.
+
+import std.js.Array.{ToArray}.
+
+import std.js.Array.
+import terlan.angular.ng.Angular.
+
+import type std.js.Object.{Object as JsObject}.
+import type terlan.angular.di.ModuleLike.{ModuleLike}.
+import type terlan.angular.ng.Angular.{Angular}.
+import type terlan.angular.ng.InjectorService.{InjectorService}.
+
+/**
+ * Creates an injector for modules without bootstrapping a document.
+ */
+pub injector(runtime: Angular, modules: List[ModuleLike]): InjectorService[JsObject] ->
+    Angular.injector(runtime, modules.to_array()).

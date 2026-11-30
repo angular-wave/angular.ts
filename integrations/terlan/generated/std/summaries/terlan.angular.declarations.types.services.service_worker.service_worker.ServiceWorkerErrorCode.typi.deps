@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.services.service_worker.service_worker.ServiceWorkerErrorCode
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=17867056195279472999
+interface_hash=3544711912122326819
+interface_doc_hash=3544711912122326819
+deps=0

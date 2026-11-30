@@ -1,0 +1,915 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind summary
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface ProgrammaticViewProperties
+ */
+
+module terlan.angular.ng.ProgrammaticViewProperties.
+
+pub type ProgrammaticViewProperties =
+    terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element].
+
+pub (receiver: ProgrammaticViewProperties) onabort(): std.core.Option[((std.js.Dom.UIEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onanimationcancel(): std.core.Option[((std.js.Dom.AnimationEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onanimationend(): std.core.Option[((std.js.Dom.AnimationEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onanimationiteration(): std.core.Option[((std.js.Dom.AnimationEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onanimationstart(): std.core.Option[((std.js.Dom.AnimationEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onauxclick(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onbeforeinput(): std.core.Option[((std.js.Dom.InputEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onbeforematch(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onbeforetoggle(): std.core.Option[((std.js.Dom.ToggleEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onblur(): std.core.Option[((std.js.Dom.FocusEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) oncancel(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) oncanplay(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) oncanplaythrough(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onchange(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onclick(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onclose(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) oncompositionend(): std.core.Option[((std.js.Dom.CompositionEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) oncompositionstart(): std.core.Option[((std.js.Dom.CompositionEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) oncompositionupdate(): std.core.Option[((std.js.Dom.CompositionEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) oncontextlost(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) oncontextmenu(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) oncontextrestored(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) oncopy(): std.core.Option[((std.js.Dom.ClipboardEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) oncuechange(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) oncut(): std.core.Option[((std.js.Dom.ClipboardEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) ondblclick(): std.core.Option[((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) ondrag(): std.core.Option[((std.js.Dom.DragEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) ondragend(): std.core.Option[((std.js.Dom.DragEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) ondragenter(): std.core.Option[((std.js.Dom.DragEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) ondragleave(): std.core.Option[((std.js.Dom.DragEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) ondragover(): std.core.Option[((std.js.Dom.DragEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) ondragstart(): std.core.Option[((std.js.Dom.DragEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) ondrop(): std.core.Option[((std.js.Dom.DragEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) ondurationchange(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onemptied(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onended(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onerror(): std.core.Option[((std.js.Dom.ErrorEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onfocus(): std.core.Option[((std.js.Dom.FocusEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onfocusin(): std.core.Option[((std.js.Dom.FocusEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onfocusout(): std.core.Option[((std.js.Dom.FocusEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onformdata(): std.core.Option[((std.js.Dom.FormDataEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) ongotpointercapture(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) oninput(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) oninvalid(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onkeydown(): std.core.Option[((std.js.Dom.KeyboardEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onkeypress(): std.core.Option[((std.js.Dom.KeyboardEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onkeyup(): std.core.Option[((std.js.Dom.KeyboardEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onload(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onloadeddata(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onloadedmetadata(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onloadstart(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onlostpointercapture(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onmousedown(): std.core.Option[((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onmouseenter(): std.core.Option[((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onmouseleave(): std.core.Option[((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onmousemove(): std.core.Option[((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onmouseout(): std.core.Option[((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onmouseover(): std.core.Option[((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onmouseup(): std.core.Option[((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onpaste(): std.core.Option[((std.js.Dom.ClipboardEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onpause(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onplay(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onplaying(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onpointercancel(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onpointerdown(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onpointerenter(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onpointerleave(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onpointermove(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onpointerout(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onpointerover(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onpointerrawupdate(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onpointerup(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onprogress(): std.core.Option[((std.js.Dom.ProgressEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onratechange(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onreset(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onresize(): std.core.Option[((std.js.Dom.UIEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onscroll(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onscrollend(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onsecuritypolicyviolation(): std.core.Option[((std.js.Dom.SecurityPolicyViolationEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onseeked(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onseeking(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onselect(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onselectionchange(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onselectstart(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onslotchange(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onstalled(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onsubmit(): std.core.Option[((std.js.Dom.SubmitEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onsuspend(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) ontimeupdate(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) ontoggle(): std.core.Option[((std.js.Dom.ToggleEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) ontouchcancel(): std.core.Option[((std.js.Dom.TouchEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) ontouchend(): std.core.Option[((std.js.Dom.TouchEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) ontouchmove(): std.core.Option[((std.js.Dom.TouchEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) ontouchstart(): std.core.Option[((std.js.Dom.TouchEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) ontransitioncancel(): std.core.Option[((std.js.Dom.TransitionEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) ontransitionend(): std.core.Option[((std.js.Dom.TransitionEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) ontransitionrun(): std.core.Option[((std.js.Dom.TransitionEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) ontransitionstart(): std.core.Option[((std.js.Dom.TransitionEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onvolumechange(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onwaiting(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onwebkitanimationend(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onwebkitanimationiteration(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onwebkitanimationstart(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onwebkittransitionend(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) onwheel(): std.core.Option[((std.js.Dom.WheelEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewProperties) attribute_node(): std.core.Option[(() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number2)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number2].
+
+pub (receiver: ProgrammaticViewProperties) cdata_section_node(): std.core.Option[(() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number4)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number4].
+
+pub (receiver: ProgrammaticViewProperties) comment_node(): std.core.Option[(() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number8)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number8].
+
+pub (receiver: ProgrammaticViewProperties) document_fragment_node(): std.core.Option[(() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number11)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number11].
+
+pub (receiver: ProgrammaticViewProperties) document_node(): std.core.Option[(() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number9)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number9].
+
+pub (receiver: ProgrammaticViewProperties) document_position_contained_by(): std.core.Option[(() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number16)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number16].
+
+pub (receiver: ProgrammaticViewProperties) document_position_contains(): std.core.Option[(() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number8)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number8].
+
+pub (receiver: ProgrammaticViewProperties) document_position_disconnected(): std.core.Option[(() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number1)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number1].
+
+pub (receiver: ProgrammaticViewProperties) document_position_following(): std.core.Option[(() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number4)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number4].
+
+pub (receiver: ProgrammaticViewProperties) document_position_implementation_specific(): std.core.Option[(() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number32)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number32].
+
+pub (receiver: ProgrammaticViewProperties) document_position_preceding(): std.core.Option[(() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number2)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number2].
+
+pub (receiver: ProgrammaticViewProperties) document_type_node(): std.core.Option[(() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number10)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number10].
+
+pub (receiver: ProgrammaticViewProperties) element_node(): std.core.Option[(() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number1)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number1].
+
+pub (receiver: ProgrammaticViewProperties) entity_node(): std.core.Option[(() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number6)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number6].
+
+pub (receiver: ProgrammaticViewProperties) entity_reference_node(): std.core.Option[(() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number5)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number5].
+
+pub (receiver: ProgrammaticViewProperties) notation_node(): std.core.Option[(() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number12)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number12].
+
+pub (receiver: ProgrammaticViewProperties) processing_instruction_node(): std.core.Option[(() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number7)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number7].
+
+pub (receiver: ProgrammaticViewProperties) text_node(): std.core.Option[(() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number3)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number3].
+
+pub (receiver: ProgrammaticViewProperties) aria_active_descendant_element(): std.core.Option[(() -> (std.js.Dom.Element | std.js.Null | std.js.Undefined)) | std.js.Dom.Element | std.js.Null | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_atomic(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_auto_complete(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_braille_label(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_braille_role_description(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_busy(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_checked(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_col_count(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_col_index(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_col_index_text(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_col_span(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_controls_elements(): std.core.Option[(() -> (std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined)) | std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_current(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_described_by_elements(): std.core.Option[(() -> (std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined)) | std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_description(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_details_elements(): std.core.Option[(() -> (std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined)) | std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_disabled(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_error_message_elements(): std.core.Option[(() -> (std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined)) | std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_expanded(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_flow_to_elements(): std.core.Option[(() -> (std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined)) | std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_has_popup(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_hidden(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_invalid(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_key_shortcuts(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_label(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_labelled_by_elements(): std.core.Option[(() -> (std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined)) | std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_level(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_live(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_modal(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_multi_line(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_multi_selectable(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_orientation(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_owns_elements(): std.core.Option[(() -> (std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined)) | std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_placeholder(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_pos_in_set(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_pressed(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_read_only(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_relevant(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_required(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_role_description(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_row_count(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_row_index(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_row_index_text(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_row_span(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_selected(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_set_size(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_sort(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_value_max(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_value_min(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_value_now(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) aria_value_text(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) assigned_slot(): std.core.Option[(() -> (std.js.Dom.HTMLSlotElement | std.js.Null | std.js.Undefined)) | std.js.Dom.HTMLSlotElement | std.js.Null | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) attributes(): std.core.Option[(() -> (std.js.Dom.NamedNodeMap | std.js.Null | std.js.Undefined)) | std.js.Dom.NamedNodeMap | std.js.Null | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) base_uri(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) child_element_count(): std.core.Option[(() -> (std.js.Null | std.js.Number.JsNumber | std.js.Undefined)) | std.js.Null | std.js.Number.JsNumber | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) child_nodes(): std.core.Option[(() -> (std.js.Dom.NodeListOf[std.js.Dom.ChildNode] | std.js.Null | std.js.Undefined)) | std.js.Dom.NodeListOf[std.js.Dom.ChildNode] | std.js.Null | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) children(): std.core.Option[(() -> (std.js.Dom.HTMLCollection | std.js.Null | std.js.Undefined)) | std.js.Dom.HTMLCollection | std.js.Null | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) class(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) class_list(): std.core.Option[(() -> (std.js.Dom.DOMTokenList | std.js.Null | std.js.Undefined)) | std.js.Dom.DOMTokenList | std.js.Null | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) class_name(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) client_height(): std.core.Option[(() -> (std.js.Null | std.js.Number.JsNumber | std.js.Undefined)) | std.js.Null | std.js.Number.JsNumber | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) client_left(): std.core.Option[(() -> (std.js.Null | std.js.Number.JsNumber | std.js.Undefined)) | std.js.Null | std.js.Number.JsNumber | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) client_top(): std.core.Option[(() -> (std.js.Null | std.js.Number.JsNumber | std.js.Undefined)) | std.js.Null | std.js.Number.JsNumber | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) client_width(): std.core.Option[(() -> (std.js.Null | std.js.Number.JsNumber | std.js.Undefined)) | std.js.Null | std.js.Number.JsNumber | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) current_css_zoom(): std.core.Option[(() -> (std.js.Null | std.js.Number.JsNumber | std.js.Undefined)) | std.js.Null | std.js.Number.JsNumber | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) first_child(): std.core.Option[(() -> (std.js.Dom.ChildNode | std.js.Null | std.js.Undefined)) | std.js.Dom.ChildNode | std.js.Null | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) first_element_child(): std.core.Option[(() -> (std.js.Dom.Element | std.js.Null | std.js.Undefined)) | std.js.Dom.Element | std.js.Null | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) id(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) inner_html(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) is(): std.core.Option[std.js.String.JsString].
+
+pub (receiver: ProgrammaticViewProperties) is_connected(): std.core.Option[(() -> (Bool | std.js.Null | std.js.Undefined)) | Bool | std.js.Null | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) last_child(): std.core.Option[(() -> (std.js.Dom.ChildNode | std.js.Null | std.js.Undefined)) | std.js.Dom.ChildNode | std.js.Null | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) last_element_child(): std.core.Option[(() -> (std.js.Dom.Element | std.js.Null | std.js.Undefined)) | std.js.Dom.Element | std.js.Null | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) local_name(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) namespace_uri(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) next_element_sibling(): std.core.Option[(() -> (std.js.Dom.Element | std.js.Null | std.js.Undefined)) | std.js.Dom.Element | std.js.Null | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) next_sibling(): std.core.Option[(() -> (std.js.Dom.ChildNode | std.js.Null | std.js.Undefined)) | std.js.Dom.ChildNode | std.js.Null | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) node_name(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) node_type(): std.core.Option[(() -> (std.js.Null | std.js.Number.JsNumber | std.js.Undefined)) | std.js.Null | std.js.Number.JsNumber | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) node_value(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) onfullscreenchange(): std.core.Option[(() -> (std.js.Null | std.js.Undefined | terlan.angular.callbacks.ReceiverFunction1[std.js.Dom.Element, std.js.Dom.Event, std.js.Unknown])) | std.js.Null | std.js.Undefined | terlan.angular.callbacks.ReceiverFunction1[std.js.Dom.Element, std.js.Dom.Event, std.js.Unknown]].
+
+pub (receiver: ProgrammaticViewProperties) onfullscreenerror(): std.core.Option[(() -> (std.js.Null | std.js.Undefined | terlan.angular.callbacks.ReceiverFunction1[std.js.Dom.Element, std.js.Dom.Event, std.js.Unknown])) | std.js.Null | std.js.Undefined | terlan.angular.callbacks.ReceiverFunction1[std.js.Dom.Element, std.js.Dom.Event, std.js.Unknown]].
+
+pub (receiver: ProgrammaticViewProperties) outer_html(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) owner_document(): std.core.Option[(() -> (std.js.Dom.Document | std.js.Null | std.js.Undefined)) | std.js.Dom.Document | std.js.Null | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) parent_element(): std.core.Option[(() -> (std.js.Dom.HTMLElement | std.js.Null | std.js.Undefined)) | std.js.Dom.HTMLElement | std.js.Null | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) parent_node(): std.core.Option[(() -> (std.js.Dom.ParentNode | std.js.Null | std.js.Undefined)) | std.js.Dom.ParentNode | std.js.Null | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) part(): std.core.Option[(() -> (std.js.Dom.DOMTokenList | std.js.Null | std.js.Undefined)) | std.js.Dom.DOMTokenList | std.js.Null | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) prefix(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) previous_element_sibling(): std.core.Option[(() -> (std.js.Dom.Element | std.js.Null | std.js.Undefined)) | std.js.Dom.Element | std.js.Null | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) previous_sibling(): std.core.Option[(() -> (std.js.Dom.ChildNode | std.js.Null | std.js.Undefined)) | std.js.Dom.ChildNode | std.js.Null | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) role(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) scroll_height(): std.core.Option[(() -> (std.js.Null | std.js.Number.JsNumber | std.js.Undefined)) | std.js.Null | std.js.Number.JsNumber | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) scroll_left(): std.core.Option[(() -> (std.js.Null | std.js.Number.JsNumber | std.js.Undefined)) | std.js.Null | std.js.Number.JsNumber | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) scroll_top(): std.core.Option[(() -> (std.js.Null | std.js.Number.JsNumber | std.js.Undefined)) | std.js.Null | std.js.Number.JsNumber | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) scroll_width(): std.core.Option[(() -> (std.js.Null | std.js.Number.JsNumber | std.js.Undefined)) | std.js.Null | std.js.Number.JsNumber | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) shadow_root(): std.core.Option[(() -> (std.js.Dom.ShadowRoot | std.js.Null | std.js.Undefined)) | std.js.Dom.ShadowRoot | std.js.Null | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) slot(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) tag_name(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) text_content(): std.core.Option[(() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined].
+
+pub (receiver: ProgrammaticViewProperties) get_aria_index(key_fragment: std.js.String.JsString): ((() -> (Bool | std.js.BigInt | std.js.Null | std.js.Number.JsNumber | std.js.String.JsString | std.js.Undefined)) | Bool | std.js.BigInt | std.js.Null | std.js.Number.JsNumber | std.js.String.JsString | std.js.Undefined).
+
+pub (receiver: ProgrammaticViewProperties) set_aria_index(key_fragment: std.js.String.JsString, value: (() -> (Bool | std.js.BigInt | std.js.Null | std.js.Number.JsNumber | std.js.String.JsString | std.js.Undefined)) | Bool | std.js.BigInt | std.js.Null | std.js.Number.JsNumber | std.js.String.JsString | std.js.Undefined): std.core.Unit.
+
+pub (receiver: ProgrammaticViewProperties) get_data_index(key_fragment: std.js.String.JsString): ((() -> (Bool | std.js.BigInt | std.js.Null | std.js.Number.JsNumber | std.js.String.JsString | std.js.Undefined)) | Bool | std.js.BigInt | std.js.Null | std.js.Number.JsNumber | std.js.String.JsString | std.js.Undefined).
+
+pub (receiver: ProgrammaticViewProperties) set_data_index(key_fragment: std.js.String.JsString, value: (() -> (Bool | std.js.BigInt | std.js.Null | std.js.Number.JsNumber | std.js.String.JsString | std.js.Undefined)) | Bool | std.js.BigInt | std.js.Null | std.js.Number.JsNumber | std.js.String.JsString | std.js.Undefined): std.core.Unit.
+
+pub with_onabort(value: ((std.js.Dom.UIEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onanimationcancel(value: ((std.js.Dom.AnimationEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onanimationend(value: ((std.js.Dom.AnimationEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onanimationiteration(value: ((std.js.Dom.AnimationEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onanimationstart(value: ((std.js.Dom.AnimationEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onauxclick(value: ((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onbeforeinput(value: ((std.js.Dom.InputEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onbeforematch(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onbeforetoggle(value: ((std.js.Dom.ToggleEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onblur(value: ((std.js.Dom.FocusEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_oncancel(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_oncanplay(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_oncanplaythrough(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onchange(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onclick(value: ((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onclose(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_oncompositionend(value: ((std.js.Dom.CompositionEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_oncompositionstart(value: ((std.js.Dom.CompositionEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_oncompositionupdate(value: ((std.js.Dom.CompositionEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_oncontextlost(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_oncontextmenu(value: ((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_oncontextrestored(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_oncopy(value: ((std.js.Dom.ClipboardEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_oncuechange(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_oncut(value: ((std.js.Dom.ClipboardEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_ondblclick(value: ((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_ondrag(value: ((std.js.Dom.DragEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_ondragend(value: ((std.js.Dom.DragEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_ondragenter(value: ((std.js.Dom.DragEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_ondragleave(value: ((std.js.Dom.DragEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_ondragover(value: ((std.js.Dom.DragEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_ondragstart(value: ((std.js.Dom.DragEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_ondrop(value: ((std.js.Dom.DragEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_ondurationchange(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onemptied(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onended(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onerror(value: ((std.js.Dom.ErrorEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onfocus(value: ((std.js.Dom.FocusEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onfocusin(value: ((std.js.Dom.FocusEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onfocusout(value: ((std.js.Dom.FocusEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onformdata(value: ((std.js.Dom.FormDataEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_ongotpointercapture(value: ((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_oninput(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_oninvalid(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onkeydown(value: ((std.js.Dom.KeyboardEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onkeypress(value: ((std.js.Dom.KeyboardEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onkeyup(value: ((std.js.Dom.KeyboardEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onload(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onloadeddata(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onloadedmetadata(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onloadstart(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onlostpointercapture(value: ((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onmousedown(value: ((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onmouseenter(value: ((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onmouseleave(value: ((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onmousemove(value: ((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onmouseout(value: ((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onmouseover(value: ((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onmouseup(value: ((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onpaste(value: ((std.js.Dom.ClipboardEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onpause(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onplay(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onplaying(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onpointercancel(value: ((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onpointerdown(value: ((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onpointerenter(value: ((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onpointerleave(value: ((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onpointermove(value: ((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onpointerout(value: ((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onpointerover(value: ((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onpointerrawupdate(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onpointerup(value: ((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onprogress(value: ((std.js.Dom.ProgressEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onratechange(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onreset(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onresize(value: ((std.js.Dom.UIEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onscroll(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onscrollend(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onsecuritypolicyviolation(value: ((std.js.Dom.SecurityPolicyViolationEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onseeked(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onseeking(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onselect(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onselectionchange(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onselectstart(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onslotchange(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onstalled(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onsubmit(value: ((std.js.Dom.SubmitEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onsuspend(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_ontimeupdate(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_ontoggle(value: ((std.js.Dom.ToggleEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_ontouchcancel(value: ((std.js.Dom.TouchEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_ontouchend(value: ((std.js.Dom.TouchEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_ontouchmove(value: ((std.js.Dom.TouchEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_ontouchstart(value: ((std.js.Dom.TouchEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_ontransitioncancel(value: ((std.js.Dom.TransitionEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_ontransitionend(value: ((std.js.Dom.TransitionEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_ontransitionrun(value: ((std.js.Dom.TransitionEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_ontransitionstart(value: ((std.js.Dom.TransitionEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onvolumechange(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onwaiting(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onwebkitanimationend(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onwebkitanimationiteration(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onwebkitanimationstart(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onwebkittransitionend(value: ((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onwheel(value: ((std.js.Dom.WheelEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_attribute_node(value: (() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number2)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number2): ProgrammaticViewProperties.
+
+pub with_cdata_section_node(value: (() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number4)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number4): ProgrammaticViewProperties.
+
+pub with_comment_node(value: (() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number8)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number8): ProgrammaticViewProperties.
+
+pub with_document_fragment_node(value: (() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number11)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number11): ProgrammaticViewProperties.
+
+pub with_document_node(value: (() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number9)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number9): ProgrammaticViewProperties.
+
+pub with_document_position_contained_by(value: (() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number16)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number16): ProgrammaticViewProperties.
+
+pub with_document_position_contains(value: (() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number8)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number8): ProgrammaticViewProperties.
+
+pub with_document_position_disconnected(value: (() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number1)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number1): ProgrammaticViewProperties.
+
+pub with_document_position_following(value: (() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number4)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number4): ProgrammaticViewProperties.
+
+pub with_document_position_implementation_specific(value: (() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number32)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number32): ProgrammaticViewProperties.
+
+pub with_document_position_preceding(value: (() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number2)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number2): ProgrammaticViewProperties.
+
+pub with_document_type_node(value: (() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number10)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number10): ProgrammaticViewProperties.
+
+pub with_element_node(value: (() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number1)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number1): ProgrammaticViewProperties.
+
+pub with_entity_node(value: (() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number6)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number6): ProgrammaticViewProperties.
+
+pub with_entity_reference_node(value: (() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number5)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number5): ProgrammaticViewProperties.
+
+pub with_notation_node(value: (() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number12)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number12): ProgrammaticViewProperties.
+
+pub with_processing_instruction_node(value: (() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number7)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number7): ProgrammaticViewProperties.
+
+pub with_text_node(value: (() -> (std.js.Null | std.js.Undefined | terlan.angular.literals.Number3)) | std.js.Null | std.js.Undefined | terlan.angular.literals.Number3): ProgrammaticViewProperties.
+
+pub with_aria_active_descendant_element(value: (() -> (std.js.Dom.Element | std.js.Null | std.js.Undefined)) | std.js.Dom.Element | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_atomic(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_auto_complete(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_braille_label(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_braille_role_description(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_busy(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_checked(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_col_count(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_col_index(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_col_index_text(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_col_span(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_controls_elements(value: (() -> (std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined)) | std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_current(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_described_by_elements(value: (() -> (std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined)) | std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_description(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_details_elements(value: (() -> (std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined)) | std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_disabled(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_error_message_elements(value: (() -> (std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined)) | std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_expanded(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_flow_to_elements(value: (() -> (std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined)) | std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_has_popup(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_hidden(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_invalid(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_key_shortcuts(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_label(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_labelled_by_elements(value: (() -> (std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined)) | std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_level(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_live(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_modal(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_multi_line(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_multi_selectable(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_orientation(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_owns_elements(value: (() -> (std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined)) | std.js.Null | std.js.ReadonlyArray[std.js.Dom.Element] | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_placeholder(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_pos_in_set(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_pressed(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_read_only(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_relevant(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_required(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_role_description(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_row_count(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_row_index(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_row_index_text(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_row_span(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_selected(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_set_size(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_sort(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_value_max(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_value_min(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_value_now(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_aria_value_text(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_assigned_slot(value: (() -> (std.js.Dom.HTMLSlotElement | std.js.Null | std.js.Undefined)) | std.js.Dom.HTMLSlotElement | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_attributes(value: (() -> (std.js.Dom.NamedNodeMap | std.js.Null | std.js.Undefined)) | std.js.Dom.NamedNodeMap | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_base_uri(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_child_element_count(value: (() -> (std.js.Null | std.js.Number.JsNumber | std.js.Undefined)) | std.js.Null | std.js.Number.JsNumber | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_child_nodes(value: (() -> (std.js.Dom.NodeListOf[std.js.Dom.ChildNode] | std.js.Null | std.js.Undefined)) | std.js.Dom.NodeListOf[std.js.Dom.ChildNode] | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_children(value: (() -> (std.js.Dom.HTMLCollection | std.js.Null | std.js.Undefined)) | std.js.Dom.HTMLCollection | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_class(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_class_list(value: (() -> (std.js.Dom.DOMTokenList | std.js.Null | std.js.Undefined)) | std.js.Dom.DOMTokenList | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_class_name(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_client_height(value: (() -> (std.js.Null | std.js.Number.JsNumber | std.js.Undefined)) | std.js.Null | std.js.Number.JsNumber | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_client_left(value: (() -> (std.js.Null | std.js.Number.JsNumber | std.js.Undefined)) | std.js.Null | std.js.Number.JsNumber | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_client_top(value: (() -> (std.js.Null | std.js.Number.JsNumber | std.js.Undefined)) | std.js.Null | std.js.Number.JsNumber | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_client_width(value: (() -> (std.js.Null | std.js.Number.JsNumber | std.js.Undefined)) | std.js.Null | std.js.Number.JsNumber | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_current_css_zoom(value: (() -> (std.js.Null | std.js.Number.JsNumber | std.js.Undefined)) | std.js.Null | std.js.Number.JsNumber | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_first_child(value: (() -> (std.js.Dom.ChildNode | std.js.Null | std.js.Undefined)) | std.js.Dom.ChildNode | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_first_element_child(value: (() -> (std.js.Dom.Element | std.js.Null | std.js.Undefined)) | std.js.Dom.Element | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_id(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_inner_html(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_is(value: std.js.String.JsString): ProgrammaticViewProperties.
+
+pub with_is_connected(value: (() -> (Bool | std.js.Null | std.js.Undefined)) | Bool | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_last_child(value: (() -> (std.js.Dom.ChildNode | std.js.Null | std.js.Undefined)) | std.js.Dom.ChildNode | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_last_element_child(value: (() -> (std.js.Dom.Element | std.js.Null | std.js.Undefined)) | std.js.Dom.Element | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_local_name(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_namespace_uri(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_next_element_sibling(value: (() -> (std.js.Dom.Element | std.js.Null | std.js.Undefined)) | std.js.Dom.Element | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_next_sibling(value: (() -> (std.js.Dom.ChildNode | std.js.Null | std.js.Undefined)) | std.js.Dom.ChildNode | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_node_name(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_node_type(value: (() -> (std.js.Null | std.js.Number.JsNumber | std.js.Undefined)) | std.js.Null | std.js.Number.JsNumber | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_node_value(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_onfullscreenchange(value: (() -> (std.js.Null | std.js.Undefined | terlan.angular.callbacks.ReceiverFunction1[std.js.Dom.Element, std.js.Dom.Event, std.js.Unknown])) | std.js.Null | std.js.Undefined | terlan.angular.callbacks.ReceiverFunction1[std.js.Dom.Element, std.js.Dom.Event, std.js.Unknown]): ProgrammaticViewProperties.
+
+pub with_onfullscreenerror(value: (() -> (std.js.Null | std.js.Undefined | terlan.angular.callbacks.ReceiverFunction1[std.js.Dom.Element, std.js.Dom.Event, std.js.Unknown])) | std.js.Null | std.js.Undefined | terlan.angular.callbacks.ReceiverFunction1[std.js.Dom.Element, std.js.Dom.Event, std.js.Unknown]): ProgrammaticViewProperties.
+
+pub with_outer_html(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_owner_document(value: (() -> (std.js.Dom.Document | std.js.Null | std.js.Undefined)) | std.js.Dom.Document | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_parent_element(value: (() -> (std.js.Dom.HTMLElement | std.js.Null | std.js.Undefined)) | std.js.Dom.HTMLElement | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_parent_node(value: (() -> (std.js.Dom.ParentNode | std.js.Null | std.js.Undefined)) | std.js.Dom.ParentNode | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_part(value: (() -> (std.js.Dom.DOMTokenList | std.js.Null | std.js.Undefined)) | std.js.Dom.DOMTokenList | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_prefix(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_previous_element_sibling(value: (() -> (std.js.Dom.Element | std.js.Null | std.js.Undefined)) | std.js.Dom.Element | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_previous_sibling(value: (() -> (std.js.Dom.ChildNode | std.js.Null | std.js.Undefined)) | std.js.Dom.ChildNode | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_role(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_scroll_height(value: (() -> (std.js.Null | std.js.Number.JsNumber | std.js.Undefined)) | std.js.Null | std.js.Number.JsNumber | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_scroll_left(value: (() -> (std.js.Null | std.js.Number.JsNumber | std.js.Undefined)) | std.js.Null | std.js.Number.JsNumber | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_scroll_top(value: (() -> (std.js.Null | std.js.Number.JsNumber | std.js.Undefined)) | std.js.Null | std.js.Number.JsNumber | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_scroll_width(value: (() -> (std.js.Null | std.js.Number.JsNumber | std.js.Undefined)) | std.js.Null | std.js.Number.JsNumber | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_shadow_root(value: (() -> (std.js.Dom.ShadowRoot | std.js.Null | std.js.Undefined)) | std.js.Dom.ShadowRoot | std.js.Null | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_slot(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_tag_name(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub with_text_content(value: (() -> (std.js.Null | std.js.String.JsString | std.js.Undefined)) | std.js.Null | std.js.String.JsString | std.js.Undefined): ProgrammaticViewProperties.
+
+pub empty(): ProgrammaticViewProperties.

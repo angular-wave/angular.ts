@@ -1,0 +1,8 @@
+module=terlan.angular.ng.BindingPolicyConfig
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=18380485742437107642
+interface_hash=8308095956951124373
+interface_doc_hash=8308095956951124373
+deps=0

@@ -1,0 +1,46 @@
+module probe.TypedRouting.
+
+import probe.recipe.{ProbeComputedState, ProbeComputedStateProjectedRouteParams, ProbeRouteInjector, ProbeTypedHomeHref, ProbeTypedState, ProbeTypedStateTypedDetailsParams, ProbeTypedStateTypedFilterParams}.
+import std.core.Option.{None, Some}.
+import std.js.Intersection.
+import terlan.angular.literals.ProbeTypedHomeHrefStateOrName.
+import type probe.recipe.{ProbeComputedState, ProbeRouteInjector, ProbeTypedState, ProjectedRouteId}.
+import type std.core.Option.{Option}.
+import type std.js.{Promise, Undefined}.
+import type terlan.angular.ng.{RouteContract, StateDeclaration, TransitionRouteContract}.
+
+type TransitionRoutes = {typedHome: RouteContract, typedDetails: RouteContract}.
+
+pub typed_state(injector: ProbeRouteInjector): ProbeTypedState ->
+    injector.get_state().right().
+
+pub route_endpoints(contract: TransitionRouteContract[TransitionRoutes]): {String, String} ->
+    {contract.from_().as_string(), contract.to().as_string()}.
+
+pub select_home(contract: TransitionRouteContract[TransitionRoutes]): String ->
+    contract.set_to("typedHome");
+    contract.to().as_string().
+
+pub href_details(state: ProbeTypedState, id: String): Option[String] ->
+    state.href("typedDetails", ProbeTypedStateTypedDetailsParams.construct(id)).
+
+pub href_details_explicit_option(state: ProbeTypedState, id: String): Option[String] ->
+    state.href("typedDetails", ProbeTypedStateTypedDetailsParams.construct(id), None).
+
+pub href_filter(state: ProbeTypedState, term: Option[String]): Option[String] ->
+    state.href("typedFilter", Some(ProbeTypedStateTypedFilterParams.construct(term))).
+
+pub href_without_filter(state: ProbeTypedState): Option[String] ->
+    state.href("typedFilter").
+
+pub href_home(state: ProbeTypedState): Option[String] ->
+    ProbeTypedHomeHref.invoke(state, ProbeTypedHomeHrefStateOrName.typed_home(), None, None).
+
+pub href_computed(state: ProbeComputedState, id: ProjectedRouteId): Option[String] ->
+    state.href("projectedRoute", ProbeComputedStateProjectedRouteParams.construct(id)).
+
+pub prefetch_details(state: ProbeTypedState, id: String): Promise[Unit] ->
+    state.prefetch("typedDetails", ProbeTypedStateTypedDetailsParams.construct(id)).
+
+pub go_details(state: ProbeTypedState, id: String): Promise[StateDeclaration | Undefined] ->
+    state.go("typedDetails", ProbeTypedStateTypedDetailsParams.construct(id)).as_promise().

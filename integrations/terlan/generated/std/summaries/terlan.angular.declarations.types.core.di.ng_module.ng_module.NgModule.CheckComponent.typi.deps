@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.CheckComponent
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=13003124901355059850
+interface_hash=12775970878961757577
+interface_doc_hash=12775970878961757577
+deps=0

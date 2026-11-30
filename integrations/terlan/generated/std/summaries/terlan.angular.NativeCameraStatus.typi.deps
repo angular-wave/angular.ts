@@ -1,0 +1,8 @@
+module=terlan.angular.NativeCameraStatus
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=11744745941058267893
+interface_hash=3662633683851230401
+interface_doc_hash=3662633683851230401
+deps=0

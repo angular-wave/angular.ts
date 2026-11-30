@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.index.NativeCapabilityEventPayload
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=4619377086617344376
+interface_hash=11883746584632654643
+interface_doc_hash=11883746584632654643
+deps=0

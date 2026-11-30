@@ -1,0 +1,8 @@
+module=terlan.angular.ng.TransitionsService.HookMatchCriteria
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=6549809389619722609
+interface_hash=12752079234197422107
+interface_doc_hash=12752079234197422107
+deps=0

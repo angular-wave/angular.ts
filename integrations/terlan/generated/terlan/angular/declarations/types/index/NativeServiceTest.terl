@@ -1,0 +1,933 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind test
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface NativeService
+ */
+module terlan.angular.declarations.types.index.NativeServiceTest.
+
+import type std.core.{Option, Unit}.
+import type std.js.String.{JsString}.
+import type std.js.{Promise, Undefined, Unknown}.
+import type terlan.angular.declarations.types.index.NativeService.
+import type terlan.angular.declarations.types.runtime.native_capability_contracts.{NativeBiometricStatus, NativeCameraCaptureResult, NativeCameraStatus, NativeClipboardContent, NativeClipboardWriteParameters, NativeClipboardWriteResult, NativeConnectivityStatus, NativeCredentialClearResult, NativeCredentialCreatePasskeyParameters, NativeCredentialCreatePasskeyResult, NativeCredentialCreatePasswordParameters, NativeCredentialCreatePasswordResult, NativeCredentialGetParameters, NativeCredentialResult, NativeCredentialStatus, NativeFileOpenParameters, NativeFileOpenResult, NativeFileStatus, NativeFileUploadParameters, NativeFileUploadResult, NativeGeolocationPosition, NativeGeolocationStatus, NativeHapticParameters, NativeHapticResult, NativeIntentParameters, NativeLifecycleStatus, NativeMediaLoadParameters, NativeMediaSeekParameters, NativeMediaStatus, NativeNavigationPopResult, NativeNavigationRouteParameters, NativeNavigationRouteResult, NativeNavigationStatus, NativeNotificationStatus, NativeOpenResult, NativePermissionParameters, NativePermissionStatus, NativePlatformStatus, NativeShareParameters, NativeWindowStatus}.
+import type terlan.angular.declarations.types.services.native_.native_.{NativeCallOptions, NativeEventHandler}.
+
+pub available_typechecks(receiver: NativeService): Bool ->
+    receiver.available().
+
+pub capabilities_typechecks(
+    receiver: NativeService,
+): terlan.angular.records.ReadonlyDictionary[std.js.ReadonlyArray[JsString]] ->
+    receiver.capabilities().
+
+pub protocol_version_typechecks(receiver: NativeService): std.js.Number.JsNumber ->
+    receiver.protocol_version().
+
+pub call_typechecks[TResult](
+    receiver: NativeService,
+    target_: JsString,
+    method: JsString,
+    params: Option[Unknown],
+    options: Option[NativeCallOptions],
+): Promise[TResult] ->
+    receiver.call(target_, method, params, options).
+
+pub receive_typechecks(receiver: NativeService, message: std.js.Object | JsString): Unit ->
+    receiver.receive(message).
+
+pub on_typechecks[TData](
+    receiver: NativeService,
+    target_: JsString,
+    event: JsString,
+    handler: NativeEventHandler[TData],
+): (() -> Unit) ->
+    receiver.on(target_, event, handler).
+
+pub supports_typechecks(receiver: NativeService, target_: JsString, method: Option[JsString]): Bool ->
+    receiver.supports(target_, method).
+
+pub dispose_typechecks(receiver: NativeService): Unit ->
+    receiver.dispose().
+
+pub call_biometrics_status_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeBiometricStatus] ->
+    receiver.call_biometrics_status(params, options).
+
+pub call_camera_capture_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeCameraCaptureResult] ->
+    receiver.call_camera_capture(params, options).
+
+pub call_camera_status_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeCameraStatus] ->
+    receiver.call_camera_status(params, options).
+
+pub call_clipboard_read_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeClipboardContent] ->
+    receiver.call_clipboard_read(params, options).
+
+pub call_clipboard_write_typechecks(
+    receiver: NativeService,
+    params: Option[NativeClipboardWriteParameters],
+    options: Option[NativeCallOptions],
+): Promise[NativeClipboardWriteResult] ->
+    receiver.call_clipboard_write(params, options).
+
+pub call_connectivity_status_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeConnectivityStatus] ->
+    receiver.call_connectivity_status(params, options).
+
+pub call_connectivity_unwatch_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeConnectivityStatus] ->
+    receiver.call_connectivity_unwatch(params, options).
+
+pub call_connectivity_watch_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeConnectivityStatus] ->
+    receiver.call_connectivity_watch(params, options).
+
+pub call_credentials_clear_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeCredentialClearResult] ->
+    receiver.call_credentials_clear(params, options).
+
+pub call_credentials_create_passkey_typechecks(
+    receiver: NativeService,
+    params: Option[NativeCredentialCreatePasskeyParameters],
+    options: Option[NativeCallOptions],
+): Promise[NativeCredentialCreatePasskeyResult] ->
+    receiver.call_credentials_create_passkey(params, options).
+
+pub call_credentials_create_password_typechecks(
+    receiver: NativeService,
+    params: Option[NativeCredentialCreatePasswordParameters],
+    options: Option[NativeCallOptions],
+): Promise[NativeCredentialCreatePasswordResult] ->
+    receiver.call_credentials_create_password(params, options).
+
+pub call_credentials_get_typechecks(
+    receiver: NativeService,
+    params: Option[NativeCredentialGetParameters],
+    options: Option[NativeCallOptions],
+): Promise[NativeCredentialResult] ->
+    receiver.call_credentials_get(params, options).
+
+pub call_credentials_status_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeCredentialStatus] ->
+    receiver.call_credentials_status(params, options).
+
+pub call_files_open_typechecks(
+    receiver: NativeService,
+    params: Option[NativeFileOpenParameters],
+    options: Option[NativeCallOptions],
+): Promise[NativeFileOpenResult] ->
+    receiver.call_files_open(params, options).
+
+pub call_files_status_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeFileStatus] ->
+    receiver.call_files_status(params, options).
+
+pub call_files_upload_typechecks(
+    receiver: NativeService,
+    params: Option[NativeFileUploadParameters],
+    options: Option[NativeCallOptions],
+): Promise[NativeFileUploadResult] ->
+    receiver.call_files_upload(params, options).
+
+pub call_geolocation_current_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeGeolocationPosition] ->
+    receiver.call_geolocation_current(params, options).
+
+pub call_geolocation_status_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeGeolocationStatus] ->
+    receiver.call_geolocation_status(params, options).
+
+pub call_haptics_perform_typechecks(
+    receiver: NativeService,
+    params: Option[NativeHapticParameters],
+    options: Option[NativeCallOptions],
+): Promise[NativeHapticResult] ->
+    receiver.call_haptics_perform(params, options).
+
+pub call_intents_open_typechecks(
+    receiver: NativeService,
+    params: Option[NativeIntentParameters],
+    options: Option[NativeCallOptions],
+): Promise[NativeOpenResult] ->
+    receiver.call_intents_open(params, options).
+
+pub call_lifecycle_status_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeLifecycleStatus] ->
+    receiver.call_lifecycle_status(params, options).
+
+pub call_lifecycle_unwatch_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeLifecycleStatus] ->
+    receiver.call_lifecycle_unwatch(params, options).
+
+pub call_lifecycle_watch_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeLifecycleStatus] ->
+    receiver.call_lifecycle_watch(params, options).
+
+pub call_media_load_typechecks(
+    receiver: NativeService,
+    params: Option[NativeMediaLoadParameters],
+    options: Option[NativeCallOptions],
+): Promise[NativeMediaStatus] ->
+    receiver.call_media_load(params, options).
+
+pub call_media_pause_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeMediaStatus] ->
+    receiver.call_media_pause(params, options).
+
+pub call_media_play_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeMediaStatus] ->
+    receiver.call_media_play(params, options).
+
+pub call_media_release_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeMediaStatus] ->
+    receiver.call_media_release(params, options).
+
+pub call_media_seek_typechecks(
+    receiver: NativeService,
+    params: Option[NativeMediaSeekParameters],
+    options: Option[NativeCallOptions],
+): Promise[NativeMediaStatus] ->
+    receiver.call_media_seek(params, options).
+
+pub call_media_status_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeMediaStatus] ->
+    receiver.call_media_status(params, options).
+
+pub call_media_stop_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeMediaStatus] ->
+    receiver.call_media_stop(params, options).
+
+pub call_navigation_deep_link_typechecks(
+    receiver: NativeService,
+    params: Option[NativeNavigationRouteParameters],
+    options: Option[NativeCallOptions],
+): Promise[NativeNavigationRouteResult] ->
+    receiver.call_navigation_deep_link(params, options).
+
+pub call_navigation_external_typechecks(
+    receiver: NativeService,
+    params: Option[NativeIntentParameters],
+    options: Option[NativeCallOptions],
+): Promise[NativeOpenResult] ->
+    receiver.call_navigation_external(params, options).
+
+pub call_navigation_modal_typechecks(
+    receiver: NativeService,
+    params: Option[NativeNavigationRouteParameters],
+    options: Option[NativeCallOptions],
+): Promise[NativeNavigationRouteResult] ->
+    receiver.call_navigation_modal(params, options).
+
+pub call_navigation_pop_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeNavigationPopResult] ->
+    receiver.call_navigation_pop(params, options).
+
+pub call_navigation_push_typechecks(
+    receiver: NativeService,
+    params: Option[NativeNavigationRouteParameters],
+    options: Option[NativeCallOptions],
+): Promise[NativeNavigationRouteResult] ->
+    receiver.call_navigation_push(params, options).
+
+pub call_navigation_replace_typechecks(
+    receiver: NativeService,
+    params: Option[NativeNavigationRouteParameters],
+    options: Option[NativeCallOptions],
+): Promise[NativeNavigationRouteResult] ->
+    receiver.call_navigation_replace(params, options).
+
+pub call_navigation_status_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeNavigationStatus] ->
+    receiver.call_navigation_status(params, options).
+
+pub call_notifications_open_settings_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeOpenResult] ->
+    receiver.call_notifications_open_settings(params, options).
+
+pub call_notifications_status_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeNotificationStatus] ->
+    receiver.call_notifications_status(params, options).
+
+pub call_permissions_request_typechecks(
+    receiver: NativeService,
+    params: Option[NativePermissionParameters],
+    options: Option[NativeCallOptions],
+): Promise[NativePermissionStatus] ->
+    receiver.call_permissions_request(params, options).
+
+pub call_permissions_status_typechecks(
+    receiver: NativeService,
+    params: Option[NativePermissionParameters],
+    options: Option[NativeCallOptions],
+): Promise[NativePermissionStatus] ->
+    receiver.call_permissions_status(params, options).
+
+pub call_platform_status_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativePlatformStatus] ->
+    receiver.call_platform_status(params, options).
+
+pub call_sharing_share_typechecks(
+    receiver: NativeService,
+    params: Option[NativeShareParameters],
+    options: Option[NativeCallOptions],
+): Promise[NativeOpenResult] ->
+    receiver.call_sharing_share(params, options).
+
+pub call_window_status_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeWindowStatus] ->
+    receiver.call_window_status(params, options).
+
+pub call_window_unwatch_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeWindowStatus] ->
+    receiver.call_window_unwatch(params, options).
+
+pub call_window_watch_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+    options: Option[NativeCallOptions],
+): Promise[NativeWindowStatus] ->
+    receiver.call_window_watch(params, options).
+
+pub on_connectivity_change_typechecks(
+    receiver: NativeService,
+    handler: NativeEventHandler[NativeConnectivityStatus],
+): (() -> Unit) ->
+    receiver.on_connectivity_change(handler).
+
+pub on_files_progress_typechecks(
+    receiver: NativeService,
+    handler: NativeEventHandler[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeFileUploadProgress],
+): (() -> Unit) ->
+    receiver.on_files_progress(handler).
+
+pub on_lifecycle_change_typechecks(
+    receiver: NativeService,
+    handler: NativeEventHandler[NativeLifecycleStatus],
+): (() -> Unit) ->
+    receiver.on_lifecycle_change(handler).
+
+pub on_navigation_change_typechecks(
+    receiver: NativeService,
+    handler: NativeEventHandler[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeNavigationChange],
+): (() -> Unit) ->
+    receiver.on_navigation_change(handler).
+
+pub on_window_change_typechecks(
+    receiver: NativeService,
+    handler: NativeEventHandler[NativeWindowStatus],
+): (() -> Unit) ->
+    receiver.on_window_change(handler).
+
+pub call_without_options_typechecks[TResult](
+    receiver: NativeService,
+    target_: JsString,
+    method: JsString,
+    params: Option[Unknown],
+): Promise[TResult] ->
+    receiver.call_without_options(target_, method, params).
+
+pub call_without_params_and_options_typechecks[TResult](
+    receiver: NativeService,
+    target_: JsString,
+    method: JsString,
+): Promise[TResult] ->
+    receiver.call_without_params_and_options(target_, method).
+
+pub supports_without_method_typechecks(receiver: NativeService, target_: JsString): Bool ->
+    receiver.supports_without_method(target_).
+
+pub call_biometrics_status_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeBiometricStatus] ->
+    receiver.call_biometrics_status_without_options(params).
+
+pub call_biometrics_status_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeBiometricStatus] ->
+    receiver.call_biometrics_status_without_params_and_options().
+
+pub call_camera_capture_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeCameraCaptureResult] ->
+    receiver.call_camera_capture_without_options(params).
+
+pub call_camera_capture_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeCameraCaptureResult] ->
+    receiver.call_camera_capture_without_params_and_options().
+
+pub call_camera_status_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeCameraStatus] ->
+    receiver.call_camera_status_without_options(params).
+
+pub call_camera_status_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeCameraStatus] ->
+    receiver.call_camera_status_without_params_and_options().
+
+pub call_clipboard_read_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeClipboardContent] ->
+    receiver.call_clipboard_read_without_options(params).
+
+pub call_clipboard_read_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeClipboardContent] ->
+    receiver.call_clipboard_read_without_params_and_options().
+
+pub call_clipboard_write_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[NativeClipboardWriteParameters],
+): Promise[NativeClipboardWriteResult] ->
+    receiver.call_clipboard_write_without_options(params).
+
+pub call_clipboard_write_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeClipboardWriteResult] ->
+    receiver.call_clipboard_write_without_params_and_options().
+
+pub call_connectivity_status_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeConnectivityStatus] ->
+    receiver.call_connectivity_status_without_options(params).
+
+pub call_connectivity_status_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeConnectivityStatus] ->
+    receiver.call_connectivity_status_without_params_and_options().
+
+pub call_connectivity_unwatch_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeConnectivityStatus] ->
+    receiver.call_connectivity_unwatch_without_options(params).
+
+pub call_connectivity_unwatch_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeConnectivityStatus] ->
+    receiver.call_connectivity_unwatch_without_params_and_options().
+
+pub call_connectivity_watch_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeConnectivityStatus] ->
+    receiver.call_connectivity_watch_without_options(params).
+
+pub call_connectivity_watch_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeConnectivityStatus] ->
+    receiver.call_connectivity_watch_without_params_and_options().
+
+pub call_credentials_clear_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeCredentialClearResult] ->
+    receiver.call_credentials_clear_without_options(params).
+
+pub call_credentials_clear_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeCredentialClearResult] ->
+    receiver.call_credentials_clear_without_params_and_options().
+
+pub call_credentials_create_passkey_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[NativeCredentialCreatePasskeyParameters],
+): Promise[NativeCredentialCreatePasskeyResult] ->
+    receiver.call_credentials_create_passkey_without_options(params).
+
+pub call_credentials_create_passkey_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeCredentialCreatePasskeyResult] ->
+    receiver.call_credentials_create_passkey_without_params_and_options().
+
+pub call_credentials_create_password_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[NativeCredentialCreatePasswordParameters],
+): Promise[NativeCredentialCreatePasswordResult] ->
+    receiver.call_credentials_create_password_without_options(params).
+
+pub call_credentials_create_password_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeCredentialCreatePasswordResult] ->
+    receiver.call_credentials_create_password_without_params_and_options().
+
+pub call_credentials_get_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[NativeCredentialGetParameters],
+): Promise[NativeCredentialResult] ->
+    receiver.call_credentials_get_without_options(params).
+
+pub call_credentials_get_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeCredentialResult] ->
+    receiver.call_credentials_get_without_params_and_options().
+
+pub call_credentials_status_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeCredentialStatus] ->
+    receiver.call_credentials_status_without_options(params).
+
+pub call_credentials_status_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeCredentialStatus] ->
+    receiver.call_credentials_status_without_params_and_options().
+
+pub call_files_open_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[NativeFileOpenParameters],
+): Promise[NativeFileOpenResult] ->
+    receiver.call_files_open_without_options(params).
+
+pub call_files_open_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeFileOpenResult] ->
+    receiver.call_files_open_without_params_and_options().
+
+pub call_files_status_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeFileStatus] ->
+    receiver.call_files_status_without_options(params).
+
+pub call_files_status_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeFileStatus] ->
+    receiver.call_files_status_without_params_and_options().
+
+pub call_files_upload_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[NativeFileUploadParameters],
+): Promise[NativeFileUploadResult] ->
+    receiver.call_files_upload_without_options(params).
+
+pub call_files_upload_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeFileUploadResult] ->
+    receiver.call_files_upload_without_params_and_options().
+
+pub call_geolocation_current_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeGeolocationPosition] ->
+    receiver.call_geolocation_current_without_options(params).
+
+pub call_geolocation_current_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeGeolocationPosition] ->
+    receiver.call_geolocation_current_without_params_and_options().
+
+pub call_geolocation_status_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeGeolocationStatus] ->
+    receiver.call_geolocation_status_without_options(params).
+
+pub call_geolocation_status_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeGeolocationStatus] ->
+    receiver.call_geolocation_status_without_params_and_options().
+
+pub call_haptics_perform_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[NativeHapticParameters],
+): Promise[NativeHapticResult] ->
+    receiver.call_haptics_perform_without_options(params).
+
+pub call_haptics_perform_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeHapticResult] ->
+    receiver.call_haptics_perform_without_params_and_options().
+
+pub call_intents_open_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[NativeIntentParameters],
+): Promise[NativeOpenResult] ->
+    receiver.call_intents_open_without_options(params).
+
+pub call_intents_open_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeOpenResult] ->
+    receiver.call_intents_open_without_params_and_options().
+
+pub call_lifecycle_status_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeLifecycleStatus] ->
+    receiver.call_lifecycle_status_without_options(params).
+
+pub call_lifecycle_status_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeLifecycleStatus] ->
+    receiver.call_lifecycle_status_without_params_and_options().
+
+pub call_lifecycle_unwatch_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeLifecycleStatus] ->
+    receiver.call_lifecycle_unwatch_without_options(params).
+
+pub call_lifecycle_unwatch_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeLifecycleStatus] ->
+    receiver.call_lifecycle_unwatch_without_params_and_options().
+
+pub call_lifecycle_watch_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeLifecycleStatus] ->
+    receiver.call_lifecycle_watch_without_options(params).
+
+pub call_lifecycle_watch_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeLifecycleStatus] ->
+    receiver.call_lifecycle_watch_without_params_and_options().
+
+pub call_media_load_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[NativeMediaLoadParameters],
+): Promise[NativeMediaStatus] ->
+    receiver.call_media_load_without_options(params).
+
+pub call_media_load_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeMediaStatus] ->
+    receiver.call_media_load_without_params_and_options().
+
+pub call_media_pause_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeMediaStatus] ->
+    receiver.call_media_pause_without_options(params).
+
+pub call_media_pause_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeMediaStatus] ->
+    receiver.call_media_pause_without_params_and_options().
+
+pub call_media_play_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeMediaStatus] ->
+    receiver.call_media_play_without_options(params).
+
+pub call_media_play_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeMediaStatus] ->
+    receiver.call_media_play_without_params_and_options().
+
+pub call_media_release_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeMediaStatus] ->
+    receiver.call_media_release_without_options(params).
+
+pub call_media_release_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeMediaStatus] ->
+    receiver.call_media_release_without_params_and_options().
+
+pub call_media_seek_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[NativeMediaSeekParameters],
+): Promise[NativeMediaStatus] ->
+    receiver.call_media_seek_without_options(params).
+
+pub call_media_seek_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeMediaStatus] ->
+    receiver.call_media_seek_without_params_and_options().
+
+pub call_media_status_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeMediaStatus] ->
+    receiver.call_media_status_without_options(params).
+
+pub call_media_status_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeMediaStatus] ->
+    receiver.call_media_status_without_params_and_options().
+
+pub call_media_stop_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeMediaStatus] ->
+    receiver.call_media_stop_without_options(params).
+
+pub call_media_stop_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeMediaStatus] ->
+    receiver.call_media_stop_without_params_and_options().
+
+pub call_navigation_deep_link_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[NativeNavigationRouteParameters],
+): Promise[NativeNavigationRouteResult] ->
+    receiver.call_navigation_deep_link_without_options(params).
+
+pub call_navigation_deep_link_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeNavigationRouteResult] ->
+    receiver.call_navigation_deep_link_without_params_and_options().
+
+pub call_navigation_external_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[NativeIntentParameters],
+): Promise[NativeOpenResult] ->
+    receiver.call_navigation_external_without_options(params).
+
+pub call_navigation_external_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeOpenResult] ->
+    receiver.call_navigation_external_without_params_and_options().
+
+pub call_navigation_modal_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[NativeNavigationRouteParameters],
+): Promise[NativeNavigationRouteResult] ->
+    receiver.call_navigation_modal_without_options(params).
+
+pub call_navigation_modal_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeNavigationRouteResult] ->
+    receiver.call_navigation_modal_without_params_and_options().
+
+pub call_navigation_pop_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeNavigationPopResult] ->
+    receiver.call_navigation_pop_without_options(params).
+
+pub call_navigation_pop_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeNavigationPopResult] ->
+    receiver.call_navigation_pop_without_params_and_options().
+
+pub call_navigation_push_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[NativeNavigationRouteParameters],
+): Promise[NativeNavigationRouteResult] ->
+    receiver.call_navigation_push_without_options(params).
+
+pub call_navigation_push_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeNavigationRouteResult] ->
+    receiver.call_navigation_push_without_params_and_options().
+
+pub call_navigation_replace_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[NativeNavigationRouteParameters],
+): Promise[NativeNavigationRouteResult] ->
+    receiver.call_navigation_replace_without_options(params).
+
+pub call_navigation_replace_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeNavigationRouteResult] ->
+    receiver.call_navigation_replace_without_params_and_options().
+
+pub call_navigation_status_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeNavigationStatus] ->
+    receiver.call_navigation_status_without_options(params).
+
+pub call_navigation_status_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeNavigationStatus] ->
+    receiver.call_navigation_status_without_params_and_options().
+
+pub call_notifications_open_settings_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeOpenResult] ->
+    receiver.call_notifications_open_settings_without_options(params).
+
+pub call_notifications_open_settings_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeOpenResult] ->
+    receiver.call_notifications_open_settings_without_params_and_options().
+
+pub call_notifications_status_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeNotificationStatus] ->
+    receiver.call_notifications_status_without_options(params).
+
+pub call_notifications_status_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeNotificationStatus] ->
+    receiver.call_notifications_status_without_params_and_options().
+
+pub call_permissions_request_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[NativePermissionParameters],
+): Promise[NativePermissionStatus] ->
+    receiver.call_permissions_request_without_options(params).
+
+pub call_permissions_request_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativePermissionStatus] ->
+    receiver.call_permissions_request_without_params_and_options().
+
+pub call_permissions_status_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[NativePermissionParameters],
+): Promise[NativePermissionStatus] ->
+    receiver.call_permissions_status_without_options(params).
+
+pub call_permissions_status_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativePermissionStatus] ->
+    receiver.call_permissions_status_without_params_and_options().
+
+pub call_platform_status_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativePlatformStatus] ->
+    receiver.call_platform_status_without_options(params).
+
+pub call_platform_status_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativePlatformStatus] ->
+    receiver.call_platform_status_without_params_and_options().
+
+pub call_sharing_share_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[NativeShareParameters],
+): Promise[NativeOpenResult] ->
+    receiver.call_sharing_share_without_options(params).
+
+pub call_sharing_share_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeOpenResult] ->
+    receiver.call_sharing_share_without_params_and_options().
+
+pub call_window_status_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeWindowStatus] ->
+    receiver.call_window_status_without_options(params).
+
+pub call_window_status_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeWindowStatus] ->
+    receiver.call_window_status_without_params_and_options().
+
+pub call_window_unwatch_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeWindowStatus] ->
+    receiver.call_window_unwatch_without_options(params).
+
+pub call_window_unwatch_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeWindowStatus] ->
+    receiver.call_window_unwatch_without_params_and_options().
+
+pub call_window_watch_without_options_typechecks(
+    receiver: NativeService,
+    params: Option[Undefined],
+): Promise[NativeWindowStatus] ->
+    receiver.call_window_watch_without_options(params).
+
+pub call_window_watch_without_params_and_options_typechecks(
+    receiver: NativeService,
+): Promise[NativeWindowStatus] ->
+    receiver.call_window_watch_without_params_and_options().

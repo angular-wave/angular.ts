@@ -1,0 +1,171 @@
+module probe.MachineExecution.
+
+import std.js.Array.{ToArray}.
+
+import std.core.Option.{None, Some, is_some}.
+import std.js.Array.
+import terlan.angular.interfaces.AnnotatedFactory.
+import terlan.angular.ng.{InjectorService, Machine, MachineService, MachineSnapshot, NgModule}.
+import probe.recipe.{ProbeMachine, ProbeMachineConfig, ProbeMachineData, ProbeMachineResult, ProbeMachineSnapshot, ProbeMachineState, ProbeMachineUpdateContext, ProbeStateInferredMachine, SendProbeStateInferredFinish}.
+import probe.recipe.{ProbeInferredMachineFactory, ProbeInferredMachineFactoryConfig, ProbeInferredStateMap}.
+import probe.recipe.{RegisterProbeStateInferredMachine, RegisterProbeStateInferredMachineConfig}.
+import probe.recipe.bindings.{ProbeMachineConfigStatesDoneOnFinishGuardArgument1, ProbeMachineConfigStatesDoneOnFinishGuardArgument1Data}.
+import terlan.angular.literals.{MachineTransitionPolicyResult, ProbeMachinePolicyResult, SendProbeStateInferredFinishType}.
+import terlan.angular.records.{ProbeMachineConfigStates, ProbeMachineConfigStatesDone, ProbeMachineConfigStatesIdle}.
+import terlan.angular.records.{ProbeMachineConfigStatesIdleOn, ProbeMachineConfigStatesIdleOnFinish}.
+import type std.core.Option.{Option}.
+import type std.js.{Record, Undefined}.
+import type std.js.Number.{JsNumber}.
+import type std.js.Object.{Object as JsObject}.
+import type terlan.angular.ng.{MachineConfig, MachineSendStatus, NgModule}.
+import type terlan.angular.ng.InjectorService.{InjectorService}.
+import type terlan.angular.ng.Machine.{Machine}.
+import type terlan.angular.ng.MachineConfig.{MachineTransitionPolicy}.
+import type terlan.angular.ng.MachineConfig.MachineTransitionPolicy.{Context as MachinePolicyContext}.
+import type probe.recipe.{ProbeMachine, ProbeMachineConfig, ProbeMachineResult, ProbeMachineState, ProbeMachineUpdateContext, ProbeStateInferredMachine}.
+import type probe.recipe.{ProbeKeylessMachineContract, ProbeMachineContract, ProbeMachineData, ProbeMachinePolicy, ProbeMachinePolicyArgument1}.
+import type probe.recipe.RegisterProbeStateInferredMachineConfig.{RegisterProbeStateInferredMachineConfig}.
+import type probe.recipe.bindings.{ProbeMachineConfigStatesDoneOnFinishGuardArgument1 as GuardContext}.
+
+guard(context: GuardContext): Bool ->
+    if {
+        context.data().label() == "waiting" -> context.payload() == "Terlan payload";
+        true -> false
+    }.
+
+update(context: ProbeMachineUpdateContext): Unit ->
+    context.data().set_label(context.payload()).
+
+pub machine_config(): ProbeMachineConfig ->
+    let finish = ProbeMachineConfigStatesIdleOnFinish.construct(
+        Some(guard), None, None, None, ProbeMachineState.done(), Some(update),
+    );
+    let on = ProbeMachineConfigStatesIdleOn.construct(Some(finish));
+    let idle = ProbeMachineConfigStatesIdle.construct(Some(on));
+    let done = ProbeMachineConfigStatesDone.construct(None);
+    let states = ProbeMachineConfigStates.construct(done, idle);
+    let data = ProbeMachineData.construct("waiting");
+    ProbeMachineConfig.construct(None, ProbeMachineState.idle(), states, None, None, None, data).
+
+pub machine_config_view(config: MachineConfig[ProbeMachineContract]): {Option[String], ProbeMachineState, Bool} ->
+    {config.id(), config.initial(), config.meta().is_some()}.
+
+pub machine_config_data(config: MachineConfig[ProbeMachineContract]): ProbeMachineData ->
+    config.data().
+
+pub keyless_machine_config_data(config: MachineConfig[ProbeKeylessMachineContract]): JsObject | Undefined ->
+    config.data().
+
+pub machine_config_has_hooks(config: MachineConfig[ProbeMachineContract]): Bool ->
+    config.hooks().is_some().
+
+pub policy_payloads(context: ProbeMachinePolicyArgument1): {Option[String], Option[JsNumber]} ->
+    {
+        context.as_type_finish().map((event) -> event.payload()),
+        context.as_type_reset().map((event) -> event.payload()),
+    }.
+
+pub machine_policy(observe: (ProbeMachinePolicyArgument1) -> Unit): ProbeMachinePolicy ->
+    (context: ProbeMachinePolicyArgument1) ->
+        observe(context);
+        case context.as_type_finish() {
+            Some(event) -> if {
+                event.payload() == "proceed" -> ProbeMachinePolicyResult.allow();
+                true -> ProbeMachinePolicyResult.deny()
+            };
+            None -> ProbeMachinePolicyResult.deny()
+        }.
+
+type PolicyData = {label: String}.
+type FinitePolicyEvents = {finish: String, reset: JsNumber}.
+type OpenPolicyEvents = Record[JsNumber].
+type FinitePolicyContract = {data: PolicyData, events: FinitePolicyEvents, state: ProbeMachineState}.
+type OpenPolicyContract = {data: PolicyData, events: OpenPolicyEvents, state: ProbeMachineState}.
+
+pub generic_machine_policy(
+    observe: (Option[String], Option[JsNumber]) -> Unit,
+): MachineTransitionPolicy[PolicyData, FinitePolicyEvents, ProbeMachineState] ->
+    (context: MachinePolicyContext[PolicyData, FinitePolicyEvents, ProbeMachineState]) ->
+        let finish = context.as_type("finish").map((event) -> event.payload());
+        let reset = context.as_type("reset").map((event) -> event.payload());
+        observe(finish, reset);
+        case finish {
+            Some(value) -> if {
+                value == "proceed" -> MachineTransitionPolicyResult.allow();
+                true -> MachineTransitionPolicyResult.deny()
+            };
+            None -> MachineTransitionPolicyResult.deny()
+        }.
+
+pub generic_open_machine_policy(
+    key: String,
+    observe: (Option[JsNumber]) -> Unit,
+): MachineTransitionPolicy[PolicyData, OpenPolicyEvents, ProbeMachineState] ->
+    (context: MachinePolicyContext[PolicyData, OpenPolicyEvents, ProbeMachineState]) ->
+        observe(context.as_type(key).map((event) -> event.payload()));
+        MachineTransitionPolicyResult.allow().
+
+pub read_generic_machine_policy(config: MachineConfig[FinitePolicyContract]):
+    Option[MachineTransitionPolicy[PolicyData, FinitePolicyEvents, ProbeMachineState]] ->
+    config.policy().
+
+pub read_generic_open_machine_policy(config: MachineConfig[OpenPolicyContract]):
+    Option[MachineTransitionPolicy[PolicyData, OpenPolicyEvents, ProbeMachineState]] ->
+    config.policy().
+
+pub create_machine(injector: InjectorService[JsObject]): ProbeMachine ->
+    injector.get_machine().call(machine_config()).
+
+pub register_machine(app: NgModule): NgModule ->
+    app.machine_("terlanMachine", machine_config());
+    app.machine_("terlanMachineFactory", machine_config).
+
+pub machine_can_finish(instance: ProbeMachine, payload: String): Bool ->
+    instance.can_finish(payload).
+
+pub machine_send_finish(instance: ProbeMachine, payload: String): ProbeMachineResult ->
+    instance.send_finish(payload).
+
+pub machine_snapshot_view(instance: ProbeMachine): {ProbeMachineState, String} ->
+    let snapshot = instance.snapshot();
+    {snapshot.state(), snapshot.data().label()}.
+
+pub machine_contract_view(instance: Machine[ProbeMachineContract]): {ProbeMachineState, String, ProbeMachineState, String} ->
+    let snapshot = instance.snapshot();
+    {instance.state(), instance.data().label(), snapshot.state(), snapshot.data().label()}.
+
+pub machine_matches_state(instance: Machine[ProbeMachineContract], state: ProbeMachineState): Bool ->
+    instance.matches(state).
+
+pub machine_can_key(instance: Machine[ProbeMachineContract], payload: String): Bool ->
+    instance.can("finish", payload).
+
+pub machine_send_key(instance: Machine[ProbeMachineContract], payload: String): ProbeMachineResult ->
+    instance.send("finish", payload).
+
+pub machine_result_view(result: ProbeMachineResult): {Bool, ProbeMachineState, ProbeMachineState, MachineSendStatus, Bool, Bool} ->
+    {result.ok(), result.from_(), result.to(), result.status(), result.as_ok_true().is_some(), result.as_ok_false().is_some()}.
+
+pub step_state_inferred_machine(instance: ProbeStateInferredMachine): {Bool, ProbeMachineState, ProbeMachineState, String} ->
+    let before = instance.state();
+    let result = SendProbeStateInferredFinish.invoke(instance, SendProbeStateInferredFinishType.finish(), None);
+    {result.ok(), before, instance.state(), instance.data().label()}.
+
+pub create_state_inferred_machine(injector: InjectorService[JsObject]): ProbeStateInferredMachine ->
+    let config = ProbeInferredMachineFactoryConfig.construct(
+        ProbeMachineData.construct("inferred"), None, None, None, None,
+        ProbeMachineState.idle(), ProbeInferredStateMap.construct(),
+    );
+    ProbeInferredMachineFactory.invoke(injector.get_machine(), config).
+
+inferred_registration_config(label: String): RegisterProbeStateInferredMachineConfig ->
+    RegisterProbeStateInferredMachineConfig.construct(
+        None, None, None, None, ProbeMachineData.construct(label),
+        ProbeMachineState.idle(), ProbeInferredStateMap.construct(),
+    ).
+
+pub register_state_inferred_machines(app: NgModule): NgModule ->
+    RegisterProbeStateInferredMachine.invoke(app, "terlanInferredDirect", inferred_registration_config("direct"));
+    RegisterProbeStateInferredMachine.invoke(app, "terlanInferredFactory", () -> inferred_registration_config("factory"));
+    let annotated = AnnotatedFactory.pack((["probeLabel"]).to_array(), () -> inferred_registration_config("annotated"));
+    RegisterProbeStateInferredMachine.invoke(app, "terlanInferredAnnotated", annotated).

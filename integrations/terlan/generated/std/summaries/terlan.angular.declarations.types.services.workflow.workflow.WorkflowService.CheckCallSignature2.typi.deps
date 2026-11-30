@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.services.workflow.workflow.WorkflowService.CheckCallSignature2
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=1374821561257759180
+interface_hash=6687236182452263460
+interface_doc_hash=6687236182452263460
+deps=0

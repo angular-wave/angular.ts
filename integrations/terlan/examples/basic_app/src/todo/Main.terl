@@ -1,0 +1,101 @@
+module todo.Main.
+
+import std.core.Option.{None, with_default}.
+import std.core.String.{trim}.
+import std.js.{Number, Promise, Unknown}.
+import terlan.angular.Exports.{angular}.
+import terlan.angular.interfaces.Controller.
+import terlan.angular.ng.{HttpResponse, HttpService}.
+import terlan.angular.ng.NgModule.
+
+import type std.js.Dom.{HTMLElement}.
+import type std.js.Number.{JsNumber}.
+import type std.js.Object.{Object as JsObject}.
+import type std.js.Promise.{Promise}.
+import type std.js.Unknown.{Unknown}.
+import type terlan.angular.interfaces.Controller.{Controller}.
+import type terlan.angular.ng.HttpResponse.{HttpResponse}.
+import type terlan.angular.ng.HttpService.{HttpService}.
+import type terlan.angular.ng.InjectorService.{InjectorService}.
+import type terlan.angular.ng.Model.{Model}.
+import type terlan.angular.ng.Scope.{Scope}.
+
+struct Todo {
+    task: String,
+    done: Bool,
+}.
+
+type TodoState = { items: List[Todo] }.
+
+pub start(root: HTMLElement): InjectorService[JsObject] ->
+    let runtime = angular();
+    let app = runtime.create_module("terlanTodo", []);
+    app.model("todoState", {items: [] as List[Todo]});
+    app
+    .controller("TodoController", ["$scope", "todoState", "$http", initialize])
+    .component("todoList", {
+        controller: "TodoController",
+        templateUrl: "./todo.html"
+    });
+    runtime.bootstrap(root, ["terlanTodo"]).
+
+initialize(scope: Scope, model: Model[TodoState], http: HttpService): Controller ->
+    scope.merge({
+        model: model,
+        add: (title: Unknown) -> add(scope, model, http, title),
+        complete: (index: JsNumber) ->
+            persist(scope, model, http, {items: toggle(model.snapshot().items, index.to_float())}, false),
+        archive: () -> persist(scope, model, http, {items: active(model.snapshot().items)}, false),
+    });
+    request(scope, model, http.get[TodoState]("/api/todos", None), false);
+    Controller.construct(None, None, None, None, None, None).
+
+add(scope: Scope, model: Model[TodoState], http: HttpService, title: Unknown): Unit ->
+    let task = trim(Unknown.as_string(title).with_default(""));
+    if {
+        task == "" -> Unit;
+        true ->
+            let items = append(model.snapshot().items, Todo {task: task, done: false});
+            persist(scope, model, http, {items: items}, true)
+    }.
+
+persist(scope: Scope, model: Model[TodoState], http: HttpService, snapshot: TodoState, clear_title: Bool): Unit ->
+    request(scope, model, http.put[TodoState]("/api/todos", Unknown.from_object(snapshot), None), clear_title).
+
+request(scope: Scope, model: Model[TodoState], pending: Promise[HttpResponse[TodoState]], clear_title: Bool): Unit ->
+    scope.merge({busy: true, requestError: ""});
+    pending.observe(
+        (response: HttpResponse[TodoState]) -> show_snapshot(scope, model, response.data(), clear_title),
+        (_error: Unknown) -> scope.merge({busy: false, requestError: "Could not save or load your tasks."}),
+    ).
+
+show_snapshot(scope: Scope, model: Model[TodoState], snapshot: TodoState, clear_title: Bool): Unit ->
+    model.restore(snapshot);
+    if {
+        clear_title -> scope.merge({newTodo: "", busy: false});
+        true -> scope.merge({busy: false})
+    }.
+
+append(values: List[Todo], item: Todo): List[Todo] ->
+    case values {
+        [] -> [item];
+        [first | rest] -> [first | append(rest, item)]
+    }.
+
+toggle(values: List[Todo], index: Float): List[Todo] ->
+    case values {
+        [] -> [];
+        [first | rest] -> if {
+            index == 0.0 -> [Todo {task: first.task, done: not first.done} | rest];
+            true -> [first | toggle(rest, index - 1.0)]
+        }
+    }.
+
+active(values: List[Todo]): List[Todo] ->
+    case values {
+        [] -> [];
+        [first | rest] -> if {
+            first.done -> active(rest);
+            true -> [first | active(rest)]
+        }
+    }.

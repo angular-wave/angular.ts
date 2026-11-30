@@ -1,0 +1,78 @@
+module probe.BrowserOptions.
+
+import std.js.Array.{ToArray}.
+
+import std.core.Option.{None, Some, map, with_default}.
+import std.js.Array.
+import std.js.Dom.RequestCredentials.
+import terlan.angular.literals.{RouterScrollConfigValue, SecurityCredentialsConfigOrder}.
+import terlan.angular.ng.{CookieOptions, HttpRequestConfig, HttpRequestOptions, HttpResponse, HttpService, InjectorService, SecurityCredentialsConfig}.
+import terlan.angular.ng.HtmlCanvasRuntimeSupport.Modes.
+import type std.core.Option.{Option}.
+import type std.js.{Date, Promise, Unknown}.
+import type std.js.Number.{JsNumber}.
+import type std.js.Object.{Object as JsObject}.
+import type std.js.ReadonlyArray.{ReadonlyArray}.
+import type std.js.String.{JsString}.
+import type terlan.angular.literals.{AriaConfigAriaCurrentToken, SecurityCredentialsConfigOrder}.
+import type terlan.angular.ng.{CookieOptions, HttpResponse, InjectorService, RouterConfig, SecurityCredentialsConfig}.
+import type terlan.angular.ng.HtmlCanvasRuntimeSupport.{Modes}.
+
+type AriaKey = Atom["ariaHidden"] | Atom["ariaCurrentToken"].
+
+pub read_aria(injector: InjectorService[JsObject], key: AriaKey): Bool | AriaConfigAriaCurrentToken ->
+    injector.get_aria().config(key).
+
+pub aria_token(injector: InjectorService[JsObject]): String ->
+    injector.get_aria().config("ariaCurrentToken").as_string().
+
+pub request_without_credentials(injector: InjectorService[JsObject], path: String): Promise[HttpResponse[Unknown]] ->
+    let options = HttpRequestOptions.construct_2(
+        None, None, None, None, None, None, None, None, None, None, None,
+        Some(RequestCredentials.omit()), None,
+    );
+    HttpService.get[Unknown](injector.get_http(), path, Some(options)).
+
+pub request_credentials(response: HttpResponse[Unknown]): String ->
+    response.config().credentials().map(RequestCredentials.as_string).with_default("missing").
+
+pub read_cookie_expires(options: CookieOptions): Option[Date | JsNumber | JsString] ->
+    options.expires().
+
+pub credential_settings(): SecurityCredentialsConfig ->
+    let order = ([
+        SecurityCredentialsConfigOrder.cookie(),
+        SecurityCredentialsConfigOrder.bearer(),
+    ]).to_array().as_readonly();
+    let settings = SecurityCredentialsConfig.construct(Some(true), Some(order));
+    settings.set_bearer(Some("fixture-token"));
+    settings.
+
+pub credential_order(settings: SecurityCredentialsConfig): Option[ReadonlyArray[SecurityCredentialsConfigOrder]] ->
+    settings.order().
+
+pub clear_credential_order(settings: SecurityCredentialsConfig): Unit ->
+    settings.set_order(None).
+
+pub set_bearer_first(settings: SecurityCredentialsConfig): Unit ->
+    let order = ([
+        SecurityCredentialsConfigOrder.bearer(),
+        SecurityCredentialsConfigOrder.cookie(),
+    ]).to_array().as_readonly();
+    settings.set_order(Some(order)).
+
+pub canvas_modes(injector: InjectorService[JsObject]): {Bool, Bool, Bool} ->
+    let modes = injector.get_html_canvas().support().modes();
+    {modes.value_2d(), modes.webgl(), modes.webgpu()}.
+
+pub set_canvas_webgl(injector: InjectorService[JsObject], enabled: Bool): Unit ->
+    injector.get_html_canvas().support().modes().set_webgl(enabled).
+
+pub canvas_mode_record(): Modes ->
+    Modes.construct(true, false, true).
+
+pub scroll_hash(config: RouterConfig): Unit ->
+    config.set_scroll(Some(RouterScrollConfigValue.hash())).
+
+pub scroll_disabled(config: RouterConfig): Unit ->
+    config.set_scroll(Some(false)).

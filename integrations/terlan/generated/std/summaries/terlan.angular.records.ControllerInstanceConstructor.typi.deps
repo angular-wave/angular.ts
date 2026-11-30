@@ -1,0 +1,8 @@
+module=terlan.angular.records.ControllerInstanceConstructor
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=9512116421255693104
+interface_hash=4931588386288696818
+interface_doc_hash=4931588386288696818
+deps=0

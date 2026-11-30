@@ -1,0 +1,8 @@
+module=terlan.angular.ng.NativeNavigationPopResult.RoutedFalse
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=10548672229987942624
+interface_hash=18209019174338851250
+interface_doc_hash=18209019174338851250
+deps=0

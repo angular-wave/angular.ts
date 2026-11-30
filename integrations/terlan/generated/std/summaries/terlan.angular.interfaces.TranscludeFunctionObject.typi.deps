@@ -1,0 +1,8 @@
+module=terlan.angular.interfaces.TranscludeFunctionObject
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=9630815880622985531
+interface_hash=14745122951424410219
+interface_doc_hash=14745122951424410219
+deps=0

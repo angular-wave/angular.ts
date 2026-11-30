@@ -44,7 +44,7 @@ type RouterResolveReturn<TResolve> = TResolve extends (
   ...args: never[]
 ) => infer TResult
   ? Awaited<TResult>
-  : TResolve extends readonly [...never[], infer TLast]
+  : TResolve extends readonly [...unknown[], infer TLast]
     ? TLast extends (...args: never[]) => infer TResult
       ? Awaited<TResult>
       : unknown
@@ -208,7 +208,9 @@ type RouterUrlQueryParams<
       RouterUrlQueryParams<TRest, TParamTypes>
   : RouterUrlQuerySegmentParam<TQuery, TParamTypes>;
 
-type Simplify<TValue> = { [TKey in keyof TValue]: TValue[TKey] };
+type Simplify<TValue> = keyof TValue extends never
+  ? Record<never, never>
+  : { [TKey in keyof TValue]: TValue[TKey] };
 
 type MergeRouteParams<TUrlParams, TExplicitParams> = Simplify<
   Omit<TUrlParams, keyof TExplicitParams> & TExplicitParams
@@ -347,15 +349,17 @@ type RouteMapFromTree<
 type RouteMapFromForest<
   TTrees extends readonly RouterTreeShape[],
   TParamTypes extends Record<string, unknown>,
-> = TTrees extends readonly [
-  infer TFirst extends RouterTreeShape,
-  ...infer TRest extends readonly RouterTreeShape[],
-]
-  ? RouteMapFromTree<TFirst, TParamTypes> &
-      RouteMapFromForest<TRest, TParamTypes>
-  : TTrees extends readonly (infer TTree extends RouterTreeShape)[]
-    ? UnionToIntersection<RouteMapFromTree<TTree, TParamTypes>>
-    : object;
+> = TTrees extends readonly []
+  ? object
+  : TTrees extends readonly [
+        infer TFirst extends RouterTreeShape,
+        ...infer TRest extends readonly RouterTreeShape[],
+      ]
+    ? RouteMapFromTree<TFirst, TParamTypes> &
+        RouteMapFromForest<TRest, TParamTypes>
+    : TTrees extends readonly (infer TTree extends RouterTreeShape)[]
+      ? UnionToIntersection<RouteMapFromTree<TTree, TParamTypes>>
+      : object;
 
 /**
  * Derives the public route map for a literal `router(...)` tree.

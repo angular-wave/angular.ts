@@ -1,0 +1,26 @@
+module probe.NativeExplicitKeys.
+
+import type std.core.Option.{Option}.
+import type std.js.Promise.{Promise}.
+import type std.js.String.{Literal}.
+import type terlan.angular.ng.{NativeConnectivityStatus, NativeService, NativeWindowStatus}.
+
+type Connectivity = Literal[Atom["connectivity"]].
+type Status = Literal[Atom["status"]].
+type Window = Literal[Atom["window"]].
+type Change = Literal[Atom["change"]].
+type Target = Connectivity | Window.
+type Reply = NativeConnectivityStatus | NativeWindowStatus.
+
+pub selected(
+    service: () -> NativeService,
+    target: () -> Connectivity,
+    method: () -> Status,
+): Promise[NativeConnectivityStatus] ->
+    service().call[Connectivity, Status](target(), method()).
+
+pub widened(service: NativeService): Promise[Reply] ->
+    service.call[Target, Status]("connectivity", "status").
+
+pub listen(service: NativeService, collect: (Option[NativeWindowStatus]) -> Unit): () -> Unit ->
+    service.on[Window, Change]("window", "change", (event) -> collect(event.data())).

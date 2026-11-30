@@ -1,0 +1,8 @@
+module=terlan.angular.NativeIntentParameters
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=13495490557216005212
+interface_hash=8678479771885140335
+interface_doc_hash=8678479771885140335
+deps=0

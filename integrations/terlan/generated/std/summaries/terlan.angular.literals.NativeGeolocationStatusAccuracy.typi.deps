@@ -1,0 +1,8 @@
+module=terlan.angular.literals.NativeGeolocationStatusAccuracy
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=10059430190194866824
+interface_hash=4309245593793752442
+interface_doc_hash=4309245593793752442
+deps=0

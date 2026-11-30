@@ -494,10 +494,10 @@ export function deleteCacheData(element: Element, key?: string): void {
  * Gets the scope attached directly to an element.
  *
  * @param element - The DOM element to get data from.
- * @returns The scope stored on the element.
+ * @returns The scope stored on the element, or `undefined` when none is attached.
  */
-export function getScope(element: Element): ng.Scope {
-  return getCacheData(element, SCOPE_KEY) as ng.Scope;
+export function getScope(element: Element): ng.Scope | undefined {
+  return getCacheData(element, SCOPE_KEY) as ng.Scope | undefined;
 }
 
 /**

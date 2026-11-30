@@ -1,0 +1,8 @@
+module=terlan.angular.ng.AnnotatedDirectiveFactory
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=4658499909003134365
+interface_hash=15819359322910545985
+interface_doc_hash=15819359322910545985
+deps=0

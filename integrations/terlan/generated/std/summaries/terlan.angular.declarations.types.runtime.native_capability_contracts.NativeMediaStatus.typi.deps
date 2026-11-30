@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.runtime.native_capability_contracts.NativeMediaStatus
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=11204477274774283106
+interface_hash=15515366574297483750
+interface_doc_hash=15515366574297483750
+deps=0

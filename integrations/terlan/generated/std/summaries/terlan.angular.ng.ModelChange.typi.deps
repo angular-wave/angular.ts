@@ -1,0 +1,8 @@
+module=terlan.angular.ng.ModelChange
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=5665523114634951630
+interface_hash=10181242551844386706
+interface_doc_hash=10181242551844386706
+deps=0

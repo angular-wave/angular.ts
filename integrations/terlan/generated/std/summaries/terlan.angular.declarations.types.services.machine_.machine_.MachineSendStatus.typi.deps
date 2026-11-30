@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.services.machine_.machine_.MachineSendStatus
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=16904319802185679855
+interface_hash=12442993649435642572
+interface_doc_hash=12442993649435642572
+deps=0

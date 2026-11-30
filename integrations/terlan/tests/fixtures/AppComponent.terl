@@ -1,0 +1,153 @@
+module probe.AppComponent.
+
+import std.js.Array.{ToArray}.
+
+import std.core.Option.{None, Some, map}.
+import std.js.{Array, Callable, Intersection, Record}.
+import terlan.angular.AngularComposition.
+import terlan.angular.ng.{AppComponentOptions, InjectorService, NgModule, Scope, ScopeElement, WebComponentConfig, WebComponentContext, WebComponentInput, WebComponentInputConfig}.
+import terlan.angular.ng.AngularElementOptions.
+import terlan.angular.ng.NgModule.AngularConfigMap.
+import terlan.angular.runtime.Composition.{create_angular}.
+import terlan.angular.runtime.WebComponent.{create_angular_element, define_angular_element, web_component_module}.
+
+import type std.core.Option.{Option}.
+import type std.js.{Null, Record, Unknown}.
+import type std.js.Dom.{HTMLElement}.
+import type std.js.Object.{Object as JsObject}.
+import type std.js.ReadonlyArray.{ReadonlyArray}.
+import type std.js.String.{JsString}.
+import type terlan.angular.AngularComposition.{AngularComposition}.
+import type terlan.angular.AngularRuntime.{AngularRuntime}.
+import type terlan.angular.DirectiveRegistrations.{DirectiveRegistrations}.
+import type terlan.angular.FilterRegistrations.{FilterRegistrations}.
+import type terlan.angular.ProviderRegistration.{ProviderRegistration}.
+import type terlan.angular.RuntimeModule.{RuntimeModule}.
+import type terlan.angular.ServiceRegistrations.{ServiceRegistrations}.
+import type terlan.angular.ng.AngularElementOptions.{AngularElementOptions}.
+import type terlan.angular.ng.AngularElementDefinition.{AngularElementDefinition}.
+import type terlan.angular.ng.AppComponentOptions.{AppComponentOptions}.
+import type terlan.angular.ng.InjectorService.{InjectorService}.
+import type terlan.angular.ng.NgModule.{NgModule}.
+import type terlan.angular.ng.Scope.{Scope}.
+import type terlan.angular.ng.ScopeElement.{ScopeElement}.
+import type terlan.angular.ng.WebComponentConfig.{WebComponentConfig}.
+import type terlan.angular.ng.WebComponentContext.{WebComponentContext}.
+import type terlan.angular.ng.WebComponentInput.{WebComponentInput}.
+import type terlan.angular.ng.WebComponentInputConfig.{WebComponentInputConfig}.
+
+type State = {heading: String, enabled: Bool}.
+
+pub runtime_module_callbacks(): ReadonlyArray[RuntimeModule] ->
+    ([register_runtime_module]).to_array().as_readonly().
+
+register_runtime_module(runtime: AngularRuntime): NgModule ->
+    runtime.create_module("terlanCompositionProbe", Some(Array[JsString]())).
+
+pub runtime_modules(options: AngularComposition): Option[ReadonlyArray[RuntimeModule]] ->
+    options.modules().
+
+pub element_modules[Shape](options: AngularElementOptions[Shape]): Option[ReadonlyArray[RuntimeModule]] ->
+    options.modules().
+
+pub runtime_providers(options: AngularComposition): Option[ProviderRegistration] ->
+    options.providers().
+
+pub runtime_services(options: AngularComposition): Option[ServiceRegistrations] ->
+    options.services().
+
+pub runtime_filters(options: AngularComposition): Option[FilterRegistrations] ->
+    options.filters().
+
+pub runtime_directives(options: AngularComposition): Option[DirectiveRegistrations] ->
+    options.directives().
+
+pub composition_options(input: AngularComposition): AngularComposition ->
+    AngularComposition.construct_2(
+        Some(true), input.modules(), None, None, input.providers(), input.services(),
+        input.filters(), input.directives(),
+    ).
+
+pub angular_element_options(input: AngularComposition): AngularElementOptions[State] ->
+    AngularElementOptions.construct[State](
+        None, app_component_options(), Some(true), input.modules(), None, None,
+        input.providers(), input.services(), input.filters(), input.directives(),
+    ).
+
+pub start_composed_runtime(options: AngularComposition): AngularRuntime ->
+    create_angular(Some(options)).
+
+pub define_element(name: String, options: AngularElementOptions[State]): AngularElementDefinition ->
+    define_angular_element(name, options).
+
+pub create_element(name: String, options: AngularElementOptions[State]): AngularElementDefinition ->
+    create_angular_element(name, options).
+
+pub web_component_registrar(): RuntimeModule ->
+    web_component_module().
+
+pub register_app_component(app: NgModule): NgModule ->
+    app.app_component("terlan-probe-app", app_component_options()).
+
+pub web_component_defaults(markup: String): WebComponentConfig ->
+    let defaults = AppComponentOptions.construct[Record[Unknown]](
+        Some(markup), None, None, None, Some(false), None, None, None,
+    );
+    WebComponentConfig.construct_2(Some(defaults)).
+
+pub default_component_template(config: WebComponentConfig): Option[String] ->
+    config.defaults().and_then((defaults) -> defaults.template_()).
+
+pub configure_web_components(app: NgModule, config: WebComponentConfig): NgModule ->
+    let map = AngularConfigMap.construct();
+    map.set_web_component(Some(config));
+    app.config(map).
+
+pub coerce_web_component_input(config: WebComponentInputConfig, value: Unknown): Option[Unknown] ->
+    config.type_().map((converter) -> converter.call(value)).
+
+pub call_web_component_input(input: WebComponentInput, value: Unknown): Option[Unknown] ->
+    input.call(value).
+
+app_component_options(): AppComponentOptions[State] ->
+    let enabled = WebComponentInputConfig.construct_2(None, Some(Callable.boolean_constructor()), None, None);
+    let inputs = Record.from_entries[WebComponentInput]([{"enabled", enabled}]);
+    AppComponentOptions.construct[State](
+        Some("<div><p>{{heading}}</p><span>{{enabled}}</span></div>"),
+        None,
+        Some({heading: "Initial state", enabled: false}),
+        Some(inputs),
+        None,
+        Some(connected),
+        Some(disconnected),
+        Some(attribute_changed),
+    ).
+
+pub create_element_scope(injector: InjectorService[JsObject], host: HTMLElement): {Scope, State} ->
+    let service = injector.get_web_component();
+    let scope = service.create_element_scope(host, Some({heading: "Terlan child scope", enabled: true}), None);
+    {scope.left(), scope.right()}.
+
+pub element_scope_views(host: ScopeElement[State]): {Scope, State} ->
+    let scope = host.scope();
+    {scope.left(), scope.right()}.
+
+connected(context: WebComponentContext[State]): (() -> Unit) ->
+    let scope = context.scope();
+    scope.left().merge({heading: "Terlan custom element"});
+    let state = scope.right();
+    if {
+        state.heading == "Terlan custom element" -> notify(context, "terlan-connected");
+        true -> Unit
+    };
+    () -> notify(context, "terlan-cleanup").
+
+disconnected(context: WebComponentContext[State]): Unit ->
+    notify(context, "terlan-disconnected").
+
+attribute_changed(name: JsString, old_value: JsString | Null, new_value: JsString | Null, context: WebComponentContext[State]): Unit ->
+    notify(context, name).
+
+notify(context: WebComponentContext[State], event: String): Unit ->
+    context.dispatch(event, None, None);
+    Unit.

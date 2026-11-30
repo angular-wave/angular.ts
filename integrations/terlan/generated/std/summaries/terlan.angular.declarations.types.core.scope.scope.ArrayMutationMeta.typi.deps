@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.core.scope.scope.ArrayMutationMeta
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=12814657070098777243
+interface_hash=4440886385542180380
+interface_doc_hash=4440886385542180380
+deps=0

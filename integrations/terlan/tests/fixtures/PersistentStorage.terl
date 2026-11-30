@@ -1,0 +1,65 @@
+module probe.PersistentStorage.
+
+import probe.recipe.ProbeReadonlyResolves.
+import probe.recipe.ProbePropertyKeys.
+import std.core.Option.{Some, None}.
+import std.js.Record.
+import terlan.angular.ng.{InjectorService, StorageService}.
+import terlan.angular.records.StorageServiceOptions.{construct}.
+
+import type probe.recipe.{ProbeNumericKeys, ProbePropertyKeys, ProbeReadonlyResolves, ProbeStorageLike, ProbeSymbolKeys}.
+import type std.js.Number.{JsNumber}.
+import type std.js.Object.{Object as JsObject}.
+import type std.js.Record.{Partial}.
+import type std.js.String.{JsString}.
+import type std.js.Symbol.{Symbol}.
+import type std.js.Undefined.{Undefined}.
+import type terlan.angular.ng.InjectorService.{InjectorService}.
+
+type Counter = { title: String, revision: Int }.
+type CounterPatch = { revision: Int }.
+
+pub restore_counter(injector: InjectorService[JsObject], backend: ProbeStorageLike, key: String): Counter ->
+    injector.get_storage().call({title: "initial", revision: 0}, key, backend).
+
+serialize_counter(counter: Counter): JsString ->
+    counter.title.
+
+deserialize_counter(_value: JsString): Partial[Counter] ->
+    Record.partial[CounterPatch, Counter]({revision: 21}).
+
+pub restore_counter_with_callbacks(injector: InjectorService[JsObject], backend: ProbeStorageLike, key: String): Counter ->
+    injector.get_storage().call(
+        {title: "initial", revision: 0}, key, backend,
+        Some(construct(Some(serialize_counter), Some(deserialize_counter))),
+    ).
+
+pub restore_counter_without_serializer(injector: InjectorService[JsObject], backend: ProbeStorageLike, key: String): Counter ->
+    injector.get_storage().call(
+        {title: "initial", revision: 0}, key, backend,
+        Some(construct(None, Some(deserialize_counter))),
+    ).
+
+pub counter_view(counter: Counter): {String, Int} ->
+    {counter.title, counter.revision}.
+
+pub restore_readonly(injector: InjectorService[JsObject], target: ProbeReadonlyResolves, backend: ProbeStorageLike, key: String): ProbeReadonlyResolves ->
+    injector.get_storage().call(target, key, backend).
+
+pub readonly_value(target: ProbeReadonlyResolves, key: String): String | Undefined ->
+    target.get_string_index(key).
+
+pub restore_indexed(injector: InjectorService[JsObject], target: ProbePropertyKeys[String], backend: ProbeStorageLike, key: String): ProbePropertyKeys[String] ->
+    injector.get_storage().call(target, key, backend).
+
+pub restore_numeric(injector: InjectorService[JsObject], target: ProbeNumericKeys, backend: ProbeStorageLike, key: String): ProbeNumericKeys ->
+    injector.get_storage().call(target, key, backend).
+
+pub restore_symbolic(injector: InjectorService[JsObject], target: ProbeSymbolKeys, backend: ProbeStorageLike, key: String): ProbeSymbolKeys ->
+    injector.get_storage().call(target, key, backend).
+
+pub numeric_value(target: ProbePropertyKeys[String], key: JsNumber): String | Undefined ->
+    target.get_number_index(key).
+
+pub symbol_value(target: ProbePropertyKeys[String], key: Symbol): String | Undefined ->
+    target.get_symbol_index(key).

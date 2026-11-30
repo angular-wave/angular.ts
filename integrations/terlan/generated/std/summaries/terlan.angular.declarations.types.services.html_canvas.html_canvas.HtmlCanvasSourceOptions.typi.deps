@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasSourceOptions
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=16583225759099425762
+interface_hash=5211277914387491551
+interface_doc_hash=5211277914387491551
+deps=0

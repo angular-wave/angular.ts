@@ -1,0 +1,8 @@
+module=terlan.angular.literals.NativeWindowStatusHeightClass
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=917171649130862592
+interface_hash=18240654900982443598
+interface_doc_hash=18240654900982443598
+deps=0

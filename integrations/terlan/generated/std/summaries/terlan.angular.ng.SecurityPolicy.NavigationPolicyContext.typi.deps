@@ -1,0 +1,8 @@
+module=terlan.angular.ng.SecurityPolicy.NavigationPolicyContext
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=11776182102291617978
+interface_hash=3020988866387110375
+interface_doc_hash=3020988866387110375
+deps=0

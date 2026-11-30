@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.core.app_context.app_context.ModelRestoreOptions
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=5486987585911844940
+interface_hash=10760901641804264885
+interface_doc_hash=10760901641804264885
+deps=0

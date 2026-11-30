@@ -1,0 +1,41 @@
+module probe.Injectables.
+
+import std.js.Array.{ToArray}.
+
+import probe.recipe.InjectableProbeConstructor.
+import std.js.Array.
+import terlan.angular.ng.AnnotatedFactory.
+import terlan.angular.ng.Injectable.
+
+import type probe.recipe.{InjectableProbeConstructor, InjectableProbeService}.
+import type std.core.Option.{Option}.
+import type std.js.Callable.{AnyArguments, VariadicFunction}.
+import type terlan.angular.interfaces.{InjectableClass}.
+import type terlan.angular.ng.{Injectable}.
+
+type Callback = (String) -> {label: String}.
+type ServiceConstructor = InjectableProbeConstructor[InjectableProbeService].
+
+pub injectable_callback(): Injectable[Callback] ->
+    (label: String) -> {label: label}.
+
+pub injectable_annotation(): Injectable[Callback] ->
+    AnnotatedFactory.pack((["probeLabel"]).to_array(), injectable_callback_value).
+
+injectable_callback_value(label: String): {label: String} ->
+    {label: label}.
+
+pub injectable_constructor(value: ServiceConstructor): Injectable[ServiceConstructor] ->
+    value.
+
+pub construct_injectable(value: Injectable[ServiceConstructor], label: String): Option[InjectableProbeService] ->
+    Injectable.new[ServiceConstructor](value, {label,}).
+
+pub injectable_class(value: InjectableClass[InjectableProbeService]): Injectable[ServiceConstructor] ->
+    value.
+
+pub injectable_constructor_annotation(value: ServiceConstructor): Injectable[ServiceConstructor] ->
+    AnnotatedFactory.pack((["probeLabel"]).to_array(), (label: String) -> value.new(label)).
+
+pub injectable_variadic_annotation(factory: VariadicFunction[AnyArguments, InjectableProbeService]): Injectable[InjectableClass[InjectableProbeService]] ->
+    AnnotatedFactory.pack((["probeLabel"]).to_array(), factory).

@@ -1,0 +1,8 @@
+module=terlan.angular.ng.WindowService
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=473593407199497128
+interface_hash=16342152451275477038
+interface_doc_hash=16342152451275477038
+deps=0

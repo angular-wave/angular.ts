@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.core.controller.controller.DeferredControllerInitializer
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=17648064423157657391
+interface_hash=954015211960603709
+interface_doc_hash=954015211960603709
+deps=0

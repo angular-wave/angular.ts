@@ -1,0 +1,8 @@
+/** Compiler reproducer: a public Angular module must expose its declared name. */
+module terlan.angular.probes.ModuleMembers.
+
+import terlan.angular.ng.NgModule.
+import type terlan.angular.ng.NgModule.{NgModule}.
+
+pub module_name(value: NgModule): String ->
+    NgModule.name(value).

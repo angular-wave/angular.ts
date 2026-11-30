@@ -1,0 +1,598 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind source
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface InjectorService
+ */
+module terlan.angular.ng.InjectorService.
+
+import type std.core.{Option}.
+import type std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable, VariadicConstructorOf, VariadicFunction}.
+import type std.js.String.{JsString}.
+import type std.js.{Null, Object, Undefined, Unknown}.
+import type terlan.angular.declarations.types.core.di.internal_injector.{AnnotatedInjectable, InjectableFn}.
+import type terlan.angular.interfaces.{AnnotatedFactory}.
+
+pub type InjectorService[TCustomServices] =
+      terlan.angular.declarations.types.core.di.internal_injector.InjectorService[TCustomServices].
+
+pub (receiver: InjectorService[TCustomServices]) load_new_modules(): ((std.js.Array[VariadicCallable[NeverArguments] | JsString | AnnotatedFactory[VariadicCallable[NeverArguments]]]) -> std.core.Unit) ->
+    native.
+
+/**
+ * @param {string} name
+ * @returns {boolean}
+ */
+pub (receiver: InjectorService[TCustomServices]) has(name: JsString): Bool ->
+    native.
+
+pub (receiver: InjectorService[TCustomServices]) get[T](service_name: JsString): T ->
+    native.
+
+/**
+ * Invoke a function with optional context and locals.
+ *
+ * @param {Function|String|ng.AnnotatedFactory<any>} fn
+ * @param {*} [self]
+ * @param {Object} [locals]
+ * @param {string} [serviceName]
+ * @returns {*}
+ */
+pub (receiver: InjectorService[TCustomServices]) invoke[TResult](
+    fn: VariadicFunction[NeverArguments, TResult] | AnnotatedFactory[VariadicFunction[NeverArguments, TResult]],
+    self: Option[Unknown],
+    locals: Option[Object | JsString],
+    service_name: Option[JsString],
+): TResult ->
+    native.
+
+pub (receiver: InjectorService[TCustomServices]) invoke_overload_2[TInstance](
+    fn: VariadicConstructorOf[AnyArguments, TInstance] | AnnotatedInjectable[TInstance],
+    self: Option[Unknown],
+    locals: Option[Object | JsString],
+    service_name: Option[JsString],
+): TInstance ->
+    native.
+
+pub (receiver: InjectorService[TCustomServices]) invoke_overload_3(
+    fn: JsString | InjectableFn[Unknown],
+    self: Option[Unknown],
+    locals: Option[Object | JsString],
+    service_name: Option[JsString],
+): Unknown ->
+    native.
+
+/**
+ * Instantiate a type constructor with optional locals.
+ * @param {Function|ng.AnnotatedFactory<any>} type
+ * @param {*} [locals]
+ * @param {string} [serviceName]
+ */
+pub (receiver: InjectorService[TCustomServices]) instantiate[TInstance](
+    type_: VariadicConstructorOf[AnyArguments, TInstance] | AnnotatedInjectable[TInstance],
+    locals: Option[Object],
+    service_name: Option[JsString],
+): TInstance ->
+    native.
+
+pub (receiver: InjectorService[TCustomServices]) instantiate_overload_2(
+    type_: InjectableFn[Unknown],
+    locals: Option[Object],
+    service_name: Option[JsString],
+): Unknown ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_anchor_scroll(): terlan.angular.ng.AnchorScrollService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_angular(): terlan.angular.ng.AngularService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_animate(): terlan.angular.ng.AnimateService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_aria(): terlan.angular.ng.AriaService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_compile(): ((std.js.Dom.ChildNode | std.js.Dom.Element | std.js.Dom.Node | std.js.Dom.NodeList | Null | JsString, Null | Undefined | terlan.angular.declarations.types.core.compile.compile.ChildTranscludeOrLinkFn, std.js.Number.JsNumber | Undefined, JsString | Undefined, Null | Undefined | terlan.angular.declarations.types.core.compile.compile.PreviousCompileContext) -> terlan.angular.declarations.types.core.compile.compile.LinkFn) ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_controller(): terlan.angular.ng.ControllerService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_cookie(): terlan.angular.ng.CookieService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_document(): terlan.angular.ng.DocumentService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_element(): terlan.angular.ng.ElementService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_event_bus(): terlan.angular.ng.EventBusService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_exception_handler(): terlan.angular.ng.ExceptionHandlerService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_filter(): terlan.angular.ng.FilterService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_html_canvas(): terlan.angular.ng.HtmlCanvasService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_http(): terlan.angular.ng.HttpService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_http_param_serializer(): terlan.angular.ng.HttpParamSerializerService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_injector(): terlan.angular.ng.InjectorService[Object] ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_interpolate(): terlan.angular.ng.InterpolateService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_location(): terlan.angular.ng.LocationService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_log(): terlan.angular.ng.LogService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_machine(): terlan.angular.ng.MachineService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_native(): terlan.angular.ng.NativeService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_parse(): terlan.angular.ng.ParseService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_rest(): terlan.angular.ng.RestFactory ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_root_element(): terlan.angular.ng.RootElementService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_root_scope(): terlan.angular.ng.RootScopeService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_scope(): terlan.angular.ng.ScopeService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_security(): terlan.angular.ng.SecurityPolicy ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_service_worker(): terlan.angular.ng.ServiceWorkerService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_sse(): terlan.angular.ng.SseService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_state(): terlan.angular.ng.StateService[std.js.Record[Never]] ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_state_registry(): terlan.angular.ng.StateRegistryService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_storage(): terlan.angular.ng.StorageService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_stream(): terlan.angular.ng.StreamService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_template_cache(): terlan.angular.ng.TemplateCacheService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_template_request(): terlan.angular.ng.TemplateRequestService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_transitions(): terlan.angular.ng.TransitionsService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_wasm(): terlan.angular.ng.WasmService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_web_component(): terlan.angular.ng.WebComponentService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_web_transport(): terlan.angular.ng.WebTransportService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_websocket(): terlan.angular.ng.WebSocketService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_window(): terlan.angular.ng.WindowService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_worker(): terlan.angular.ng.WorkerService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_workflow(): terlan.angular.ng.WorkflowService ->
+    native.
+
+/**
+ * Get a service by name.
+ *
+ * @param {string} serviceName
+ * @returns {any}
+ */
+pub (receiver: InjectorService[TCustomServices]) get_workflow_supervisor(): terlan.angular.ng.WorkflowSupervisorService ->
+    native.
+
+/**
+ * Invoke a function with optional context and locals.
+ *
+ * @param {Function|String|ng.AnnotatedFactory<any>} fn
+ * @param {*} [self]
+ * @param {Object} [locals]
+ * @param {string} [serviceName]
+ * @returns {*}
+ */
+pub (receiver: InjectorService[TCustomServices]) invoke_without_service_name[TResult](
+    fn: VariadicFunction[NeverArguments, TResult] | AnnotatedFactory[VariadicFunction[NeverArguments, TResult]],
+    self: Option[Unknown],
+    locals: Option[Object | JsString],
+): TResult ->
+    native.
+
+/**
+ * Invoke a function with optional context and locals.
+ *
+ * @param {Function|String|ng.AnnotatedFactory<any>} fn
+ * @param {*} [self]
+ * @param {Object} [locals]
+ * @param {string} [serviceName]
+ * @returns {*}
+ */
+pub (receiver: InjectorService[TCustomServices]) invoke_without_locals_and_service_name[TResult](
+    fn: VariadicFunction[NeverArguments, TResult] | AnnotatedFactory[VariadicFunction[NeverArguments, TResult]],
+    self: Option[Unknown],
+): TResult ->
+    native.
+
+/**
+ * Invoke a function with optional context and locals.
+ *
+ * @param {Function|String|ng.AnnotatedFactory<any>} fn
+ * @param {*} [self]
+ * @param {Object} [locals]
+ * @param {string} [serviceName]
+ * @returns {*}
+ */
+pub (receiver: InjectorService[TCustomServices]) invoke_without_self_and_locals_and_service_name[TResult](
+    fn: VariadicFunction[NeverArguments, TResult] | AnnotatedFactory[VariadicFunction[NeverArguments, TResult]],
+): TResult ->
+    native.
+
+pub (receiver: InjectorService[TCustomServices]) invoke_overload_2_without_service_name[TInstance](
+    fn: VariadicConstructorOf[AnyArguments, TInstance] | AnnotatedInjectable[TInstance],
+    self: Option[Unknown],
+    locals: Option[Object | JsString],
+): TInstance ->
+    native.
+
+pub (receiver: InjectorService[TCustomServices]) invoke_overload_2_without_locals_and_service_name[TInstance](
+    fn: VariadicConstructorOf[AnyArguments, TInstance] | AnnotatedInjectable[TInstance],
+    self: Option[Unknown],
+): TInstance ->
+    native.
+
+pub (receiver: InjectorService[TCustomServices]) invoke_overload_2_without_self_and_locals_and_service_name[TInstance](
+    fn: VariadicConstructorOf[AnyArguments, TInstance] | AnnotatedInjectable[TInstance],
+): TInstance ->
+    native.
+
+pub (receiver: InjectorService[TCustomServices]) invoke_overload_3_without_service_name(
+    fn: JsString | InjectableFn[Unknown],
+    self: Option[Unknown],
+    locals: Option[Object | JsString],
+): Unknown ->
+    native.
+
+pub (receiver: InjectorService[TCustomServices]) invoke_overload_3_without_locals_and_service_name(
+    fn: JsString | InjectableFn[Unknown],
+    self: Option[Unknown],
+): Unknown ->
+    native.
+
+pub (receiver: InjectorService[TCustomServices]) invoke_overload_3_without_self_and_locals_and_service_name(
+    fn: JsString | InjectableFn[Unknown],
+): Unknown ->
+    native.
+
+/**
+ * Instantiate a type constructor with optional locals.
+ * @param {Function|ng.AnnotatedFactory<any>} type
+ * @param {*} [locals]
+ * @param {string} [serviceName]
+ */
+pub (receiver: InjectorService[TCustomServices]) instantiate_without_service_name[TInstance](
+    type_: VariadicConstructorOf[AnyArguments, TInstance] | AnnotatedInjectable[TInstance],
+    locals: Option[Object],
+): TInstance ->
+    native.
+
+/**
+ * Instantiate a type constructor with optional locals.
+ * @param {Function|ng.AnnotatedFactory<any>} type
+ * @param {*} [locals]
+ * @param {string} [serviceName]
+ */
+pub (receiver: InjectorService[TCustomServices]) instantiate_without_locals_and_service_name[TInstance](
+    type_: VariadicConstructorOf[AnyArguments, TInstance] | AnnotatedInjectable[TInstance],
+): TInstance ->
+    native.
+
+pub (receiver: InjectorService[TCustomServices]) instantiate_overload_2_without_service_name(
+    type_: InjectableFn[Unknown],
+    locals: Option[Object],
+): Unknown ->
+    native.
+
+pub (receiver: InjectorService[TCustomServices]) instantiate_overload_2_without_locals_and_service_name(type_: InjectableFn[Unknown]): Unknown ->
+    native.

@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.directive.realtime.protocol.SwapMode
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=13985891531630499065
+interface_hash=17435357367604393286
+interface_doc_hash=17435357367604393286
+deps=0

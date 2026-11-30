@@ -87,7 +87,11 @@ import {
   createWindowEventDirective,
 } from "../../directive/events/events.ts";
 import { ngObserveDirective } from "../../directive/observe/observe.ts";
-import type { Component, DirectiveRestrict } from "../../interface.ts";
+import type {
+  Component,
+  DirectiveRestrict,
+  OnChangesObject,
+} from "../../interface.ts";
 import type { InterpolationFunction } from "../interpolate/interpolate.ts";
 import type { CompiledExpression } from "../parse/parse.ts";
 import {
@@ -1193,7 +1197,7 @@ export type RegisterComponentFn = (
 
 export interface DirectiveBindingInfo {
   /** @internal */
-  _initialChanges: Record<string, SimpleChange>;
+  _initialChanges: OnChangesObject;
   /** @internal */
   _removeWatches?: () => void;
 }
@@ -1211,7 +1215,7 @@ export interface OnChangesQueueState {
 
 export interface DirectiveBindingChangeState {
   /** @internal */
-  _changes?: Record<string, SimpleChange>;
+  _changes?: OnChangesObject;
   /** @internal */
   _destAny: UnknownRecord;
   /** @internal */
@@ -8386,7 +8390,7 @@ export class CompileRegistry {
         ): DirectiveBindingInfo {
           const removeWatchCollection: ((() => void) | undefined)[] = [];
 
-          const initialChanges: Record<string, SimpleChange> = {};
+          const initialChanges: OnChangesObject = {};
 
           const destAny = destination as unknown as UnknownRecord & {
             _target?: UnknownRecord;

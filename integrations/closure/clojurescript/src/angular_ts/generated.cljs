@@ -1598,7 +1598,7 @@
   (.getModule target name))
 
 (defn angular-get-scope
-  "Retrieve the scope cached on a compiled DOM element.\n\nParams:\n- element: {!Element} The DOM element to get data from.\n\nReturns: {!ng.Scope}"
+  "Retrieve the scope cached on a compiled DOM element.\n\nParams:\n- element: {!Element} The DOM element to get data from.\n\nReturns: {(!ng.Scope|undefined)}"
   ^js/ng.Scope [^js/ng.Angular target ^js/Element element]
   (.getScope target element))
 
@@ -1658,7 +1658,7 @@
   (.getModule target name))
 
 (defn angular-service-get-scope
-  "Retrieve the scope cached on a compiled DOM element.\n\nParams:\n- element: {!Element} The DOM element to get data from.\n\nReturns: {!ng.Scope}"
+  "Retrieve the scope cached on a compiled DOM element.\n\nParams:\n- element: {!Element} The DOM element to get data from.\n\nReturns: {(!ng.Scope|undefined)}"
   ^js/ng.Scope [^js/ng.AngularService target ^js/Element element]
   (.getScope target element))
 

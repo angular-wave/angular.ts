@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.index.ProgrammaticKeyedView
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=1133970724177764295
+interface_hash=5471056114699472467
+interface_doc_hash=5471056114699472467
+deps=0

@@ -281,21 +281,37 @@ describe("$websocket", () => {
     expect(sockets[0].closeCalls).toBe(1);
   });
 
-  it("should reconnect once after heartbeat timeout", async () => {
-    const reconnects = [];
+  it("should reconnect once after heartbeat timeout", () => {
+    jasmine.clock().install();
 
-    const connection = websocket("ws://example.test/socket", {
-      heartbeatTimeout: 20,
-      maxRetries: 1,
-      retryDelay: 5,
-      onReconnect: (attempt) => reconnects.push(attempt),
-    });
+    try {
+      const reconnects = [];
+      const connection = websocket("ws://example.test/socket", {
+        heartbeatTimeout: 20,
+        maxRetries: 1,
+        retryDelay: 5,
+        onReconnect: (attempt) => reconnects.push(attempt),
+      });
 
-    await wait(35);
+      jasmine.clock().tick(0);
+      jasmine.clock().tick(19);
+      expect(sockets.length).toBe(1);
+      expect(reconnects).toEqual([]);
 
-    expect(sockets.length).toBe(2);
-    expect(reconnects).toEqual([1]);
-    connection.close();
+      jasmine.clock().tick(1);
+      expect(sockets.length).toBe(1);
+      expect(reconnects).toEqual([1]);
+
+      jasmine.clock().tick(4);
+      expect(sockets.length).toBe(1);
+
+      jasmine.clock().tick(1);
+      expect(sockets.length).toBe(2);
+      expect(reconnects).toEqual([1]);
+      connection.close();
+    } finally {
+      jasmine.clock().uninstall();
+    }
   });
 
   it("should apply app configured defaults when opening runtime connections", async () => {

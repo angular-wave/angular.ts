@@ -1,0 +1,34 @@
+module probe.EventBus.
+
+import probe.recipe.{ProbeDefaultEventListener, ProbeEventListener}.
+import terlan.angular.ng.EventBusService.
+import type probe.recipe.{ProbeDefaultEventListener, ProbeEventContext, ProbeEventListener}.
+import type std.js.{Array, Unknown}.
+import type terlan.angular.ng.{EventBusService}.
+
+pub subscribe(bus: EventBusService, topic: String, receive: (Unknown, Array[Unknown]) -> Unknown): ProbeDefaultEventListener ->
+    let listener = ProbeDefaultEventListener.from_function(receive);
+    bus.subscribe(topic, listener);
+    listener.
+
+pub subscribe_once(bus: EventBusService, topic: String, receive: (Unknown, Array[Unknown]) -> Unknown): (() -> Bool) ->
+    bus.subscribe_once(topic, ProbeDefaultEventListener.from_function(receive)).
+
+pub unsubscribe(bus: EventBusService, topic: String, listener: ProbeDefaultEventListener): Bool ->
+    bus.unsubscribe(topic, listener).
+
+pub subscribe_with_context(bus: EventBusService, topic: String, context: ProbeEventContext, receive: (ProbeEventContext, Array[Unknown]) -> Unknown): {ProbeEventListener, (() -> Bool)} ->
+    let listener = ProbeEventListener.from_function(receive);
+    {listener, bus.subscribe_overload_2(topic, listener, context)}.
+
+pub subscribe_once_with_context(bus: EventBusService, topic: String, context: ProbeEventContext, receive: (ProbeEventContext, Array[Unknown]) -> Unknown): (() -> Bool) ->
+    bus.subscribe_once_overload_2(topic, ProbeEventListener.from_function(receive), context).
+
+pub unsubscribe_with_context(bus: EventBusService, topic: String, listener: ProbeEventListener, context: ProbeEventContext): Bool ->
+    bus.unsubscribe_overload_2(topic, listener, context).
+
+pub call_with_context(listener: ProbeEventListener, context: ProbeEventContext, args: Array[Unknown]): Unknown ->
+    listener.call_with_receiver(context, args).
+
+pub publish(bus: EventBusService, topic: String, args: Array[Unknown]): Bool ->
+    bus.publish(topic, args).

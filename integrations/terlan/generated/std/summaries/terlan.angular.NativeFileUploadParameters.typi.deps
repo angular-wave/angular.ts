@@ -1,0 +1,8 @@
+module=terlan.angular.NativeFileUploadParameters
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=14263510581543467125
+interface_hash=14278059819135298244
+interface_doc_hash=14278059819135298244
+deps=0

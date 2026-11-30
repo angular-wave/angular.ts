@@ -1,0 +1,45 @@
+module probe.RouteForest.
+
+import type std.core.Option.{Option}.
+import type std.js.Number.{JsNumber}.
+import type std.js.ReadonlyArray.{ReadonlyArray}.
+import type std.js.String.{Literal}.
+import type terlan.angular.ng.{NgModule, RouterModule, StateService}.
+import type terlan.angular.routing.RoutesOfDefault.{RoutesOfDefault}.
+
+type East = {
+    name: Literal[Atom["east"]],
+    url: Literal[Atom["/east/{id:int}"]],
+    template: String
+}.
+
+type West = {
+    name: Literal[Atom["west"]],
+    url: Literal[Atom["/west/{flag:bool}"]],
+    template: String
+}.
+
+type Routes = RoutesOfDefault[{East, West}].
+type OpenDeclaration = {name: String, template: String}.
+type OpenRoutes = RoutesOfDefault[OpenDeclaration].
+
+pub register(app: NgModule): RouterModule[Routes] ->
+    app.router([
+        {name: "east", url: "/east/{id:int}", template: "<p>East</p>"},
+        {name: "west", url: "/west/{flag:bool}", template: "<p>West</p>", abstract: false}
+    ]).
+
+pub register_named(app: NgModule, name: String): RouterModule[OpenRoutes] ->
+    app.router({name: name, template: "<p>Runtime-named route</p>"}).
+
+pub register_readonly(app: NgModule, declarations: ReadonlyArray[OpenDeclaration]): RouterModule[RoutesOfDefault[ReadonlyArray[OpenDeclaration]]] ->
+    app.router(declarations).
+
+pub append_route(app: RouterModule[OpenRoutes], declaration: OpenDeclaration): RouterModule[OpenRoutes] ->
+    app.router(declaration).
+
+pub append_readonly(app: RouterModule[OpenRoutes], declarations: ReadonlyArray[OpenDeclaration]): RouterModule[OpenRoutes] ->
+    app.router(declarations).
+
+pub route_urls(state: StateService[Routes], id: JsNumber, flag: Bool): {Option[String], Option[String]} ->
+    {state.href("east", {id: id}), state.href("west", {flag: flag})}.

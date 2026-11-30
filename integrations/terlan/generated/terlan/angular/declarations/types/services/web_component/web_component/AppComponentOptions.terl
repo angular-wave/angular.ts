@@ -1,0 +1,81 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind source
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface AppComponentOptions
+ */
+module terlan.angular.declarations.types.services.web_component.web_component.AppComponentOptions.
+
+import type std.core.{Option, Unit}.
+import type std.js.Dom.{ShadowRootInit}.
+import type std.js.String.{JsString}.
+import type std.js.{Null, Undefined}.
+import type terlan.angular.declarations.types.services.web_component.web_component.{WebComponentContext, WebComponentInputs}.
+
+pub opaque type AppComponentOptions[T].
+
+/**
+ * Template compiled into the host or shadow root.
+ */
+pub (receiver: AppComponentOptions[T]) template_(): Option[JsString] ->
+    native.
+
+/**
+ * Enables shadow DOM, or passes ShadowRootInit options.
+ */
+pub (receiver: AppComponentOptions[T]) shadow(): Option[Bool | ShadowRootInit] ->
+    native.
+
+/**
+ * Initial scope state, or a factory returning it.
+ */
+pub (receiver: AppComponentOptions[T]) scope(): Option[(() -> T) | T] ->
+    native.
+
+/**
+ * Declared DOM attributes/properties that sync into the scope.
+ */
+pub (receiver: AppComponentOptions[T]) inputs(): Option[WebComponentInputs] ->
+    native.
+
+/**
+ * Use an isolate child scope instead of inheriting parent properties.
+ */
+pub (receiver: AppComponentOptions[T]) isolate(): Option[Bool] ->
+    native.
+
+/**
+ * Called after the scope exists and the template has been linked.
+ */
+pub (receiver: AppComponentOptions[T]) connected(): Option[(WebComponentContext[T]) -> ((() -> Unit) | Undefined)] ->
+    native.
+
+/**
+ * Called before the scope is destroyed.
+ */
+pub (receiver: AppComponentOptions[T]) disconnected(): Option[(WebComponentContext[T]) -> Unit] ->
+    native.
+
+/**
+ * Called after an observed input attribute changes.
+ */
+pub (receiver: AppComponentOptions[T]) attribute_changed(): Option[(JsString, Null | JsString, Null | JsString, WebComponentContext[T]) -> Unit] ->
+    native.
+
+pub construct[T](
+    template_: Option[JsString],
+    shadow: Option[Bool | ShadowRootInit],
+    scope: Option[(() -> T) | T],
+    inputs: Option[WebComponentInputs],
+    isolate: Option[Bool],
+    connected: Option[(WebComponentContext[T]) -> ((() -> Unit) | Undefined)],
+    disconnected: Option[(WebComponentContext[T]) -> Unit],
+    attribute_changed: Option[(JsString, Null | JsString, Null | JsString, WebComponentContext[T]) -> Unit],
+)[std.js.Record.ObjectLike[T]]: AppComponentOptions[T] ->
+    native.

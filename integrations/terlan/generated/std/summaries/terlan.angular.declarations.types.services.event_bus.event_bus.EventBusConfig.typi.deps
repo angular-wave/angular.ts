@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.services.event_bus.event_bus.EventBusConfig
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=14351611354354712256
+interface_hash=1290202140786405586
+interface_doc_hash=1290202140786405586
+deps=0

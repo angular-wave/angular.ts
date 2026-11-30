@@ -1,0 +1,8 @@
+module=terlan.angular.NativeCapabilityParameters
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=9055633362779076146
+interface_hash=4316939979661982783
+interface_doc_hash=4316939979661982783
+deps=0

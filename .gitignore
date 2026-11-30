@@ -25,3 +25,6 @@ angular.ts.iml
 .scala-build/
 
 .bloop/
+
+# Terlan compiler cache
+.terlan/

@@ -1,0 +1,8 @@
+module=terlan.angular.ng.CanvasSurface
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=160924361480572800
+interface_hash=713109236154228063
+interface_doc_hash=713109236154228063
+deps=0

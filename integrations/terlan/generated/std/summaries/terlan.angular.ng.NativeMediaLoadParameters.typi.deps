@@ -1,0 +1,8 @@
+module=terlan.angular.ng.NativeMediaLoadParameters
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=1683763987228891944
+interface_hash=14096614606569356632
+interface_doc_hash=14096614606569356632
+deps=0

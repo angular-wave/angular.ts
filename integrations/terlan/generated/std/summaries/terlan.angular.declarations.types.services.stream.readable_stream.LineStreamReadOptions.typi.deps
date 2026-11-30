@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.services.stream.readable_stream.LineStreamReadOptions
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=3155678522257045568
+interface_hash=10750211290221094969
+interface_doc_hash=10750211290221094969
+deps=0

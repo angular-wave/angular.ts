@@ -1,0 +1,8 @@
+module=terlan.angular.interfaces.OnChangesObject
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=12446995181192949591
+interface_hash=12266875939386425676
+interface_doc_hash=12266875939386425676
+deps=0

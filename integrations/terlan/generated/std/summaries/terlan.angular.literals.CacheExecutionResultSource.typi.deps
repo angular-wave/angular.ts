@@ -1,0 +1,8 @@
+module=terlan.angular.literals.CacheExecutionResultSource
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=3258598243168764067
+interface_hash=6143369263301274663
+interface_doc_hash=6143369263301274663
+deps=0

@@ -1,0 +1,8 @@
+module=terlan.angular.ng.NativePlatformStatus
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=11250039312943519865
+interface_hash=14732980258633476383
+interface_doc_hash=14732980258633476383
+deps=0

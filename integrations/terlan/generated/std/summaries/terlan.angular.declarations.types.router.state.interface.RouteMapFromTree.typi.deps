@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.router.state.interface.RouteMapFromTree
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=773088016983089272
+interface_hash=3389209713164710062
+interface_doc_hash=3389209713164710062
+deps=0

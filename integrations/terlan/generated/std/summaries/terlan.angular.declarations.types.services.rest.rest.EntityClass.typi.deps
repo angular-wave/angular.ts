@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.services.rest.rest.EntityClass
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=14652126937478951379
+interface_hash=10989453879803142416
+interface_doc_hash=10989453879803142416
+deps=0

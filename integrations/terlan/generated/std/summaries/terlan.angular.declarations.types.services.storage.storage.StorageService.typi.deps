@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.services.storage.storage.StorageService
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=16955053608979095157
+interface_hash=17039785326420745576
+interface_doc_hash=17039785326420745576
+deps=0

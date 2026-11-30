@@ -1,0 +1,48 @@
+module probe.OwnRoute.
+
+import type std.core.Option.{Option}.
+import type std.js.Number.{JsNumber}.
+import type std.js.String.{Literal}.
+import terlan.angular.ng.NgModule.
+import terlan.angular.ng.NgModule.{router as register_route}.
+import type terlan.angular.ng.{NgModule, RouterModule, StateService}.
+import type terlan.angular.routing.RoutesOfDefault.{RoutesOfDefault}.
+
+type Declaration = {
+    name: Literal[Atom["terlanOwnRoute"]],
+    url: Literal[Atom["/own/{id:int}"]],
+    template: String
+}.
+
+type Routes = RoutesOfDefault[Declaration].
+
+pub register(app: NgModule): RouterModule[Routes] ->
+    app.router({
+        name: "terlanOwnRoute",
+        url: "/own/{id:int}",
+        template: "<p>Route registered by Terlan</p>"
+    }).
+
+pub register_qualified(app: NgModule): RouterModule[Routes] ->
+    NgModule.router(app, {
+        name: "terlanOwnRoute",
+        url: "/own/{id:int}",
+        template: "<p>Route registered by Terlan</p>"
+    }).
+
+pub register_selected(app: NgModule): RouterModule[Routes] ->
+    register_route(app, {
+        name: "terlanOwnRoute",
+        url: "/own/{id:int}",
+        template: "<p>Route registered by Terlan</p>"
+    }).
+
+pub route_url(state: StateService[Routes], id: JsNumber): Option[String] ->
+    state.href("terlanOwnRoute", {id: id}).
+
+pub register_known(app: RouterModule[Routes], route: Declaration): RouterModule[Routes] ->
+    app.router(route).
+
+pub quoted_flag(): Literal[Atom["true"]] -> "true".
+
+pub flag_text(): String -> quoted_flag().

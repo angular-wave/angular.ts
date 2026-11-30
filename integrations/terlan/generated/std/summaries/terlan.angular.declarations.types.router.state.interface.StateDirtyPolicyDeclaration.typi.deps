@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.router.state.interface.StateDirtyPolicyDeclaration
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=8580822710065456252
+interface_hash=13947514121777937217
+interface_doc_hash=13947514121777937217
+deps=0

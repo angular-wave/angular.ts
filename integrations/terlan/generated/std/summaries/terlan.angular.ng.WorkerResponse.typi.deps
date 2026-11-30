@@ -1,0 +1,8 @@
+module=terlan.angular.ng.WorkerResponse
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=17974056341758793058
+interface_hash=9805521296328409487
+interface_doc_hash=9805521296328409487
+deps=0

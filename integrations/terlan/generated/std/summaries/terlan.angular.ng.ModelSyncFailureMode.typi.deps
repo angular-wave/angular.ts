@@ -1,0 +1,8 @@
+module=terlan.angular.ng.ModelSyncFailureMode
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=16247154458123851747
+interface_hash=15735922162860489996
+interface_doc_hash=15735922162860489996
+deps=0

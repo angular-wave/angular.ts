@@ -1,0 +1,89 @@
+module probe.OpenTypedRoutes.
+
+import std.core.Option.{None, Some}.
+import terlan.angular.declarations.types.router.state.interface.{HrefOptions}.
+import terlan.angular.declarations.types.router.transition.interface.{TransitionOptions}.
+import terlan.angular.ng.{StateService, TransitionPromise}.
+
+import type probe.recipe.{ProbeTypedStateTypedFilterParams, RegisteredRoutes}.
+import type std.core.Option.{Option}.
+import type std.js.{Promise, Undefined}.
+import type std.js.Number.{JsNumber}.
+import type std.js.Record.{Record}.
+import type terlan.angular.ng.{Angular, ParamsOf, ResolvesOf, RouterModule, StateDeclaration, StateService}.
+
+type Routes = {
+    "typedDetails": {params: {itemId: String}},
+    typedFilter: {params: {term: String}},
+    typedHome: {}
+}.
+type QueryRoutes = {typedFilter: {params: ProbeTypedStateTypedFilterParams}}.
+
+pub create_open_module(runtime: Angular, name: String): RouterModule[Routes] ->
+    runtime.create_module_overload_2[Routes](name, None, None).
+
+pub get_open_module(runtime: Angular, name: String): RouterModule[Routes] ->
+    runtime.get_module_overload_2[Routes](name).
+
+pub href_open_details(state: StateService[Routes], id: String): Option[String] ->
+    href_details_params(state, {itemId: id}).
+
+href_details_params(state: StateService[Routes], params: ParamsOf[Routes, Atom["typedDetails"] | Atom["typedHome"]]): Option[String] ->
+    state.href("typedDetails", params).
+
+type RoutePayload = ParamsOf[Routes, Atom["typedDetails"] | Atom["typedFilter"]].
+
+pub detail_payload(id: String): RoutePayload ->
+    route_payload({itemId: id}).
+
+pub filter_payload(term: String): RoutePayload ->
+    route_payload({term: term}).
+
+route_payload(params: RoutePayload): RoutePayload ->
+    params.
+
+pub open_route_score(result: ResolvesOf[RegisteredRoutes, Atom["typedTree.details"]]): JsNumber ->
+    result.score.
+
+pub href_open_details_with_option(state: StateService[Routes], id: String): Option[String] ->
+    state.href("typedDetails", {itemId: id}, None).
+
+pub href_open_home(state: StateService[Routes]): Option[String] ->
+    state.href("typedHome").
+
+pub prefetch_open_details(state: StateService[Routes], id: String): Promise[Unit] ->
+    state.prefetch("typedDetails", {itemId: id}).
+
+pub prefetch_open_home(state: StateService[Routes]): Promise[Unit] ->
+    state.prefetch("typedHome").
+
+pub go_open_details(state: StateService[Routes], id: String): Promise[StateDeclaration | Undefined] ->
+    state.go("typedDetails", {itemId: id}).as_promise().
+
+pub go_open_home(state: StateService[Routes]): Promise[StateDeclaration | Undefined] ->
+    state.go("typedHome").as_promise().
+
+pub href_open_home_absolute(state: StateService[Routes], params: Option[Record[Never]]): Option[String] ->
+    let options = HrefOptions.construct(None, None, Some(true));
+    state.href("typedHome", params, Some(options)).
+
+pub href_open_filter_absolute(state: StateService[QueryRoutes], params: Option[ProbeTypedStateTypedFilterParams]): Option[String] ->
+    let options = HrefOptions.construct(None, None, Some(true));
+    state.href("typedFilter", params, Some(options)).
+
+pub prefetch_open_home_with_options(state: StateService[Routes]): Promise[Unit] ->
+    let options = TransitionOptions.construct(None, None, Some(false), None);
+    state.prefetch("typedHome", None, Some(options)).
+
+pub go_open_home_with_options(state: StateService[Routes]): Promise[StateDeclaration | Undefined] ->
+    let options = TransitionOptions.construct(Some(false), None, None, None);
+    state.go("typedHome", None, Some(options)).as_promise().
+
+pub href_by_declaration[RouteMap](state: StateService[RouteMap], target: StateDeclaration): Option[String] ->
+    state.href(target).
+
+pub prefetch_by_declaration[RouteMap](state: StateService[RouteMap], target: StateDeclaration): Promise[Unit] ->
+    state.prefetch(target, None).
+
+pub go_by_declaration[RouteMap](state: StateService[RouteMap], target: StateDeclaration): Promise[StateDeclaration | Undefined] ->
+    state.go(target, None, None).as_promise().

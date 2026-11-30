@@ -1,0 +1,19 @@
+module probe.InferredComponentReceiver.
+
+import probe.recipe.{ComponentBindings, RecipeController, RegisterInferredComponent}.
+import probe.recipe.RegisterInferredComponent.ComponentOptions.
+import std.core.Option.{None, Some}.
+import terlan.angular.ng.NgModule.
+
+import type probe.recipe.RecipeController.{RecipeController}.
+import type terlan.angular.ng.NgModule.{NgModule}.
+
+pub register(app: NgModule): NgModule ->
+    let options = ComponentOptions.from_template(
+        None, None, None, Some("<p>{{ $ctrl.label }}</p>"), None,
+        controller, Some(ComponentBindings.construct()),
+    );
+    app.component("terlanInferredBinding", options).
+
+controller(): RecipeController ->
+    RecipeController.construct("inferred", "fallback", None).

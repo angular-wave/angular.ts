@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.router.state.interface.ViewDeclaration
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=18368531354946313224
+interface_hash=9461912326922440274
+interface_doc_hash=9461912326922440274
+deps=0

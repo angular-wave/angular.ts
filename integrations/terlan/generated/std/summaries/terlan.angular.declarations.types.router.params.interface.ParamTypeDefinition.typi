@@ -1,0 +1,214 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind summary
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface ParamTypeDefinition
+ */
+
+module terlan.angular.declarations.types.router.params.interface.ParamTypeDefinition.
+
+/**
+ * Describes a built-in [[ParamType]].
+ *
+ * Parameter values are parsed from the URL as strings.
+ * Typed parameter definitions control how built-in parameter values are encoded to the URL and decoded from the URL.
+ * The router always provides decoded parameter values to the user (from methods such as [[Transition.params]]).
+ *
+ * For example, if a state has a url of `/foo/{fooId:int}` (the `fooId` parameter is of the `int` ParamType)
+ * and if the browser is at `/foo/123`, then the 123 is parsed as an integer:
+ *
+ * ```js
+ * var fooId = transition.params().fooId;
+ * fooId === "123" // false
+ * fooId === 123 // true
+ * ```
+ */
+pub opaque type ParamTypeDefinition.
+
+/**
+ * A regular expression that matches the encoded parameter type
+ *
+ * This regular expression is used to match an encoded parameter value **in the URL**.
+ *
+ * For example, if your type encodes as a dash-separated numbers, match that here:
+ * `new RegExp("[0-9]+(?:-[0-9]+)*")`.
+ *
+ * There are some limitations to these regexps:
+ *
+ * - No capturing groups are allowed (use non-capturing groups: `(?: )`)
+ * - No pattern modifiers like case insensitive
+ * - No start-of-string or end-of-string: `/^foo$/`
+ */
+pub (receiver: ParamTypeDefinition) pattern(): std.core.Option[std.js.RegExp].
+
+/**
+ * Disables url-encoding of parameter values
+ *
+ * If a parameter type is declared `raw`, it will not be url-encoded.
+ *
+ * ### Decoding warning
+ *
+ * The decoding behavior of raw parameters is not defined.
+ * See: [[ParamDeclaration.raw]] for details
+ */
+pub (receiver: ParamTypeDefinition) raw(): std.core.Option[Bool].
+
+/**
+ * Enables/disables inheriting of parameter values (of this type)
+ *
+ * When a transition is run with [[TransitionOptions.inherit]] set to
+ * `true`, the current param values are inherited in the new transition.
+ * However, parameters whose type has `inherit: false` set  will *not be inherited*.
+ *
+ * The internal parameter type of `hash` has `inherit: false`.
+ * This is used to disable inheriting of the hash value (`#`) on subsequent transitions.
+ *
+ * #### Example:
+ * ```js
+ * $state.go('home', { '#': 'inboxAnchor' });
+ * ...
+ * // "#" is not inherited.
+ * // The value of the "#" parameter will be `null`
+ * // The url's hash will be cleared.
+ * $state.go('home.nest');
+ * ```
+ *
+ * ---
+ *
+ * See also [[TransitionOptions.inherit]] and [[ParamDeclaration.inherit]]
+ */
+pub (receiver: ParamTypeDefinition) inherit(): std.core.Option[Bool].
+
+/**
+ * Dynamic flag
+ *
+ * When `dynamic` is `true`, changes to the parameter value will not cause the state to be entered/exited.
+ *
+ * Normally, if a parameter value changes, the state which declared that the parameter will be reloaded (entered/exited).
+ * When a parameter is `dynamic`, a transition still occurs, but it does not cause the state to exit/enter.
+ *
+ * Default: `false`
+ */
+pub (receiver: ParamTypeDefinition) dynamic(): std.core.Option[Bool].
+
+/**
+ * Tests if some object type is compatible with this parameter type
+ *
+ * Detects whether some value is of this particular type.
+ * Accepts a decoded value and determines whether it matches this `ParamType` object.
+ *
+ * Note: This method is _not used to check if the URL matches_.
+ * It's used to check if a _decoded value *is* this type_.
+ * Use [[pattern]] to check the encoded value in the URL.
+ *
+ * @param val The value to check.
+ * @param key If the type check is happening in the context of a specific URL parameter,
+ *        this is the name of the parameter in which `val` is stored. Can be used for
+ *        meta-programming of `ParamType` objects.
+ * @returns `true` if the value matches the type, otherwise `false`.
+ */
+pub (receiver: ParamTypeDefinition) is(val: std.js.Unknown, key: std.core.Option[std.js.String.JsString]): Bool.
+
+/**
+ * Encodes a built-in/native type value to a string that can be embedded in a URL.
+ *
+ * Note that the return value does *not* need to be URL-safe (i.e. passed through `encodeURIComponent()`).
+ * It only needs to be a representation of `val` that has been encoded as a string.
+ *
+ * Note: in general, [[encode]] and [[decode]] should be symmetrical.  That is, `encode(decode(str)) === str`
+ *
+ * @param val The value to encode.
+ * @param key The name of the parameter in which `val` is stored. Can be used for meta-programming of `ParamType` objects.
+ * @returns a string representation of `val` that can be encoded in a URL.
+ */
+pub (receiver: ParamTypeDefinition) encode(val: std.js.Unknown, key: std.core.Option[std.js.String.JsString]): std.js.Array[std.js.String.JsString] | std.js.String.JsString.
+
+/**
+ * Decodes a parameter value string (from URL string or transition param) to a custom/native value.
+ *
+ * For example, if your type decodes to an array of ints, then decode the string as an array of ints here:
+ * ```js
+ * decode: (str) => str.split("-").map(str => parseInt(str, 10))
+ * ```
+ *
+ * Note: in general, [[encode]] and [[decode]] should be symmetrical.  That is, `encode(decode(str)) === str`
+ *
+ * @param val The URL parameter value to decode.
+ * @param key The name of the parameter in which `val` is stored. Can be used for meta-programming of `ParamType` objects.
+ * @returns a custom representation of the URL parameter value.
+ */
+pub (receiver: ParamTypeDefinition) decode(val: std.js.String.JsString, key: std.core.Option[std.js.String.JsString]): std.js.Unknown.
+
+/**
+ * Determines whether two decoded values are equivalent.
+ *
+ * For example, if your type decodes to an array of ints, then check if the arrays are equal:
+ * ```js
+ * equals: (a, b) => a.length === b.length && a.reduce((acc, x, idx) => acc && x === b[idx], true)
+ * ```
+ *
+ * @param a A value to compare against.
+ * @param b A value to compare against.
+ * @returns `true` if the values are equivalent/equal, otherwise `false`.
+ */
+pub (receiver: ParamTypeDefinition) equals(a: std.js.Unknown, b: std.js.Unknown): Bool.
+
+/**
+ * Tests if some object type is compatible with this parameter type
+ *
+ * Detects whether some value is of this particular type.
+ * Accepts a decoded value and determines whether it matches this `ParamType` object.
+ *
+ * Note: This method is _not used to check if the URL matches_.
+ * It's used to check if a _decoded value *is* this type_.
+ * Use [[pattern]] to check the encoded value in the URL.
+ *
+ * @param val The value to check.
+ * @param key If the type check is happening in the context of a specific URL parameter,
+ *        this is the name of the parameter in which `val` is stored. Can be used for
+ *        meta-programming of `ParamType` objects.
+ * @returns `true` if the value matches the type, otherwise `false`.
+ */
+pub (receiver: ParamTypeDefinition) is_without_key(val: std.js.Unknown): Bool.
+
+/**
+ * Encodes a built-in/native type value to a string that can be embedded in a URL.
+ *
+ * Note that the return value does *not* need to be URL-safe (i.e. passed through `encodeURIComponent()`).
+ * It only needs to be a representation of `val` that has been encoded as a string.
+ *
+ * Note: in general, [[encode]] and [[decode]] should be symmetrical.  That is, `encode(decode(str)) === str`
+ *
+ * @param val The value to encode.
+ * @param key The name of the parameter in which `val` is stored. Can be used for meta-programming of `ParamType` objects.
+ * @returns a string representation of `val` that can be encoded in a URL.
+ */
+pub (receiver: ParamTypeDefinition) encode_without_key(val: std.js.Unknown): std.js.Array[std.js.String.JsString] | std.js.String.JsString.
+
+/**
+ * Decodes a parameter value string (from URL string or transition param) to a custom/native value.
+ *
+ * For example, if your type decodes to an array of ints, then decode the string as an array of ints here:
+ * ```js
+ * decode: (str) => str.split("-").map(str => parseInt(str, 10))
+ * ```
+ *
+ * Note: in general, [[encode]] and [[decode]] should be symmetrical.  That is, `encode(decode(str)) === str`
+ *
+ * @param val The URL parameter value to decode.
+ * @param key The name of the parameter in which `val` is stored. Can be used for meta-programming of `ParamType` objects.
+ * @returns a custom representation of the URL parameter value.
+ */
+pub (receiver: ParamTypeDefinition) decode_without_key(val: std.js.String.JsString): std.js.Unknown.
+
+pub (receiver: ParamTypeDefinition) set_raw(value: std.core.Option[Bool]): std.core.Unit.Unit.
+
+pub (receiver: ParamTypeDefinition) set_inherit(value: std.core.Option[Bool]): std.core.Unit.Unit.
+
+pub (receiver: ParamTypeDefinition) set_dynamic(value: std.core.Option[Bool]): std.core.Unit.Unit.

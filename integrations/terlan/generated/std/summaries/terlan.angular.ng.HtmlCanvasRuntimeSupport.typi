@@ -1,0 +1,75 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind summary
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface HtmlCanvasRuntimeSupport
+ */
+
+module terlan.angular.ng.HtmlCanvasRuntimeSupport.
+
+pub type HtmlCanvasRuntimeSupport =
+    terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasRuntimeSupport.
+
+/**
+ * Native layout-subtree support or an implied drawing primitive.
+ */
+pub (receiver: HtmlCanvasRuntimeSupport) layout_subtree(): Bool.
+
+/**
+ * Native canvas `paint` event support.
+ */
+pub (receiver: HtmlCanvasRuntimeSupport) paint_event(): Bool.
+
+/**
+ * Native canvas `requestPaint()` support.
+ */
+pub (receiver: HtmlCanvasRuntimeSupport) request_paint(): Bool.
+
+/**
+ * Native 2D `drawElementImage(...)` support.
+ */
+pub (receiver: HtmlCanvasRuntimeSupport) draw_element_image(): Bool.
+
+/**
+ * Native WebGL `texElementImage2D(...)` support.
+ */
+pub (receiver: HtmlCanvasRuntimeSupport) tex_element_image2_d(): Bool.
+
+/**
+ * Native WebGPU `copyElementImageToTexture(...)` support.
+ */
+pub (receiver: HtmlCanvasRuntimeSupport) copy_element_image_to_texture(): Bool.
+
+/**
+ * Supported rendering modes for the current runtime.
+ */
+pub (receiver: HtmlCanvasRuntimeSupport) modes(): terlan.angular.ng.HtmlCanvasRuntimeSupport.Modes.
+
+/**
+ * Whether any native HTML-in-Canvas rendering mode is available.
+ */
+pub (receiver: HtmlCanvasRuntimeSupport) supported(): Bool.
+
+pub construct(layout_subtree: Bool, paint_event: Bool, request_paint: Bool, draw_element_image: Bool, tex_element_image2_d: Bool, copy_element_image_to_texture: Bool, modes: terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasRuntimeSupport.Modes, supported: Bool): HtmlCanvasRuntimeSupport.
+
+pub (receiver: HtmlCanvasRuntimeSupport) set_layout_subtree(value: Bool): std.core.Unit.Unit.
+
+pub (receiver: HtmlCanvasRuntimeSupport) set_paint_event(value: Bool): std.core.Unit.Unit.
+
+pub (receiver: HtmlCanvasRuntimeSupport) set_request_paint(value: Bool): std.core.Unit.Unit.
+
+pub (receiver: HtmlCanvasRuntimeSupport) set_draw_element_image(value: Bool): std.core.Unit.Unit.
+
+pub (receiver: HtmlCanvasRuntimeSupport) set_tex_element_image2_d(value: Bool): std.core.Unit.Unit.
+
+pub (receiver: HtmlCanvasRuntimeSupport) set_copy_element_image_to_texture(value: Bool): std.core.Unit.Unit.
+
+pub (receiver: HtmlCanvasRuntimeSupport) set_modes(value: terlan.angular.ng.HtmlCanvasRuntimeSupport.Modes): std.core.Unit.Unit.
+
+pub (receiver: HtmlCanvasRuntimeSupport) set_supported(value: Bool): std.core.Unit.Unit.

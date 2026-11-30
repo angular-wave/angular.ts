@@ -1,0 +1,330 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind test
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface ProgrammaticViewTagsCallResult1
+ */
+module terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTagsCallResult1Test.
+
+import type terlan.angular.declarations.types.core.compile.programmatic_view.{ProgrammaticViewTag, ProgrammaticViewTagsCallResult1}.
+
+pub a_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGAElement] ->
+    receiver.a().
+
+pub animate_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGAnimateElement] ->
+    receiver.animate().
+
+pub animate_motion_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGAnimateMotionElement] ->
+    receiver.animate_motion().
+
+pub animate_transform_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGAnimateTransformElement] ->
+    receiver.animate_transform().
+
+pub circle_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGCircleElement] ->
+    receiver.circle().
+
+pub clip_path_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGClipPathElement] ->
+    receiver.clip_path().
+
+pub defs_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGDefsElement] ->
+    receiver.defs().
+
+pub desc_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGDescElement] ->
+    receiver.desc().
+
+pub ellipse_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGEllipseElement] ->
+    receiver.ellipse().
+
+pub fe_blend_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFEBlendElement] ->
+    receiver.fe_blend().
+
+pub fe_color_matrix_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFEColorMatrixElement] ->
+    receiver.fe_color_matrix().
+
+pub fe_component_transfer_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFEComponentTransferElement] ->
+    receiver.fe_component_transfer().
+
+pub fe_composite_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFECompositeElement] ->
+    receiver.fe_composite().
+
+pub fe_convolve_matrix_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFEConvolveMatrixElement] ->
+    receiver.fe_convolve_matrix().
+
+pub fe_diffuse_lighting_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFEDiffuseLightingElement] ->
+    receiver.fe_diffuse_lighting().
+
+pub fe_displacement_map_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFEDisplacementMapElement] ->
+    receiver.fe_displacement_map().
+
+pub fe_distant_light_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFEDistantLightElement] ->
+    receiver.fe_distant_light().
+
+pub fe_drop_shadow_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFEDropShadowElement] ->
+    receiver.fe_drop_shadow().
+
+pub fe_flood_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFEFloodElement] ->
+    receiver.fe_flood().
+
+pub fe_func_a_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFEFuncAElement] ->
+    receiver.fe_func_a().
+
+pub fe_func_b_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFEFuncBElement] ->
+    receiver.fe_func_b().
+
+pub fe_func_g_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFEFuncGElement] ->
+    receiver.fe_func_g().
+
+pub fe_func_r_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFEFuncRElement] ->
+    receiver.fe_func_r().
+
+pub fe_gaussian_blur_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFEGaussianBlurElement] ->
+    receiver.fe_gaussian_blur().
+
+pub fe_image_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFEImageElement] ->
+    receiver.fe_image().
+
+pub fe_merge_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFEMergeElement] ->
+    receiver.fe_merge().
+
+pub fe_merge_node_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFEMergeNodeElement] ->
+    receiver.fe_merge_node().
+
+pub fe_morphology_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFEMorphologyElement] ->
+    receiver.fe_morphology().
+
+pub fe_offset_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFEOffsetElement] ->
+    receiver.fe_offset().
+
+pub fe_point_light_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFEPointLightElement] ->
+    receiver.fe_point_light().
+
+pub fe_specular_lighting_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFESpecularLightingElement] ->
+    receiver.fe_specular_lighting().
+
+pub fe_spot_light_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFESpotLightElement] ->
+    receiver.fe_spot_light().
+
+pub fe_tile_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFETileElement] ->
+    receiver.fe_tile().
+
+pub fe_turbulence_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFETurbulenceElement] ->
+    receiver.fe_turbulence().
+
+pub filter_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGFilterElement] ->
+    receiver.filter().
+
+pub foreign_object_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGForeignObjectElement] ->
+    receiver.foreign_object().
+
+pub g_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGGElement] ->
+    receiver.g().
+
+pub image_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGImageElement] ->
+    receiver.image().
+
+pub line_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGLineElement] ->
+    receiver.line().
+
+pub linear_gradient_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGLinearGradientElement] ->
+    receiver.linear_gradient().
+
+pub marker_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGMarkerElement] ->
+    receiver.marker().
+
+pub mask_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGMaskElement] ->
+    receiver.mask().
+
+pub metadata_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGMetadataElement] ->
+    receiver.metadata().
+
+pub mpath_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGMPathElement] ->
+    receiver.mpath().
+
+pub path_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGPathElement] ->
+    receiver.path().
+
+pub pattern_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGPatternElement] ->
+    receiver.pattern().
+
+pub polygon_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGPolygonElement] ->
+    receiver.polygon().
+
+pub polyline_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGPolylineElement] ->
+    receiver.polyline().
+
+pub radial_gradient_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGRadialGradientElement] ->
+    receiver.radial_gradient().
+
+pub rect_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGRectElement] ->
+    receiver.rect().
+
+pub script_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGScriptElement] ->
+    receiver.script().
+
+pub set_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGSetElement] ->
+    receiver.set().
+
+pub stop_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGStopElement] ->
+    receiver.stop().
+
+pub style_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGStyleElement] ->
+    receiver.style().
+
+pub svg_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGSVGElement] ->
+    receiver.svg().
+
+pub switch_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGSwitchElement] ->
+    receiver.switch().
+
+pub symbol_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGSymbolElement] ->
+    receiver.symbol().
+
+pub text_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGTextElement] ->
+    receiver.text().
+
+pub text_path_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGTextPathElement] ->
+    receiver.text_path().
+
+pub title_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGTitleElement] ->
+    receiver.title().
+
+pub tspan_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGTSpanElement] ->
+    receiver.tspan().
+
+pub use_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGUseElement] ->
+    receiver.use().
+
+pub view_typechecks(
+    receiver: ProgrammaticViewTagsCallResult1,
+): ProgrammaticViewTag[std.js.Dom.SVGViewElement] ->
+    receiver.view().

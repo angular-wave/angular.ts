@@ -1,0 +1,525 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind source
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface NgModelController
+ */
+module terlan.angular.ng.NgModelController.
+
+import type std.core.{Option, Unit}.
+import type std.js.String.{JsString}.
+import type std.js.{Array, Record, Unknown}.
+
+pub type NgModelController[TModel, TView] =
+      terlan.angular.declarations.types.directive.model.model.NgModelController[TModel, TView].
+
+pub (receiver: NgModelController[TModel, TView]) get_string_index(key: JsString): Unknown ->
+    native.
+
+pub (receiver: NgModelController[TModel, TView]) set_string_index(key: JsString, value: Unknown): Unit ->
+    native.
+
+pub (receiver: NgModelController[TModel, TView]) view_value(): Option[TView] ->
+    native.
+
+pub (receiver: NgModelController[TModel, TView]) model_value(): Option[TModel] ->
+    native.
+
+pub (receiver: NgModelController[TModel, TView]) validators(): terlan.angular.declarations.types.directive.model.model.ModelValidators[TModel, TView] ->
+    native.
+
+pub (receiver: NgModelController[TModel, TView]) async_validators(): terlan.angular.declarations.types.directive.model.model.AsyncModelValidators[TModel, TView] ->
+    native.
+
+pub (receiver: NgModelController[TModel, TView]) parsers(): Array[terlan.angular.declarations.types.directive.model.model.ModelParser[TModel, TView]] ->
+    native.
+
+pub (receiver: NgModelController[TModel, TView]) formatters(): Array[terlan.angular.declarations.types.directive.model.model.ModelFormatter[TModel, TView]] ->
+    native.
+
+pub (receiver: NgModelController[TModel, TView]) view_change_listeners(): Array[() -> Unit] ->
+    native.
+
+pub (receiver: NgModelController[TModel, TView]) untouched(): Bool ->
+    native.
+
+pub (receiver: NgModelController[TModel, TView]) touched(): Bool ->
+    native.
+
+pub (receiver: NgModelController[TModel, TView]) pristine(): Bool ->
+    native.
+
+pub (receiver: NgModelController[TModel, TView]) dirty(): Bool ->
+    native.
+
+pub (receiver: NgModelController[TModel, TView]) valid(): Option[Bool] ->
+    native.
+
+pub (receiver: NgModelController[TModel, TView]) invalid(): Option[Bool] ->
+    native.
+
+pub (receiver: NgModelController[TModel, TView]) validity(): Option[std.js.Dom.ValidityState] ->
+    native.
+
+pub (receiver: NgModelController[TModel, TView]) validation_message(): JsString ->
+    native.
+
+pub (receiver: NgModelController[TModel, TView]) error(): Record[Bool] ->
+    native.
+
+pub (receiver: NgModelController[TModel, TView]) pending(): Option[Record[Bool]] ->
+    native.
+
+pub (receiver: NgModelController[TModel, TView]) control_name(): terlan.angular.declarations.types.directive.form.form.ControlName ->
+    native.
+
+pub (receiver: NgModelController[TModel, TView]) target_(): terlan.angular.declarations.types.directive.form.form.FormControlTarget ->
+    native.
+
+pub (receiver: NgModelController[TModel, TView]) options(): terlan.angular.declarations.types.directive.model_options.model_options.ModelOptions ->
+    native.
+
+/**
+ * Updates the validation state of the control and propagates it to the parent form.
+ */
+pub (receiver: NgModelController[TModel, TView]) set_validity(
+    validation_error_key: JsString,
+    state: terlan.angular.declarations.types.directive.form.form.PublicValidationState,
+): Unit ->
+    native.
+
+pub (receiver: NgModelController[TModel, TView]) set_native_validity(state: Option[Bool]): Unit ->
+    native.
+
+/**
+ * Sets the control's single native custom-validity message.
+ *
+ * Native controls expose this through `ValidityState.customError`; an empty
+ * message clears the custom error.
+ */
+pub (receiver: NgModelController[TModel, TView]) set_custom_validity(message: JsString): Unit ->
+    native.
+
+/**
+ * Called when the view needs to be updated. It is expected that the user of the ng-model
+ * directive will implement this method.
+ *
+ * The `render()` method is invoked in the following situations:
+ *
+ * * `rollbackViewValue()` is called.  If we are rolling back the view value to the last
+ *   committed value then `render()` is called to update the input control.
+ * * The value referenced by `ng-model` is changed programmatically and both the `modelValue` and
+ *   the `viewValue` are different from last time.
+ *
+ * Since `ng-model` does not do a deep watch, `render()` is only invoked if the values of
+ * `modelValue` and `viewValue` are actually different from their previous values. If `modelValue`
+ * or `viewValue` are objects (rather than a string or number) then `render()` will not be
+ * invoked if you only change a property on the objects.
+ */
+pub (receiver: NgModelController[TModel, TView]) render(): Unit ->
+    native.
+
+/**
+ * This is called when we need to determine if the value of an input is empty.
+ *
+ * For instance, the required directive does this to work out if the input has data or not.
+ *
+ * The default `isEmpty` function checks whether the value is `undefined`, `''`, `null` or `NaN`.
+ *
+ * You can override this for input directives whose concept of being empty is different from the
+ * default. The `checkboxInputType` directive does this because in its case a value of `false`
+ * implies empty.
+ *
+ * @param  value The value of the input to check for emptiness.
+ * @returns True if `value` is "empty".
+ */
+pub (receiver: NgModelController[TModel, TView]) is_empty(value: Unknown): Bool ->
+    native.
+
+/**
+ * Sets the control to its pristine state.
+ *
+ * This method can be called to remove the `ng-dirty` class and set the control to its pristine
+ * state (`ng-pristine` class). A model is considered to be pristine when the control
+ * has not been changed from when first compiled.
+ */
+pub (receiver: NgModelController[TModel, TView]) set_pristine(): Unit ->
+    native.
+
+/**
+ * Sets the control to its dirty state.
+ *
+ * This method can be called to remove the `ng-pristine` class and set the control to its dirty
+ * state (`ng-dirty` class). A model is considered to be dirty when the control has been changed
+ * from when first compiled.
+ */
+pub (receiver: NgModelController[TModel, TView]) set_dirty(): Unit ->
+    native.
+
+/**
+ * Sets the control to its untouched state.
+ *
+ * This method can be called to remove the `ng-touched` class and set the control to its
+ * untouched state (`ng-untouched` class). Upon compilation, a model is set as untouched
+ * by default, however this function can be used to restore that state if the model has
+ * already been touched by the user.
+ */
+pub (receiver: NgModelController[TModel, TView]) set_untouched(): Unit ->
+    native.
+
+/**
+ * Sets the control to its touched state.
+ *
+ * This method can be called to remove the `ng-untouched` class and set the control to its
+ * touched state (`ng-touched` class). A model is considered to be touched when the user has
+ * first focused the control element and then shifted focus away from the control (blur event).
+ */
+pub (receiver: NgModelController[TModel, TView]) set_touched(): Unit ->
+    native.
+
+/**
+ * Cancel an update and reset the input element's value to prevent an update to the `modelValue`,
+ * which may be caused by a pending debounced event or because the input is waiting for some
+ * future event.
+ *
+ * If you have an input that uses `ng-model-options` to set up debounced updates or updates that
+ * depend on special events such as `blur`, there can be a period when the `viewValue` is out of
+ * sync with the ngModel's `modelValue`.
+ *
+ * In this case, you can use `rollbackViewValue()` to manually cancel the debounced / future update
+ * and reset the input to the last committed view value.
+ *
+ * It is also possible that you run into difficulties if you try to update the ngModel's `modelValue`
+ * programmatically before these debounced/future events have resolved/occurred, because AngularTS's
+ * dirty checking mechanism is not able to tell whether the model has actually changed or not.
+ *
+ * The `rollbackViewValue()` method should be called before programmatically changing the model of an
+ * input which may have such events pending. This is important in order to make sure that the
+ * input field will be updated with the new model value and any pending operations are cancelled.
+ *
+ * @example
+ * <example name="ng-model-cancel-update" module="cancel-update-example">
+ *   <file name="app.js">
+ *     angular.createModule('cancel-update-example', [])
+ *
+ *     .controller('CancelUpdateController', ['$scope', function($scope) {
+ *       $scope.model = {value1: '', value2: ''};
+ *
+ *       $scope.setEmpty = function(e, value, rollback) {
+ *         if (e.keyCode === 27) {
+ *           e.preventDefault();
+ *           if (rollback) {
+ *             $scope.myForm[value].rollbackViewValue();
+ *           }
+ *           $scope.model[value] = '';
+ *         }
+ *       };
+ *     }]);
+ *   </file>
+ *   <file name="index.html">
+ *     <div ng-controller="CancelUpdateController">
+ *       <p>Both of these inputs are only updated if they are blurred. Hitting escape should
+ *       empty them. Follow these steps and observe the difference:</p>
+ *       <ol>
+ *         <li>Type something in the input. You will see that the model is not yet updated</li>
+ *         <li>Press the Escape key.
+ *           <ol>
+ *             <li> In the first example, nothing happens, because the model is already '', and no
+ *             update is detected. If you blur the input, the model will be set to the current view.
+ *             </li>
+ *             <li> In the second example, the pending update is cancelled, and the input is set back
+ *             to the last committed view value (''). Blurring the input does nothing.
+ *             </li>
+ *           </ol>
+ *         </li>
+ *       </ol>
+ *
+ *       <form name="myForm" ng-model-options="{ updateOn: 'blur' }">
+ *         <div>
+ *           <p id="inputDescription1">Without rollbackViewValue():</p>
+ *           <input name="value1" aria-describedby="inputDescription1" ng-model="model.value1"
+ *                  ng-keydown="setEmpty($event, 'value1')">
+ *           value1: "{{ model.value1 }}"
+ *         </div>
+ *
+ *         <div>
+ *           <p id="inputDescription2">With rollbackViewValue():</p>
+ *           <input name="value2" aria-describedby="inputDescription2" ng-model="model.value2"
+ *                  ng-keydown="setEmpty($event, 'value2', true)">
+ *           value2: "{{ model.value2 }}"
+ *         </div>
+ *       </form>
+ *     </div>
+ *   </file>
+ * <file name="style.css">
+ *    div {
+ *      display: table-cell;
+ *    }
+ *    div:nth-child(1) {
+ *      padding-right: 30px;
+ *    }
+ *
+ *  </file>
+ * </example>
+ */
+pub (receiver: NgModelController[TModel, TView]) rollback_view_value(): Unit ->
+    native.
+
+/**
+ * Runs each of the registered validators (first synchronous validators and then
+ * asynchronous validators).
+ * If the validity changes to invalid, the model will be set to `undefined`,
+ * unless `ngModelOptions.allowInvalid` is `true`.
+ * If the validity changes to valid, it will set the model to the last available valid
+ * `modelValue`, i.e. either the last parsed value or the last value set from the scope.
+ */
+pub (receiver: NgModelController[TModel, TView]) validate(): Unit ->
+    native.
+
+/**
+ * Commit a pending update to the `modelValue`.
+ *
+ * Updates may be pending by a debounced event or because the input is waiting for a some future
+ * event defined in `ng-model-options`. this method is rarely needed as `NgModelController`
+ * usually handles calling this in response to input events.
+ */
+pub (receiver: NgModelController[TModel, TView]) commit_view_value(): Unit ->
+    native.
+
+/**
+ * Update the view value.
+ *
+ * This method should be called when a control wants to change the view value; typically,
+ * this is done from within a DOM event handler. For example, the `input`
+ * directive calls it when the value of the input changes and `select`
+ * calls it when an option is selected.
+ *
+ * When `setViewValue` is called, the new `value` will be staged for committing through the `parsers`
+ * and `validators` pipelines. If there are no special `ngModelOptions` settings specified then the staged
+ * value is sent directly for processing through the `parsers` pipeline. After this, the `validators` and
+ * `asyncValidators` are called and the value is applied to `modelValue`.
+ * Finally, the value is set to the **expression** specified in the `ng-model` attribute and
+ * all the registered change listeners, in the `viewChangeListeners` list are called.
+ *
+ * In case the `ngModelOptions` directive is used with `updateOn`
+ * and the `default` trigger is not listed, all those actions will remain pending until one of the
+ * `updateOn` events is triggered on the DOM element.
+ * All these actions will be debounced if the `ngModelOptions`
+ * directive is used with a custom debounce for this particular event.
+ * The model commit and its reactive notifications run when an `updateOn`
+ * event fires, or after the configured debounce timer expires.
+ *
+ * Standard native inputs pass through browser-native values, such as strings
+ * from text-like controls, booleans from checkboxes, and `FileList | null`
+ * from file inputs.
+ * However, custom controls might also pass objects to this method. In this case, we should make
+ * a copy of the object before passing it to `setViewValue`. This is because `ngModel` does not
+ * perform a deep watch of objects, it only looks for a change of identity. If you only change
+ * the property of the object then ngModel will not realize that the object has changed and
+ * will not invoke the `parsers` and `validators` pipelines. For this reason, you should
+ * not change properties of the copy once it has been passed to `setViewValue`.
+ * Otherwise you may cause the model value on the scope to change incorrectly.
+ *
+ * <div class="alert alert-info">
+ * In any case, the value passed to the method should always reflect the current value
+ * of the control. For example, if you are calling `setViewValue` for an input element,
+ * you should pass the input DOM value. Otherwise, the control and the scope model become
+ * out of sync. It's also important to note that `setViewValue` does not call `render` or change
+ * the control's DOM value in any way. If we want to change the control's DOM value
+ * programmatically, we should update the `ngModel` scope expression. Its new value will be
+ * picked up by the model controller, which will run it through the `formatters`, `render` it
+ * to update the DOM, and finally call `validate` on it.
+ * </div>
+ *
+ * @param  value value from the view.
+ * @param  [trigger] Event that triggered the update.
+ */
+pub (receiver: NgModelController[TModel, TView]) set_view_value(value: TView, trigger: Option[JsString]): Unit ->
+    native.
+
+/**
+ * Override the current model options settings programmatically.
+ *
+ * The previous `ModelOptions` value will not be modified. Instead, a
+ * new `ModelOptions` object will inherit from the previous one overriding
+ * or inheriting settings that are defined in the given parameter.
+ *
+ * See `ngModelOptions` for information about what options can be specified
+ * and how model option inheritance works.
+ *
+ * <div class="alert alert-warning">
+ * **Note:** this function only affects the options set on the `ngModelController`,
+ * and not the options on the `ngModelOptions` directive from which they might have been
+ * obtained initially.
+ * </div>
+ *
+ * @param  options a hash of settings to override the previous options
+ */
+pub (receiver: NgModelController[TModel, TView]) override_model_options(
+    options: terlan.angular.declarations.types.directive.model_options.model_options.ModelOptionsConfig,
+): Unit ->
+    native.
+
+/**
+ * Runs the model -> view pipeline on the current
+ * {@link NgModelController.modelValue modelValue}.
+ *
+ * The following actions are performed by this method:
+ *
+ * - the `modelValue` is run through the {@link NgModelController.formatters formatters}
+ * and the result is set to the {@link NgModelController.viewValue viewValue}
+ * - the `ng-empty` or `ng-not-empty` class is set on the element
+ * - if the `viewValue` has changed:
+ *   - {@link NgModelController.render render} is called on the control
+ *   - the {@link NgModelController.validators validators} are run and
+ *   the validation status is set.
+ *
+ * This method is called by ngModel internally when the bound scope value changes.
+ * Application developers usually do not have to call this function themselves.
+ *
+ * This function can be used when the `viewValue` or the rendered DOM value are not correctly
+ * formatted and the `modelValue` must be run through the `formatters` again.
+ *
+ * @example
+ * Consider a text input with an autocomplete list (for fruit), where the items are
+ * objects with a name and an id.
+ * A user enters `ap` and then selects `Apricot` from the list.
+ * Based on this, the autocomplete widget will call `setViewValue({name: 'Apricot', id: 443})`,
+ * but the rendered value will still be `ap`.
+ * The widget can then call `ctrl.processModelValue()` to run the model -> view
+ * pipeline again, which formats the object to the string `Apricot`,
+ * then updates the `viewValue`, and finally renders it in the DOM.
+ *
+ * <example module="inputExample" name="ng-model-process">
+ * <file name="index.html">
+ *  <div ng-controller="inputController" style="display: flex;">
+ *    <div style="margin-right: 30px;">
+ *      Search Fruit:
+ *      <basic-autocomplete items="items" on-select="selectedFruit = item"></basic-autocomplete>
+ *    </div>
+ *    <div>
+ *      Model:<br>
+ *      <pre>{{selectedFruit | json}}</pre>
+ *    </div>
+ *  </div>
+ * </file>
+ * <file name="app.js">
+ *  angular.createModule('inputExample', [])
+ *    .controller('inputController', ['$scope', function($scope) {
+ *      $scope.items = [
+ *        {name: 'Apricot', id: 443},
+ *        {name: 'Clementine', id: 972},
+ *        {name: 'Durian', id: 169},
+ *        {name: 'Jackfruit', id: 982},
+ *        {name: 'Strawberry', id: 863}
+ *      ];
+ *    }])
+ *    .component('basicAutocomplete', {
+ *      bindings: {
+ *        items: '<',
+ *        onSelect: '&'
+ *      },
+ *      templateUrl: 'autocomplete.html',
+ *      controller: ['$element', '$scope', function($element, $scope) {
+ *        let that = this;
+ *        let ngModel;
+ *
+ *        that.postLink = function() {
+ *          ngModel = $element.querySelectorAll('input').controller('ngModel');
+ *
+ *          ngModel.formatters.push(function(value) {
+ *            return (value && value.name) || value;
+ *          });
+ *
+ *          ngModel.parsers.push(function(value) {
+ *            let match = value;
+ *            for (let i = 0; i < that.items.length; i++) {
+ *              if (that.items[i].name === value) {
+ *                match = that.items[i];
+ *                break;
+ *              }
+ *            }
+ *
+ *            return match;
+ *          });
+ *        };
+ *
+ *        that.selectItem = function(item) {
+ *          ngModel.setViewValue(item);
+ *          ngModel.processModelValue();
+ *          that.onSelect({item: item});
+ *        };
+ *      }]
+ *    });
+ * </file>
+ * <file name="autocomplete.html">
+ *   <div>
+ *     <input type="search" ng-model="$ctrl.searchTerm" />
+ *     <ul>
+ *       <li ng-repeat="item in $ctrl.items | filter:$ctrl.searchTerm">
+ *         <button ng-click="$ctrl.selectItem(item)">{{ item.name }}</button>
+ *       </li>
+ *     </ul>
+ *   </div>
+ * </file>
+ * </example>
+ */
+pub (receiver: NgModelController[TModel, TView]) process_model_value(): Unit ->
+    native.
+
+/**
+ * Update the view value.
+ *
+ * This method should be called when a control wants to change the view value; typically,
+ * this is done from within a DOM event handler. For example, the `input`
+ * directive calls it when the value of the input changes and `select`
+ * calls it when an option is selected.
+ *
+ * When `setViewValue` is called, the new `value` will be staged for committing through the `parsers`
+ * and `validators` pipelines. If there are no special `ngModelOptions` settings specified then the staged
+ * value is sent directly for processing through the `parsers` pipeline. After this, the `validators` and
+ * `asyncValidators` are called and the value is applied to `modelValue`.
+ * Finally, the value is set to the **expression** specified in the `ng-model` attribute and
+ * all the registered change listeners, in the `viewChangeListeners` list are called.
+ *
+ * In case the `ngModelOptions` directive is used with `updateOn`
+ * and the `default` trigger is not listed, all those actions will remain pending until one of the
+ * `updateOn` events is triggered on the DOM element.
+ * All these actions will be debounced if the `ngModelOptions`
+ * directive is used with a custom debounce for this particular event.
+ * The model commit and its reactive notifications run when an `updateOn`
+ * event fires, or after the configured debounce timer expires.
+ *
+ * Standard native inputs pass through browser-native values, such as strings
+ * from text-like controls, booleans from checkboxes, and `FileList | null`
+ * from file inputs.
+ * However, custom controls might also pass objects to this method. In this case, we should make
+ * a copy of the object before passing it to `setViewValue`. This is because `ngModel` does not
+ * perform a deep watch of objects, it only looks for a change of identity. If you only change
+ * the property of the object then ngModel will not realize that the object has changed and
+ * will not invoke the `parsers` and `validators` pipelines. For this reason, you should
+ * not change properties of the copy once it has been passed to `setViewValue`.
+ * Otherwise you may cause the model value on the scope to change incorrectly.
+ *
+ * <div class="alert alert-info">
+ * In any case, the value passed to the method should always reflect the current value
+ * of the control. For example, if you are calling `setViewValue` for an input element,
+ * you should pass the input DOM value. Otherwise, the control and the scope model become
+ * out of sync. It's also important to note that `setViewValue` does not call `render` or change
+ * the control's DOM value in any way. If we want to change the control's DOM value
+ * programmatically, we should update the `ngModel` scope expression. Its new value will be
+ * picked up by the model controller, which will run it through the `formatters`, `render` it
+ * to update the DOM, and finally call `validate` on it.
+ * </div>
+ *
+ * @param  value value from the view.
+ * @param  [trigger] Event that triggered the update.
+ */
+pub (receiver: NgModelController[TModel, TView]) set_view_value_without_trigger(value: TView): Unit ->
+    native.

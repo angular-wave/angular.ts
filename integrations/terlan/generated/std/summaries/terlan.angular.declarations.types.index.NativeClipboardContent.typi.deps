@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.index.NativeClipboardContent
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=18177426716671755597
+interface_hash=9450700214501037148
+interface_doc_hash=9450700214501037148
+deps=0

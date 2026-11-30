@@ -1,0 +1,8 @@
+module=terlan.angular.ng.NativeFileOpenParameters
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=3751172004005498677
+interface_hash=13426786693617889873
+interface_doc_hash=13426786693617889873
+deps=0

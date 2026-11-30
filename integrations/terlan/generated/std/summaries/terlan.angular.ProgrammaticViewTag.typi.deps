@@ -1,0 +1,8 @@
+module=terlan.angular.ProgrammaticViewTag
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=14097581466006928051
+interface_hash=11301429710698919199
+interface_doc_hash=11301429710698919199
+deps=0

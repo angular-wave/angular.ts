@@ -1,0 +1,8 @@
+module=terlan.angular.records.DirectiveFactoryResult
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=7677709510213720420
+interface_hash=14767788180326339278
+interface_doc_hash=14767788180326339278
+deps=0

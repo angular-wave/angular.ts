@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.services.rest.rest.RestCachePolicy
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=8701170316337068656
+interface_hash=5552369608652570423
+interface_doc_hash=5552369608652570423
+deps=0

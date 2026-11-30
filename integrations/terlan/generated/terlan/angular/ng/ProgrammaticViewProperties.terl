@@ -1,0 +1,1823 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind source
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface ProgrammaticViewProperties
+ */
+module terlan.angular.ng.ProgrammaticViewProperties.
+
+import type std.core.{Option, Unit}.
+import type std.js.Dom.{AnimationEvent, ChildNode, ClipboardEvent, CompositionEvent, DOMTokenList, Document, DragEvent, Element, ErrorEvent, Event, EventListenerObject, FocusEvent, FormDataEvent, HTMLCollection, HTMLElement, HTMLSlotElement, InputEvent, KeyboardEvent, MouseEvent, NamedNodeMap, NodeListOf, ParentNode, PointerEvent, ProgressEvent, SecurityPolicyViolationEvent, ShadowRoot, SubmitEvent, ToggleEvent, TouchEvent, TransitionEvent, UIEvent, WheelEvent}.
+import type std.js.Number.{JsNumber}.
+import type std.js.String.{JsString}.
+import type std.js.{BigInt, Null, ReadonlyArray, Undefined, Unknown}.
+import type terlan.angular.callbacks.{ReceiverFunction1}.
+import type terlan.angular.literals.{Number1, Number10, Number11, Number12, Number16, Number2, Number3, Number32, Number4, Number5, Number6, Number7, Number8, Number9}.
+
+pub type ProgrammaticViewProperties =
+      terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[Element].
+
+pub (receiver: ProgrammaticViewProperties) onabort(): Option[((UIEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onanimationcancel(): Option[((AnimationEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onanimationend(): Option[((AnimationEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onanimationiteration(): Option[((AnimationEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onanimationstart(): Option[((AnimationEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onauxclick(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onbeforeinput(): Option[((InputEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onbeforematch(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onbeforetoggle(): Option[((ToggleEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onblur(): Option[((FocusEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) oncancel(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) oncanplay(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) oncanplaythrough(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onchange(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onclick(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onclose(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) oncompositionend(): Option[((CompositionEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) oncompositionstart(): Option[((CompositionEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) oncompositionupdate(): Option[((CompositionEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) oncontextlost(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) oncontextmenu(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) oncontextrestored(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) oncopy(): Option[((ClipboardEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) oncuechange(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) oncut(): Option[((ClipboardEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) ondblclick(): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) ondrag(): Option[((DragEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) ondragend(): Option[((DragEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) ondragenter(): Option[((DragEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) ondragleave(): Option[((DragEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) ondragover(): Option[((DragEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) ondragstart(): Option[((DragEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) ondrop(): Option[((DragEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) ondurationchange(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onemptied(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onended(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onerror(): Option[((ErrorEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onfocus(): Option[((FocusEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onfocusin(): Option[((FocusEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onfocusout(): Option[((FocusEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onformdata(): Option[((FormDataEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) ongotpointercapture(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) oninput(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) oninvalid(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onkeydown(): Option[((KeyboardEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onkeypress(): Option[((KeyboardEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onkeyup(): Option[((KeyboardEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onload(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onloadeddata(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onloadedmetadata(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onloadstart(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onlostpointercapture(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onmousedown(): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onmouseenter(): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onmouseleave(): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onmousemove(): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onmouseout(): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onmouseover(): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onmouseup(): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onpaste(): Option[((ClipboardEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onpause(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onplay(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onplaying(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onpointercancel(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onpointerdown(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onpointerenter(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onpointerleave(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onpointermove(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onpointerout(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onpointerover(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onpointerrawupdate(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onpointerup(): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onprogress(): Option[((ProgressEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onratechange(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onreset(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onresize(): Option[((UIEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onscroll(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onscrollend(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onsecuritypolicyviolation(): Option[((SecurityPolicyViolationEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onseeked(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onseeking(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onselect(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onselectionchange(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onselectstart(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onslotchange(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onstalled(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onsubmit(): Option[((SubmitEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onsuspend(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) ontimeupdate(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) ontoggle(): Option[((ToggleEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) ontouchcancel(): Option[((TouchEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) ontouchend(): Option[((TouchEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) ontouchmove(): Option[((TouchEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) ontouchstart(): Option[((TouchEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) ontransitioncancel(): Option[((TransitionEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) ontransitionend(): Option[((TransitionEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) ontransitionrun(): Option[((TransitionEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) ontransitionstart(): Option[((TransitionEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onvolumechange(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onwaiting(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onwebkitanimationend(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onwebkitanimationiteration(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onwebkitanimationstart(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onwebkittransitionend(): Option[((Event) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onwheel(): Option[((WheelEvent) -> Unknown) | EventListenerObject] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) attribute_node(): Option[(() -> (Null | Undefined | Number2)) | Null | Undefined | Number2] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) cdata_section_node(): Option[(() -> (Null | Undefined | Number4)) | Null | Undefined | Number4] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) comment_node(): Option[(() -> (Null | Undefined | Number8)) | Null | Undefined | Number8] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) document_fragment_node(): Option[(() -> (Null | Undefined | Number11)) | Null | Undefined | Number11] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) document_node(): Option[(() -> (Null | Undefined | Number9)) | Null | Undefined | Number9] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) document_position_contained_by(): Option[(() -> (Null | Undefined | Number16)) | Null | Undefined | Number16] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) document_position_contains(): Option[(() -> (Null | Undefined | Number8)) | Null | Undefined | Number8] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) document_position_disconnected(): Option[(() -> (Null | Undefined | Number1)) | Null | Undefined | Number1] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) document_position_following(): Option[(() -> (Null | Undefined | Number4)) | Null | Undefined | Number4] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) document_position_implementation_specific(): Option[(() -> (Null | Undefined | Number32)) | Null | Undefined | Number32] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) document_position_preceding(): Option[(() -> (Null | Undefined | Number2)) | Null | Undefined | Number2] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) document_type_node(): Option[(() -> (Null | Undefined | Number10)) | Null | Undefined | Number10] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) element_node(): Option[(() -> (Null | Undefined | Number1)) | Null | Undefined | Number1] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) entity_node(): Option[(() -> (Null | Undefined | Number6)) | Null | Undefined | Number6] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) entity_reference_node(): Option[(() -> (Null | Undefined | Number5)) | Null | Undefined | Number5] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) notation_node(): Option[(() -> (Null | Undefined | Number12)) | Null | Undefined | Number12] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) processing_instruction_node(): Option[(() -> (Null | Undefined | Number7)) | Null | Undefined | Number7] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) text_node(): Option[(() -> (Null | Undefined | Number3)) | Null | Undefined | Number3] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_active_descendant_element(): Option[(() -> (Element | Null | Undefined)) | Element | Null | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_atomic(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_auto_complete(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_braille_label(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_braille_role_description(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_busy(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_checked(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_col_count(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_col_index(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_col_index_text(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_col_span(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_controls_elements(): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_current(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_described_by_elements(): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_description(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_details_elements(): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_disabled(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_error_message_elements(): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_expanded(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_flow_to_elements(): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_has_popup(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_hidden(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_invalid(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_key_shortcuts(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_label(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_labelled_by_elements(): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_level(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_live(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_modal(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_multi_line(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_multi_selectable(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_orientation(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_owns_elements(): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_placeholder(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_pos_in_set(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_pressed(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_read_only(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_relevant(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_required(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_role_description(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_row_count(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_row_index(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_row_index_text(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_row_span(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_selected(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_set_size(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_sort(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_value_max(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_value_min(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_value_now(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) aria_value_text(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) assigned_slot(): Option[(() -> (HTMLSlotElement | Null | Undefined)) | HTMLSlotElement | Null | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) attributes(): Option[(() -> (NamedNodeMap | Null | Undefined)) | NamedNodeMap | Null | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) base_uri(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) child_element_count(): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) child_nodes(): Option[(() -> (NodeListOf[ChildNode] | Null | Undefined)) | NodeListOf[ChildNode] | Null | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) children(): Option[(() -> (HTMLCollection | Null | Undefined)) | HTMLCollection | Null | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) class(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) class_list(): Option[(() -> (DOMTokenList | Null | Undefined)) | DOMTokenList | Null | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) class_name(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) client_height(): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) client_left(): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) client_top(): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) client_width(): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) current_css_zoom(): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) first_child(): Option[(() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) first_element_child(): Option[(() -> (Element | Null | Undefined)) | Element | Null | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) id(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) inner_html(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) is(): Option[JsString] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) is_connected(): Option[(() -> (Bool | Null | Undefined)) | Bool | Null | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) last_child(): Option[(() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) last_element_child(): Option[(() -> (Element | Null | Undefined)) | Element | Null | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) local_name(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) namespace_uri(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) next_element_sibling(): Option[(() -> (Element | Null | Undefined)) | Element | Null | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) next_sibling(): Option[(() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) node_name(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) node_type(): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) node_value(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onfullscreenchange(): Option[(() -> (Null | Undefined | ReceiverFunction1[Element, Event, Unknown])) | Null | Undefined | ReceiverFunction1[Element, Event, Unknown]] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) onfullscreenerror(): Option[(() -> (Null | Undefined | ReceiverFunction1[Element, Event, Unknown])) | Null | Undefined | ReceiverFunction1[Element, Event, Unknown]] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) outer_html(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) owner_document(): Option[(() -> (Document | Null | Undefined)) | Document | Null | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) parent_element(): Option[(() -> (HTMLElement | Null | Undefined)) | HTMLElement | Null | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) parent_node(): Option[(() -> (ParentNode | Null | Undefined)) | ParentNode | Null | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) part(): Option[(() -> (DOMTokenList | Null | Undefined)) | DOMTokenList | Null | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) prefix(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) previous_element_sibling(): Option[(() -> (Element | Null | Undefined)) | Element | Null | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) previous_sibling(): Option[(() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) role(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) scroll_height(): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) scroll_left(): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) scroll_top(): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) scroll_width(): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) shadow_root(): Option[(() -> (ShadowRoot | Null | Undefined)) | ShadowRoot | Null | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) slot(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) tag_name(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) text_content(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) get_aria_index(
+    key_fragment: JsString,
+): ((() -> (Bool | BigInt | Null | JsNumber | JsString | Undefined)) | Bool | BigInt | Null | JsNumber | JsString | Undefined) ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) set_aria_index(
+    key_fragment: JsString,
+    value: (() -> (Bool | BigInt | Null | JsNumber | JsString | Undefined)) | Bool | BigInt | Null | JsNumber | JsString | Undefined,
+): Unit ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) get_data_index(
+    key_fragment: JsString,
+): ((() -> (Bool | BigInt | Null | JsNumber | JsString | Undefined)) | Bool | BigInt | Null | JsNumber | JsString | Undefined) ->
+    native.
+
+pub (receiver: ProgrammaticViewProperties) set_data_index(
+    key_fragment: JsString,
+    value: (() -> (Bool | BigInt | Null | JsNumber | JsString | Undefined)) | Bool | BigInt | Null | JsNumber | JsString | Undefined,
+): Unit ->
+    native.
+
+pub with_onabort(
+    value: ((UIEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onanimationcancel(
+    value: ((AnimationEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onanimationend(
+    value: ((AnimationEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onanimationiteration(
+    value: ((AnimationEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onanimationstart(
+    value: ((AnimationEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onauxclick(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onbeforeinput(
+    value: ((InputEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onbeforematch(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onbeforetoggle(
+    value: ((ToggleEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onblur(
+    value: ((FocusEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_oncancel(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_oncanplay(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_oncanplaythrough(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onchange(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onclick(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onclose(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_oncompositionend(
+    value: ((CompositionEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_oncompositionstart(
+    value: ((CompositionEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_oncompositionupdate(
+    value: ((CompositionEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_oncontextlost(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_oncontextmenu(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_oncontextrestored(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_oncopy(
+    value: ((ClipboardEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_oncuechange(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_oncut(
+    value: ((ClipboardEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_ondblclick(
+    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_ondrag(
+    value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_ondragend(
+    value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_ondragenter(
+    value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_ondragleave(
+    value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_ondragover(
+    value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_ondragstart(
+    value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_ondrop(
+    value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_ondurationchange(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onemptied(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onended(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onerror(
+    value: ((ErrorEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onfocus(
+    value: ((FocusEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onfocusin(
+    value: ((FocusEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onfocusout(
+    value: ((FocusEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onformdata(
+    value: ((FormDataEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_ongotpointercapture(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_oninput(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_oninvalid(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onkeydown(
+    value: ((KeyboardEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onkeypress(
+    value: ((KeyboardEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onkeyup(
+    value: ((KeyboardEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onload(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onloadeddata(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onloadedmetadata(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onloadstart(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onlostpointercapture(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onmousedown(
+    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onmouseenter(
+    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onmouseleave(
+    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onmousemove(
+    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onmouseout(
+    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onmouseover(
+    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onmouseup(
+    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onpaste(
+    value: ((ClipboardEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onpause(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onplay(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onplaying(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onpointercancel(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onpointerdown(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onpointerenter(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onpointerleave(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onpointermove(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onpointerout(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onpointerover(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onpointerrawupdate(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onpointerup(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onprogress(
+    value: ((ProgressEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onratechange(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onreset(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onresize(
+    value: ((UIEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onscroll(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onscrollend(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onsecuritypolicyviolation(
+    value: ((SecurityPolicyViolationEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onseeked(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onseeking(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onselect(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onselectionchange(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onselectstart(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onslotchange(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onstalled(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onsubmit(
+    value: ((SubmitEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onsuspend(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_ontimeupdate(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_ontoggle(
+    value: ((ToggleEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_ontouchcancel(
+    value: ((TouchEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_ontouchend(
+    value: ((TouchEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_ontouchmove(
+    value: ((TouchEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_ontouchstart(
+    value: ((TouchEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_ontransitioncancel(
+    value: ((TransitionEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_ontransitionend(
+    value: ((TransitionEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_ontransitionrun(
+    value: ((TransitionEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_ontransitionstart(
+    value: ((TransitionEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onvolumechange(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onwaiting(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onwebkitanimationend(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onwebkitanimationiteration(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onwebkitanimationstart(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onwebkittransitionend(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onwheel(
+    value: ((WheelEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_attribute_node(
+    value: (() -> (Null | Undefined | Number2)) | Null | Undefined | Number2,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_cdata_section_node(
+    value: (() -> (Null | Undefined | Number4)) | Null | Undefined | Number4,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_comment_node(
+    value: (() -> (Null | Undefined | Number8)) | Null | Undefined | Number8,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_document_fragment_node(
+    value: (() -> (Null | Undefined | Number11)) | Null | Undefined | Number11,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_document_node(
+    value: (() -> (Null | Undefined | Number9)) | Null | Undefined | Number9,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_document_position_contained_by(
+    value: (() -> (Null | Undefined | Number16)) | Null | Undefined | Number16,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_document_position_contains(
+    value: (() -> (Null | Undefined | Number8)) | Null | Undefined | Number8,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_document_position_disconnected(
+    value: (() -> (Null | Undefined | Number1)) | Null | Undefined | Number1,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_document_position_following(
+    value: (() -> (Null | Undefined | Number4)) | Null | Undefined | Number4,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_document_position_implementation_specific(
+    value: (() -> (Null | Undefined | Number32)) | Null | Undefined | Number32,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_document_position_preceding(
+    value: (() -> (Null | Undefined | Number2)) | Null | Undefined | Number2,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_document_type_node(
+    value: (() -> (Null | Undefined | Number10)) | Null | Undefined | Number10,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_element_node(
+    value: (() -> (Null | Undefined | Number1)) | Null | Undefined | Number1,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_entity_node(
+    value: (() -> (Null | Undefined | Number6)) | Null | Undefined | Number6,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_entity_reference_node(
+    value: (() -> (Null | Undefined | Number5)) | Null | Undefined | Number5,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_notation_node(
+    value: (() -> (Null | Undefined | Number12)) | Null | Undefined | Number12,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_processing_instruction_node(
+    value: (() -> (Null | Undefined | Number7)) | Null | Undefined | Number7,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_text_node(
+    value: (() -> (Null | Undefined | Number3)) | Null | Undefined | Number3,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_active_descendant_element(
+    value: (() -> (Element | Null | Undefined)) | Element | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_atomic(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_auto_complete(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_braille_label(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_braille_role_description(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_busy(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_checked(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_col_count(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_col_index(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_col_index_text(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_col_span(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_controls_elements(
+    value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_current(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_described_by_elements(
+    value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_description(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_details_elements(
+    value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_disabled(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_error_message_elements(
+    value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_expanded(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_flow_to_elements(
+    value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_has_popup(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_hidden(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_invalid(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_key_shortcuts(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_label(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_labelled_by_elements(
+    value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_level(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_live(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_modal(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_multi_line(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_multi_selectable(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_orientation(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_owns_elements(
+    value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_placeholder(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_pos_in_set(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_pressed(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_read_only(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_relevant(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_required(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_role_description(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_row_count(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_row_index(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_row_index_text(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_row_span(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_selected(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_set_size(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_sort(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_value_max(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_value_min(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_value_now(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_aria_value_text(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_assigned_slot(
+    value: (() -> (HTMLSlotElement | Null | Undefined)) | HTMLSlotElement | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_attributes(
+    value: (() -> (NamedNodeMap | Null | Undefined)) | NamedNodeMap | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_base_uri(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_child_element_count(
+    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_child_nodes(
+    value: (() -> (NodeListOf[ChildNode] | Null | Undefined)) | NodeListOf[ChildNode] | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_children(
+    value: (() -> (HTMLCollection | Null | Undefined)) | HTMLCollection | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_class(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_class_list(
+    value: (() -> (DOMTokenList | Null | Undefined)) | DOMTokenList | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_class_name(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_client_height(
+    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_client_left(
+    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_client_top(
+    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_client_width(
+    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_current_css_zoom(
+    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_first_child(
+    value: (() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_first_element_child(
+    value: (() -> (Element | Null | Undefined)) | Element | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_id(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_inner_html(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_is(value: JsString): ProgrammaticViewProperties ->
+    native.
+
+pub with_is_connected(
+    value: (() -> (Bool | Null | Undefined)) | Bool | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_last_child(
+    value: (() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_last_element_child(
+    value: (() -> (Element | Null | Undefined)) | Element | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_local_name(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_namespace_uri(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_next_element_sibling(
+    value: (() -> (Element | Null | Undefined)) | Element | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_next_sibling(
+    value: (() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_node_name(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_node_type(
+    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_node_value(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onfullscreenchange(
+    value: (() -> (Null | Undefined | ReceiverFunction1[Element, Event, Unknown])) | Null | Undefined | ReceiverFunction1[Element, Event, Unknown],
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_onfullscreenerror(
+    value: (() -> (Null | Undefined | ReceiverFunction1[Element, Event, Unknown])) | Null | Undefined | ReceiverFunction1[Element, Event, Unknown],
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_outer_html(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_owner_document(
+    value: (() -> (Document | Null | Undefined)) | Document | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_parent_element(
+    value: (() -> (HTMLElement | Null | Undefined)) | HTMLElement | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_parent_node(
+    value: (() -> (ParentNode | Null | Undefined)) | ParentNode | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_part(
+    value: (() -> (DOMTokenList | Null | Undefined)) | DOMTokenList | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_prefix(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_previous_element_sibling(
+    value: (() -> (Element | Null | Undefined)) | Element | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_previous_sibling(
+    value: (() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_role(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_scroll_height(
+    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_scroll_left(
+    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_scroll_top(
+    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_scroll_width(
+    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_shadow_root(
+    value: (() -> (ShadowRoot | Null | Undefined)) | ShadowRoot | Null | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_slot(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_tag_name(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub with_text_content(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    native.
+
+pub empty(): ProgrammaticViewProperties ->
+    native.

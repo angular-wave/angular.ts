@@ -1,0 +1,8 @@
+module=terlan.angular.ng.EventDeliveryPolicyContext
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=2116596253341779512
+interface_hash=626244285974360356
+interface_doc_hash=626244285974360356
+deps=0

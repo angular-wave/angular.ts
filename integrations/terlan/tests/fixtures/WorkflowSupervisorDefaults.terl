@@ -1,0 +1,100 @@
+module probe.WorkflowSupervisorDefaults.
+
+import terlan.angular.ng.{Workflow, WorkflowSupervisor}.
+import terlan.angular.ng.WorkflowSupervisor.
+import terlan.angular.ng.WorkflowSupervisor.{workflow as selected_workflow}.
+import type probe.recipe.{ProbeOptionalWorkflowSlot, ProbeOptionalWorkflowSlotContract}.
+import type std.js.Number.{JsNumber}.
+import type std.js.Object.{Object as JsObject}.
+import type std.js.Record.{Record}.
+import type std.js.String.{Literal}.
+import type std.js.Unknown.{Unknown}.
+import type terlan.angular.ng.{Workflow, WorkflowContract, WorkflowSnapshot, WorkflowSupervisor}.
+
+type DefaultContract = {data: JsObject, commands: {}, state: String}.
+type KnownContract = {data: {label: String}, commands: {}, state: String}.
+type MixedWorkflows = {primary: Workflow[KnownContract], alternate: Unknown}.
+type MixedKey = Literal[Atom["primary"]] | Literal[Atom["alternate"]].
+type AlternateContract = {data: {count: JsNumber}, commands: {}, state: String}.
+type DistinctWorkflows = {primary: Workflow[KnownContract], alternate: Workflow[AlternateContract]}.
+type DistinctWorkflow = Workflow[KnownContract] | Workflow[AlternateContract].
+type EntryKey = Literal[Atom["entry"]].
+type OptionalEntryWorkflow = Workflow[ProbeOptionalWorkflowSlotContract] | Workflow[DefaultContract].
+
+pub default_by_name(supervisor: WorkflowSupervisor[Record[Unknown]], key: String): Workflow[DefaultContract] ->
+    supervisor.workflow(key).
+
+pub default_slot_state(supervisor: WorkflowSupervisor[{alternate: Unknown}]): String ->
+    supervisor.workflow("alternate").state().
+
+pub default_for_mixed_keys(supervisor: WorkflowSupervisor[MixedWorkflows], key: MixedKey): Workflow[DefaultContract] ->
+    supervisor.workflow(key).
+
+pub optional_workflow_slot(supervisor: WorkflowSupervisor[ProbeOptionalWorkflowSlot]): OptionalEntryWorkflow ->
+    supervisor.workflow("entry").
+
+pub explicit_optional_workflow(supervisor: WorkflowSupervisor[ProbeOptionalWorkflowSlot]): OptionalEntryWorkflow ->
+    supervisor.workflow[EntryKey]("entry").
+
+pub explicit_widened_workflow(supervisor: WorkflowSupervisor[DistinctWorkflows]): DistinctWorkflow ->
+    supervisor.workflow[MixedKey]("primary").
+
+pub explicit_workflow_from_key(supervisor: WorkflowSupervisor[DistinctWorkflows], key: () -> MixedKey): DistinctWorkflow ->
+    supervisor.workflow[MixedKey](key()).
+
+pub explicit_dictionary_workflow(supervisor: WorkflowSupervisor[Record[Unknown]], key: String): Workflow[DefaultContract] ->
+    supervisor.workflow[String](key).
+
+pub qualified_optional_workflow(supervisor: WorkflowSupervisor[ProbeOptionalWorkflowSlot]): OptionalEntryWorkflow ->
+    WorkflowSupervisor.workflow(supervisor, "entry").
+
+pub qualified_widened_workflow(supervisor: WorkflowSupervisor[DistinctWorkflows]): DistinctWorkflow ->
+    WorkflowSupervisor.workflow[MixedKey](supervisor, "primary").
+
+pub selected_optional_workflow(supervisor: WorkflowSupervisor[ProbeOptionalWorkflowSlot], key: () -> EntryKey): OptionalEntryWorkflow ->
+    selected_workflow[EntryKey](supervisor, key()).
+
+type Definition = {id: String, initial: String, commands: {}}.
+type DefinitionWithData = {id: String, initial: String, commands: {}, data: {label: String}}.
+
+pub structural_workflow(supervisor: WorkflowSupervisor[{entry: Definition}]): Workflow[WorkflowContract] ->
+    supervisor.workflow("entry").
+
+pub structural_workflow_with_data(supervisor: WorkflowSupervisor[{entry: DefinitionWithData}]): Workflow[WorkflowContract] ->
+    supervisor.workflow("entry").
+
+pub incomplete_workflow(supervisor: WorkflowSupervisor[{entry: {tag: String}}]): Workflow[DefaultContract] ->
+    supervisor.workflow("entry").
+
+type Step = {from: String, pending: String, success: String, failure: String}.
+type StepWithCallback = {
+    from: String,
+    pending: String,
+    success: String,
+    failure: String,
+    execute: ({input: Bool}) -> String
+}.
+type CommandDefinition = {id: String, initial: String, commands: {step: Step}}.
+type CallbackDefinition = {id: String, initial: String, commands: {step: StepWithCallback}}.
+
+pub structural_workflow_with_command(supervisor: WorkflowSupervisor[{entry: CommandDefinition}]): Workflow[WorkflowContract] ->
+    supervisor.workflow("entry").
+
+pub structural_workflow_with_callback(supervisor: WorkflowSupervisor[{entry: CallbackDefinition}]): Workflow[WorkflowContract] ->
+    supervisor.workflow("entry").
+
+type Idle = Literal[Atom["idle"]].
+type MigrationData = {label: String}.
+type MigrationContract = {data: MigrationData, commands: {}, state: Idle}.
+type MigrationDefinition = {
+    id: String,
+    initial: Idle,
+    data: MigrationData,
+    commands: {},
+    migrateSnapshot: (Unknown) -> WorkflowSnapshot[MigrationContract]
+}.
+
+pub migrate_workflow(supervisor: WorkflowSupervisor[{entry: MigrationDefinition}], legacy: Unknown): Workflow[MigrationContract] ->
+    let workflow = supervisor.workflow("entry");
+    workflow.restore(legacy);
+    workflow.

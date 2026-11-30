@@ -1,0 +1,8 @@
+module=terlan.angular.GeolocationValue
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=1576362198477097415
+interface_hash=17060237328220605222
+interface_doc_hash=17060237328220605222
+deps=0

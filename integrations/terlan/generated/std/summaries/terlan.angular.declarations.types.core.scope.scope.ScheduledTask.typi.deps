@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.core.scope.scope.ScheduledTask
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=6465901541549268088
+interface_hash=10237402842645439009
+interface_doc_hash=10237402842645439009
+deps=0

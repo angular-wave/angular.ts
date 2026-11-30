@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.core.compile.compile.SimpleChange
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=6300215605065028488
+interface_hash=1973522280902938855
+interface_doc_hash=1973522280902938855
+deps=0

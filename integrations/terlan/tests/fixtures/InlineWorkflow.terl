@@ -1,0 +1,38 @@
+module probe.InlineWorkflow.
+
+import std.js.Intersection.
+import terlan.angular.Exports.
+import terlan.angular.ng.{InjectorService, Workflow, WorkflowService}.
+import type std.js.Object.{Object as JsObject}.
+import type std.js.Promise.{Promise}.
+import type terlan.angular.ng.{InjectorService, WorkflowResult}.
+
+pub run_inline(injector: InjectorService[JsObject], input: String): {String, Bool, Promise[WorkflowResult[String]]} ->
+    let workflow = injector.get_workflow().call({
+        id: "terlanStandaloneWorkflow",
+        initial: "idle",
+        data: {label: "inline workflow"},
+        commands: {
+            finish: {
+                from: "idle",
+                pending: "running",
+                success: {to: "done"},
+                failure: "failed",
+                execute: (context: {input: String}) -> context.input
+            }
+        }
+    });
+    {workflow.data().label, workflow.can("finish"), workflow.run("finish", input)}.
+
+pub run_defined(injector: InjectorService[JsObject], input: String): {String, Promise[WorkflowResult[String]]} ->
+    let definition = Exports.define_workflow_overload_2({
+        id: "terlanDefinedWorkflow",
+        initial: "idle",
+        data: {label: "defined workflow"},
+        commands: {finish: {
+            from: "idle", pending: "running", success: "done", failure: "failed",
+            execute: (context: {input: String}) -> context.input
+        }}
+    });
+    let workflow = injector.get_workflow().call(definition);
+    {definition.right().id, workflow.run("finish", input)}.

@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.services.service_worker.service_worker.ServiceWorkerRelayScope
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=502827341574387399
+interface_hash=11375185021003850453
+interface_doc_hash=11375185021003850453
+deps=0

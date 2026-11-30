@@ -1,0 +1,566 @@
+{
+  "schema": "terlan.std.js.input-manifest.v1",
+  "generator": {
+    "name": "terlc",
+    "version": "0.0.10",
+    "profile": "typescript-declarations",
+    "oxc_parser": true
+  },
+  "target_profile": "js.browser",
+  "emit_interfaces": false,
+  "source_package": {
+    "name": "@angular-wave/angular.ts",
+    "version": "0.37.0",
+    "resolution": "@types/namespace.d.ts"
+  },
+  "inputs": [
+    {
+      "path": "@types/namespace.d.ts",
+      "sha256": "cbd827eea6126ac5de716c05744097ab3d2e1ebed13386f412289fdff9ba102e",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular"
+    },
+    {
+      "path": "@types/interface.d.ts",
+      "sha256": "eb7796f5331d5257932c2579feef8e24437301b7f93a3f22ce51a635247d77eb",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.interfaces"
+    },
+    {
+      "path": "@types/core/di/injector.d.ts",
+      "sha256": "1167992c49f564eb795b8f83623d46d2a2be5860e4c1cfb099dd7cc7c3dab9a7",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.di"
+    },
+    {
+      "path": "@types/angular.d.ts",
+      "sha256": "ab4436e0fdc875e9df9e46a7e5f26e4ee189f4c6910db58aef2f89f444d00707",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.angular"
+    },
+    {
+      "path": "@types/angular-runtime.d.ts",
+      "sha256": "7522f84afd4b0320278d032b20d050affa7451826dc5bf1f8331736e725d2eb9",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.angular_runtime"
+    },
+    {
+      "path": "@types/core/app-context/app-context.d.ts",
+      "sha256": "47c154ccecb29f4bd5ca847489b59c44ad9253f733898db7b537d3dccd309eaa",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.core.app_context.app_context"
+    },
+    {
+      "path": "@types/core/compile/compile.d.ts",
+      "sha256": "e8a6824901d10fb90ac04e12b2ed5a0c2f7be7d3157a2b8e54052f112f85f29d",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.core.compile.compile"
+    },
+    {
+      "path": "@types/core/compile/binding-policy.d.ts",
+      "sha256": "0c32450057297090006903c4171837e44f31fd7627df129430f6632319ee6cf0",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.core.compile.binding_policy"
+    },
+    {
+      "path": "@types/core/compile/html-policy.d.ts",
+      "sha256": "496ce8f703698ad84876958a11d71fb8057b817e6f792e98674f2815a6a81183",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.core.compile.html_policy"
+    },
+    {
+      "path": "@types/core/compile/script-policy.d.ts",
+      "sha256": "291d1b92e30396e0e2652f02773b6d8a49b765ed09bb7e393cb7b3ccdec55033",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.core.compile.script_policy"
+    },
+    {
+      "path": "@types/core/compile/incremental-fragment.d.ts",
+      "sha256": "94f99074d2eaafedd48c7fd84e581c00298bf514740c29edc2d8e216c062f3f9",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.core.compile.incremental_fragment"
+    },
+    {
+      "path": "@types/core/scope/scope.d.ts",
+      "sha256": "bc67e89c377d55af89230085cb62b466cfd48e1b3b958db39dc126c76484fa7b",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.core.scope.scope"
+    },
+    {
+      "path": "@types/core/parse/parse.d.ts",
+      "sha256": "398d5d05b03dfc314ea67cec4bc3779f1ba5985754cf1936f11e9e74fcba3909",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.core.parse.parse"
+    },
+    {
+      "path": "@types/shared/utils.d.ts",
+      "sha256": "ed622a9feafbf5f4c214697e5d722f90e73757d4b96ae7cd22490e249078ef10",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.shared.utils"
+    },
+    {
+      "path": "@types/shared/interface.d.ts",
+      "sha256": "d7a5274a298b5304d9af5ed453b78e8efd9159ea962971d5ac59a1f0100bd61f",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.shared.interface"
+    },
+    {
+      "path": "@types/core/di/interface.d.ts",
+      "sha256": "5f7eb72ddfef911ee705e80c105ef1f34061c0404752ba0960cb035211a4cbc2",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.core.di.interface"
+    },
+    {
+      "path": "@types/core/di/internal-injector.d.ts",
+      "sha256": "b1ea711f0db7560a01cfdaa378a9c5084a17b191cac727e9966a121ab4964e48",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.core.di.internal_injector"
+    },
+    {
+      "path": "@types/core/di/ng-module/ng-module.d.ts",
+      "sha256": "35c75bc9fdbb74211cd444c29c1d41d4112df250c9d1f2efdc1d6e68f34503b6",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.core.di.ng_module.ng_module"
+    },
+    {
+      "path": "@types/core/interpolate/interpolate.d.ts",
+      "sha256": "d9161f9fa2410226da3f2a5c4dc8d9a7086bdbe8705073a2e64138062e16e1c0",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.core.interpolate.interpolate"
+    },
+    {
+      "path": "@types/directive/aria/aria.d.ts",
+      "sha256": "a9fdb1cdc02a18c9a5f83b2585aafe295acfcece7afdddaf0e07cdd7078aa37e",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.directive.aria.aria"
+    },
+    {
+      "path": "@types/injection-tokens.d.ts",
+      "sha256": "a5ebbf9fabc08cc56fee19ee97242202b945a16354a6a9debdcc9d07ea8cb3f2",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.injection_tokens"
+    },
+    {
+      "path": "@types/router/router.d.ts",
+      "sha256": "bc3ca827ab002012821ef2d0005604b8584bcb450b6a384b7245ad9e9cf6dfa6",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.router.router"
+    },
+    {
+      "path": "@types/router/params/interface.d.ts",
+      "sha256": "ba0a57de0cba46bb2dfcec9d11f93158aadfc97f130b4f6914085c1f6875e03e",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.router.params.interface"
+    },
+    {
+      "path": "@types/router/params/param-type.d.ts",
+      "sha256": "3140456dee470098ad659d2c20712bd6f89b2c113f4fdf389b0843b1a3467461",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.router.params.param_type"
+    },
+    {
+      "path": "@types/router/state/interface.d.ts",
+      "sha256": "f5d1d3a3960e977d1cccb00a1970f8b86cc89dc8c061fb9c1d51771c56cbeeaa",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.router.state.interface"
+    },
+    {
+      "path": "@types/router/params/param.d.ts",
+      "sha256": "0e63a2ee9d849f99cdd59d4924cba7fb81a032b057ab3f3aabe2f5abff1c32e9",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.router.params.param"
+    },
+    {
+      "path": "@types/router/params/param-factory.d.ts",
+      "sha256": "6f5d471ab6fd1070ecdcb3babb0e312ac6c60d5bfd401e035ec202a8cf30f018",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.router.params.param_factory"
+    },
+    {
+      "path": "@types/router/params/param-types.d.ts",
+      "sha256": "e8c959519a926307b4b9c9d61815aba293cd521638877edf1d612307819dc6c6",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.router.params.param_types"
+    },
+    {
+      "path": "@types/router/resolve/interface.d.ts",
+      "sha256": "e7e0e61d65c26e56deabe548b28052b9b82b88bc2e2bb7d38c9948b23bec784e",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.router.resolve.interface"
+    },
+    {
+      "path": "@types/router/resolve/resolvable.d.ts",
+      "sha256": "a5cbad5f5a851ad154d6abc9428ff7dea9432caa944a450d8eb131530e983d37",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.router.resolve.resolvable"
+    },
+    {
+      "path": "@types/router/resolve/resolve-context.d.ts",
+      "sha256": "a667609e8ded669bd8c3a655eb1ab4ae95cf382ada6a9d5bb0e7a7a2f4081aa2",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.router.resolve.resolve_context"
+    },
+    {
+      "path": "@types/router/path/path-node.d.ts",
+      "sha256": "c921b42bffd109ac70aa0c3d700c6b77119d4b98d21468065184bd5522b65ff3",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.router.path.path_node"
+    },
+    {
+      "path": "@types/router/path/interface.d.ts",
+      "sha256": "64b686bf93c951878314108076691f73f9ac9ad50ff21aceffcb702a38a23c3f",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.router.path.interface"
+    },
+    {
+      "path": "@types/router/state/state-object.d.ts",
+      "sha256": "a96b65dfcb480954d9636b071fc52232ab1c4d356dc825706be1af1b3aabb081",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.router.state.state_object"
+    },
+    {
+      "path": "@types/router/transition/interface.d.ts",
+      "sha256": "5b4642c9accfad1725e061ba01a9aedfcaa10da9dd8cd8cd59baa9a9a6a955fa",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.router.transition.interface"
+    },
+    {
+      "path": "@types/router/state/target-state.d.ts",
+      "sha256": "f0cee207498dc1678292495aa897ca9ba8822135ba2d0cabfe8e449edcd035e4",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.router.state.target_state"
+    },
+    {
+      "path": "@types/router/transition/transition.d.ts",
+      "sha256": "98b738aa68c0ead255518daaf64c6d8b5f5a255471f0c9b3b2d62b1c67d4ff26",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.router.transition.transition"
+    },
+    {
+      "path": "@types/services/cache/cache.d.ts",
+      "sha256": "70260f0e1df3ee6d7af8c242ad56320b433cae0426f93b280535cd9b56863fd9",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.cache.cache"
+    },
+    {
+      "path": "@types/services/location/location.d.ts",
+      "sha256": "2d473fabb69bc744cd92a303415393e55138dc605a8ffd84b42dd867c45efa73",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.location.location"
+    },
+    {
+      "path": "@types/services/anchor-scroll/anchor-scroll.d.ts",
+      "sha256": "3ca6633166770f2708b538dc8b1fe65acd63f2e3e2c1dcfff0989b7547f10bca",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.anchor_scroll.anchor_scroll"
+    },
+    {
+      "path": "@types/services/cookie/cookie.d.ts",
+      "sha256": "79812443076c5b734aa6979809669c54cfc4e9faaacdcc9533a7cfd23102c5d7",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.cookie.cookie"
+    },
+    {
+      "path": "@types/services/event-bus/event-bus.d.ts",
+      "sha256": "7532afaaa90ce6a07f6c074b1cb91256cdd89cd68fc20aa8fc344a4d09eb53ef",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.event_bus.event_bus"
+    },
+    {
+      "path": "@types/core/policy/policy.d.ts",
+      "sha256": "2d4856a3cee7453ad42f70e799a1e8d27f8c0f4013f60ec5867ba2a70c7e10c1",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.core.policy.policy"
+    },
+    {
+      "path": "@types/services/exception/exception.d.ts",
+      "sha256": "6ec1e88ea18d779de42644363c43aa70f93b304bab1a4a68d48def70b573d109",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.exception.exception"
+    },
+    {
+      "path": "@types/services/html-canvas/html-canvas.d.ts",
+      "sha256": "38cb6cc94d4bbbd09122e3acbbada2e6d2d1dea436283d0f67b2603382fbe0e1",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.html_canvas.html_canvas"
+    },
+    {
+      "path": "@types/services/http/http.d.ts",
+      "sha256": "bd818a6abac36b745c68bc200d2bad445eaa0eb288b171236b344ad575afe1f6",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.http.http"
+    },
+    {
+      "path": "@types/services/log/log.d.ts",
+      "sha256": "d75fd4751e98878bb2d6cc68464ad07c6f877ac34674c3ce2a6719dd29def6a4",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.log.log"
+    },
+    {
+      "path": "@types/services/machine/machine.d.ts",
+      "sha256": "6e51ab62be2e982dd85284501d95d5559d3b864ced211e9a86afafc62232bf0b",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.machine_.machine_"
+    },
+    {
+      "path": "@types/services/native/native.d.ts",
+      "sha256": "a86083d033f3838c0ed5972b34530972e263456be0c01efbf3fdebbfce1cdba2",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.native_.native_"
+    },
+    {
+      "path": "@types/runtime/native-capabilities.d.ts",
+      "sha256": "c65de7b5d8d198a2a2f629fa9211573ef2057939b9d876638f3ce7920d505810",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.runtime.native_capabilities"
+    },
+    {
+      "path": "@types/runtime/native-capability-contracts.d.ts",
+      "sha256": "11f69ff2be87f3e69456dc87d687089055450c79adabd4d8321363ae296fb373",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.runtime.native_capability_contracts"
+    },
+    {
+      "path": "@types/services/rest/rest.d.ts",
+      "sha256": "7a59db7f27748765a3bfdf9b230a02806716b580aa924354dcbf13cc3b6acfd4",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.rest.rest"
+    },
+    {
+      "path": "@types/services/rest/http-rest-backend.d.ts",
+      "sha256": "81cad31acd1c9905bec69a95859d1a6dc4d74871ff0a86f4f518c02ddfba8fea",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.rest.http_rest_backend"
+    },
+    {
+      "path": "@types/services/security/security.d.ts",
+      "sha256": "8790eddfdedcb80574130686d29402560d43161318aa42f4d64b6a43447c2576",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.security.security"
+    },
+    {
+      "path": "@types/services/service-worker/service-worker.d.ts",
+      "sha256": "73540b6afdfb83230664c02f739e1431428dc9a398ab7259d4fa0a8121e1dc51",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.service_worker.service_worker"
+    },
+    {
+      "path": "@types/services/sse/sse.d.ts",
+      "sha256": "9e8e4f54181ae421324681a0eb78ab2c97925985ed1d1eca3be4c6a34ae56035",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.sse.sse"
+    },
+    {
+      "path": "@types/services/connection/connection-manager.d.ts",
+      "sha256": "be5cef32d23882c0cf63dd35a0999b4773f8b6f6e3b1d38e844a4c6b0ebada75",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.connection.connection_manager"
+    },
+    {
+      "path": "@types/services/storage/storage.d.ts",
+      "sha256": "febf63d88d3ad6adb7610470a64fec6f73bd64017e9bf0457b30156c6466a022",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.storage.storage"
+    },
+    {
+      "path": "@types/services/template-cache/template-cache.d.ts",
+      "sha256": "1afa3b706cf06b9f874a68a1604089d0716c54ead35c46e2f169d884c5e4b1fd",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.template_cache.template_cache"
+    },
+    {
+      "path": "@types/services/template-request/template-request.d.ts",
+      "sha256": "4d33267841965a6a6e72298cdc022a4875f961d149964ab69611de94a5ee8fbe",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.template_request.template_request"
+    },
+    {
+      "path": "@types/services/wasm/wasm.d.ts",
+      "sha256": "3d21f01b7445ae3c86ae3d69cbc7266dc171d42747e0e9f34d0847e571e7b94a",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.wasm.wasm"
+    },
+    {
+      "path": "@types/services/web-component/web-component.d.ts",
+      "sha256": "e8bf9f4f8e12c17b1e3de42fb1657816f89279c0886f416a29dd50c19d35a911",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.web_component.web_component"
+    },
+    {
+      "path": "@types/services/websocket/websocket.d.ts",
+      "sha256": "c62ce2cebab787e84cc51c77d31c70c14c8f9cc5b9827b2046d789e38912d657",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.websocket.websocket"
+    },
+    {
+      "path": "@types/directive/realtime/protocol.d.ts",
+      "sha256": "757e357bd77442ea6584896b82b860c8a436950aef901446342d6059accf31cd",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.directive.realtime.protocol"
+    },
+    {
+      "path": "@types/services/webtransport/webtransport.d.ts",
+      "sha256": "21daaa67066ea4c65f020351911d526194040717f51df3974d84afcf3b2fd8e5",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.webtransport.webtransport"
+    },
+    {
+      "path": "@types/services/worker/worker.d.ts",
+      "sha256": "da519fc9e6538916d25d396e760c2a3e7647324d2ebbc71c36c5ad7c357d01d1",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.worker.worker"
+    },
+    {
+      "path": "@types/services/workflow/workflow.d.ts",
+      "sha256": "40c6995aa1fa98b8ce0a9edf25da179f0d2a1bd2b8f06d0a1f0eb1d586040001",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.workflow.workflow"
+    },
+    {
+      "path": "@types/shared/dom.d.ts",
+      "sha256": "ae2b7f7ac1de2ac3654a38d8d68a354ba26c44804572ace9ee77b7f0bd300eb1",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.shared.dom"
+    },
+    {
+      "path": "@types/core/compile/programmatic-view.d.ts",
+      "sha256": "b34f1ffc3f1ca443543c261105ea952ab0041f79a39ad54145b4086a62032d11",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.core.compile.programmatic_view"
+    },
+    {
+      "path": "@types/animations/animate.d.ts",
+      "sha256": "843013f8f25582649aad0bca90f12cc5fd955ab492eda26f360b969781581e59",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.animations.animate"
+    },
+    {
+      "path": "@types/core/controller/controller.d.ts",
+      "sha256": "65807c46e717e998e6c85ca4b5f3e858a35d43ff8a79e9ba2871702aaa097b0b",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.core.controller.controller"
+    },
+    {
+      "path": "@types/directive/canvas/canvas.d.ts",
+      "sha256": "70b7b3dcd1a5cf8a332789557fea58eae9190898232675b3baf31595fd55abda",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.directive.canvas.canvas"
+    },
+    {
+      "path": "@types/directive/geolocation/geolocation.d.ts",
+      "sha256": "753665498656d66765f35ea2ed8fad6e30d89ba4770f5aa850deb2993fc86a49",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.directive.geolocation.geolocation"
+    },
+    {
+      "path": "@types/directive/model/model.d.ts",
+      "sha256": "fad4661c1d0fb8f61575ea7d0ae8e4545e69ce9fea91a8dbef14f595359c05a2",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.directive.model.model"
+    },
+    {
+      "path": "@types/directive/form/form.d.ts",
+      "sha256": "b16689385e3af5ce8de6374883f2597bba78dfe78b281be7baaf30ccaaeb770e",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.directive.form.form"
+    },
+    {
+      "path": "@types/directive/model-options/model-options.d.ts",
+      "sha256": "f2fa3b9b40f800a12c9a5dc83d73206d2db9edfe5b44d2f936ced7a2fd94e661",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.directive.model_options.model_options"
+    },
+    {
+      "path": "@types/filters/collection.d.ts",
+      "sha256": "3add5194ee646fe56e37ad39413d4208031a3cc044b63b087e494784c0cff11d",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.filters.collection"
+    },
+    {
+      "path": "@types/filters/filter.d.ts",
+      "sha256": "2a219f1119d167917cf79f66a90481aabe59daca3c78aaa2a6d25101d11bcf2f",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.filters.filter"
+    },
+    {
+      "path": "@types/filters/number.d.ts",
+      "sha256": "cafa5b4f741ff94e6cddd87441457b7b9ca5df56b77ee2eb4c543ee55f34d96b",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.filters.number"
+    },
+    {
+      "path": "@types/index.d.ts",
+      "sha256": "77756785bafb4bca2b0f44e33f035b8589b595b1b99ebd6ad7b6ac58f0f3b243",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.index"
+    },
+    {
+      "path": "@types/core/render/after-render.d.ts",
+      "sha256": "f0d060f7a70c8debbcc7883af1a6523ac08a2dfc470baa0a7aeb9b100591e57d",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.core.render.after_render"
+    },
+    {
+      "path": "@types/runtime/index.d.ts",
+      "sha256": "078bfc4111edb9a659b1403d91b1a840ebe197a7c033ef9402629d6d2779a1ee",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.runtime.index"
+    },
+    {
+      "path": "@types/runtime/custom-ng.d.ts",
+      "sha256": "5a09c4be474fb45d1045507c8c73b8a47613d7b7fc3e966391953ae5677f9cd9",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.runtime.custom_ng"
+    },
+    {
+      "path": "@types/router/state/state-registry.d.ts",
+      "sha256": "3e373dee00247fe29bed9c445f1e9a6130890951eb37db0f1b0059f7051e12b6",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.router.state.state_registry"
+    },
+    {
+      "path": "@types/router/state/state-service.d.ts",
+      "sha256": "9cb34880068385ff4fcffbf644a7fff68b6d812324037f4b1149db55460f4757",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.router.state.state_service"
+    },
+    {
+      "path": "@types/runtime/web-component.d.ts",
+      "sha256": "695129a90039f437e098010101075270dc4c27459d9554d5f13c994000e1aa7c",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.runtime.web_component"
+    },
+    {
+      "path": "@types/services/stream/readable-stream.d.ts",
+      "sha256": "c6b270028f7d146dde724167fefcb9388fcadae4016d2e282fc89dfca36c6a5a",
+      "kind": "typescript-declaration",
+      "namespace": "terlan.angular.declarations.types.services.stream.readable_stream"
+    }
+  ],
+  "module_exports": [
+    {
+      "path": "@types/namespace.d.ts",
+      "module": "terlan.angular.Exports",
+      "specifier": "@angular-wave/angular.ts"
+    },
+    {
+      "path": "@types/runtime/index.d.ts",
+      "module": "terlan.angular.runtime.Composition",
+      "specifier": "@angular-wave/angular.ts/runtime"
+    },
+    {
+      "path": "@types/runtime/web-component.d.ts",
+      "module": "terlan.angular.runtime.WebComponent",
+      "specifier": "@angular-wave/angular.ts/runtime/web-component"
+    }
+  ],
+  "computed_aliases": [
+    {
+      "source": "terlan.angular.ng.RoutesOf"
+    },
+    {
+      "source": "terlan.angular.declarations.types.router.state.interface.RoutesOf",
+      "module": "terlan.angular.routing.RoutesOf"
+    }
+  ]
+}

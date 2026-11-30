@@ -1,0 +1,8 @@
+module=terlan.angular.literals.NativeNavigationRouteResultPhase
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=9566107666678065620
+interface_hash=12307647901905459742
+interface_doc_hash=12307647901905459742
+deps=0

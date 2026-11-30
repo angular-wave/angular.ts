@@ -12,6 +12,7 @@ on:
   push:
     branches:
       - master
+      - main
     paths:
       - ".github/workflows/harmonyos.yml"
       - "integrations/harmonyos/**"

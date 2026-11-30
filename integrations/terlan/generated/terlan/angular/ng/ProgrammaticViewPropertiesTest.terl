@@ -1,0 +1,2269 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind test
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface ProgrammaticViewProperties
+ */
+module terlan.angular.ng.ProgrammaticViewPropertiesTest.
+
+import type std.core.{Option, Unit}.
+import type std.js.Dom.{AnimationEvent, ChildNode, ClipboardEvent, CompositionEvent, DOMTokenList, Document, DragEvent, Element, ErrorEvent, Event, EventListenerObject, FocusEvent, FormDataEvent, HTMLCollection, HTMLElement, HTMLSlotElement, InputEvent, KeyboardEvent, MouseEvent, NamedNodeMap, NodeListOf, ParentNode, PointerEvent, ProgressEvent, SecurityPolicyViolationEvent, ShadowRoot, SubmitEvent, ToggleEvent, TouchEvent, TransitionEvent, UIEvent, WheelEvent}.
+import type std.js.Number.{JsNumber}.
+import type std.js.String.{JsString}.
+import type std.js.{BigInt, Null, ReadonlyArray, Undefined, Unknown}.
+import type terlan.angular.callbacks.{ReceiverFunction1}.
+import type terlan.angular.literals.{Number1, Number10, Number11, Number12, Number16, Number2, Number3, Number32, Number4, Number5, Number6, Number7, Number8, Number9}.
+import type terlan.angular.ng.ProgrammaticViewProperties.
+
+pub onabort_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((UIEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onabort().
+
+pub onanimationcancel_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((AnimationEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onanimationcancel().
+
+pub onanimationend_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((AnimationEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onanimationend().
+
+pub onanimationiteration_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((AnimationEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onanimationiteration().
+
+pub onanimationstart_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((AnimationEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onanimationstart().
+
+pub onauxclick_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onauxclick().
+
+pub onbeforeinput_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((InputEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onbeforeinput().
+
+pub onbeforematch_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onbeforematch().
+
+pub onbeforetoggle_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((ToggleEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onbeforetoggle().
+
+pub onblur_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((FocusEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onblur().
+
+pub oncancel_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.oncancel().
+
+pub oncanplay_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.oncanplay().
+
+pub oncanplaythrough_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.oncanplaythrough().
+
+pub onchange_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onchange().
+
+pub onclick_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onclick().
+
+pub onclose_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onclose().
+
+pub oncompositionend_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((CompositionEvent) -> Unknown) | EventListenerObject] ->
+    receiver.oncompositionend().
+
+pub oncompositionstart_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((CompositionEvent) -> Unknown) | EventListenerObject] ->
+    receiver.oncompositionstart().
+
+pub oncompositionupdate_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((CompositionEvent) -> Unknown) | EventListenerObject] ->
+    receiver.oncompositionupdate().
+
+pub oncontextlost_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.oncontextlost().
+
+pub oncontextmenu_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    receiver.oncontextmenu().
+
+pub oncontextrestored_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.oncontextrestored().
+
+pub oncopy_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((ClipboardEvent) -> Unknown) | EventListenerObject] ->
+    receiver.oncopy().
+
+pub oncuechange_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.oncuechange().
+
+pub oncut_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((ClipboardEvent) -> Unknown) | EventListenerObject] ->
+    receiver.oncut().
+
+pub ondblclick_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    receiver.ondblclick().
+
+pub ondrag_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((DragEvent) -> Unknown) | EventListenerObject] ->
+    receiver.ondrag().
+
+pub ondragend_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((DragEvent) -> Unknown) | EventListenerObject] ->
+    receiver.ondragend().
+
+pub ondragenter_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((DragEvent) -> Unknown) | EventListenerObject] ->
+    receiver.ondragenter().
+
+pub ondragleave_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((DragEvent) -> Unknown) | EventListenerObject] ->
+    receiver.ondragleave().
+
+pub ondragover_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((DragEvent) -> Unknown) | EventListenerObject] ->
+    receiver.ondragover().
+
+pub ondragstart_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((DragEvent) -> Unknown) | EventListenerObject] ->
+    receiver.ondragstart().
+
+pub ondrop_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((DragEvent) -> Unknown) | EventListenerObject] ->
+    receiver.ondrop().
+
+pub ondurationchange_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.ondurationchange().
+
+pub onemptied_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onemptied().
+
+pub onended_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onended().
+
+pub onerror_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((ErrorEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onerror().
+
+pub onfocus_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((FocusEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onfocus().
+
+pub onfocusin_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((FocusEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onfocusin().
+
+pub onfocusout_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((FocusEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onfocusout().
+
+pub onformdata_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((FormDataEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onformdata().
+
+pub ongotpointercapture_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    receiver.ongotpointercapture().
+
+pub oninput_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.oninput().
+
+pub oninvalid_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.oninvalid().
+
+pub onkeydown_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((KeyboardEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onkeydown().
+
+pub onkeypress_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((KeyboardEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onkeypress().
+
+pub onkeyup_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((KeyboardEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onkeyup().
+
+pub onload_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onload().
+
+pub onloadeddata_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onloadeddata().
+
+pub onloadedmetadata_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onloadedmetadata().
+
+pub onloadstart_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onloadstart().
+
+pub onlostpointercapture_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onlostpointercapture().
+
+pub onmousedown_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onmousedown().
+
+pub onmouseenter_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onmouseenter().
+
+pub onmouseleave_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onmouseleave().
+
+pub onmousemove_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onmousemove().
+
+pub onmouseout_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onmouseout().
+
+pub onmouseover_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onmouseover().
+
+pub onmouseup_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((MouseEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onmouseup().
+
+pub onpaste_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((ClipboardEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onpaste().
+
+pub onpause_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onpause().
+
+pub onplay_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onplay().
+
+pub onplaying_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onplaying().
+
+pub onpointercancel_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onpointercancel().
+
+pub onpointerdown_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onpointerdown().
+
+pub onpointerenter_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onpointerenter().
+
+pub onpointerleave_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onpointerleave().
+
+pub onpointermove_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onpointermove().
+
+pub onpointerout_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onpointerout().
+
+pub onpointerover_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onpointerover().
+
+pub onpointerrawupdate_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onpointerrawupdate().
+
+pub onpointerup_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onpointerup().
+
+pub onprogress_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((ProgressEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onprogress().
+
+pub onratechange_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onratechange().
+
+pub onreset_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onreset().
+
+pub onresize_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((UIEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onresize().
+
+pub onscroll_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onscroll().
+
+pub onscrollend_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onscrollend().
+
+pub onsecuritypolicyviolation_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((SecurityPolicyViolationEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onsecuritypolicyviolation().
+
+pub onseeked_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onseeked().
+
+pub onseeking_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onseeking().
+
+pub onselect_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onselect().
+
+pub onselectionchange_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onselectionchange().
+
+pub onselectstart_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onselectstart().
+
+pub onslotchange_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onslotchange().
+
+pub onstalled_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onstalled().
+
+pub onsubmit_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((SubmitEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onsubmit().
+
+pub onsuspend_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onsuspend().
+
+pub ontimeupdate_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.ontimeupdate().
+
+pub ontoggle_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((ToggleEvent) -> Unknown) | EventListenerObject] ->
+    receiver.ontoggle().
+
+pub ontouchcancel_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((TouchEvent) -> Unknown) | EventListenerObject] ->
+    receiver.ontouchcancel().
+
+pub ontouchend_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((TouchEvent) -> Unknown) | EventListenerObject] ->
+    receiver.ontouchend().
+
+pub ontouchmove_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((TouchEvent) -> Unknown) | EventListenerObject] ->
+    receiver.ontouchmove().
+
+pub ontouchstart_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((TouchEvent) -> Unknown) | EventListenerObject] ->
+    receiver.ontouchstart().
+
+pub ontransitioncancel_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((TransitionEvent) -> Unknown) | EventListenerObject] ->
+    receiver.ontransitioncancel().
+
+pub ontransitionend_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((TransitionEvent) -> Unknown) | EventListenerObject] ->
+    receiver.ontransitionend().
+
+pub ontransitionrun_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((TransitionEvent) -> Unknown) | EventListenerObject] ->
+    receiver.ontransitionrun().
+
+pub ontransitionstart_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((TransitionEvent) -> Unknown) | EventListenerObject] ->
+    receiver.ontransitionstart().
+
+pub onvolumechange_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onvolumechange().
+
+pub onwaiting_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onwaiting().
+
+pub onwebkitanimationend_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onwebkitanimationend().
+
+pub onwebkitanimationiteration_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onwebkitanimationiteration().
+
+pub onwebkitanimationstart_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onwebkitanimationstart().
+
+pub onwebkittransitionend_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((Event) -> Unknown) | EventListenerObject] ->
+    receiver.onwebkittransitionend().
+
+pub onwheel_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[((WheelEvent) -> Unknown) | EventListenerObject] ->
+    receiver.onwheel().
+
+pub attribute_node_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | Undefined | Number2)) | Null | Undefined | Number2] ->
+    receiver.attribute_node().
+
+pub cdata_section_node_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | Undefined | Number4)) | Null | Undefined | Number4] ->
+    receiver.cdata_section_node().
+
+pub comment_node_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | Undefined | Number8)) | Null | Undefined | Number8] ->
+    receiver.comment_node().
+
+pub document_fragment_node_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | Undefined | Number11)) | Null | Undefined | Number11] ->
+    receiver.document_fragment_node().
+
+pub document_node_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | Undefined | Number9)) | Null | Undefined | Number9] ->
+    receiver.document_node().
+
+pub document_position_contained_by_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | Undefined | Number16)) | Null | Undefined | Number16] ->
+    receiver.document_position_contained_by().
+
+pub document_position_contains_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | Undefined | Number8)) | Null | Undefined | Number8] ->
+    receiver.document_position_contains().
+
+pub document_position_disconnected_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | Undefined | Number1)) | Null | Undefined | Number1] ->
+    receiver.document_position_disconnected().
+
+pub document_position_following_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | Undefined | Number4)) | Null | Undefined | Number4] ->
+    receiver.document_position_following().
+
+pub document_position_implementation_specific_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | Undefined | Number32)) | Null | Undefined | Number32] ->
+    receiver.document_position_implementation_specific().
+
+pub document_position_preceding_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | Undefined | Number2)) | Null | Undefined | Number2] ->
+    receiver.document_position_preceding().
+
+pub document_type_node_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | Undefined | Number10)) | Null | Undefined | Number10] ->
+    receiver.document_type_node().
+
+pub element_node_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | Undefined | Number1)) | Null | Undefined | Number1] ->
+    receiver.element_node().
+
+pub entity_node_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | Undefined | Number6)) | Null | Undefined | Number6] ->
+    receiver.entity_node().
+
+pub entity_reference_node_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | Undefined | Number5)) | Null | Undefined | Number5] ->
+    receiver.entity_reference_node().
+
+pub notation_node_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | Undefined | Number12)) | Null | Undefined | Number12] ->
+    receiver.notation_node().
+
+pub processing_instruction_node_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | Undefined | Number7)) | Null | Undefined | Number7] ->
+    receiver.processing_instruction_node().
+
+pub text_node_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | Undefined | Number3)) | Null | Undefined | Number3] ->
+    receiver.text_node().
+
+pub aria_active_descendant_element_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Element | Null | Undefined)) | Element | Null | Undefined] ->
+    receiver.aria_active_descendant_element().
+
+pub aria_atomic_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_atomic().
+
+pub aria_auto_complete_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_auto_complete().
+
+pub aria_braille_label_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_braille_label().
+
+pub aria_braille_role_description_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_braille_role_description().
+
+pub aria_busy_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_busy().
+
+pub aria_checked_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_checked().
+
+pub aria_col_count_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_col_count().
+
+pub aria_col_index_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_col_index().
+
+pub aria_col_index_text_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_col_index_text().
+
+pub aria_col_span_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_col_span().
+
+pub aria_controls_elements_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined] ->
+    receiver.aria_controls_elements().
+
+pub aria_current_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_current().
+
+pub aria_described_by_elements_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined] ->
+    receiver.aria_described_by_elements().
+
+pub aria_description_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_description().
+
+pub aria_details_elements_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined] ->
+    receiver.aria_details_elements().
+
+pub aria_disabled_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_disabled().
+
+pub aria_error_message_elements_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined] ->
+    receiver.aria_error_message_elements().
+
+pub aria_expanded_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_expanded().
+
+pub aria_flow_to_elements_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined] ->
+    receiver.aria_flow_to_elements().
+
+pub aria_has_popup_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_has_popup().
+
+pub aria_hidden_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_hidden().
+
+pub aria_invalid_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_invalid().
+
+pub aria_key_shortcuts_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_key_shortcuts().
+
+pub aria_label_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_label().
+
+pub aria_labelled_by_elements_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined] ->
+    receiver.aria_labelled_by_elements().
+
+pub aria_level_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_level().
+
+pub aria_live_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_live().
+
+pub aria_modal_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_modal().
+
+pub aria_multi_line_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_multi_line().
+
+pub aria_multi_selectable_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_multi_selectable().
+
+pub aria_orientation_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_orientation().
+
+pub aria_owns_elements_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined] ->
+    receiver.aria_owns_elements().
+
+pub aria_placeholder_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_placeholder().
+
+pub aria_pos_in_set_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_pos_in_set().
+
+pub aria_pressed_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_pressed().
+
+pub aria_read_only_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_read_only().
+
+pub aria_relevant_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_relevant().
+
+pub aria_required_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_required().
+
+pub aria_role_description_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_role_description().
+
+pub aria_row_count_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_row_count().
+
+pub aria_row_index_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_row_index().
+
+pub aria_row_index_text_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_row_index_text().
+
+pub aria_row_span_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_row_span().
+
+pub aria_selected_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_selected().
+
+pub aria_set_size_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_set_size().
+
+pub aria_sort_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_sort().
+
+pub aria_value_max_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_value_max().
+
+pub aria_value_min_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_value_min().
+
+pub aria_value_now_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_value_now().
+
+pub aria_value_text_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.aria_value_text().
+
+pub assigned_slot_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (HTMLSlotElement | Null | Undefined)) | HTMLSlotElement | Null | Undefined] ->
+    receiver.assigned_slot().
+
+pub attributes_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (NamedNodeMap | Null | Undefined)) | NamedNodeMap | Null | Undefined] ->
+    receiver.attributes().
+
+pub base_uri_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.base_uri().
+
+pub child_element_count_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined] ->
+    receiver.child_element_count().
+
+pub child_nodes_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (NodeListOf[ChildNode] | Null | Undefined)) | NodeListOf[ChildNode] | Null | Undefined] ->
+    receiver.child_nodes().
+
+pub children_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (HTMLCollection | Null | Undefined)) | HTMLCollection | Null | Undefined] ->
+    receiver.children().
+
+pub class_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.class().
+
+pub class_list_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (DOMTokenList | Null | Undefined)) | DOMTokenList | Null | Undefined] ->
+    receiver.class_list().
+
+pub class_name_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.class_name().
+
+pub client_height_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined] ->
+    receiver.client_height().
+
+pub client_left_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined] ->
+    receiver.client_left().
+
+pub client_top_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined] ->
+    receiver.client_top().
+
+pub client_width_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined] ->
+    receiver.client_width().
+
+pub current_css_zoom_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined] ->
+    receiver.current_css_zoom().
+
+pub first_child_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined] ->
+    receiver.first_child().
+
+pub first_element_child_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Element | Null | Undefined)) | Element | Null | Undefined] ->
+    receiver.first_element_child().
+
+pub id_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.id().
+
+pub inner_html_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.inner_html().
+
+pub is_typechecks(receiver: ProgrammaticViewProperties): Option[JsString] ->
+    receiver.is().
+
+pub is_connected_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Bool | Null | Undefined)) | Bool | Null | Undefined] ->
+    receiver.is_connected().
+
+pub last_child_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined] ->
+    receiver.last_child().
+
+pub last_element_child_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Element | Null | Undefined)) | Element | Null | Undefined] ->
+    receiver.last_element_child().
+
+pub local_name_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.local_name().
+
+pub namespace_uri_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.namespace_uri().
+
+pub next_element_sibling_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Element | Null | Undefined)) | Element | Null | Undefined] ->
+    receiver.next_element_sibling().
+
+pub next_sibling_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined] ->
+    receiver.next_sibling().
+
+pub node_name_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.node_name().
+
+pub node_type_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined] ->
+    receiver.node_type().
+
+pub node_value_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.node_value().
+
+pub onfullscreenchange_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | Undefined | ReceiverFunction1[Element, Event, Unknown])) | Null | Undefined | ReceiverFunction1[Element, Event, Unknown]] ->
+    receiver.onfullscreenchange().
+
+pub onfullscreenerror_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | Undefined | ReceiverFunction1[Element, Event, Unknown])) | Null | Undefined | ReceiverFunction1[Element, Event, Unknown]] ->
+    receiver.onfullscreenerror().
+
+pub outer_html_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.outer_html().
+
+pub owner_document_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Document | Null | Undefined)) | Document | Null | Undefined] ->
+    receiver.owner_document().
+
+pub parent_element_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (HTMLElement | Null | Undefined)) | HTMLElement | Null | Undefined] ->
+    receiver.parent_element().
+
+pub parent_node_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (ParentNode | Null | Undefined)) | ParentNode | Null | Undefined] ->
+    receiver.parent_node().
+
+pub part_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (DOMTokenList | Null | Undefined)) | DOMTokenList | Null | Undefined] ->
+    receiver.part().
+
+pub prefix_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.prefix().
+
+pub previous_element_sibling_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Element | Null | Undefined)) | Element | Null | Undefined] ->
+    receiver.previous_element_sibling().
+
+pub previous_sibling_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined] ->
+    receiver.previous_sibling().
+
+pub role_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.role().
+
+pub scroll_height_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined] ->
+    receiver.scroll_height().
+
+pub scroll_left_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined] ->
+    receiver.scroll_left().
+
+pub scroll_top_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined] ->
+    receiver.scroll_top().
+
+pub scroll_width_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined] ->
+    receiver.scroll_width().
+
+pub shadow_root_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (ShadowRoot | Null | Undefined)) | ShadowRoot | Null | Undefined] ->
+    receiver.shadow_root().
+
+pub slot_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.slot().
+
+pub tag_name_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.tag_name().
+
+pub text_content_typechecks(
+    receiver: ProgrammaticViewProperties,
+): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined] ->
+    receiver.text_content().
+
+pub get_aria_index_typechecks(
+    receiver: ProgrammaticViewProperties,
+    key_fragment: JsString,
+): ((() -> (Bool | BigInt | Null | JsNumber | JsString | Undefined)) | Bool | BigInt | Null | JsNumber | JsString | Undefined) ->
+    receiver.get_aria_index(key_fragment).
+
+pub set_aria_index_typechecks(
+    receiver: ProgrammaticViewProperties,
+    key_fragment: JsString,
+    value: (() -> (Bool | BigInt | Null | JsNumber | JsString | Undefined)) | Bool | BigInt | Null | JsNumber | JsString | Undefined,
+): Unit ->
+    receiver.set_aria_index(key_fragment, value).
+
+pub get_data_index_typechecks(
+    receiver: ProgrammaticViewProperties,
+    key_fragment: JsString,
+): ((() -> (Bool | BigInt | Null | JsNumber | JsString | Undefined)) | Bool | BigInt | Null | JsNumber | JsString | Undefined) ->
+    receiver.get_data_index(key_fragment).
+
+pub set_data_index_typechecks(
+    receiver: ProgrammaticViewProperties,
+    key_fragment: JsString,
+    value: (() -> (Bool | BigInt | Null | JsNumber | JsString | Undefined)) | Bool | BigInt | Null | JsNumber | JsString | Undefined,
+): Unit ->
+    receiver.set_data_index(key_fragment, value).
+
+pub with_onabort_typechecks(
+    value: ((UIEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onabort(value).
+
+pub with_onanimationcancel_typechecks(
+    value: ((AnimationEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onanimationcancel(value).
+
+pub with_onanimationend_typechecks(
+    value: ((AnimationEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onanimationend(value).
+
+pub with_onanimationiteration_typechecks(
+    value: ((AnimationEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onanimationiteration(value).
+
+pub with_onanimationstart_typechecks(
+    value: ((AnimationEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onanimationstart(value).
+
+pub with_onauxclick_typechecks(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onauxclick(value).
+
+pub with_onbeforeinput_typechecks(
+    value: ((InputEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onbeforeinput(value).
+
+pub with_onbeforematch_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onbeforematch(value).
+
+pub with_onbeforetoggle_typechecks(
+    value: ((ToggleEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onbeforetoggle(value).
+
+pub with_onblur_typechecks(
+    value: ((FocusEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onblur(value).
+
+pub with_oncancel_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_oncancel(value).
+
+pub with_oncanplay_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_oncanplay(value).
+
+pub with_oncanplaythrough_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_oncanplaythrough(value).
+
+pub with_onchange_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onchange(value).
+
+pub with_onclick_typechecks(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onclick(value).
+
+pub with_onclose_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onclose(value).
+
+pub with_oncompositionend_typechecks(
+    value: ((CompositionEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_oncompositionend(value).
+
+pub with_oncompositionstart_typechecks(
+    value: ((CompositionEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_oncompositionstart(value).
+
+pub with_oncompositionupdate_typechecks(
+    value: ((CompositionEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_oncompositionupdate(value).
+
+pub with_oncontextlost_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_oncontextlost(value).
+
+pub with_oncontextmenu_typechecks(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_oncontextmenu(value).
+
+pub with_oncontextrestored_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_oncontextrestored(value).
+
+pub with_oncopy_typechecks(
+    value: ((ClipboardEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_oncopy(value).
+
+pub with_oncuechange_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_oncuechange(value).
+
+pub with_oncut_typechecks(
+    value: ((ClipboardEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_oncut(value).
+
+pub with_ondblclick_typechecks(
+    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_ondblclick(value).
+
+pub with_ondrag_typechecks(
+    value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_ondrag(value).
+
+pub with_ondragend_typechecks(
+    value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_ondragend(value).
+
+pub with_ondragenter_typechecks(
+    value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_ondragenter(value).
+
+pub with_ondragleave_typechecks(
+    value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_ondragleave(value).
+
+pub with_ondragover_typechecks(
+    value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_ondragover(value).
+
+pub with_ondragstart_typechecks(
+    value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_ondragstart(value).
+
+pub with_ondrop_typechecks(
+    value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_ondrop(value).
+
+pub with_ondurationchange_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_ondurationchange(value).
+
+pub with_onemptied_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onemptied(value).
+
+pub with_onended_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onended(value).
+
+pub with_onerror_typechecks(
+    value: ((ErrorEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onerror(value).
+
+pub with_onfocus_typechecks(
+    value: ((FocusEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onfocus(value).
+
+pub with_onfocusin_typechecks(
+    value: ((FocusEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onfocusin(value).
+
+pub with_onfocusout_typechecks(
+    value: ((FocusEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onfocusout(value).
+
+pub with_onformdata_typechecks(
+    value: ((FormDataEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onformdata(value).
+
+pub with_ongotpointercapture_typechecks(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_ongotpointercapture(value).
+
+pub with_oninput_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_oninput(value).
+
+pub with_oninvalid_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_oninvalid(value).
+
+pub with_onkeydown_typechecks(
+    value: ((KeyboardEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onkeydown(value).
+
+pub with_onkeypress_typechecks(
+    value: ((KeyboardEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onkeypress(value).
+
+pub with_onkeyup_typechecks(
+    value: ((KeyboardEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onkeyup(value).
+
+pub with_onload_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onload(value).
+
+pub with_onloadeddata_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onloadeddata(value).
+
+pub with_onloadedmetadata_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onloadedmetadata(value).
+
+pub with_onloadstart_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onloadstart(value).
+
+pub with_onlostpointercapture_typechecks(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onlostpointercapture(value).
+
+pub with_onmousedown_typechecks(
+    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onmousedown(value).
+
+pub with_onmouseenter_typechecks(
+    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onmouseenter(value).
+
+pub with_onmouseleave_typechecks(
+    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onmouseleave(value).
+
+pub with_onmousemove_typechecks(
+    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onmousemove(value).
+
+pub with_onmouseout_typechecks(
+    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onmouseout(value).
+
+pub with_onmouseover_typechecks(
+    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onmouseover(value).
+
+pub with_onmouseup_typechecks(
+    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onmouseup(value).
+
+pub with_onpaste_typechecks(
+    value: ((ClipboardEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onpaste(value).
+
+pub with_onpause_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onpause(value).
+
+pub with_onplay_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onplay(value).
+
+pub with_onplaying_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onplaying(value).
+
+pub with_onpointercancel_typechecks(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onpointercancel(value).
+
+pub with_onpointerdown_typechecks(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onpointerdown(value).
+
+pub with_onpointerenter_typechecks(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onpointerenter(value).
+
+pub with_onpointerleave_typechecks(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onpointerleave(value).
+
+pub with_onpointermove_typechecks(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onpointermove(value).
+
+pub with_onpointerout_typechecks(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onpointerout(value).
+
+pub with_onpointerover_typechecks(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onpointerover(value).
+
+pub with_onpointerrawupdate_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onpointerrawupdate(value).
+
+pub with_onpointerup_typechecks(
+    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onpointerup(value).
+
+pub with_onprogress_typechecks(
+    value: ((ProgressEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onprogress(value).
+
+pub with_onratechange_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onratechange(value).
+
+pub with_onreset_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onreset(value).
+
+pub with_onresize_typechecks(
+    value: ((UIEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onresize(value).
+
+pub with_onscroll_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onscroll(value).
+
+pub with_onscrollend_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onscrollend(value).
+
+pub with_onsecuritypolicyviolation_typechecks(
+    value: ((SecurityPolicyViolationEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onsecuritypolicyviolation(value).
+
+pub with_onseeked_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onseeked(value).
+
+pub with_onseeking_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onseeking(value).
+
+pub with_onselect_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onselect(value).
+
+pub with_onselectionchange_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onselectionchange(value).
+
+pub with_onselectstart_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onselectstart(value).
+
+pub with_onslotchange_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onslotchange(value).
+
+pub with_onstalled_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onstalled(value).
+
+pub with_onsubmit_typechecks(
+    value: ((SubmitEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onsubmit(value).
+
+pub with_onsuspend_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onsuspend(value).
+
+pub with_ontimeupdate_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_ontimeupdate(value).
+
+pub with_ontoggle_typechecks(
+    value: ((ToggleEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_ontoggle(value).
+
+pub with_ontouchcancel_typechecks(
+    value: ((TouchEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_ontouchcancel(value).
+
+pub with_ontouchend_typechecks(
+    value: ((TouchEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_ontouchend(value).
+
+pub with_ontouchmove_typechecks(
+    value: ((TouchEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_ontouchmove(value).
+
+pub with_ontouchstart_typechecks(
+    value: ((TouchEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_ontouchstart(value).
+
+pub with_ontransitioncancel_typechecks(
+    value: ((TransitionEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_ontransitioncancel(value).
+
+pub with_ontransitionend_typechecks(
+    value: ((TransitionEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_ontransitionend(value).
+
+pub with_ontransitionrun_typechecks(
+    value: ((TransitionEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_ontransitionrun(value).
+
+pub with_ontransitionstart_typechecks(
+    value: ((TransitionEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_ontransitionstart(value).
+
+pub with_onvolumechange_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onvolumechange(value).
+
+pub with_onwaiting_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onwaiting(value).
+
+pub with_onwebkitanimationend_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onwebkitanimationend(value).
+
+pub with_onwebkitanimationiteration_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onwebkitanimationiteration(value).
+
+pub with_onwebkitanimationstart_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onwebkitanimationstart(value).
+
+pub with_onwebkittransitionend_typechecks(
+    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onwebkittransitionend(value).
+
+pub with_onwheel_typechecks(
+    value: ((WheelEvent) -> Unknown) | EventListenerObject | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onwheel(value).
+
+pub with_attribute_node_typechecks(
+    value: (() -> (Null | Undefined | Number2)) | Null | Undefined | Number2,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_attribute_node(value).
+
+pub with_cdata_section_node_typechecks(
+    value: (() -> (Null | Undefined | Number4)) | Null | Undefined | Number4,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_cdata_section_node(value).
+
+pub with_comment_node_typechecks(
+    value: (() -> (Null | Undefined | Number8)) | Null | Undefined | Number8,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_comment_node(value).
+
+pub with_document_fragment_node_typechecks(
+    value: (() -> (Null | Undefined | Number11)) | Null | Undefined | Number11,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_document_fragment_node(value).
+
+pub with_document_node_typechecks(
+    value: (() -> (Null | Undefined | Number9)) | Null | Undefined | Number9,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_document_node(value).
+
+pub with_document_position_contained_by_typechecks(
+    value: (() -> (Null | Undefined | Number16)) | Null | Undefined | Number16,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_document_position_contained_by(value).
+
+pub with_document_position_contains_typechecks(
+    value: (() -> (Null | Undefined | Number8)) | Null | Undefined | Number8,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_document_position_contains(value).
+
+pub with_document_position_disconnected_typechecks(
+    value: (() -> (Null | Undefined | Number1)) | Null | Undefined | Number1,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_document_position_disconnected(value).
+
+pub with_document_position_following_typechecks(
+    value: (() -> (Null | Undefined | Number4)) | Null | Undefined | Number4,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_document_position_following(value).
+
+pub with_document_position_implementation_specific_typechecks(
+    value: (() -> (Null | Undefined | Number32)) | Null | Undefined | Number32,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_document_position_implementation_specific(
+        value,
+    ).
+
+pub with_document_position_preceding_typechecks(
+    value: (() -> (Null | Undefined | Number2)) | Null | Undefined | Number2,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_document_position_preceding(value).
+
+pub with_document_type_node_typechecks(
+    value: (() -> (Null | Undefined | Number10)) | Null | Undefined | Number10,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_document_type_node(value).
+
+pub with_element_node_typechecks(
+    value: (() -> (Null | Undefined | Number1)) | Null | Undefined | Number1,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_element_node(value).
+
+pub with_entity_node_typechecks(
+    value: (() -> (Null | Undefined | Number6)) | Null | Undefined | Number6,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_entity_node(value).
+
+pub with_entity_reference_node_typechecks(
+    value: (() -> (Null | Undefined | Number5)) | Null | Undefined | Number5,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_entity_reference_node(value).
+
+pub with_notation_node_typechecks(
+    value: (() -> (Null | Undefined | Number12)) | Null | Undefined | Number12,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_notation_node(value).
+
+pub with_processing_instruction_node_typechecks(
+    value: (() -> (Null | Undefined | Number7)) | Null | Undefined | Number7,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_processing_instruction_node(value).
+
+pub with_text_node_typechecks(
+    value: (() -> (Null | Undefined | Number3)) | Null | Undefined | Number3,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_text_node(value).
+
+pub with_aria_active_descendant_element_typechecks(
+    value: (() -> (Element | Null | Undefined)) | Element | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_active_descendant_element(value).
+
+pub with_aria_atomic_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_atomic(value).
+
+pub with_aria_auto_complete_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_auto_complete(value).
+
+pub with_aria_braille_label_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_braille_label(value).
+
+pub with_aria_braille_role_description_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_braille_role_description(value).
+
+pub with_aria_busy_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_busy(value).
+
+pub with_aria_checked_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_checked(value).
+
+pub with_aria_col_count_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_col_count(value).
+
+pub with_aria_col_index_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_col_index(value).
+
+pub with_aria_col_index_text_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_col_index_text(value).
+
+pub with_aria_col_span_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_col_span(value).
+
+pub with_aria_controls_elements_typechecks(
+    value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_controls_elements(value).
+
+pub with_aria_current_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_current(value).
+
+pub with_aria_described_by_elements_typechecks(
+    value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_described_by_elements(value).
+
+pub with_aria_description_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_description(value).
+
+pub with_aria_details_elements_typechecks(
+    value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_details_elements(value).
+
+pub with_aria_disabled_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_disabled(value).
+
+pub with_aria_error_message_elements_typechecks(
+    value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_error_message_elements(value).
+
+pub with_aria_expanded_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_expanded(value).
+
+pub with_aria_flow_to_elements_typechecks(
+    value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_flow_to_elements(value).
+
+pub with_aria_has_popup_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_has_popup(value).
+
+pub with_aria_hidden_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_hidden(value).
+
+pub with_aria_invalid_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_invalid(value).
+
+pub with_aria_key_shortcuts_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_key_shortcuts(value).
+
+pub with_aria_label_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_label(value).
+
+pub with_aria_labelled_by_elements_typechecks(
+    value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_labelled_by_elements(value).
+
+pub with_aria_level_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_level(value).
+
+pub with_aria_live_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_live(value).
+
+pub with_aria_modal_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_modal(value).
+
+pub with_aria_multi_line_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_multi_line(value).
+
+pub with_aria_multi_selectable_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_multi_selectable(value).
+
+pub with_aria_orientation_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_orientation(value).
+
+pub with_aria_owns_elements_typechecks(
+    value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_owns_elements(value).
+
+pub with_aria_placeholder_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_placeholder(value).
+
+pub with_aria_pos_in_set_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_pos_in_set(value).
+
+pub with_aria_pressed_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_pressed(value).
+
+pub with_aria_read_only_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_read_only(value).
+
+pub with_aria_relevant_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_relevant(value).
+
+pub with_aria_required_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_required(value).
+
+pub with_aria_role_description_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_role_description(value).
+
+pub with_aria_row_count_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_row_count(value).
+
+pub with_aria_row_index_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_row_index(value).
+
+pub with_aria_row_index_text_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_row_index_text(value).
+
+pub with_aria_row_span_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_row_span(value).
+
+pub with_aria_selected_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_selected(value).
+
+pub with_aria_set_size_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_set_size(value).
+
+pub with_aria_sort_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_sort(value).
+
+pub with_aria_value_max_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_value_max(value).
+
+pub with_aria_value_min_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_value_min(value).
+
+pub with_aria_value_now_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_value_now(value).
+
+pub with_aria_value_text_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_aria_value_text(value).
+
+pub with_assigned_slot_typechecks(
+    value: (() -> (HTMLSlotElement | Null | Undefined)) | HTMLSlotElement | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_assigned_slot(value).
+
+pub with_attributes_typechecks(
+    value: (() -> (NamedNodeMap | Null | Undefined)) | NamedNodeMap | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_attributes(value).
+
+pub with_base_uri_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_base_uri(value).
+
+pub with_child_element_count_typechecks(
+    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_child_element_count(value).
+
+pub with_child_nodes_typechecks(
+    value: (() -> (NodeListOf[ChildNode] | Null | Undefined)) | NodeListOf[ChildNode] | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_child_nodes(value).
+
+pub with_children_typechecks(
+    value: (() -> (HTMLCollection | Null | Undefined)) | HTMLCollection | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_children(value).
+
+pub with_class_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_class(value).
+
+pub with_class_list_typechecks(
+    value: (() -> (DOMTokenList | Null | Undefined)) | DOMTokenList | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_class_list(value).
+
+pub with_class_name_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_class_name(value).
+
+pub with_client_height_typechecks(
+    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_client_height(value).
+
+pub with_client_left_typechecks(
+    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_client_left(value).
+
+pub with_client_top_typechecks(
+    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_client_top(value).
+
+pub with_client_width_typechecks(
+    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_client_width(value).
+
+pub with_current_css_zoom_typechecks(
+    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_current_css_zoom(value).
+
+pub with_first_child_typechecks(
+    value: (() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_first_child(value).
+
+pub with_first_element_child_typechecks(
+    value: (() -> (Element | Null | Undefined)) | Element | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_first_element_child(value).
+
+pub with_id_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_id(value).
+
+pub with_inner_html_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_inner_html(value).
+
+pub with_is_typechecks(value: JsString): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_is(value).
+
+pub with_is_connected_typechecks(
+    value: (() -> (Bool | Null | Undefined)) | Bool | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_is_connected(value).
+
+pub with_last_child_typechecks(
+    value: (() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_last_child(value).
+
+pub with_last_element_child_typechecks(
+    value: (() -> (Element | Null | Undefined)) | Element | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_last_element_child(value).
+
+pub with_local_name_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_local_name(value).
+
+pub with_namespace_uri_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_namespace_uri(value).
+
+pub with_next_element_sibling_typechecks(
+    value: (() -> (Element | Null | Undefined)) | Element | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_next_element_sibling(value).
+
+pub with_next_sibling_typechecks(
+    value: (() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_next_sibling(value).
+
+pub with_node_name_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_node_name(value).
+
+pub with_node_type_typechecks(
+    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_node_type(value).
+
+pub with_node_value_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_node_value(value).
+
+pub with_onfullscreenchange_typechecks(
+    value: (() -> (Null | Undefined | ReceiverFunction1[Element, Event, Unknown])) | Null | Undefined | ReceiverFunction1[Element, Event, Unknown],
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onfullscreenchange(value).
+
+pub with_onfullscreenerror_typechecks(
+    value: (() -> (Null | Undefined | ReceiverFunction1[Element, Event, Unknown])) | Null | Undefined | ReceiverFunction1[Element, Event, Unknown],
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_onfullscreenerror(value).
+
+pub with_outer_html_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_outer_html(value).
+
+pub with_owner_document_typechecks(
+    value: (() -> (Document | Null | Undefined)) | Document | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_owner_document(value).
+
+pub with_parent_element_typechecks(
+    value: (() -> (HTMLElement | Null | Undefined)) | HTMLElement | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_parent_element(value).
+
+pub with_parent_node_typechecks(
+    value: (() -> (ParentNode | Null | Undefined)) | ParentNode | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_parent_node(value).
+
+pub with_part_typechecks(
+    value: (() -> (DOMTokenList | Null | Undefined)) | DOMTokenList | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_part(value).
+
+pub with_prefix_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_prefix(value).
+
+pub with_previous_element_sibling_typechecks(
+    value: (() -> (Element | Null | Undefined)) | Element | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_previous_element_sibling(value).
+
+pub with_previous_sibling_typechecks(
+    value: (() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_previous_sibling(value).
+
+pub with_role_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_role(value).
+
+pub with_scroll_height_typechecks(
+    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_scroll_height(value).
+
+pub with_scroll_left_typechecks(
+    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_scroll_left(value).
+
+pub with_scroll_top_typechecks(
+    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_scroll_top(value).
+
+pub with_scroll_width_typechecks(
+    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_scroll_width(value).
+
+pub with_shadow_root_typechecks(
+    value: (() -> (ShadowRoot | Null | Undefined)) | ShadowRoot | Null | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_shadow_root(value).
+
+pub with_slot_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_slot(value).
+
+pub with_tag_name_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_tag_name(value).
+
+pub with_text_content_typechecks(
+    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
+): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.with_text_content(value).
+
+pub empty_typechecks(): ProgrammaticViewProperties ->
+    terlan.angular.ng.ProgrammaticViewProperties.empty().

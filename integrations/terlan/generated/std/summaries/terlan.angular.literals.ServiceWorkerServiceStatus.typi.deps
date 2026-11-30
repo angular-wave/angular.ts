@@ -1,0 +1,8 @@
+module=terlan.angular.literals.ServiceWorkerServiceStatus
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=388911844763808461
+interface_hash=14193233923927933468
+interface_doc_hash=14193233923927933468
+deps=0

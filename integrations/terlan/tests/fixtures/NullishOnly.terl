@@ -1,0 +1,36 @@
+module probe.NullishOnly.
+
+import probe.recipe.ProbeNullishHost.
+import std.core.Option.{Some, None}.
+import std.js.{Null, Undefined}.
+import terlan.angular.ng.InjectorService.
+
+import type probe.recipe.{ProbeImpossibleHttp, ProbeNullish, ProbeNullishHost, ProbeNullishServices, ProbeOnlyNull, ProbeOnlyUndefined}.
+import type terlan.angular.ng.{InjectorService}.
+
+pub null_service(injector: InjectorService[ProbeNullishServices]): ProbeOnlyNull ->
+    injector.get("probeNullOnly").
+
+pub undefined_service(injector: InjectorService[ProbeNullishServices]): ProbeOnlyUndefined ->
+    InjectorService.get(injector, "probeUndefinedOnly").
+
+pub optional_service(injector: InjectorService[ProbeNullishServices]): ProbeNullish ->
+    injector.get("probeOptionalNull").
+
+pub impossible_http(injector: InjectorService[ProbeImpossibleHttp]): Never ->
+    injector.get("$http").
+
+pub required_null(host: ProbeNullishHost): ProbeOnlyNull ->
+    host.required_null(Null.value()).
+
+pub required_undefined(host: ProbeNullishHost): ProbeOnlyUndefined ->
+    host.required_undefined(Undefined.value()).
+
+pub echo_nullish(host: ProbeNullishHost, value: ProbeNullish): ProbeNullish ->
+    host.echo(value).
+
+pub omitted_null(host: ProbeNullishHost): ProbeNullish ->
+    host.optional_null(None).
+
+pub explicit_null(host: ProbeNullishHost): ProbeNullish ->
+    host.optional_null(Some(Null.value())).

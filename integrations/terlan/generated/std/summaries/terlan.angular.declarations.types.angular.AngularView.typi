@@ -1,0 +1,439 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind summary
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface AngularView
+ */
+
+module terlan.angular.declarations.types.angular.AngularView.
+
+/**
+ * Explicit programmatic-view binding and element helpers.
+ */
+pub opaque type AngularView.
+
+pub (receiver: AngularView) attrs(values: terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewAttributes): terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup.
+
+pub (receiver: AngularView) each[T](read: () -> (std.js.Iterable[T, std.js.Unknown, std.js.Unknown] | std.js.Null | std.js.Undefined), key: (T) -> (std.js.Number.JsNumber | std.js.String.JsString | std.js.Symbol), render: (terlan.angular.interfaces.ProgrammaticViewReader[T]) -> terlan.angular.interfaces.ProgrammaticViewChild): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticKeyedView.
+
+pub (receiver: AngularView) props(values: terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewLiteralProperties): terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup.
+
+pub (receiver: AngularView) tag(name: std.js.String.JsString, args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tags(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTags.
+
+pub (receiver: AngularView) tag_a(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLAnchorElement.
+
+pub (receiver: AngularView) tag_abbr(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_address(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_area(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLAreaElement.
+
+pub (receiver: AngularView) tag_article(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_aside(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_audio(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLAudioElement.
+
+pub (receiver: AngularView) tag_b(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_base(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLBaseElement.
+
+pub (receiver: AngularView) tag_bdi(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_bdo(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_blockquote(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLQuoteElement.
+
+pub (receiver: AngularView) tag_body(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLBodyElement.
+
+pub (receiver: AngularView) tag_br(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLBRElement.
+
+pub (receiver: AngularView) tag_button(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLButtonElement.
+
+pub (receiver: AngularView) tag_canvas(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLCanvasElement.
+
+pub (receiver: AngularView) tag_caption(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTableCaptionElement.
+
+pub (receiver: AngularView) tag_cite(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_code(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_col(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTableColElement.
+
+pub (receiver: AngularView) tag_colgroup(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTableColElement.
+
+pub (receiver: AngularView) tag_data(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLDataElement.
+
+pub (receiver: AngularView) tag_datalist(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLDataListElement.
+
+pub (receiver: AngularView) tag_dd(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_del(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLModElement.
+
+pub (receiver: AngularView) tag_details(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLDetailsElement.
+
+pub (receiver: AngularView) tag_dfn(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_dialog(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLDialogElement.
+
+pub (receiver: AngularView) tag_div(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLDivElement.
+
+pub (receiver: AngularView) tag_dl(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLDListElement.
+
+pub (receiver: AngularView) tag_dt(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_em(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_embed(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLEmbedElement.
+
+pub (receiver: AngularView) tag_fieldset(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLFieldSetElement.
+
+pub (receiver: AngularView) tag_figcaption(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_figure(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_footer(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_form(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLFormElement.
+
+pub (receiver: AngularView) tag_h1(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLHeadingElement.
+
+pub (receiver: AngularView) tag_h2(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLHeadingElement.
+
+pub (receiver: AngularView) tag_h3(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLHeadingElement.
+
+pub (receiver: AngularView) tag_h4(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLHeadingElement.
+
+pub (receiver: AngularView) tag_h5(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLHeadingElement.
+
+pub (receiver: AngularView) tag_h6(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLHeadingElement.
+
+pub (receiver: AngularView) tag_head(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLHeadElement.
+
+pub (receiver: AngularView) tag_header(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_hgroup(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_hr(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLHRElement.
+
+pub (receiver: AngularView) tag_html(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLHtmlElement.
+
+pub (receiver: AngularView) tag_i(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_iframe(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLIFrameElement.
+
+pub (receiver: AngularView) tag_img(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLImageElement.
+
+pub (receiver: AngularView) tag_input(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLInputElement.
+
+pub (receiver: AngularView) tag_ins(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLModElement.
+
+pub (receiver: AngularView) tag_kbd(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_label(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLLabelElement.
+
+pub (receiver: AngularView) tag_legend(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLLegendElement.
+
+pub (receiver: AngularView) tag_li(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLLIElement.
+
+pub (receiver: AngularView) tag_link(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLLinkElement.
+
+pub (receiver: AngularView) tag_main(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_map(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLMapElement.
+
+pub (receiver: AngularView) tag_mark(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_menu(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLMenuElement.
+
+pub (receiver: AngularView) tag_meta(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLMetaElement.
+
+pub (receiver: AngularView) tag_meter(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLMeterElement.
+
+pub (receiver: AngularView) tag_nav(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_noscript(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_object(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLObjectElement.
+
+pub (receiver: AngularView) tag_ol(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLOListElement.
+
+pub (receiver: AngularView) tag_optgroup(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLOptGroupElement.
+
+pub (receiver: AngularView) tag_option(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLOptionElement.
+
+pub (receiver: AngularView) tag_output(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLOutputElement.
+
+pub (receiver: AngularView) tag_p(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLParagraphElement.
+
+pub (receiver: AngularView) tag_picture(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLPictureElement.
+
+pub (receiver: AngularView) tag_pre(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLPreElement.
+
+pub (receiver: AngularView) tag_progress(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLProgressElement.
+
+pub (receiver: AngularView) tag_q(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLQuoteElement.
+
+pub (receiver: AngularView) tag_rp(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_rt(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_ruby(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_s(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_samp(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_script(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLScriptElement.
+
+pub (receiver: AngularView) tag_search(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_section(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_select(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLSelectElement.
+
+pub (receiver: AngularView) tag_slot(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLSlotElement.
+
+pub (receiver: AngularView) tag_small(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_source(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLSourceElement.
+
+pub (receiver: AngularView) tag_span(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLSpanElement.
+
+pub (receiver: AngularView) tag_strong(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_style(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLStyleElement.
+
+pub (receiver: AngularView) tag_sub(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_summary(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_sup(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_table(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTableElement.
+
+pub (receiver: AngularView) tag_tbody(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTableSectionElement.
+
+pub (receiver: AngularView) tag_td(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTableCellElement.
+
+pub (receiver: AngularView) tag_template(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTemplateElement.
+
+pub (receiver: AngularView) tag_textarea(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTextAreaElement.
+
+pub (receiver: AngularView) tag_tfoot(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTableSectionElement.
+
+pub (receiver: AngularView) tag_th(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTableCellElement.
+
+pub (receiver: AngularView) tag_thead(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTableSectionElement.
+
+pub (receiver: AngularView) tag_time(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTimeElement.
+
+pub (receiver: AngularView) tag_title(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTitleElement.
+
+pub (receiver: AngularView) tag_tr(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTableRowElement.
+
+pub (receiver: AngularView) tag_track(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLTrackElement.
+
+pub (receiver: AngularView) tag_u(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_ul(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLUListElement.
+
+pub (receiver: AngularView) tag_var(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_video(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLVideoElement.
+
+pub (receiver: AngularView) tag_wbr(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.HTMLElement.
+
+pub (receiver: AngularView) tag_ns_svg_a(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGAElement.
+
+pub (receiver: AngularView) tag_ns_svg_animate(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGAnimateElement.
+
+pub (receiver: AngularView) tag_ns_svg_animate_motion(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGAnimateMotionElement.
+
+pub (receiver: AngularView) tag_ns_svg_animate_transform(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGAnimateTransformElement.
+
+pub (receiver: AngularView) tag_ns_svg_circle(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGCircleElement.
+
+pub (receiver: AngularView) tag_ns_svg_clip_path(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGClipPathElement.
+
+pub (receiver: AngularView) tag_ns_svg_defs(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGDefsElement.
+
+pub (receiver: AngularView) tag_ns_svg_desc(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGDescElement.
+
+pub (receiver: AngularView) tag_ns_svg_ellipse(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGEllipseElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_blend(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEBlendElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_color_matrix(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEColorMatrixElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_component_transfer(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEComponentTransferElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_composite(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFECompositeElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_convolve_matrix(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEConvolveMatrixElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_diffuse_lighting(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEDiffuseLightingElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_displacement_map(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEDisplacementMapElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_distant_light(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEDistantLightElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_drop_shadow(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEDropShadowElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_flood(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEFloodElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_func_a(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEFuncAElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_func_b(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEFuncBElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_func_g(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEFuncGElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_func_r(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEFuncRElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_gaussian_blur(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEGaussianBlurElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_image(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEImageElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_merge(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEMergeElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_merge_node(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEMergeNodeElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_morphology(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEMorphologyElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_offset(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEOffsetElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_point_light(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFEPointLightElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_specular_lighting(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFESpecularLightingElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_spot_light(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFESpotLightElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_tile(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFETileElement.
+
+pub (receiver: AngularView) tag_ns_svg_fe_turbulence(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFETurbulenceElement.
+
+pub (receiver: AngularView) tag_ns_svg_filter(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGFilterElement.
+
+pub (receiver: AngularView) tag_ns_svg_foreign_object(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGForeignObjectElement.
+
+pub (receiver: AngularView) tag_ns_svg_g(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGGElement.
+
+pub (receiver: AngularView) tag_ns_svg_image(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGImageElement.
+
+pub (receiver: AngularView) tag_ns_svg_line(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGLineElement.
+
+pub (receiver: AngularView) tag_ns_svg_linear_gradient(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGLinearGradientElement.
+
+pub (receiver: AngularView) tag_ns_svg_marker(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGMarkerElement.
+
+pub (receiver: AngularView) tag_ns_svg_mask(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGMaskElement.
+
+pub (receiver: AngularView) tag_ns_svg_metadata(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGMetadataElement.
+
+pub (receiver: AngularView) tag_ns_svg_mpath(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGMPathElement.
+
+pub (receiver: AngularView) tag_ns_svg_path(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGPathElement.
+
+pub (receiver: AngularView) tag_ns_svg_pattern(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGPatternElement.
+
+pub (receiver: AngularView) tag_ns_svg_polygon(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGPolygonElement.
+
+pub (receiver: AngularView) tag_ns_svg_polyline(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGPolylineElement.
+
+pub (receiver: AngularView) tag_ns_svg_radial_gradient(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGRadialGradientElement.
+
+pub (receiver: AngularView) tag_ns_svg_rect(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGRectElement.
+
+pub (receiver: AngularView) tag_ns_svg_script(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGScriptElement.
+
+pub (receiver: AngularView) tag_ns_svg_set(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGSetElement.
+
+pub (receiver: AngularView) tag_ns_svg_stop(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGStopElement.
+
+pub (receiver: AngularView) tag_ns_svg_style(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGStyleElement.
+
+pub (receiver: AngularView) tag_ns_svg_svg(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGSVGElement.
+
+pub (receiver: AngularView) tag_ns_svg_switch(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGSwitchElement.
+
+pub (receiver: AngularView) tag_ns_svg_symbol(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGSymbolElement.
+
+pub (receiver: AngularView) tag_ns_svg_text(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGTextElement.
+
+pub (receiver: AngularView) tag_ns_svg_text_path(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGTextPathElement.
+
+pub (receiver: AngularView) tag_ns_svg_title(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGTitleElement.
+
+pub (receiver: AngularView) tag_ns_svg_tspan(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGTSpanElement.
+
+pub (receiver: AngularView) tag_ns_svg_use(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGUseElement.
+
+pub (receiver: AngularView) tag_ns_svg_view(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.SVGViewElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_annotation(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_annotation_xml(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_maction(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_math(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_merror(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_mfrac(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_mi(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_mmultiscripts(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_mn(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_mo(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_mover(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_mpadded(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_mphantom(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_mprescripts(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_mroot(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_mrow(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_ms(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_mspace(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_msqrt(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_mstyle(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_msub(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_msubsup(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_msup(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_mtable(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_mtd(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_mtext(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_mtr(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_munder(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_munderover(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.
+
+pub (receiver: AngularView) tag_ns_math_ml_semantics(args: std.js.ReadonlyArray[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[std.js.Dom.Element] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | terlan.angular.interfaces.ProgrammaticViewChild]): std.js.Dom.MathMLElement.

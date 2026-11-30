@@ -1,0 +1,54 @@
+module probe.RouterHooks.
+
+import probe.recipe.ProbeHookCriteria.
+import std.core.Option.{None, Some}.
+import terlan.angular.ng.{InjectorService, StateDeclaration, Transition, TransitionsService}.
+import std.js.Undefined.
+import terlan.angular.records.RedirectToResult.
+import type probe.recipe.{ProbeHookCriteria, ProbeHookTransition, ProbeRedirect}.
+import type std.js.Object.{Object as JsObject}.
+import type terlan.angular.ng.{InjectorService, StateDeclaration, TransitionsService}.
+
+pub transition_service(injector: InjectorService[JsObject]): TransitionsService ->
+    injector.get_transitions().
+
+pub on_transition(
+    service: TransitionsService,
+    criteria: ProbeHookCriteria,
+    validate: (ProbeHookTransition) -> Bool,
+): () -> Unit ->
+    service.on_before(criteria, validate, None).
+
+pub on_destination(
+    service: TransitionsService,
+    criteria: ProbeHookCriteria,
+    observe: (ProbeHookTransition, StateDeclaration) -> Bool,
+): () -> Unit ->
+    service.on_enter(criteria, observe, None).
+
+pub destination_name(transition: ProbeHookTransition): String ->
+    transition.to().name().
+
+pub state_name(state: StateDeclaration): String ->
+    state.name().
+
+pub to_criteria(name: String): ProbeHookCriteria ->
+    ProbeHookCriteria.construct(Some(name), None, None, None, None).
+
+pub entering_criteria(name: String): ProbeHookCriteria ->
+    ProbeHookCriteria.construct(None, None, None, None, Some(name)).
+
+pub redirect_target(name: String): RedirectToResult ->
+    RedirectToResult.construct(Some(name), None).
+
+pub redirect_target_name(target: RedirectToResult): Option[String] ->
+    target.state().
+
+pub redirect_name(name: String): ProbeRedirect ->
+    name.
+
+pub no_redirect(): ProbeRedirect ->
+    Undefined.value().
+
+pub has_redirect(state: StateDeclaration): Bool ->
+    state.redirect_to().is_some().

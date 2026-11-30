@@ -1,0 +1,8 @@
+module=terlan.angular.ng.AriaConfig
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=7527169472774734938
+interface_hash=15613703612374111628
+interface_doc_hash=15613703612374111628
+deps=0

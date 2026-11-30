@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.core.compile.compile.CompileControllerLifecycleListener
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=9988932608960375238
+interface_hash=4632699811122194185
+interface_doc_hash=4632699811122194185
+deps=0

@@ -1,0 +1,135 @@
+module probe.InjectorKeys.
+
+import std.js.Intersection.
+import terlan.angular.ng.InjectorService.
+import terlan.angular.ng.InjectorService.{get as imported_get}.
+
+import type probe.recipe.{ProbeOptionalServices, ProbeServiceLeft, ProbeServiceRight}.
+import type probe.recipe.{ProbeBuiltinFlag, ProbeBuiltinTag, ProbeFlaggedBuiltin, ProbeNullableBuiltin, ProbeOptionalBuiltin, ProbeUndefinedBuiltin}.
+import type std.js.Intersection.{Intersection}.
+import type std.js.ReadonlyRecord.{ReadonlyRecord}.
+import type std.js.Record.{Record}.
+import type std.js.String.{Literal}.
+import type std.js.Undefined.{Undefined}.
+import type terlan.angular.ng.{HttpService, InjectorService, NgModule, StorageType}.
+
+type Services = {probeLabel: String}.
+type CustomKey = Literal[Atom["probeLabel"]].
+type StandardKey = Literal[Atom["$http"]].
+type KnownKey = CustomKey | StandardKey.
+type StorageServices = {local: String, session: String, cookie: String, custom: String}.
+type HttpExtension = {probeTag: String}.
+type RefinedServices = {"$http": HttpExtension}.
+type ExplicitKey = Literal[Atom["probeExplicitEnabled"]].
+type ExplicitChoice = StandardKey | ExplicitKey.
+type ExplicitServices = {probeExplicitEnabled: Bool}.
+type ModuleKey = Literal[Atom["probeDictionaryModule"]].
+type ModuleServices = {probeDictionaryModule: NgModule}.
+type OptionalChoice = Literal[Atom["probeMaybe"]] | Literal[Atom["probeOptionalFlag"]].
+type TaggedHttp = Intersection[HttpService, ProbeBuiltinTag].
+type FlaggedHttp = Intersection[HttpService, ProbeBuiltinFlag].
+
+pub custom(injector: InjectorService[Services], key: CustomKey): String ->
+    injector.get(key).
+
+pub standard(injector: InjectorService[Services], key: StandardKey): HttpService ->
+    injector.get(key).
+
+pub either(injector: InjectorService[Services], key: KnownKey): String | HttpService ->
+    injector.get(key).
+
+pub storage_label(injector: InjectorService[StorageServices], key: StorageType): String ->
+    injector.get(key).
+
+pub dictionary_name(injector: InjectorService[Record[String]], key: String): String ->
+    injector.get(key).
+
+pub dictionary_literal(injector: InjectorService[ReadonlyRecord[String]]): String ->
+    injector.get("probeLabel").
+
+pub dictionary_either(injector: InjectorService[Record[String]], key: KnownKey): String | HttpService ->
+    injector.get(key).
+
+pub dictionary_module_name(injector: InjectorService[Record[NgModule]], key: String): String ->
+    injector.get(key).name().
+
+generic_receiver_label[T](injector: InjectorService[Record[{label: T}]], key: String): T ->
+    injector.get(key).label.
+
+generic_qualified_label[T](injector: InjectorService[Record[{label: T}]], key: String): T ->
+    InjectorService.get(injector, key).label.
+
+generic_selected_label[T](injector: InjectorService[Record[{label: T}]], key: String): T ->
+    imported_get(injector, key).label.
+
+pub generic_labels(injector: InjectorService[Record[{label: String}]], key: String): {String, String, String} ->
+    {generic_receiver_label(injector, key), generic_qualified_label(injector, key), generic_selected_label(injector, key)}.
+
+pub refined_http(injector: InjectorService[RefinedServices]): Intersection[HttpService, HttpExtension] ->
+    injector.get("$http").
+
+pub refined_http_base(injector: InjectorService[RefinedServices]): HttpService ->
+    injector.get("$http").
+
+pub refined_http_tag(injector: InjectorService[RefinedServices], key: StandardKey): String ->
+    injector.get(key).right().probeTag.
+
+pub explicit_http(injector: InjectorService[ExplicitServices]): HttpService ->
+    injector.get[StandardKey]("$http").
+
+pub explicit_widened(injector: InjectorService[ExplicitServices]): HttpService | Bool ->
+    injector.get[ExplicitChoice]("probeExplicitEnabled").
+
+pub explicit_dictionary(injector: InjectorService[Record[Bool]]): Bool ->
+    injector.get[String]("probeExplicitEnabled").
+
+pub explicit_service_fallback(injector: InjectorService[ExplicitServices], key: String): HttpService ->
+    injector.get[HttpService](key).
+
+pub explicit_inapplicable_key(injector: InjectorService[ExplicitServices]): ExplicitKey ->
+    injector.get[ExplicitKey]("probeExplicitOther").
+
+pub explicit_module(injector: InjectorService[Record[NgModule]]): String ->
+    injector.get[String]("probeDictionaryModule").name().
+
+pub qualified_module_name(injector: InjectorService[ModuleServices], key: ModuleKey): String ->
+    InjectorService.get(injector, key).name().
+
+pub imported_module_name(injector: InjectorService[Record[NgModule]], key: String): String ->
+    imported_get(injector, key).name().
+
+pub supplied_module_name(injector: InjectorService[ModuleServices], key: () -> ModuleKey): String ->
+    imported_get[ModuleKey](injector, key()).name().
+
+pub qualified_http(injector: InjectorService[ModuleServices]): HttpService ->
+    InjectorService.get(injector, "$http").
+
+pub read_optional(injector: InjectorService[ProbeOptionalServices]): String | Undefined ->
+    injector.get("probeMaybe").
+
+pub read_present(injector: InjectorService[ProbeOptionalServices]): String | Undefined ->
+    InjectorService.get(injector, "probeMaybePresent").
+
+pub read_either(injector: InjectorService[ProbeOptionalServices], key: OptionalChoice): String | Bool | Undefined ->
+    imported_get(injector, key).
+
+pub read_absent(injector: InjectorService[ProbeOptionalServices]): String | Undefined ->
+    injector.get("probeMaybeMissing").
+
+pub read_common(injector: InjectorService[ProbeServiceLeft | ProbeServiceRight]): Bool | String | Undefined ->
+    injector.get("probeShared").
+
+pub optional_builtin(injector: InjectorService[ProbeOptionalBuiltin], key: StandardKey): {TaggedHttp, TaggedHttp, TaggedHttp} ->
+    {injector.get("$http"), InjectorService.get(injector, "$http"), imported_get[StandardKey](injector, key)}.
+
+pub undefined_builtin(injector: InjectorService[ProbeUndefinedBuiltin]): TaggedHttp ->
+    injector.get("$http").
+
+pub nullable_builtin(injector: InjectorService[ProbeNullableBuiltin]): TaggedHttp ->
+    InjectorService.get(injector, "$http").
+
+pub union_builtin(injector: InjectorService[ProbeOptionalBuiltin | ProbeFlaggedBuiltin]): TaggedHttp | FlaggedHttp ->
+    injector.get("$http").
+
+pub mixed_builtin(injector: InjectorService[ProbeOptionalBuiltin | ProbeServiceLeft]): TaggedHttp | HttpService ->
+    injector.get("$http").

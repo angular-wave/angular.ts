@@ -1,0 +1,312 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind summary
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface AngularRuntime
+ */
+
+module terlan.angular.AngularRuntime.
+
+pub type AngularRuntime =
+    terlan.angular.declarations.types.angular_runtime.AngularRuntime.
+
+/**
+ * Sub-application instances created when multiple `ng-app` roots are initialized.
+ */
+pub (receiver: AngularRuntime) subapps(): std.js.Array[terlan.angular.declarations.types.angular_runtime.AngularRuntime].
+
+/**
+ * Application-wide event bus, available after bootstrap providers are created.
+ */
+pub (receiver: AngularRuntime) event_bus(): terlan.angular.ng.EventBusService.
+
+/**
+ * Application injector, available after `bootstrap()` or `injector()` completes.
+ */
+pub (receiver: AngularRuntime) current_injector(): terlan.angular.ng.InjectorService[std.js.Object].
+
+/**
+ * Root scope for the bootstrapped application.
+ */
+pub (receiver: AngularRuntime) root_scope(): terlan.angular.ng.Scope.
+
+/**
+ * AngularTS version string replaced at build time.
+ */
+pub (receiver: AngularRuntime) version(): std.js.String.JsString.
+
+/**
+ * Retrieve the controller instance cached on a compiled DOM element.
+ */
+pub (receiver: AngularRuntime) get_controller(element: std.js.Dom.Element, name: std.core.Option[std.js.String.JsString]): std.core.Option[terlan.angular.ng.Scope].
+
+/**
+ * Retrieve the injector cached on a bootstrapped DOM element.
+ */
+pub (receiver: AngularRuntime) get_injector(element: std.js.Dom.Element): terlan.angular.ng.InjectorService[std.js.Object].
+
+/**
+ * Retrieve the scope cached on a compiled DOM element.
+ */
+pub (receiver: AngularRuntime) get_scope(element: std.js.Dom.Element): std.core.Option[terlan.angular.ng.Scope].
+
+/**
+ * Read an element attribute by normalized directive-style name.
+ */
+pub (receiver: AngularRuntime) get_normalized_attr(element: std.core.Option[std.js.Dom.Element | std.js.Dom.Node], normalized_name: std.js.String.JsString): std.core.Option[std.js.String.JsString].
+
+/**
+ * Return the actual DOM attribute name for a normalized directive-style name.
+ */
+pub (receiver: AngularRuntime) get_normalized_attr_name(element: std.core.Option[std.js.Dom.Element | std.js.Dom.Node], normalized_name: std.js.String.JsString): std.core.Option[std.js.String.JsString].
+
+/**
+ * Return whether an element has an attribute matching a normalized name.
+ */
+pub (receiver: AngularRuntime) has_normalized_attr(element: std.core.Option[std.js.Dom.Element | std.js.Dom.Node], normalized_name: std.js.String.JsString): Bool.
+
+/**
+ * Configure how values embedded in framework error messages are formatted.
+ */
+pub (receiver: AngularRuntime) error_formatting_config(config: std.core.Option[terlan.angular.declarations.types.shared.interface.ErrorFormattingConfig]): terlan.angular.declarations.types.shared.interface.ErrorFormattingConfig.
+
+/**
+ * Public injection token names keyed by token value.
+ */
+pub (receiver: AngularRuntime) tokens(): terlan.angular.interfaces.PublicInjectionTokens.
+
+/**
+ * Registers the configured built-in `ng` module for this runtime instance.
+ */
+pub (receiver: AngularRuntime) register_ng_module(): terlan.angular.ng.NgModule.
+
+/**
+ * Creates or replaces an AngularTS module.
+ *
+ * A module collects services, directives, controllers, filters, workers,
+ * WebAssembly modules, and configuration for an application.
+ *
+ * @example
+ * ```js
+ * const app = angular.createModule("myApp", ["ng"]);
+ * app.value("appName", "My app");
+ * ```
+ *
+ * @param name The name of the module to create.
+ * @param requires The modules required by the new module.
+ * @param configFn Optional configuration function for the module that gets
+ * passed to `NgModule.config()`.
+ * @returns A newly registered module.
+ */
+pub (receiver: AngularRuntime) create_module(name: std.js.String.JsString, requires: std.core.Option[std.js.Array[std.js.String.JsString]], config_fn: std.core.Option[std.js.Callable.VariadicCallable[std.js.Callable.NeverArguments] | terlan.angular.interfaces.AnnotatedFactory[std.js.Callable.VariadicCallable[std.js.Callable.NeverArguments]]]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.
+
+pub (receiver: AngularRuntime) create_module_overload_2[TRouteMap => terlan.angular.declarations.types.router.state.interface.RouteMap](name: std.js.String.JsString, requires: std.core.Option[std.js.Array[std.js.String.JsString]], config_fn: std.core.Option[std.js.Callable.VariadicCallable[std.js.Callable.NeverArguments] | terlan.angular.interfaces.AnnotatedFactory[std.js.Callable.VariadicCallable[std.js.Callable.NeverArguments]]]): terlan.angular.declarations.types.core.di.ng_module.ng_module.RouterModule[TRouteMap].
+
+/**
+ * Retrieves an existing module.
+ *
+ * @param name The name of the module to retrieve.
+ * @returns The registered module.
+ */
+pub (receiver: AngularRuntime) get_module(name: std.js.String.JsString): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.
+
+pub (receiver: AngularRuntime) get_module_overload_2[TRouteMap => terlan.angular.declarations.types.router.state.interface.RouteMap](name: std.js.String.JsString): terlan.angular.declarations.types.core.di.ng_module.ng_module.RouterModule[TRouteMap].
+
+/**
+ * Retrieve a reactive model declared by a loaded application module.
+ *
+ * After `bootstrap()` or `injector()` completes, the first lookup initializes
+ * the model through dependency injection. Later lookups and injected consumers
+ * receive the same app-owned reactive instance. External callbacks can mutate
+ * this instance directly to update every observing view.
+ *
+ * @example
+ * ```ts
+ * const cart = angular.getModel<{ items: string[] }>("cart");
+ * cart.items.push("book");
+ * ```
+ *
+ * @param name Name registered with `NgModule.model()`.
+ * @returns The shared reactive model instance.
+ * @throws If the runtime is uninitialized or destroyed, the name is not a
+ * loaded model, or its injectable registration no longer resolves to a model.
+ */
+pub (receiver: AngularRuntime) get_model[T](name: std.js.String.JsString) [std.js.Record.StringKeyed[T]]: terlan.angular.declarations.types.core.app_context.app_context.Model[T].
+
+/**
+ * Dispatches an invocation event to either an injectable service or a named scope.
+ *
+ * The event `type` identifies the target and the payload contains the expression
+ * to evaluate against that target.
+ */
+pub (receiver: AngularRuntime) dispatch_event(event: std.js.Dom.Event): Bool.
+
+/**
+ * Fire-and-forget. Accepts a single string: `"<target>.<expression>"`
+ */
+pub (receiver: AngularRuntime) emit(input: std.js.String.JsString): std.core.Unit.
+
+/**
+ * Await result. Accepts a single string: `"<target>.<expression>"`
+ */
+pub (receiver: AngularRuntime) call(input: std.js.String.JsString): std.js.Promise[std.js.Unknown].
+
+/**
+ * Use this function to manually start up AngularTS application.
+ *
+ * AngularTS will detect if it has been loaded into the browser more than once and only allow the
+ * first loaded script to be bootstrapped and will report a warning to the browser console for
+ * each of the subsequent scripts. This prevents strange results in applications, where otherwise
+ * multiple instances of AngularTS try to work on the DOM.
+ *
+ * **Note:** Do not bootstrap the app on an element with a directive that uses
+ * transclusion, such as `ng-if`, `ng-include`, or `ng-view`. Doing this
+ * misplaces the app root element and injector, causing animations to stop
+ * working and making the injector inaccessible from outside the app.
+ *
+ * ```html
+ * <!doctype html>
+ * <html>
+ * <body>
+ * <div ng-controller="WelcomeController">
+ *   {{greeting}}
+ * </div>
+ *
+ * <script src="angular.js"></script>
+ * <script>
+ *   let app = angular.createModule('demo', [])
+ *   .controller('WelcomeController', ['$scope', function($scope) {
+ *       $scope.greeting = 'Welcome!';
+ *   }]);
+ *   angular.bootstrap(document, ['demo']);
+ * </script>
+ * </body>
+ * </html>
+ * ```
+ *
+ * @param element DOM element which is the root of AngularTS application.
+ * @param modules an array of modules to load into the application.
+ *     Each item in the array should be the name of a predefined module or a (DI annotated)
+ *     function that will be invoked by the injector as a `config` block.
+ *     See `angular.createModule()` and `angular.getModule()`.
+ * @returns The created injector instance for this application.
+ */
+pub (receiver: AngularRuntime) bootstrap(element: std.js.Dom.HTMLDocument | std.js.Dom.HTMLElement | std.js.String.JsString, modules: std.core.Option[std.js.Array[std.js.Callable.VariadicCallable[std.js.Callable.AnyArguments] | std.js.String.JsString | terlan.angular.interfaces.AnnotatedFactory[std.js.Callable.VariadicCallable[std.js.Callable.AnyArguments]]]]): terlan.angular.ng.InjectorService[std.js.Object].
+
+/**
+ * Create a standalone injector without bootstrapping the DOM.
+ *
+ * @param modules - Module names or config functions to load.
+ * @returns The created injector.
+ */
+pub (receiver: AngularRuntime) injector(modules: std.js.Array[std.js.Callable.VariadicCallable[std.js.Callable.AnyArguments] | std.js.String.JsString | terlan.angular.interfaces.AnnotatedFactory[std.js.Callable.VariadicCallable[std.js.Callable.AnyArguments]]]): terlan.angular.ng.InjectorService[std.js.Object].
+
+/**
+ * Find a scope by its registered `scopeName`.
+ *
+ * @param name - Scope name to search for.
+ * @returns The matching scope proxy, or `undefined`.
+ */
+pub (receiver: AngularRuntime) get_scope_by_name(name: std.js.String.JsString): std.core.Option[terlan.angular.ng.Scope].
+
+/**
+ * Retrieve the controller instance cached on a compiled DOM element.
+ */
+pub (receiver: AngularRuntime) get_controller_without_name(element: std.js.Dom.Element): std.core.Option[terlan.angular.ng.Scope].
+
+/**
+ * Configure how values embedded in framework error messages are formatted.
+ */
+pub (receiver: AngularRuntime) error_formatting_config_without_config(): terlan.angular.declarations.types.shared.interface.ErrorFormattingConfig.
+
+/**
+ * Creates or replaces an AngularTS module.
+ *
+ * A module collects services, directives, controllers, filters, workers,
+ * WebAssembly modules, and configuration for an application.
+ *
+ * @example
+ * ```js
+ * const app = angular.createModule("myApp", ["ng"]);
+ * app.value("appName", "My app");
+ * ```
+ *
+ * @param name The name of the module to create.
+ * @param requires The modules required by the new module.
+ * @param configFn Optional configuration function for the module that gets
+ * passed to `NgModule.config()`.
+ * @returns A newly registered module.
+ */
+pub (receiver: AngularRuntime) create_module_without_config_fn(name: std.js.String.JsString, requires: std.core.Option[std.js.Array[std.js.String.JsString]]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.
+
+/**
+ * Creates or replaces an AngularTS module.
+ *
+ * A module collects services, directives, controllers, filters, workers,
+ * WebAssembly modules, and configuration for an application.
+ *
+ * @example
+ * ```js
+ * const app = angular.createModule("myApp", ["ng"]);
+ * app.value("appName", "My app");
+ * ```
+ *
+ * @param name The name of the module to create.
+ * @param requires The modules required by the new module.
+ * @param configFn Optional configuration function for the module that gets
+ * passed to `NgModule.config()`.
+ * @returns A newly registered module.
+ */
+pub (receiver: AngularRuntime) create_module_without_requires_and_config_fn(name: std.js.String.JsString): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.
+
+pub (receiver: AngularRuntime) create_module_overload_2_without_config_fn[TRouteMap => terlan.angular.declarations.types.router.state.interface.RouteMap](name: std.js.String.JsString, requires: std.core.Option[std.js.Array[std.js.String.JsString]]): terlan.angular.declarations.types.core.di.ng_module.ng_module.RouterModule[TRouteMap].
+
+pub (receiver: AngularRuntime) create_module_overload_2_without_requires_and_config_fn[TRouteMap => terlan.angular.declarations.types.router.state.interface.RouteMap](name: std.js.String.JsString): terlan.angular.declarations.types.core.di.ng_module.ng_module.RouterModule[TRouteMap].
+
+/**
+ * Use this function to manually start up AngularTS application.
+ *
+ * AngularTS will detect if it has been loaded into the browser more than once and only allow the
+ * first loaded script to be bootstrapped and will report a warning to the browser console for
+ * each of the subsequent scripts. This prevents strange results in applications, where otherwise
+ * multiple instances of AngularTS try to work on the DOM.
+ *
+ * **Note:** Do not bootstrap the app on an element with a directive that uses
+ * transclusion, such as `ng-if`, `ng-include`, or `ng-view`. Doing this
+ * misplaces the app root element and injector, causing animations to stop
+ * working and making the injector inaccessible from outside the app.
+ *
+ * ```html
+ * <!doctype html>
+ * <html>
+ * <body>
+ * <div ng-controller="WelcomeController">
+ *   {{greeting}}
+ * </div>
+ *
+ * <script src="angular.js"></script>
+ * <script>
+ *   let app = angular.createModule('demo', [])
+ *   .controller('WelcomeController', ['$scope', function($scope) {
+ *       $scope.greeting = 'Welcome!';
+ *   }]);
+ *   angular.bootstrap(document, ['demo']);
+ * </script>
+ * </body>
+ * </html>
+ * ```
+ *
+ * @param element DOM element which is the root of AngularTS application.
+ * @param modules an array of modules to load into the application.
+ *     Each item in the array should be the name of a predefined module or a (DI annotated)
+ *     function that will be invoked by the injector as a `config` block.
+ *     See `angular.createModule()` and `angular.getModule()`.
+ * @returns The created injector instance for this application.
+ */
+pub (receiver: AngularRuntime) bootstrap_without_modules(element: std.js.Dom.HTMLDocument | std.js.Dom.HTMLElement | std.js.String.JsString): terlan.angular.ng.InjectorService[std.js.Object].

@@ -1,0 +1,34 @@
+module probe.OptionalRecords.
+
+import std.core.Option.{None, Some, map}.
+import terlan.angular.ng.{NativeFileUploadParameters, NativeReplyMessage, NativeService, RouterConfig}.
+import terlan.angular.records.NativeReplyMessageError.
+import terlan.angular.records.ReadonlyDictionary.
+import type std.js.{ReadonlyArray, Undefined, Unknown}.
+import type terlan.angular.ng.{NativeFileUploadParameters, NativeReplyMessage, NativeService, RouterConfig}.
+import type terlan.angular.records.{ReadonlyDictionary}.
+import type terlan.angular.records.NativeReplyMessageError.{NativeReplyMessageError}.
+
+pub has_error_boundary(config: RouterConfig): Bool ->
+    config.error_boundary().is_some().
+
+pub native_reply_error(reply: NativeReplyMessage[Unknown]): Option[String | NativeReplyMessageError] ->
+    reply.error().
+
+pub native_error_record(code: String, message: String, details: Unknown): NativeReplyMessageError ->
+    NativeReplyMessageError.construct(code, message, Some(details)).
+
+pub native_error_without_details(code: String, message: String): NativeReplyMessageError ->
+    NativeReplyMessageError.construct(code, message, None).
+
+pub native_error_fields(error: NativeReplyMessageError): {String, String, Option[Unknown]} ->
+    {error.code(), error.message(), error.details()}.
+
+pub upload_headers(upload: NativeFileUploadParameters): Option[ReadonlyDictionary[String]] ->
+    upload.headers().
+
+pub read_upload_header(upload: NativeFileUploadParameters, key: String): Option[String | Undefined] ->
+    upload.headers().map((headers: ReadonlyDictionary[String]) -> headers.get_string_index(key)).
+
+pub read_native_capability(service: NativeService, key: String): ReadonlyArray[String] | Undefined ->
+    service.capabilities().get_string_index(key).

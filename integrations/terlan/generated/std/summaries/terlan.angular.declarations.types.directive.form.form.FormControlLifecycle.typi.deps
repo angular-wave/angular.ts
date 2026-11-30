@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.directive.form.form.FormControlLifecycle
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=10352833292423074182
+interface_hash=3086981220097990114
+interface_doc_hash=3086981220097990114
+deps=0

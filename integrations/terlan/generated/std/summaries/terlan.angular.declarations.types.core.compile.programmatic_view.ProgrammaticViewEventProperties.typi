@@ -1,0 +1,229 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind summary
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface ProgrammaticViewEventProperties
+ */
+
+module terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewEventProperties.
+
+/**
+ * @inline
+ */
+pub opaque type ProgrammaticViewEventProperties.
+
+pub (receiver: ProgrammaticViewEventProperties) onabort(): std.core.Option[((std.js.Dom.UIEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onanimationcancel(): std.core.Option[((std.js.Dom.AnimationEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onanimationend(): std.core.Option[((std.js.Dom.AnimationEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onanimationiteration(): std.core.Option[((std.js.Dom.AnimationEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onanimationstart(): std.core.Option[((std.js.Dom.AnimationEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onauxclick(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onbeforeinput(): std.core.Option[((std.js.Dom.InputEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onbeforematch(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onbeforetoggle(): std.core.Option[((std.js.Dom.ToggleEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onblur(): std.core.Option[((std.js.Dom.FocusEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) oncancel(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) oncanplay(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) oncanplaythrough(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onchange(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onclick(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onclose(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) oncompositionend(): std.core.Option[((std.js.Dom.CompositionEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) oncompositionstart(): std.core.Option[((std.js.Dom.CompositionEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) oncompositionupdate(): std.core.Option[((std.js.Dom.CompositionEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) oncontextlost(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) oncontextmenu(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) oncontextrestored(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) oncopy(): std.core.Option[((std.js.Dom.ClipboardEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) oncuechange(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) oncut(): std.core.Option[((std.js.Dom.ClipboardEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) ondblclick(): std.core.Option[((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) ondrag(): std.core.Option[((std.js.Dom.DragEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) ondragend(): std.core.Option[((std.js.Dom.DragEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) ondragenter(): std.core.Option[((std.js.Dom.DragEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) ondragleave(): std.core.Option[((std.js.Dom.DragEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) ondragover(): std.core.Option[((std.js.Dom.DragEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) ondragstart(): std.core.Option[((std.js.Dom.DragEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) ondrop(): std.core.Option[((std.js.Dom.DragEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) ondurationchange(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onemptied(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onended(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onerror(): std.core.Option[((std.js.Dom.ErrorEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onfocus(): std.core.Option[((std.js.Dom.FocusEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onfocusin(): std.core.Option[((std.js.Dom.FocusEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onfocusout(): std.core.Option[((std.js.Dom.FocusEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onformdata(): std.core.Option[((std.js.Dom.FormDataEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) ongotpointercapture(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) oninput(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) oninvalid(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onkeydown(): std.core.Option[((std.js.Dom.KeyboardEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onkeypress(): std.core.Option[((std.js.Dom.KeyboardEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onkeyup(): std.core.Option[((std.js.Dom.KeyboardEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onload(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onloadeddata(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onloadedmetadata(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onloadstart(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onlostpointercapture(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onmousedown(): std.core.Option[((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onmouseenter(): std.core.Option[((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onmouseleave(): std.core.Option[((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onmousemove(): std.core.Option[((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onmouseout(): std.core.Option[((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onmouseover(): std.core.Option[((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onmouseup(): std.core.Option[((std.js.Dom.MouseEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onpaste(): std.core.Option[((std.js.Dom.ClipboardEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onpause(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onplay(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onplaying(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onpointercancel(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onpointerdown(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onpointerenter(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onpointerleave(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onpointermove(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onpointerout(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onpointerover(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onpointerrawupdate(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onpointerup(): std.core.Option[((std.js.Dom.PointerEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onprogress(): std.core.Option[((std.js.Dom.ProgressEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onratechange(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onreset(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onresize(): std.core.Option[((std.js.Dom.UIEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onscroll(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onscrollend(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onsecuritypolicyviolation(): std.core.Option[((std.js.Dom.SecurityPolicyViolationEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onseeked(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onseeking(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onselect(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onselectionchange(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onselectstart(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onslotchange(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onstalled(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onsubmit(): std.core.Option[((std.js.Dom.SubmitEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onsuspend(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) ontimeupdate(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) ontoggle(): std.core.Option[((std.js.Dom.ToggleEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) ontouchcancel(): std.core.Option[((std.js.Dom.TouchEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) ontouchend(): std.core.Option[((std.js.Dom.TouchEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) ontouchmove(): std.core.Option[((std.js.Dom.TouchEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) ontouchstart(): std.core.Option[((std.js.Dom.TouchEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) ontransitioncancel(): std.core.Option[((std.js.Dom.TransitionEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) ontransitionend(): std.core.Option[((std.js.Dom.TransitionEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) ontransitionrun(): std.core.Option[((std.js.Dom.TransitionEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) ontransitionstart(): std.core.Option[((std.js.Dom.TransitionEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onvolumechange(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onwaiting(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onwebkitanimationend(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onwebkitanimationiteration(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onwebkitanimationstart(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onwebkittransitionend(): std.core.Option[((std.js.Dom.Event) -> std.js.Unknown) | std.js.Dom.EventListenerObject].
+
+pub (receiver: ProgrammaticViewEventProperties) onwheel(): std.core.Option[((std.js.Dom.WheelEvent) -> std.js.Unknown) | std.js.Dom.EventListenerObject].

@@ -261,7 +261,7 @@ class Location {
         else {
             const withoutBaseUrl = stripBaseUrl(this.appBase, url) ??
                 stripBaseUrl(this.appBaseNoFile, url);
-            let withoutHashUrl = "";
+            let withoutHashUrl;
             if (withoutBaseUrl?.charAt(0) === "#") {
                 // The rest of the URL starts with a hash so we have
                 // got either a hashbang path or a plain hash fragment

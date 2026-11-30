@@ -1,0 +1,81 @@
+module probe.InlineMachineRegistration.
+
+import std.js.Array.{ToArray}.
+
+import std.js.Array.
+import terlan.angular.interfaces.AnnotatedFactory.
+import terlan.angular.ng.{InjectorService, Machine, MachineSendResult, MachineService, NgModule, RouterModule}.
+import terlan.angular.ng.MachineService.{call_overload_3 as build_without_data}.
+
+import type std.js.Object.{Object as JsObject}.
+import type terlan.angular.ng.InjectorService.{InjectorService}.
+import type terlan.angular.ng.NgModule.{NgModule}.
+import type terlan.angular.ng.RouterModule.{RouterModule}.
+
+pub register(app: NgModule): NgModule ->
+    app.machine_("terlanInlineMachine", {
+        data: {label: "inline"},
+        initial: "idle",
+        states: {idle: {on: {finish: {to: "done"}}}, done: {}}
+    });
+    app.machine_("terlanInlineDefaultMachine", {
+        initial: "idle",
+        states: {idle: {on: {finish: {to: "done"}}}, done: {}}
+    }).
+
+pub register_routed[Routes](app: RouterModule[Routes]): NgModule ->
+    app.machine_("terlanRoutedInlineMachine", {
+        data: {label: "routed inline"},
+        initial: "idle",
+        states: {idle: {on: {finish: {to: "done"}}}, done: {}}
+    }).
+
+pub register_factories(app: NgModule): NgModule ->
+    app.machine_("terlanInlineMachineFactory", () -> {
+        data: {label: "inline factory"},
+        initial: "idle",
+        states: {idle: {on: {finish: {to: "done"}}}, done: {}}
+    });
+    app.machine_("terlanInlineAnnotatedMachineFactory", AnnotatedFactory.pack((["probeLabel"]).to_array(), () -> {
+        data: {label: "inline annotated factory"},
+        initial: "idle",
+        states: {idle: {on: {finish: {to: "done"}}}, done: {}}
+    })).
+
+pub register_routed_factory[Routes](app: RouterModule[Routes]): NgModule ->
+    app.machine_("terlanRoutedInlineMachineFactory", () -> {
+        initial: "idle",
+        states: {idle: {on: {finish: {to: "done"}}}, done: {}}
+    }).
+
+pub run_callable(injector: InjectorService[JsObject]): {String, Bool} ->
+    let machine = injector.get_machine().call({
+        data: {label: "inline callable"},
+        initial: "idle",
+        states: {idle: {on: {finish: {to: "done"}}}, done: {}}
+    });
+    {machine.data().label, machine.matches("idle")}.
+
+pub run_callable_without_data(injector: InjectorService[JsObject]): {Bool, Bool, Bool} ->
+    let machine = injector.get_machine().call({
+        initial: "idle",
+        states: {idle: {on: {finish: {to: "done"}}}, done: {}}
+    });
+    let idle = machine.matches("idle");
+    let result = machine.send("finish");
+    {idle, result.ok(), machine.matches("done")}.
+
+pub run_callable_qualified(injector: InjectorService[JsObject]): {String, Bool} ->
+    let machine = MachineService.call_overload_2(injector.get_machine(), {
+        data: {label: "qualified"},
+        initial: "idle",
+        states: {idle: {on: {finish: {to: "done"}}}, done: {}}
+    });
+    {machine.data().label, machine.matches("idle")}.
+
+pub run_callable_selected(injector: InjectorService[JsObject]): {Bool, Bool} ->
+    let machine = build_without_data(injector.get_machine(), {
+        initial: "idle",
+        states: {idle: {on: {finish: {to: "done"}}}, done: {}}
+    });
+    {machine.send("finish").ok(), machine.matches("done")}.

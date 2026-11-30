@@ -8938,7 +8938,7 @@ describe("$compile", () => {
           });
         });
 
-        it("should trigger an initial onChanges call for each binding with the `isFirstChange()` returning true", async () => {
+        it("should trigger an initial onChanges call for each binding with firstChange set to true", async () => {
           function TestController() {}
           TestController.prototype.onChanges = function (change) {
             log.push(change);

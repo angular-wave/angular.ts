@@ -2,6 +2,7 @@ import { _compile, _exceptionHandler } from '../../injection-tokens.js';
 import { BOOLEAN_ATTR, getNormalizedAttr, setNormalizedAttr, getNormalizedAttrName } from '../../shared/dom.js';
 import { directiveNormalize, entries, getNodeName, trim, isNullOrUndefined, stringify, isString, createErrorFactory } from '../../shared/utils.js';
 import { ALIASED_ATTR } from '../../shared/constants.js';
+import { ngOpenDirective } from '../open/open.js';
 
 const REGEX_STRING_REGEXP = /^\/(.+)\/([a-z]*)$/;
 const $compileError = createErrorFactory("$compile");
@@ -37,11 +38,13 @@ function sanitizeSrcset($compile, value, invokeType) {
     }
     return result;
 }
-const ngAttributeAliasDirectives = {};
+const ngAttributeAliasDirectives = {
+    ngOpen: ngOpenDirective,
+};
 // boolean attrs are evaluated
 BOOLEAN_ATTR.forEach((i) => {
-    // binding to multiple is not supported
-    if (i === "multiple")
+    // Multiple is unsupported; open has a native two-way binding above.
+    if (i === "multiple" || i === "open")
         return;
     /** Mirrors the watched scope expression into the underlying boolean attribute. */
     const defaultLinkFn = (scope, element, expression) => {

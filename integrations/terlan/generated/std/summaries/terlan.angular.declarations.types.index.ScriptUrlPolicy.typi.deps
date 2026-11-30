@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.index.ScriptUrlPolicy
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=4440649083355496740
+interface_hash=13918435140903024267
+interface_doc_hash=13918435140903024267
+deps=0

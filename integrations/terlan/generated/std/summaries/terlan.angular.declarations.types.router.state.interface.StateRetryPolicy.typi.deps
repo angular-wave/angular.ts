@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.router.state.interface.StateRetryPolicy
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=8168376549180787845
+interface_hash=12385298382030261429
+interface_doc_hash=12385298382030261429
+deps=0

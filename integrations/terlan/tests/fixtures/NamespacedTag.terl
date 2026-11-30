@@ -1,0 +1,25 @@
+module probe.NamespacedTag.
+
+import std.js.Array.{ToArray}.
+
+import std.js.Array.
+import terlan.angular.Exports.
+import terlan.angular.Exports.{tag_ns as exported_tag}.
+import terlan.angular.interfaces.ProgrammaticViewChild.
+import terlan.angular.ng.Angular.
+
+import type terlan.angular.interfaces.ProgrammaticViewChild.{ProgrammaticViewChild}.
+import type std.js.Dom.{MathMLElement, SVGCircleElement, SVGPathElement}.
+import type terlan.angular.ng.Angular.{Angular}.
+
+pub circle(runtime: Angular): SVGCircleElement ->
+    runtime.view().tag_ns("http://www.w3.org/2000/svg", "circle", Array.as_readonly(Array[ProgrammaticViewChild]())).
+
+pub path(): SVGPathElement ->
+    Exports.tag_ns("http://www.w3.org/2000/svg", "path", Array.as_readonly(Array[ProgrammaticViewChild]())).
+
+pub math(read: () -> String): MathMLElement ->
+    let child = ProgrammaticViewChild.from_callback(
+        () -> ProgrammaticViewChild.from_programmatic_view_primitive(read()),
+    );
+    exported_tag("http://www.w3.org/1998/Math/MathML", "mrow", Array.as_readonly(([child]).to_array())).

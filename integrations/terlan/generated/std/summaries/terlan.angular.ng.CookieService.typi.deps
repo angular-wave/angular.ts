@@ -1,0 +1,8 @@
+module=terlan.angular.ng.CookieService
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=6347386163394027044
+interface_hash=12389172133747779210
+interface_doc_hash=12389172133747779210
+deps=0

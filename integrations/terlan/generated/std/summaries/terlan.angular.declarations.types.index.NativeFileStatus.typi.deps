@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.index.NativeFileStatus
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=11071912695304438205
+interface_hash=6894841034390012945
+interface_doc_hash=6894841034390012945
+deps=0

@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.services.websocket.websocket.WebSocketConfig
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=6963393352551511539
+interface_hash=7135050193726387553
+interface_doc_hash=7135050193726387553
+deps=0

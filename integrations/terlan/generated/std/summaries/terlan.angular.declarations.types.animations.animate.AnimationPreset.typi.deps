@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.animations.animate.AnimationPreset
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=4001540742967077916
+interface_hash=2564487482157496772
+interface_doc_hash=2564487482157496772
+deps=0

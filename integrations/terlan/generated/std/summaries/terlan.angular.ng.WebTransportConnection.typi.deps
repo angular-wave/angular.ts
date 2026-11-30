@@ -1,0 +1,8 @@
+module=terlan.angular.ng.WebTransportConnection
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=13521813239027948118
+interface_hash=10093851537640165056
+interface_doc_hash=10093851537640165056
+deps=0

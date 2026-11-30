@@ -1,0 +1,51 @@
+module probe.ModelRegistration.
+
+import std.js.Array.{ToArray}.
+
+import std.core.Option.{None}.
+import std.js.{Array, Record}.
+import terlan.angular.interfaces.AnnotatedFactory.
+import terlan.angular.ng.{Angular, Model, ModelSyncTarget, NgModule, RouterModule}.
+
+import type std.core.Option.{Option}.
+import type std.js.{Null, Undefined}.
+import type std.js.Promise.{Promise}.
+import type terlan.angular.ng.Angular.{Angular}.
+import type terlan.angular.ng.Model.{Model}.
+import type terlan.angular.ng.ModelSyncTarget.{ModelSyncTarget}.
+import type terlan.angular.ng.NgModule.{NgModule}.
+import type terlan.angular.ng.RouterModule.{RouterModule}.
+
+type State = {title: String, ready: Bool}.
+
+pub register_models(app: NgModule, label: String): NgModule ->
+    app.model("terlanRecordModel", {title: label, ready: true});
+    NgModule.model[State](app, "terlanFactoryModel", () -> make_state(label));
+    let annotated = AnnotatedFactory.pack((["probeLabel"]).to_array(), make_state);
+    NgModule.model[State](app, "terlanAnnotatedModel", annotated).
+
+pub register_dictionary_model(app: NgModule): NgModule ->
+    let state = Record.from_entries([{"title", "dictionary"}]);
+    app.model("terlanDictionaryModel", state).
+
+pub register_routed_model[Routes](app: RouterModule[Routes]): NgModule ->
+    app.model("terlanRoutedModel", {title: "routed", ready: false}).
+
+pub forward_model[Shape](app: NgModule, name: String, initial: Shape)[std.js.Record.StringKeyed[Shape]]: NgModule ->
+    NgModule.model[Shape](app, name, initial).
+
+pub model_snapshot(runtime: Angular, name: String): State ->
+    Model.snapshot(Angular.get_model[State](runtime, name)).
+
+pub restore_model(runtime: Angular, name: String, title: String): Unit ->
+    let model = Angular.get_model[State](runtime, name);
+    model.restore(make_state(title)).
+
+pub restore_model_with_none(model: Model[State], title: String): Unit ->
+    model.restore(make_state(title), None).
+
+pub restore_sync_target(target: ModelSyncTarget[State]): Option[State | Promise[State | Null | Undefined]] ->
+    target.restore().
+
+make_state(label: String): State ->
+    {title: label, ready: false}.

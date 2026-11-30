@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.animations.animate.AnimationContext
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=10695298508946559767
+interface_hash=17183410656376833554
+interface_doc_hash=17183410656376833554
+deps=0

@@ -1,0 +1,43 @@
+module probe.VariadicView.
+
+import std.js.Array.{ToArray}.
+
+import std.js.Array.
+import std.js.Dom.HTMLButtonElement.
+import terlan.angular.Exports.
+import terlan.angular.ProgrammaticViewAttributes.
+import terlan.angular.ng.Angular.
+import terlan.angular.interfaces.ProgrammaticViewChild.
+import terlan.angular.Exports.{tag as exported_tag}.
+
+import type terlan.angular.interfaces.ProgrammaticViewChild.{ProgrammaticViewChild}.
+import type std.js.Dom.{HTMLButtonElement, HTMLElement, HTMLInputElement}.
+import type terlan.angular.ng.Angular.{Angular}.
+
+pub create(runtime: Angular, read_text: () -> String): HTMLElement ->
+    let text = ProgrammaticViewChild.from_programmatic_view_primitive("checked ");
+    let next = ProgrammaticViewChild.from_callback(
+        () -> ProgrammaticViewChild.from_programmatic_view_primitive(read_text()),
+    );
+    runtime.view().tag("section", Array.as_readonly(([text, next]).to_array())).
+
+pub create_exported(): HTMLButtonElement ->
+    let text = ProgrammaticViewChild.from_programmatic_view_primitive("compiled export");
+    exported_tag("button", Array.as_readonly(([text]).to_array())).
+
+pub create_with_attributes(runtime: Angular, read_label: () -> String): HTMLButtonElement ->
+    let attributes = ProgrammaticViewAttributes.from_entries([{"aria-label", read_label}]);
+    let group = runtime.view().attrs(attributes);
+    let child = ProgrammaticViewChild.from_programmatic_view_primitive("checked attribute");
+    runtime.view().tag("button", Array.as_readonly(([group, child]).to_array())).
+
+pub button_disabled(runtime: Angular): Bool ->
+    let button = runtime.view().tag("button", Array.as_readonly(Array[ProgrammaticViewChild]()));
+    button.disabled().
+
+pub create_input(): HTMLInputElement ->
+    Exports.tag("input", Array.as_readonly(Array[ProgrammaticViewChild]())).
+
+pub create_dynamic(runtime: Angular, name: String): HTMLElement ->
+    let text = ProgrammaticViewChild.from_programmatic_view_primitive("dynamic tag");
+    runtime.view().tag(name, Array.as_readonly(([text]).to_array())).

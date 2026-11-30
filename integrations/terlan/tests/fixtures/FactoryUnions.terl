@@ -1,0 +1,37 @@
+module probe.FactoryUnions.
+
+import std.js.Array.{ToArray}.
+
+import std.core.Option.{is_some}.
+import std.js.Array.
+import terlan.angular.interfaces.AnnotatedFactory.
+import terlan.angular.ng.{DirectiveFactory, FilterFactory, FilterFn, InjectorService, NgModule}.
+
+import type std.core.{Option}.
+import type std.js.{Unknown}.
+import type std.js.Callable.{AnyArguments, VariadicFunction}.
+import type std.js.Object.{Object as JsObject}.
+import type terlan.angular.ng.{AnnotatedDirectiveFactory, DirectiveFactory, FilterFactory, FilterFn, InjectorService, NgModule}.
+
+pub annotated_filter(token: String, implementation: (String) -> FilterFn): FilterFactory ->
+    AnnotatedFactory.pack(([token]).to_array(), implementation).
+
+pub call_filter(factory: FilterFactory, value: String, enabled: Bool): Option[FilterFn] ->
+    factory.call(([value, enabled]).to_array()).
+
+pub read_filter_annotation(factory: FilterFactory): Option[AnnotatedFactory[VariadicFunction[AnyArguments, FilterFn]]] ->
+    factory.as_array().
+
+pub inject_filter(injector: InjectorService[JsObject], factory: FilterFactory): FilterFn ->
+    injector.invoke(factory).
+
+pub register_filters(app: NgModule, direct: FilterFactory, annotated: FilterFactory): NgModule ->
+    app.constant("terlanFactoryLabel", "typed injection");
+    app.filter("terlanDirectFactory", direct);
+    app.filter("terlanAnnotatedFactory", annotated).
+
+pub call_directive(factory: DirectiveFactory[Unknown]): Bool ->
+    is_some(factory.call()).
+
+pub read_directive_annotation(factory: DirectiveFactory[Unknown]): Option[AnnotatedDirectiveFactory[Unknown]] ->
+    factory.as_array().

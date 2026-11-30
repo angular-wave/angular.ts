@@ -1,0 +1,93 @@
+module probe.ProjectedRoutes.
+
+import terlan.angular.ng.StateService.
+import terlan.angular.ng.{ParamsOf, ResolvesOf, RoutesOfDefault}.
+import type probe.recipe.{ProbeForest, ProbeReadonlyParams, ProbeReadonlyResolves}.
+import type std.core.Option.{Option}.
+import type std.js.{Undefined}.
+import type std.js.Number.{JsNumber}.
+import type std.js.Record.{Record}.
+import type terlan.angular.ng.{ParamsOf, ResolvesOf, RoutesOf, RoutesOfDefault, StateService}.
+import type terlan.angular.routing.{RoutesOfDefault as ForestRoutes}.
+
+type Tree = {
+    name: Atom["product"],
+    url: Atom["/products/{id:int}?term"],
+    resolve: {title: () -> String},
+    children: {
+        {name: Atom["home"]},
+        {name: Atom["reviews"], url: Atom["/reviews/{verified:bool}"], resolve: {title: () -> String}},
+        {name: Atom["support.contact"], url: Atom["/contact"]}
+    }
+}.
+type ProductRoutes = RoutesOfDefault[Tree].
+type ParamTypes = {enabled: {decode: (String) -> Bool}}.
+type Flags = RoutesOf[{name: Atom["flags"], url: Atom["/flags/{enabled:enabled}"]}, ParamTypes].
+type DeclaredRoutes = ForestRoutes[ProbeForest].
+type SearchRoutes = {search: {params: Record[String]}}.
+type ProductEntry = {
+    params: ParamsOf[ProductRoutes, Atom["product"]],
+    resolves: ResolvesOf[ProductRoutes, Atom["product"]]
+}.
+type ProductRouteName = Atom["product"] | Atom["product.reviews"].
+type SharedEntry = {params: {id: JsNumber, verified: Bool}, resolves: {title: String}}.
+type EditableRoutes = {edit: {params: ProbeReadonlyParams, resolves: Record[String]}}.
+type ReadonlyRoutes = {read: {resolves: ProbeReadonlyResolves}}.
+type EditableParams = ParamsOf[EditableRoutes, Atom["edit"]].
+type EditableResolves = ResolvesOf[EditableRoutes, Atom["edit"]].
+type ReadonlyResolves = ResolvesOf[ReadonlyRoutes, Atom["read"]].
+
+pub product_params(id: JsNumber): ParamsOf[ProductRoutes, Atom["product"]] ->
+    {id: id}.
+
+pub product_title(value: ResolvesOf[ProductRoutes, Atom["product"]]): String ->
+    ResolvesOf.get_string_index[ProductRoutes, Atom["product"], Atom["title"]](value, "title").
+
+pub product_id(value: ParamsOf[ProductRoutes, Atom["product"]]): JsNumber ->
+    ParamsOf.get_string_index[ProductRoutes, Atom["product"], Atom["id"]](value, "id").
+
+pub product_term(value: ParamsOf[ProductRoutes, Atom["product"]]): String | Undefined ->
+    ParamsOf.get_string_index[ProductRoutes, Atom["product"], Atom["term"]](value, "term").
+
+pub route_product_id(routes: ProductRoutes): JsNumber ->
+    let route = RoutesOfDefault.get_string_index[Tree, Atom["product"]](routes, "product");
+    product_id(route.params).
+
+pub replace_product(routes: ProductRoutes, entry: ProductEntry): Unit ->
+    RoutesOfDefault.set_string_index[Tree, Atom["product"]](routes, "product", entry).
+
+pub replace_selected(routes: ProductRoutes, key: ProductRouteName, entry: SharedEntry): Unit ->
+    RoutesOfDefault.set_string_index[Tree, ProductRouteName](routes, key, entry).
+
+pub home_param(params: ParamsOf[ProductRoutes, Atom["product.home"]], key: String): Undefined ->
+    ParamsOf.get_string_index[ProductRoutes, Atom["product.home"], String](params, key).
+
+pub search_param(params: ParamsOf[SearchRoutes, Atom["search"]], key: String): String | Undefined ->
+    ParamsOf.get_string_index[SearchRoutes, Atom["search"], String](params, key).
+
+pub read_locked(params: EditableParams): String ->
+    ParamsOf.get_string_index[EditableRoutes, Atom["edit"], Atom["locked"]](params, "locked").
+
+pub write_edit(params: EditableParams, value: String): Unit ->
+    ParamsOf.set_string_index[EditableRoutes, Atom["edit"], Atom["edit"]](params, "edit", value).
+
+pub write_resolve(resolves: EditableResolves, key: String, value: String): Unit ->
+    ResolvesOf.set_string_index[EditableRoutes, Atom["edit"], String](resolves, key, value).
+
+pub read_frozen_resolve(resolves: ReadonlyResolves, key: String): String | Undefined ->
+    ResolvesOf.get_string_index[ReadonlyRoutes, Atom["read"], String](resolves, key).
+
+pub review_params(verified: Bool): ParamsOf[ProductRoutes, Atom["product.reviews"]] ->
+    {verified: verified}.
+
+pub flag_params(enabled: Bool): ParamsOf[Flags, Atom["flags"]] ->
+    {enabled: enabled}.
+
+pub flag_value(params: ParamsOf[Flags, Atom["flags"]]): Bool ->
+    params.enabled.
+
+pub derived_score(result: ResolvesOf[DeclaredRoutes, Atom["typedTree.details"]]): JsNumber ->
+    result.score.
+
+pub href_product(state: StateService[ProductRoutes], id: JsNumber): Option[String] ->
+    state.href("product", product_params(id)).

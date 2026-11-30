@@ -1,0 +1,247 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind summary
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface ProgrammaticViewTags
+ */
+
+module terlan.angular.ProgrammaticViewTags.
+
+pub type ProgrammaticViewTags =
+    terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTags.
+
+pub (receiver: ProgrammaticViewTags) a(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLAnchorElement].
+
+pub (receiver: ProgrammaticViewTags) abbr(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) address(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) area(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLAreaElement].
+
+pub (receiver: ProgrammaticViewTags) article(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) aside(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) audio(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLAudioElement].
+
+pub (receiver: ProgrammaticViewTags) b(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) base(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLBaseElement].
+
+pub (receiver: ProgrammaticViewTags) bdi(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) bdo(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) blockquote(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLQuoteElement].
+
+pub (receiver: ProgrammaticViewTags) body(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLBodyElement].
+
+pub (receiver: ProgrammaticViewTags) br(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLBRElement].
+
+pub (receiver: ProgrammaticViewTags) button(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLButtonElement].
+
+pub (receiver: ProgrammaticViewTags) canvas(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLCanvasElement].
+
+pub (receiver: ProgrammaticViewTags) caption(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTableCaptionElement].
+
+pub (receiver: ProgrammaticViewTags) cite(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) code(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) col(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTableColElement].
+
+pub (receiver: ProgrammaticViewTags) colgroup(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTableColElement].
+
+pub (receiver: ProgrammaticViewTags) data(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLDataElement].
+
+pub (receiver: ProgrammaticViewTags) datalist(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLDataListElement].
+
+pub (receiver: ProgrammaticViewTags) dd(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) del(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLModElement].
+
+pub (receiver: ProgrammaticViewTags) details(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLDetailsElement].
+
+pub (receiver: ProgrammaticViewTags) dfn(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) dialog(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLDialogElement].
+
+pub (receiver: ProgrammaticViewTags) div_(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLDivElement].
+
+pub (receiver: ProgrammaticViewTags) dl(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLDListElement].
+
+pub (receiver: ProgrammaticViewTags) dt(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) em(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) embed(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLEmbedElement].
+
+pub (receiver: ProgrammaticViewTags) fieldset(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLFieldSetElement].
+
+pub (receiver: ProgrammaticViewTags) figcaption(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) figure(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) footer(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) form(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLFormElement].
+
+pub (receiver: ProgrammaticViewTags) h1(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLHeadingElement].
+
+pub (receiver: ProgrammaticViewTags) h2(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLHeadingElement].
+
+pub (receiver: ProgrammaticViewTags) h3(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLHeadingElement].
+
+pub (receiver: ProgrammaticViewTags) h4(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLHeadingElement].
+
+pub (receiver: ProgrammaticViewTags) h5(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLHeadingElement].
+
+pub (receiver: ProgrammaticViewTags) h6(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLHeadingElement].
+
+pub (receiver: ProgrammaticViewTags) head(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLHeadElement].
+
+pub (receiver: ProgrammaticViewTags) header(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) hgroup(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) hr(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLHRElement].
+
+pub (receiver: ProgrammaticViewTags) html_(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLHtmlElement].
+
+pub (receiver: ProgrammaticViewTags) i(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) iframe(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLIFrameElement].
+
+pub (receiver: ProgrammaticViewTags) img(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLImageElement].
+
+pub (receiver: ProgrammaticViewTags) input(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLInputElement].
+
+pub (receiver: ProgrammaticViewTags) ins(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLModElement].
+
+pub (receiver: ProgrammaticViewTags) kbd(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) label(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLLabelElement].
+
+pub (receiver: ProgrammaticViewTags) legend(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLLegendElement].
+
+pub (receiver: ProgrammaticViewTags) li(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLLIElement].
+
+pub (receiver: ProgrammaticViewTags) link(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLLinkElement].
+
+pub (receiver: ProgrammaticViewTags) main(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) map(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLMapElement].
+
+pub (receiver: ProgrammaticViewTags) mark(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) menu(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLMenuElement].
+
+pub (receiver: ProgrammaticViewTags) meta(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLMetaElement].
+
+pub (receiver: ProgrammaticViewTags) meter(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLMeterElement].
+
+pub (receiver: ProgrammaticViewTags) nav(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) noscript(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) object(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLObjectElement].
+
+pub (receiver: ProgrammaticViewTags) ol(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLOListElement].
+
+pub (receiver: ProgrammaticViewTags) optgroup(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLOptGroupElement].
+
+pub (receiver: ProgrammaticViewTags) option(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLOptionElement].
+
+pub (receiver: ProgrammaticViewTags) output(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLOutputElement].
+
+pub (receiver: ProgrammaticViewTags) p(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLParagraphElement].
+
+pub (receiver: ProgrammaticViewTags) picture(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLPictureElement].
+
+pub (receiver: ProgrammaticViewTags) pre(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLPreElement].
+
+pub (receiver: ProgrammaticViewTags) progress(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLProgressElement].
+
+pub (receiver: ProgrammaticViewTags) q(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLQuoteElement].
+
+pub (receiver: ProgrammaticViewTags) rp(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) rt(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) ruby(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) s(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) samp(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) script(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLScriptElement].
+
+pub (receiver: ProgrammaticViewTags) search(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) section(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) select(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLSelectElement].
+
+pub (receiver: ProgrammaticViewTags) slot(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLSlotElement].
+
+pub (receiver: ProgrammaticViewTags) small(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) source(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLSourceElement].
+
+pub (receiver: ProgrammaticViewTags) span(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLSpanElement].
+
+pub (receiver: ProgrammaticViewTags) strong(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) style(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLStyleElement].
+
+pub (receiver: ProgrammaticViewTags) sub(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) summary(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) sup(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) table(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTableElement].
+
+pub (receiver: ProgrammaticViewTags) tbody(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTableSectionElement].
+
+pub (receiver: ProgrammaticViewTags) td(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTableCellElement].
+
+pub (receiver: ProgrammaticViewTags) template_(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTemplateElement].
+
+pub (receiver: ProgrammaticViewTags) textarea(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTextAreaElement].
+
+pub (receiver: ProgrammaticViewTags) tfoot(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTableSectionElement].
+
+pub (receiver: ProgrammaticViewTags) th(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTableCellElement].
+
+pub (receiver: ProgrammaticViewTags) thead(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTableSectionElement].
+
+pub (receiver: ProgrammaticViewTags) time(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTimeElement].
+
+pub (receiver: ProgrammaticViewTags) title(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTitleElement].
+
+pub (receiver: ProgrammaticViewTags) tr(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTableRowElement].
+
+pub (receiver: ProgrammaticViewTags) track(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLTrackElement].
+
+pub (receiver: ProgrammaticViewTags) u(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) ul(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLUListElement].
+
+pub (receiver: ProgrammaticViewTags) var(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) video(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLVideoElement].
+
+pub (receiver: ProgrammaticViewTags) wbr(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag[std.js.Dom.HTMLElement].
+
+pub (receiver: ProgrammaticViewTags) call(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTagsCallResult1.
+
+pub (receiver: ProgrammaticViewTags) call_overload_2(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTagsCallResult2.
+
+pub (receiver: ProgrammaticViewTags) call_overload_3(argument_1: std.js.String.JsString): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTagsCallResult3.

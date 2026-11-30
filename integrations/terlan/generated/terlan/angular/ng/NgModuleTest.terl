@@ -1,0 +1,341 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind test
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-interface NgModule
+ */
+module terlan.angular.ng.NgModuleTest.
+
+import type std.core.{Option, Unit}.
+import type std.js.Callable.{AnyArguments, NeverArguments, UndefinedOr, VariadicCallable, VariadicConstructor, VariadicFunction}.
+import type std.js.Dom.{Element, HTMLElement, URL}.
+import type std.js.Record.{ObjectLike, StringKeyed}.
+import type std.js.String.{JsString}.
+import type std.js.{Array, Object, Record, Undefined, Unknown}.
+import type terlan.angular.declarations.types.core.di.ng_module.ng_module.{NamedWorkflowConfig, NamedWorkflowSupervisorConfig, StoreCreator}.
+import type terlan.angular.declarations.types.services.machine_.machine_.{MachineConfig}.
+import type terlan.angular.declarations.types.services.rest.rest.{EntityClass, RestOptions}.
+import type terlan.angular.declarations.types.services.sse.sse.{SseConfig}.
+import type terlan.angular.declarations.types.services.wasm.wasm.{WasmLoadOptions}.
+import type terlan.angular.declarations.types.services.websocket.websocket.{WebSocketConfig}.
+import type terlan.angular.declarations.types.services.webtransport.webtransport.{WebTransportConfig}.
+import type terlan.angular.declarations.types.services.worker.worker.{WorkerConfig}.
+import type terlan.angular.declarations.types.services.workflow.workflow.{WorkflowConfig}.
+import type terlan.angular.interfaces.{AnnotatedFactory, Controller, Directive, TController}.
+import type terlan.angular.ng.{NgModule, Scope, StorageType, TranscludeFn}.
+
+pub name_typechecks(receiver: NgModule): JsString ->
+    receiver.name().
+
+pub value_typechecks(
+    receiver: NgModule,
+    name: JsString,
+    object: Unknown,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.value(name, object).
+
+pub constant_typechecks(
+    receiver: NgModule,
+    name: JsString,
+    object: std.js.Number.JsNumber | Object | JsString,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.constant(name, object).
+
+pub config_typechecks(
+    receiver: NgModule,
+    config: terlan.angular.ng.NgModule.AngularConfigMap,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.config(config).
+
+pub run_typechecks(
+    receiver: NgModule,
+    block: VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.run(block).
+
+pub component_typechecks(
+    receiver: NgModule,
+    name: JsString,
+    options: terlan.angular.ng.NgModule.ComponentOptions,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.component(name, options).
+
+pub component_overload_2_typechecks[TController => terlan.angular.ng.Controller](
+    receiver: NgModule,
+    name: JsString,
+    options: terlan.angular.interfaces.ComponentDefinition[TController, Scope, HTMLElement],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.component_overload_2(name, options).
+
+pub factory_typechecks(
+    receiver: NgModule,
+    name: JsString,
+    provider_function: VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.factory(name, provider_function).
+
+pub service_typechecks(
+    receiver: NgModule,
+    name: JsString,
+    service_function: VariadicCallable[NeverArguments] | VariadicConstructor[AnyArguments] | AnnotatedFactory[VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicCallable[NeverArguments]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.service(name, service_function).
+
+pub provider_typechecks(
+    receiver: NgModule,
+    name: JsString,
+    provider_type: VariadicCallable[AnyArguments] | VariadicConstructor[AnyArguments] | AnnotatedFactory[VariadicCallable[AnyArguments]] | {get: VariadicCallable[AnyArguments] | AnnotatedFactory[VariadicCallable[AnyArguments]]},
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.provider(name, provider_type).
+
+pub decorator_typechecks(
+    receiver: NgModule,
+    name: JsString,
+    decor_fn: VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.decorator(name, decor_fn).
+
+pub directive_typechecks(
+    receiver: NgModule,
+    name: JsString,
+    directive_factory: Array[VariadicFunction[NeverArguments, ((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Directive[Unknown, Array[Controller] | Record[Controller] | Undefined | Controller, Scope, Element]] | JsString] | VariadicFunction[NeverArguments, ((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Directive[Unknown, Array[Controller] | Record[Controller] | Undefined | Controller, Scope, Element]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.directive(name, directive_factory).
+
+pub animation_typechecks(
+    receiver: NgModule,
+    name: JsString,
+    animation_factory: VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.animation(name, animation_factory).
+
+pub filter_typechecks(
+    receiver: NgModule,
+    name: JsString,
+    filter_fn: VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.filter(name, filter_fn).
+
+pub controller_typechecks(
+    receiver: NgModule,
+    name: JsString,
+    ctl_fn: std.js.Callable.VariadicConstructorOf[AnyArguments, terlan.angular.ng.Controller] | VariadicFunction[AnyArguments, UndefinedOr[terlan.angular.ng.Controller]] | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[terlan.angular.ng.Controller]] | VariadicFunction[AnyArguments, terlan.angular.ng.Controller]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.controller(name, ctl_fn).
+
+pub model_typechecks[T](
+    receiver: NgModule,
+    name: JsString,
+    initial: terlan.angular.declarations.types.core.di.ng_module.ng_module.ModelInitializer[T],
+)[StringKeyed[T]]: terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.model(name, initial).
+
+pub machine__typechecks[TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}](
+    receiver: NgModule,
+    name: JsString,
+    config: (() -> MachineConfig[TContract]) | MachineConfig[TContract] | AnnotatedFactory[() -> MachineConfig[TContract]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.machine_(name, config).
+
+pub workflow_typechecks[TDefinition => terlan.angular.declarations.types.core.di.ng_module.ng_module.NamedWorkflowDefinition](
+    receiver: NgModule,
+    name: JsString,
+    config: (() -> TDefinition) | TDefinition | AnnotatedFactory[() -> TDefinition],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.workflow(name, config).
+
+pub workflow_overload_2_typechecks[TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}](
+    receiver: NgModule,
+    name: JsString,
+    config: (() -> NamedWorkflowConfig[TContract]) | (() -> WorkflowConfig[TContract]) | NamedWorkflowConfig[TContract] | WorkflowConfig[TContract] | AnnotatedFactory[() -> NamedWorkflowConfig[TContract]] | AnnotatedFactory[() -> WorkflowConfig[TContract]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.workflow_overload_2(name, config).
+
+pub workflow_supervisor_typechecks[TWorkflows](
+    receiver: NgModule,
+    name: JsString,
+    config: (() -> NamedWorkflowSupervisorConfig[TWorkflows]) | NamedWorkflowSupervisorConfig[TWorkflows] | AnnotatedFactory[() -> NamedWorkflowSupervisorConfig[TWorkflows]],
+)[StringKeyed[TWorkflows]]: terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.workflow_supervisor(name, config).
+
+pub router_typechecks[TDeclaration, BindingOutput](
+    receiver: NgModule,
+    declaration: TDeclaration,
+)[std.js.Callable.TypeScriptMethod[Atom["terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.router"], NgModule, TDeclaration, BindingOutput]]: BindingOutput ->
+    receiver.router(declaration).
+
+pub lazy_state_typechecks(
+    receiver: NgModule,
+    prefix: JsString,
+    loader: terlan.angular.declarations.types.router.state.interface.LazyStateLoader,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.lazy_state(prefix, loader).
+
+pub wasm_typechecks(
+    receiver: NgModule,
+    name: JsString,
+    config: VariadicFunction[NeverArguments, WasmLoadOptions] | WasmLoadOptions | AnnotatedFactory[VariadicFunction[NeverArguments, WasmLoadOptions]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.wasm(name, config).
+
+pub worker_typechecks(
+    receiver: NgModule,
+    name: JsString,
+    script_path: VariadicFunction[NeverArguments, URL | JsString] | URL | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, URL | JsString]],
+    config: Option[VariadicFunction[NeverArguments, WorkerConfig[Unknown]] | WorkerConfig[Unknown] | AnnotatedFactory[VariadicFunction[NeverArguments, WorkerConfig[Unknown]]]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.worker(name, script_path, config).
+
+pub service_worker_typechecks(
+    receiver: NgModule,
+    script_url: URL | JsString,
+    config: Option[terlan.angular.declarations.types.services.service_worker.service_worker.ServiceWorkerConfig],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.service_worker(script_url, config).
+
+pub store_typechecks(
+    receiver: NgModule,
+    name: JsString,
+    ctor: Object | StoreCreator,
+    type_: StorageType,
+    backend_or_config: Option[std.js.Intersection[terlan.angular.declarations.types.services.storage.storage.StorageLike, terlan.angular.declarations.types.services.storage.storage.PersistentStoreConfig]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.store(name, ctor, type_, backend_or_config).
+
+pub rest_typechecks[T](
+    receiver: NgModule,
+    name: JsString,
+    url: JsString,
+    entity_class: Option[EntityClass[T]],
+    options: Option[VariadicFunction[NeverArguments, RestOptions] | RestOptions | AnnotatedFactory[VariadicFunction[NeverArguments, RestOptions]]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.rest(name, url, entity_class, options).
+
+pub sse_typechecks(
+    receiver: NgModule,
+    name: JsString,
+    url: JsString,
+    config: Option[VariadicFunction[NeverArguments, SseConfig] | SseConfig | AnnotatedFactory[VariadicFunction[NeverArguments, SseConfig]]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.sse(name, url, config).
+
+pub websocket_typechecks(
+    receiver: NgModule,
+    name: JsString,
+    url: JsString,
+    config: Option[VariadicFunction[NeverArguments, WebSocketConfig] | WebSocketConfig | AnnotatedFactory[VariadicFunction[NeverArguments, WebSocketConfig]]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.websocket(name, url, config).
+
+pub web_transport_typechecks(
+    receiver: NgModule,
+    name: JsString,
+    url: JsString,
+    config: Option[VariadicFunction[NeverArguments, WebTransportConfig] | WebTransportConfig | AnnotatedFactory[VariadicFunction[NeverArguments, WebTransportConfig]]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.web_transport(name, url, config).
+
+pub app_component_typechecks[T](
+    receiver: NgModule,
+    name: JsString,
+    options: terlan.angular.declarations.types.services.web_component.web_component.AppComponentOptions[T],
+)[ObjectLike[T]]: terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.app_component(name, options).
+
+pub web_component_typechecks[T](
+    receiver: NgModule,
+    name: JsString,
+    element_class: terlan.angular.declarations.types.services.web_component.web_component.ScopeElementConstructor[T],
+)[ObjectLike[T]]: terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.web_component(name, element_class).
+
+pub component_overload_3_typechecks[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.CheckComponent"], Atom["TArgument"], {TArgument}]](
+    receiver: NgModule,
+    name: JsString,
+    options: TArgument,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.component_overload_3(name, options).
+
+pub machine__overload_2_typechecks[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.CheckMachine"], Atom["TArgument"], {TArgument}]](
+    receiver: NgModule,
+    name: JsString,
+    config: TArgument,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.machine__overload_2(name, config).
+
+pub machine__overload_3_typechecks[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.CheckFactoryMachine"], Atom["TArgument"], {TArgument}]](
+    receiver: NgModule,
+    name: JsString,
+    config: TArgument,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.machine__overload_3(name, config).
+
+pub directive_overload_2_typechecks[TFactoryResult => terlan.angular.records.DirectiveFactoryResult](
+    receiver: NgModule,
+    name: JsString,
+    directive_factory: Array[VariadicFunction[NeverArguments, TFactoryResult] | JsString] | VariadicFunction[NeverArguments, TFactoryResult],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.directive_overload_2(name, directive_factory).
+
+pub worker_without_config_typechecks(
+    receiver: NgModule,
+    name: JsString,
+    script_path: VariadicFunction[NeverArguments, URL | JsString] | URL | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, URL | JsString]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.worker_without_config(name, script_path).
+
+pub service_worker_without_config_typechecks(
+    receiver: NgModule,
+    script_url: URL | JsString,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.service_worker_without_config(script_url).
+
+pub store_without_backend_or_config_typechecks(
+    receiver: NgModule,
+    name: JsString,
+    ctor: Object | StoreCreator,
+    type_: StorageType,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.store_without_backend_or_config(name, ctor, type_).
+
+pub rest_without_options_typechecks[T](
+    receiver: NgModule,
+    name: JsString,
+    url: JsString,
+    entity_class: Option[EntityClass[T]],
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.rest_without_options(name, url, entity_class).
+
+pub rest_without_entity_class_and_options_typechecks[T](
+    receiver: NgModule,
+    name: JsString,
+    url: JsString,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.rest_without_entity_class_and_options(name, url).
+
+pub sse_without_config_typechecks(
+    receiver: NgModule,
+    name: JsString,
+    url: JsString,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.sse_without_config(name, url).
+
+pub websocket_without_config_typechecks(
+    receiver: NgModule,
+    name: JsString,
+    url: JsString,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.websocket_without_config(name, url).
+
+pub web_transport_without_config_typechecks(
+    receiver: NgModule,
+    name: JsString,
+    url: JsString,
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    receiver.web_transport_without_config(name, url).

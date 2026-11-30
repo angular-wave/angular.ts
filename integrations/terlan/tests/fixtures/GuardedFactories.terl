@@ -1,0 +1,21 @@
+module probe.GuardedFactories.
+
+import terlan.angular.ng.{ControllerConstructor, ProviderDefinition}.
+import type std.core.Option.{Option}.
+import type std.js.Array.{Array}.
+import type std.js.Callable.{UndefinedOr}.
+import type std.js.Unknown.{Unknown}.
+
+type Result = {label: String}.
+
+pub call_controller(controller: ControllerConstructor[Result], arguments: Array[String]): Option[UndefinedOr[Result]] ->
+    ControllerConstructor.call(controller, arguments).
+
+pub new_controller(controller: ControllerConstructor[Result], arguments: Array[String]): Option[Result] ->
+    ControllerConstructor.new(controller, arguments).
+
+pub call_provider(provider: ProviderDefinition, arguments: Array[String]): Option[Unknown] ->
+    ProviderDefinition.call(provider, arguments).
+
+pub new_provider(provider: ProviderDefinition, arguments: Array[String]): Option[Unknown] ->
+    ProviderDefinition.new(provider, arguments).

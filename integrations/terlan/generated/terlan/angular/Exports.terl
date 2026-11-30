@@ -1,0 +1,1988 @@
+/**
+ * @generated true
+ * @do-not-edit true
+ * @generator terlc
+ * @generator-version 0.0.10
+ * @generator-profile typescript-declarations
+ * @artifact-kind source
+ * @input-manifest typescript-inputs.json
+ * @source-package @angular-wave/angular.ts@0.37.0
+ * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
+ * @source-module @angular-wave/angular.ts
+ */
+module terlan.angular.Exports.
+
+import type std.core.{Option, Unit}.
+import type std.js.Dom.{Element, HTMLAnchorElement, HTMLAreaElement, HTMLAudioElement, HTMLBRElement, HTMLBaseElement, HTMLBodyElement, HTMLButtonElement, HTMLCanvasElement, HTMLDListElement, HTMLDataElement, HTMLDataListElement, HTMLDetailsElement, HTMLDialogElement, HTMLDivElement, HTMLElement, HTMLEmbedElement, HTMLFieldSetElement, HTMLFormElement, HTMLHRElement, HTMLHeadElement, HTMLHeadingElement, HTMLHtmlElement, HTMLIFrameElement, HTMLImageElement, HTMLInputElement, HTMLLIElement, HTMLLabelElement, HTMLLegendElement, HTMLLinkElement, HTMLMapElement, HTMLMenuElement, HTMLMetaElement, HTMLMeterElement, HTMLModElement, HTMLOListElement, HTMLObjectElement, HTMLOptGroupElement, HTMLOptionElement, HTMLOutputElement, HTMLParagraphElement, HTMLPictureElement, HTMLPreElement, HTMLProgressElement, HTMLQuoteElement, HTMLScriptElement, HTMLSelectElement, HTMLSlotElement, HTMLSourceElement, HTMLSpanElement, HTMLStyleElement, HTMLTableCaptionElement, HTMLTableCellElement, HTMLTableColElement, HTMLTableElement, HTMLTableRowElement, HTMLTableSectionElement, HTMLTemplateElement, HTMLTextAreaElement, HTMLTimeElement, HTMLTitleElement, HTMLTrackElement, HTMLUListElement, HTMLVideoElement, MathMLElement}.
+import type std.js.String.{JsString}.
+import type std.js.{ReadonlyArray, Unknown}.
+import type terlan.angular.declarations.types.core.compile.programmatic_view.{ProgrammaticViewProperties, ProgrammaticViewTag, PropertyGroup}.
+import type terlan.angular.declarations.types.core.render.after_render.{AfterRenderCallback, AfterRenderOptions}.
+import type terlan.angular.declarations.types.services.workflow.workflow.{WorkflowConfig}.
+import type terlan.angular.interfaces.{ProgrammaticViewChild}.
+
+/**
+ * Direct, tree-shakable factories for current HTML elements. Use `tag()` for legacy names.
+ */
+pub a(): ProgrammaticViewTag[HTMLAnchorElement] ->
+    native.
+
+pub abbr(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub address(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+/**
+ * Queue a post-render callback using the callback itself as the coalescing key.
+ */
+pub after_render(callback: AfterRenderCallback, options: Option[AfterRenderOptions]): Unit ->
+    native.
+
+/**
+ * Default browser entry point.
+ */
+pub angular(): terlan.angular.declarations.types.angular.Angular ->
+    native.
+
+pub area(): ProgrammaticViewTag[HTMLAreaElement] ->
+    native.
+
+pub article(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub aside(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+/**
+ * Forces the enclosed values to use DOM attribute semantics.
+ */
+pub attrs(
+    values: terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewAttributes,
+): PropertyGroup ->
+    native.
+
+pub audio(): ProgrammaticViewTag[HTMLAudioElement] ->
+    native.
+
+pub b(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub base(): ProgrammaticViewTag[HTMLBaseElement] ->
+    native.
+
+pub bdi(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub bdo(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub blockquote(): ProgrammaticViewTag[HTMLQuoteElement] ->
+    native.
+
+pub body(): ProgrammaticViewTag[HTMLBodyElement] ->
+    native.
+
+pub br(): ProgrammaticViewTag[HTMLBRElement] ->
+    native.
+
+pub button(): ProgrammaticViewTag[HTMLButtonElement] ->
+    native.
+
+pub canvas(): ProgrammaticViewTag[HTMLCanvasElement] ->
+    native.
+
+pub caption(): ProgrammaticViewTag[HTMLTableCaptionElement] ->
+    native.
+
+pub cite(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub code(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub col(): ProgrammaticViewTag[HTMLTableColElement] ->
+    native.
+
+pub colgroup(): ProgrammaticViewTag[HTMLTableColElement] ->
+    native.
+
+/**
+ * Creates a tree-shakable AngularTS runtime from the requested composition.
+ */
+pub create_angular(
+    options: Option[terlan.angular.declarations.types.runtime.index.AngularComposition],
+): terlan.angular.declarations.types.angular_runtime.AngularRuntime ->
+    native.
+
+pub data(): ProgrammaticViewTag[HTMLDataElement] ->
+    native.
+
+pub datalist(): ProgrammaticViewTag[HTMLDataListElement] ->
+    native.
+
+pub dd(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub define_workflow[TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}](
+    config: WorkflowConfig[TContract],
+): WorkflowConfig[TContract] ->
+    native.
+
+pub del(): ProgrammaticViewTag[HTMLModElement] ->
+    native.
+
+pub details(): ProgrammaticViewTag[HTMLDetailsElement] ->
+    native.
+
+pub dfn(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub dialog(): ProgrammaticViewTag[HTMLDialogElement] ->
+    native.
+
+pub div_(): ProgrammaticViewTag[HTMLDivElement] ->
+    native.
+
+pub dl(): ProgrammaticViewTag[HTMLDListElement] ->
+    native.
+
+pub dt(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub each[T](
+    read: () -> (std.js.Iterable[T, Unknown, Unknown] | std.js.Null | std.js.Undefined),
+    key: (T) -> (std.js.Number.JsNumber | JsString | std.js.Symbol),
+    render: (terlan.angular.interfaces.ProgrammaticViewReader[T]) -> ProgrammaticViewChild,
+): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticKeyedView ->
+    native.
+
+pub em(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub embed(): ProgrammaticViewTag[HTMLEmbedElement] ->
+    native.
+
+pub fieldset(): ProgrammaticViewTag[HTMLFieldSetElement] ->
+    native.
+
+pub figcaption(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub figure(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub footer(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub form(): ProgrammaticViewTag[HTMLFormElement] ->
+    native.
+
+pub h1(): ProgrammaticViewTag[HTMLHeadingElement] ->
+    native.
+
+pub h2(): ProgrammaticViewTag[HTMLHeadingElement] ->
+    native.
+
+pub h3(): ProgrammaticViewTag[HTMLHeadingElement] ->
+    native.
+
+pub h4(): ProgrammaticViewTag[HTMLHeadingElement] ->
+    native.
+
+pub h5(): ProgrammaticViewTag[HTMLHeadingElement] ->
+    native.
+
+pub h6(): ProgrammaticViewTag[HTMLHeadingElement] ->
+    native.
+
+pub head(): ProgrammaticViewTag[HTMLHeadElement] ->
+    native.
+
+pub header(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub hgroup(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub hr(): ProgrammaticViewTag[HTMLHRElement] ->
+    native.
+
+pub html_(): ProgrammaticViewTag[HTMLHtmlElement] ->
+    native.
+
+pub i(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub iframe(): ProgrammaticViewTag[HTMLIFrameElement] ->
+    native.
+
+pub img(): ProgrammaticViewTag[HTMLImageElement] ->
+    native.
+
+pub input(): ProgrammaticViewTag[HTMLInputElement] ->
+    native.
+
+pub ins(): ProgrammaticViewTag[HTMLModElement] ->
+    native.
+
+pub kbd(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub label(): ProgrammaticViewTag[HTMLLabelElement] ->
+    native.
+
+pub legend(): ProgrammaticViewTag[HTMLLegendElement] ->
+    native.
+
+pub li(): ProgrammaticViewTag[HTMLLIElement] ->
+    native.
+
+pub link(): ProgrammaticViewTag[HTMLLinkElement] ->
+    native.
+
+pub main(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub map(): ProgrammaticViewTag[HTMLMapElement] ->
+    native.
+
+pub mark(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub menu(): ProgrammaticViewTag[HTMLMenuElement] ->
+    native.
+
+pub meta(): ProgrammaticViewTag[HTMLMetaElement] ->
+    native.
+
+pub meter(): ProgrammaticViewTag[HTMLMeterElement] ->
+    native.
+
+pub nav(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub noscript(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub object(): ProgrammaticViewTag[HTMLObjectElement] ->
+    native.
+
+pub ol(): ProgrammaticViewTag[HTMLOListElement] ->
+    native.
+
+pub optgroup(): ProgrammaticViewTag[HTMLOptGroupElement] ->
+    native.
+
+pub option(): ProgrammaticViewTag[HTMLOptionElement] ->
+    native.
+
+pub output(): ProgrammaticViewTag[HTMLOutputElement] ->
+    native.
+
+pub p(): ProgrammaticViewTag[HTMLParagraphElement] ->
+    native.
+
+pub picture(): ProgrammaticViewTag[HTMLPictureElement] ->
+    native.
+
+pub pre(): ProgrammaticViewTag[HTMLPreElement] ->
+    native.
+
+pub progress(): ProgrammaticViewTag[HTMLProgressElement] ->
+    native.
+
+/**
+ * Assigns the enclosed values as literal DOM properties.
+ */
+pub props(
+    values: terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewLiteralProperties,
+): PropertyGroup ->
+    native.
+
+pub q(): ProgrammaticViewTag[HTMLQuoteElement] ->
+    native.
+
+/**
+ * Queue one post-render callback for an instance.
+ *
+ * Multiple calls for the same instance before the next render flush are
+ * coalesced into one callback. The callback runs after the current JavaScript
+ * turn, after AngularTS has applied synchronous DOM work, and after one browser
+ * animation frame gives layout a chance to settle.
+ */
+pub queue_after_render(
+    instance: std.js.Object,
+    callback: AfterRenderCallback,
+    options: Option[AfterRenderOptions],
+): Unit ->
+    native.
+
+pub rp(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub rt(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub ruby(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub s(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub samp(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub script(): ProgrammaticViewTag[HTMLScriptElement] ->
+    native.
+
+pub search(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub section(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub select(): ProgrammaticViewTag[HTMLSelectElement] ->
+    native.
+
+pub slot(): ProgrammaticViewTag[HTMLSlotElement] ->
+    native.
+
+pub small(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub source(): ProgrammaticViewTag[HTMLSourceElement] ->
+    native.
+
+pub span(): ProgrammaticViewTag[HTMLSpanElement] ->
+    native.
+
+pub strong(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub style(): ProgrammaticViewTag[HTMLStyleElement] ->
+    native.
+
+pub sub(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub summary(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub sup(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub table(): ProgrammaticViewTag[HTMLTableElement] ->
+    native.
+
+pub tag(
+    name: JsString,
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+pub tags(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTags ->
+    native.
+
+pub tbody(): ProgrammaticViewTag[HTMLTableSectionElement] ->
+    native.
+
+pub td(): ProgrammaticViewTag[HTMLTableCellElement] ->
+    native.
+
+pub template_(): ProgrammaticViewTag[HTMLTemplateElement] ->
+    native.
+
+pub textarea(): ProgrammaticViewTag[HTMLTextAreaElement] ->
+    native.
+
+pub tfoot(): ProgrammaticViewTag[HTMLTableSectionElement] ->
+    native.
+
+pub th(): ProgrammaticViewTag[HTMLTableCellElement] ->
+    native.
+
+pub thead(): ProgrammaticViewTag[HTMLTableSectionElement] ->
+    native.
+
+pub time(): ProgrammaticViewTag[HTMLTimeElement] ->
+    native.
+
+pub title(): ProgrammaticViewTag[HTMLTitleElement] ->
+    native.
+
+pub tr(): ProgrammaticViewTag[HTMLTableRowElement] ->
+    native.
+
+pub track(): ProgrammaticViewTag[HTMLTrackElement] ->
+    native.
+
+pub u(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub ul(): ProgrammaticViewTag[HTMLUListElement] ->
+    native.
+
+pub var_tag(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+pub video(): ProgrammaticViewTag[HTMLVideoElement] ->
+    native.
+
+pub wbr(): ProgrammaticViewTag[HTMLElement] ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_a(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLAnchorElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_abbr(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_address(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_area(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLAreaElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_article(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_aside(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_audio(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLAudioElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_b(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_base(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLBaseElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_bdi(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_bdo(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_blockquote(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLQuoteElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_body(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLBodyElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_br(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLBRElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_button(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLButtonElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_canvas(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLCanvasElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_caption(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLTableCaptionElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_cite(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_code(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_col(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLTableColElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_colgroup(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLTableColElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_data(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLDataElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_datalist(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLDataListElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_dd(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_del(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLModElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_details(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLDetailsElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_dfn(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_dialog(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLDialogElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_div(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLDivElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_dl(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLDListElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_dt(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_em(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_embed(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLEmbedElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_fieldset(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLFieldSetElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_figcaption(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_figure(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_footer(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_form(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLFormElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_h1(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLHeadingElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_h2(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLHeadingElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_h3(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLHeadingElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_h4(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLHeadingElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_h5(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLHeadingElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_h6(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLHeadingElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_head(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLHeadElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_header(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_hgroup(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_hr(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLHRElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_html(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLHtmlElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_i(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_iframe(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLIFrameElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_img(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLImageElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_input(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLInputElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_ins(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLModElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_kbd(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_label(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLLabelElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_legend(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLLegendElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_li(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLLIElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_link(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLLinkElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_main(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_map(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLMapElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_mark(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_menu(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLMenuElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_meta(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLMetaElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_meter(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLMeterElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_nav(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_noscript(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_object(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLObjectElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_ol(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLOListElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_optgroup(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLOptGroupElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_option(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLOptionElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_output(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLOutputElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_p(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLParagraphElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_picture(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLPictureElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_pre(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLPreElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_progress(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLProgressElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_q(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLQuoteElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_rp(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_rt(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_ruby(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_s(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_samp(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_script(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLScriptElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_search(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_section(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_select(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLSelectElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_slot(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLSlotElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_small(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_source(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLSourceElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_span(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLSpanElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_strong(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_style(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLStyleElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_sub(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_summary(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_sup(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_table(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLTableElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_tbody(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLTableSectionElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_td(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLTableCellElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_template(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLTemplateElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_textarea(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLTextAreaElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_tfoot(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLTableSectionElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_th(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLTableCellElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_thead(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLTableSectionElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_time(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLTimeElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_title(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLTitleElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_tr(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLTableRowElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_track(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLTrackElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_u(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_ul(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLUListElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_var(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_video(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLVideoElement ->
+    native.
+
+/**
+ * Creates one HTML element without parsing markup.
+ */
+pub tag_wbr(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): HTMLElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_a(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGAElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_animate(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGAnimateElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_animate_motion(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGAnimateMotionElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_animate_transform(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGAnimateTransformElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_circle(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGCircleElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_clip_path(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGClipPathElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_defs(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGDefsElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_desc(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGDescElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_ellipse(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGEllipseElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_blend(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFEBlendElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_color_matrix(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFEColorMatrixElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_component_transfer(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFEComponentTransferElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_composite(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFECompositeElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_convolve_matrix(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFEConvolveMatrixElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_diffuse_lighting(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFEDiffuseLightingElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_displacement_map(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFEDisplacementMapElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_distant_light(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFEDistantLightElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_drop_shadow(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFEDropShadowElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_flood(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFEFloodElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_func_a(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFEFuncAElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_func_b(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFEFuncBElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_func_g(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFEFuncGElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_func_r(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFEFuncRElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_gaussian_blur(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFEGaussianBlurElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_image(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFEImageElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_merge(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFEMergeElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_merge_node(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFEMergeNodeElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_morphology(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFEMorphologyElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_offset(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFEOffsetElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_point_light(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFEPointLightElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_specular_lighting(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFESpecularLightingElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_spot_light(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFESpotLightElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_tile(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFETileElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_fe_turbulence(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFETurbulenceElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_filter(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGFilterElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_foreign_object(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGForeignObjectElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_g(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGGElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_image(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGImageElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_line(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGLineElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_linear_gradient(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGLinearGradientElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_marker(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGMarkerElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_mask(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGMaskElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_metadata(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGMetadataElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_mpath(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGMPathElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_path(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGPathElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_pattern(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGPatternElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_polygon(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGPolygonElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_polyline(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGPolylineElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_radial_gradient(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGRadialGradientElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_rect(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGRectElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_script(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGScriptElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_set(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGSetElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_stop(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGStopElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_style(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGStyleElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_svg(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGSVGElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_switch(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGSwitchElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_symbol(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGSymbolElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_text(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGTextElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_text_path(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGTextPathElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_title(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGTitleElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_tspan(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGTSpanElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_use(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGUseElement ->
+    native.
+
+/**
+ * Creates one namespaced element without parsing markup.
+ */
+pub tag_ns_svg_view(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): std.js.Dom.SVGViewElement ->
+    native.
+
+pub tag_ns_math_ml_annotation(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_annotation_xml(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_maction(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_math(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_merror(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_mfrac(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_mi(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_mmultiscripts(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_mn(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_mo(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_mover(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_mpadded(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_mphantom(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_mprescripts(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_mroot(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_mrow(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_ms(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_mspace(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_msqrt(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_mstyle(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_msub(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_msubsup(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_msup(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_mtable(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_mtd(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_mtext(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_mtr(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_munder(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_munderover(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub tag_ns_math_ml_semantics(
+    args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
+): MathMLElement ->
+    native.
+
+pub define_workflow_overload_2[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.Exports.CheckDefineWorkflow1"], Atom["TArgument"], {TArgument}]](
+    config: TArgument,
+): std.js.TypeScript.Evaluate[Atom["terlan.angular.Exports.CheckDefineWorkflow1"], {TArgument}] ->
+    native.

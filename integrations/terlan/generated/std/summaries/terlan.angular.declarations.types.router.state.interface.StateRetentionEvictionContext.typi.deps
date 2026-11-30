@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.router.state.interface.StateRetentionEvictionContext
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=16153302689376503194
+interface_hash=8580578135858154864
+interface_doc_hash=8580578135858154864
+deps=0

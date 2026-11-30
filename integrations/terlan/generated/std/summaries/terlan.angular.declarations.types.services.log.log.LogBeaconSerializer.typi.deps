@@ -1,0 +1,8 @@
+module=terlan.angular.declarations.types.services.log.log.LogBeaconSerializer
+syntax_contract_schema=terlan-syntax-contract-v1
+syntax_contract_fingerprint_algorithm=fnv1a64
+syntax_contract_fingerprint=fnv1a64:9060d46d359f92e8
+source_hash=13837569142785620359
+interface_hash=376486038642065689
+interface_doc_hash=376486038642065689
+deps=0
