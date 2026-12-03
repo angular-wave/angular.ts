@@ -71,6 +71,9 @@ npm install
 
 ## Running the website locally
 
+The npm documentation tooling requires Node.js 22 or newer. Run `npm ci` in
+`docs` to install the pinned Hugo Extended binary and its dependencies.
+
 Building and running the site locally requires a recent `extended` version of
 [Hugo](https://gohugo.io). You can find out more about how to install Hugo for
 your environment in our

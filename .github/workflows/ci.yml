@@ -18,12 +18,13 @@ on:
 jobs:
   setup:
     runs-on: ubuntu-24.04
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
 
       - uses: actions/setup-node@v5
         with:
-          node-version: lts/*
+          node-version: "24"
           package-manager-cache: false
 
       - name: Cache node_modules and Playwright
@@ -32,9 +33,9 @@ jobs:
           path: |
             node_modules
             ~/.cache/ms-playwright
-          key: deps-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+          key: deps-${{ runner.os }}-node24-${{ hashFiles('package-lock.json') }}
           restore-keys: |
-            deps-${{ runner.os }}-
+            deps-${{ runner.os }}-node24-
 
       - name: Install dependencies
         run: npm ci
@@ -46,7 +47,16 @@ jobs:
           done
 
       - name: Install Playwright browsers
-        run: npx playwright install --with-deps
+        timeout-minutes: 15
+        run: |
+          npx playwright install-deps
+          for attempt in 1 2 3; do
+            if timeout --kill-after=10s 180s npx playwright install; then
+              exit 0
+            fi
+            echo "::warning::Playwright browser installation failed on attempt $attempt."
+          done
+          exit 1
 
   lint:
     needs: setup
@@ -55,7 +65,7 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with:
-          node-version: lts/*
+          node-version: "24"
           package-manager-cache: false
       - name: Restore node_modules cache
         uses: actions/cache@v5
@@ -63,9 +73,9 @@ jobs:
           path: |
             node_modules
             ~/.cache/ms-playwright
-          key: deps-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+          key: deps-${{ runner.os }}-node24-${{ hashFiles('package-lock.json') }}
           restore-keys: |
-            deps-${{ runner.os }}-
+            deps-${{ runner.os }}-node24-
       - name: Run lint check
         run: npx eslint ./src
 
@@ -76,7 +86,7 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with:
-          node-version: lts/*
+          node-version: "24"
           package-manager-cache: false
       - name: Restore node_modules cache
         uses: actions/cache@v5
@@ -84,9 +94,9 @@ jobs:
           path: |
             node_modules
             ~/.cache/ms-playwright
-          key: deps-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+          key: deps-${{ runner.os }}-node24-${{ hashFiles('package-lock.json') }}
           restore-keys: |
-            deps-${{ runner.os }}-
+            deps-${{ runner.os }}-node24-
       - name: Run TypeScript check
         run: npx tsc
       - name: Run test TypeScript check
@@ -99,7 +109,7 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with:
-          node-version: lts/*
+          node-version: "24"
           package-manager-cache: false
       - name: Restore node_modules cache
         uses: actions/cache@v5
@@ -107,9 +117,9 @@ jobs:
           path: |
             node_modules
             ~/.cache/ms-playwright
-          key: deps-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+          key: deps-${{ runner.os }}-node24-${{ hashFiles('package-lock.json') }}
           restore-keys: |
-            deps-${{ runner.os }}-
+            deps-${{ runner.os }}-node24-
       - name: Verify package contents
         run: npm pack --dry-run
 
@@ -120,7 +130,7 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with:
-          node-version: lts/*
+          node-version: "24"
           package-manager-cache: false
       - name: Restore node_modules cache
         uses: actions/cache@v5
@@ -128,9 +138,9 @@ jobs:
           path: |
             node_modules
             ~/.cache/ms-playwright
-          key: deps-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+          key: deps-${{ runner.os }}-node24-${{ hashFiles('package-lock.json') }}
           restore-keys: |
-            deps-${{ runner.os }}-
+            deps-${{ runner.os }}-node24-
       - name: Run Playwright tests
         run: make coverage-check
 
@@ -152,7 +162,7 @@ jobs:
 
       - uses: actions/setup-node@v5
         with:
-          node-version: lts/*
+          node-version: "24"
           package-manager-cache: false
 
       - uses: actions/setup-java@v5
@@ -166,9 +176,9 @@ jobs:
           path: |
             node_modules
             ~/.cache/ms-playwright
-          key: deps-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+          key: deps-${{ runner.os }}-node24-${{ hashFiles('package-lock.json') }}
           restore-keys: |
-            deps-${{ runner.os }}-
+            deps-${{ runner.os }}-node24-
 
       - name: Cache Gradle and Kotlin/JS
         uses: actions/cache@v5
@@ -210,7 +220,7 @@ jobs:
 
       - uses: actions/setup-node@v5
         with:
-          node-version: lts/*
+          node-version: "24"
           package-manager-cache: false
 
       - uses: dart-lang/setup-dart@v1
@@ -223,9 +233,9 @@ jobs:
           path: |
             node_modules
             ~/.cache/ms-playwright
-          key: deps-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+          key: deps-${{ runner.os }}-node24-${{ hashFiles('package-lock.json') }}
           restore-keys: |
-            deps-${{ runner.os }}-
+            deps-${{ runner.os }}-node24-
 
       - name: Generate TypeScript declarations
         run: make types
@@ -241,7 +251,7 @@ jobs:
 
       - uses: actions/setup-node@v5
         with:
-          node-version: lts/*
+          node-version: "24"
           package-manager-cache: false
 
       - uses: erlef/setup-beam@v1
@@ -253,9 +263,9 @@ jobs:
         uses: actions/cache@v5
         with:
           path: node_modules
-          key: deps-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+          key: deps-${{ runner.os }}-node24-${{ hashFiles('package-lock.json') }}
           restore-keys: |
-            deps-${{ runner.os }}-
+            deps-${{ runner.os }}-node24-
 
       - name: Generate TypeScript declarations
         run: make types
@@ -275,7 +285,7 @@ jobs:
 
       - uses: actions/setup-node@v5
         with:
-          node-version: lts/*
+          node-version: "24"
           package-manager-cache: false
 
       - uses: actions/setup-java@v5
@@ -291,9 +301,9 @@ jobs:
           path: |
             node_modules
             ~/.cache/ms-playwright
-          key: deps-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+          key: deps-${{ runner.os }}-node24-${{ hashFiles('package-lock.json') }}
           restore-keys: |
-            deps-${{ runner.os }}-
+            deps-${{ runner.os }}-node24-
 
       - name: Cache sbt and Scala artifacts
         uses: actions/cache@v5
@@ -310,7 +320,16 @@ jobs:
             scala-${{ runner.os }}-jdk${{ matrix.java-version }}-
 
       - name: Install Playwright browsers
-        run: npx playwright install --with-deps
+        timeout-minutes: 15
+        run: |
+          npx playwright install-deps
+          for attempt in 1 2 3; do
+            if timeout --kill-after=10s 180s npx playwright install; then
+              exit 0
+            fi
+            echo "::warning::Playwright browser installation failed on attempt $attempt."
+          done
+          exit 1
 
       - name: Run Scala.js integration check
         run: make -C integrations/scala check
@@ -334,7 +353,7 @@ jobs:
 
       - uses: actions/setup-node@v5
         with:
-          node-version: lts/*
+          node-version: "24"
           package-manager-cache: false
 
       - name: Restore node_modules and Playwright cache
@@ -343,9 +362,9 @@ jobs:
           path: |
             node_modules
             ~/.cache/ms-playwright
-          key: deps-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+          key: deps-${{ runner.os }}-node24-${{ hashFiles('package-lock.json') }}
           restore-keys: |
-            deps-${{ runner.os }}-
+            deps-${{ runner.os }}-node24-
 
       - name: Cache NuGet and .NET workloads
         uses: actions/cache@v5
@@ -364,7 +383,16 @@ jobs:
           echo "DOTNET_ROOT=$GITHUB_WORKSPACE/integrations/wasm/csharp/.dotnet" >> "$GITHUB_ENV"
 
       - name: Install Playwright browsers
-        run: npx playwright install --with-deps
+        timeout-minutes: 15
+        run: |
+          npx playwright install-deps
+          for attempt in 1 2 3; do
+            if timeout --kill-after=10s 180s npx playwright install; then
+              exit 0
+            fi
+            echo "::warning::Playwright browser installation failed on attempt $attempt."
+          done
+          exit 1
 
       - name: Install .NET WebAssembly workload
         run: dotnet workload install wasm-tools
@@ -389,7 +417,7 @@ jobs:
 
       - uses: actions/setup-node@v5
         with:
-          node-version: lts/*
+          node-version: "24"
           package-manager-cache: false
 
       - uses: actions/setup-java@v5
@@ -426,13 +454,13 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with:
-          node-version: lts/*
+          node-version: "24"
           package-manager-cache: false
       - name: Restore node_modules cache
         uses: actions/cache@v5
         with:
           path: node_modules
-          key: deps-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+          key: deps-${{ runner.os }}-node24-${{ hashFiles('package-lock.json') }}
           restore-keys: deps-${{ runner.os }}-
       - name: Run HarmonyOS portable checks
         run: make -C integrations/harmonyos check

@@ -46,8 +46,13 @@ jobs:
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+          package-manager-cache: false
       - name: Install Node.js dependencies
-        run: cd docs && [[ -f package-lock.json || -f npm-shrinkwrap.json ]] && npm ci || true
+        run: npm ci
+        working-directory: docs
       - name: Build with Hugo
         env:
           HUGO_CACHEDIR: ${{ runner.temp }}/hugo_cache

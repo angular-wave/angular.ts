@@ -184,6 +184,6 @@
     "typescript": "^5.8.0"
   },
   "overrides": {
-    "minimatch": "^11.0.1"
+    "minimatch": "^11.0.8"
   }
 }
