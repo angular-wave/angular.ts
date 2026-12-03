@@ -7,7 +7,7 @@
 | Target SDK | 37 |
 | Java toolchain | 17 |
 | Gradle wrapper | 9.7.1 |
-| Android Gradle plugin | 9.5.0 |
+| Android Gradle plugin | 9.5.3 |
 | System WebView | Chromium 120 or newer |
 | Bridge protocol | Version 1 |
 | AngularTS | Exactly the same package version as the AARs |
@@ -17,7 +17,7 @@ the stable API 36 system image. Unit tests use Robolectric, but do not replace
 the device jobs.
 
 The build keeps Gradle 9.7.1 because Detekt 2.0.0-alpha.6 uses
-`Configuration.setVisible`, which Gradle 9.8 deprecates. AGP 9.5.0 fixes its
+`Configuration.setVisible`, which Gradle 9.8 deprecates. AGP 9.5.3 fixes its
 own calls to that API, but does not fix Detekt's calls. Gradle warnings remain
 fatal; `lint.xml` exempts only the wrapper's newer-version advisory until
 Detekt is compatible. All plugin and dependency update checks remain fatal.

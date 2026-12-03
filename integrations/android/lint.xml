@@ -3,7 +3,7 @@
     <!--
         Keep Gradle 9.7.1 until Detekt replaces its deprecated
         Configuration.setVisible calls. Gradle 9.8 fails warning.mode=fail
-        with Detekt 2.0.0-alpha.6, even with AGP 9.5.0. Exempt only the
+        with Detekt 2.0.0-alpha.6, even with AGP 9.5.3. Exempt only the
         wrapper's update advisory; plugin and dependency checks stay strict.
     -->
     <issue id="AndroidGradlePluginVersion">
