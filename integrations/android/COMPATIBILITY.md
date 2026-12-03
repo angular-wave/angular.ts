@@ -3,7 +3,7 @@
 | Surface | Supported baseline |
 | --- | --- |
 | Android | API 28 and newer |
-| Compile SDK | 37 |
+| Compile SDK | 37.1 |
 | Target SDK | 37 |
 | Java toolchain | 17 |
 | Gradle wrapper | 9.7.1 |
@@ -12,7 +12,7 @@
 | Bridge protocol | Version 1 |
 | AngularTS | Exactly the same package version as the AARs |
 
-CI builds the release AARs against API 37 and runs device checks on API 28 and
+CI builds the release AARs against API 37.1 and runs device checks on API 28 and
 the stable API 36 system image. Unit tests use Robolectric, but do not replace
 the device jobs.
 

@@ -26,7 +26,9 @@ val developerId = "angular-wave"
 
 android {
     namespace = "io.github.angularwave.android.navigation"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 1 }
+    }
 
     packaging.jniLibs.keepDebugSymbols.add("**/libandroidx.graphics.path.so")
 
@@ -90,7 +92,7 @@ dependencies {
 
     // AndroidX
     implementation("androidx.constraintlayout:constraintlayout:2.2.2")
-    implementation("androidx.lifecycle:lifecycle-common:2.11.0")
+    implementation("androidx.lifecycle:lifecycle-common:2.11.1")
     implementation("androidx.recyclerview:recyclerview:1.4.0")
     implementation("androidx.swiperefreshlayout:swiperefreshlayout:1.2.0")
     implementation("androidx.viewpager2:viewpager2:1.1.0")
@@ -101,7 +103,7 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0")
 
     // Compose
-    api(platform("androidx.compose:compose-bom:2026.09.00"))
+    api(platform("androidx.compose:compose-bom:2026.12.00"))
     api("androidx.compose.runtime:runtime")
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.ui:ui")
@@ -117,15 +119,15 @@ dependencies {
     testImplementation("androidx.test:core:1.7.0") // Robolectric
     testImplementation("org.assertj:assertj-core:3.27.7")
     testImplementation("androidx.navigation:navigation-testing:2.10.2")
-    testImplementation("org.robolectric:robolectric:4.17")
-    testImplementation("org.mockito:mockito-core:5.24.0")
+    testImplementation("org.robolectric:robolectric:4.18.1")
+    testImplementation("org.mockito:mockito-core:5.25.0")
     testImplementation("com.nhaarman:mockito-kotlin:1.6.0")
     testImplementation("junit:junit:4.13.2")
     androidTestImplementation("androidx.test:core:1.7.0")
     androidTestImplementation("androidx.test.ext:junit:1.3.0")
     androidTestImplementation("androidx.test:rules:1.7.0")
     androidTestImplementation("androidx.test:runner:1.7.0")
-    androidTestImplementation("androidx.test.uiautomator:uiautomator:2.4.0")
+    androidTestImplementation("androidx.test.uiautomator:uiautomator:2.4.1")
 }
 
 java {

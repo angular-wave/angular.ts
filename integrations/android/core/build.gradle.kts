@@ -26,7 +26,9 @@ val developerId = "angular-wave"
 
 android {
     namespace = "io.github.angularwave.android.core"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 1 }
+    }
 
     packaging.jniLibs.keepDebugSymbols.add("**/libandroidx.graphics.path.so")
 
@@ -86,12 +88,12 @@ dependencies {
 
     // AndroidX
     implementation("androidx.constraintlayout:constraintlayout:2.2.2")
-    implementation("androidx.lifecycle:lifecycle-common:2.11.0")
+    implementation("androidx.lifecycle:lifecycle-common:2.11.1")
     implementation("androidx.swiperefreshlayout:swiperefreshlayout:1.2.0")
 
     // JSON
     implementation("com.google.code.gson:gson:2.15.0")
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.12.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
 
     // Networking/API
     implementation("com.squareup.okhttp3:okhttp:5.5.1")
@@ -113,8 +115,8 @@ dependencies {
     testImplementation("androidx.arch.core:core-testing:2.2.0")
     testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.11.0")
     testImplementation("org.assertj:assertj-core:3.27.7")
-    testImplementation("org.robolectric:robolectric:4.17")
-    testImplementation("org.mockito:mockito-core:5.24.0")
+    testImplementation("org.robolectric:robolectric:4.18.1")
+    testImplementation("org.mockito:mockito-core:5.25.0")
     testImplementation("com.nhaarman:mockito-kotlin:1.6.0")
     testImplementation("com.squareup.okhttp3:mockwebserver:5.5.1")
     testImplementation("junit:junit:4.13.2")

@@ -7,7 +7,9 @@ plugins {
 
 android {
     namespace = "io.github.angularwave.android.demo"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 1 }
+    }
 
     packaging.jniLibs.keepDebugSymbols.add("**/libandroidx.graphics.path.so")
 
@@ -86,7 +88,7 @@ dependencies {
     implementation("androidx.recyclerview:recyclerview:1.4.0")
 
     // JSON
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.12.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
 
     // Images
     implementation("io.coil-kt:coil:2.7.0")

@@ -19,7 +19,9 @@ plugins {
 
 android {
     namespace = "io.github.angularwave.android.sample.elements"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 1 }
+    }
 
     packaging.jniLibs.keepDebugSymbols.add("**/libandroidx.graphics.path.so")
 
@@ -69,7 +71,7 @@ dependencies {
     implementation(project(":navigation-fragments"))
     implementation("androidx.startup:startup-runtime:1.2.0")
     kapt(project(":native-elements-compiler"))
-    implementation(platform("androidx.compose:compose-bom:2026.09.00"))
+    implementation(platform("androidx.compose:compose-bom:2026.12.00"))
     implementation("androidx.compose.foundation:foundation")
     implementation("androidx.compose.material3:material3")
     testImplementation("junit:junit:4.13.2")

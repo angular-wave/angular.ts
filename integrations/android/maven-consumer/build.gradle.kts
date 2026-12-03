@@ -6,7 +6,9 @@ val angularTsVersion = providers.gradleProperty("angularTsVersion").get()
 
 android {
     namespace = "io.github.angularwave.android.consumer"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 1 }
+    }
     defaultConfig {
         applicationId = "io.github.angularwave.android.consumer"
         minSdk = 28
@@ -65,5 +67,5 @@ dependencies {
     testImplementation("androidx.startup:startup-runtime:1.2.0")
     testImplementation("androidx.test:core:1.7.0")
     testImplementation("junit:junit:4.13.2")
-    testImplementation("org.robolectric:robolectric:4.17")
+    testImplementation("org.robolectric:robolectric:4.18.1")
 }

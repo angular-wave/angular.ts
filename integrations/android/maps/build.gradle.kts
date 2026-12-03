@@ -12,7 +12,9 @@ plugins {
 android {
     namespace = "io.github.angularwave.android.maps"
     //noinspection GradleDependency -- Keep every Android artifact on the repository SDK level.
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 1 }
+    }
     defaultConfig {
         minSdk = 28
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"

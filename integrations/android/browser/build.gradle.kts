@@ -10,7 +10,9 @@ plugins {
 
 android {
     namespace = "io.github.angularwave.android.browser"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 1 }
+    }
     packaging.jniLibs.keepDebugSymbols.add("**/libandroidx.graphics.path.so")
     defaultConfig {
         minSdk = 28
@@ -32,7 +34,7 @@ dependencies {
     implementation("com.google.android.material:material:1.14.0")
     kapt(project(":native-elements-compiler"))
     testImplementation("junit:junit:4.13.2")
-    testImplementation("org.robolectric:robolectric:4.17")
+    testImplementation("org.robolectric:robolectric:4.18.1")
     androidTestImplementation("androidx.test.ext:junit:1.3.0")
     androidTestImplementation("androidx.test:runner:1.7.0")
 }
