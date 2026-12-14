@@ -4,6 +4,7 @@ import std.core.Option.{None, Some}.
 import std.core.Result.{Err, Ok}.
 import std.core.String.
 import std.io.File.
+import std.regex.Regex.
 import std.system.Environment.
 import std.test.Test.{assert_equal}.
 
@@ -24,8 +25,18 @@ fixed_parent_guard(): String -> "simpleCompare(deProxy(state._lastParentValue), 
 
 proxy_import(): String -> "import { deProxy } from '../../shared/utils.js';\n".
 
-patch(source: String): String ->
-    source.replace(old_guard(), fixed_guard()).replace(old_parent_guard(), fixed_parent_guard()).
+has_proxy_import(source: String): Bool ->
+    case Regex.compile("import\\s*\\{[^}]*\\bdeProxy\\s*[,}][^;]*from\\s*['\"]\\.\\./\\.\\./shared/utils\\.js['\"]") {
+        Ok(pattern) -> pattern.is_match(source);
+        Err(_) -> false
+    }.
+
+patch(source: String, modular: Bool): String ->
+    let patched = source.replace(old_guard(), fixed_guard()).replace(old_parent_guard(), fixed_parent_guard());
+    if {
+        modular and patched != source and not has_proxy_import(source) -> proxy_import() + patched;
+        true -> patched
+    }.
 
 member_branch(): String ->
     "case ASTType._MemberExpression: {\n                key = getNodePropertyName(expr);".
@@ -51,13 +62,8 @@ repair_compile(path: String, modular: Bool): Bool ->
     case File.read_text(path) {
         Ok(source) ->
             if {
-                source.contains(old_guard()) or source.contains(fixed_guard()) -> let patched = patch(source);
-                let output =
-                    if {
-                        modular and not patched.contains(proxy_import()) -> proxy_import() + patched;
-                        true -> patched
-                    };
-                write_changed(path, source, output);
+                source.contains(old_guard()) or source.contains(fixed_guard()) ->
+                    write_changed(path, source, patch(source, modular));
                 true -> false
             };
         Err(_) -> false
@@ -77,8 +83,17 @@ repair_scope(path: String): Bool ->
 @test
 pub compatibility_patch_is_idempotent(): Bool ->
     let source = old_parent_guard() + " && " + old_guard();
-    assert_equal(fixed_parent_guard() + " && " + fixed_guard(), patch(source))
-        and assert_equal(patch(source), patch(patch(source))).
+    let fixed = fixed_parent_guard() + " && " + fixed_guard();
+    assert_equal(fixed, patch(source, false))
+        and assert_equal(proxy_import() + fixed, patch(source, true))
+        and assert_equal(proxy_import() + fixed, patch(proxy_import() + fixed, true)).
+
+@test
+pub grouped_proxy_import_is_preserved(): Bool ->
+    let imports = "import { callFunction, deProxy, simpleCompare } from '../../shared/utils.js';\n";
+    let fixed = imports + fixed_guard();
+    assert_equal(fixed, patch(imports + old_guard(), true))
+        and assert_equal(fixed, patch(fixed, true)).
 
 @test
 pub computed_member_patch_is_idempotent(): Bool ->

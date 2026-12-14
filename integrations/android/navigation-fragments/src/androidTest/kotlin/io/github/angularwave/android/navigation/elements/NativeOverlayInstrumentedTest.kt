@@ -6,6 +6,7 @@ import androidx.test.core.app.ActivityScenario
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.uiautomator.UiDevice
+import io.github.angularwave.android.navigation.awaitWindowFocus
 import java.util.concurrent.CountDownLatch
 import java.util.concurrent.TimeUnit
 import kotlin.math.roundToInt
@@ -38,7 +39,7 @@ class NativeOverlayInstrumentedTest {
                 trigger.requestFocus()
                 trigger.performClick()
             }
-            instrumentation.waitForIdleSync()
+            scenario.awaitWindowFocus(overlay = true)
             device.pressBack()
             assertTrue(
                 "dialog did not dismiss after Android back",
@@ -102,7 +103,7 @@ class NativeOverlayInstrumentedTest {
                 trigger.requestFocus()
                 trigger.performClick()
             }
-            instrumentation.waitForIdleSync()
+            scenario.awaitWindowFocus(overlay = true)
             tap(device, width / 2f, height * 0.15f)
             assertTrue("outside tap did not dismiss dialog", dismissed.await(5, TimeUnit.SECONDS))
 
@@ -139,7 +140,7 @@ class NativeOverlayInstrumentedTest {
                 trigger.requestFocus()
                 trigger.performClick()
             }
-            instrumentation.waitForIdleSync()
+            scenario.awaitWindowFocus(overlay = true)
             swipe(
                 device,
                 width / 2f,

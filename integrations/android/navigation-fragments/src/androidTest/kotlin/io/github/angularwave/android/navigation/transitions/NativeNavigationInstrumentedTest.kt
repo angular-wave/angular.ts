@@ -19,6 +19,7 @@ import androidx.test.core.app.ActivityScenario
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.uiautomator.UiDevice
+import io.github.angularwave.android.navigation.awaitWindowFocus
 import org.junit.Assert.assertEquals
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -70,6 +71,7 @@ class NativeNavigationInstrumentedTest {
             }
 
             val instrumentation = InstrumentationRegistry.getInstrumentation()
+            scenario.awaitWindowFocus()
             UiDevice.getInstance(instrumentation).pressBack()
             waitForNavigation()
             scenario.onActivity { activity ->

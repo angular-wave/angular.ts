@@ -39,6 +39,13 @@ run_device_check() {
 
 wait_for_android
 
+# Boot completion alone does not guarantee that the emulator can receive input.
+if [[ $(adb shell getprop ro.kernel.qemu | tr -d '\r') == 1 ]]; then
+  adb shell svc power stayon true
+  adb shell input keyevent KEYCODE_WAKEUP
+  adb shell wm dismiss-keyguard
+fi
+
 if [[ $form_factor == foldable ]]; then
   adb emu unfold
   sleep 3
