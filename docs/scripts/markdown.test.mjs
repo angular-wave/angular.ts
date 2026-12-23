@@ -1,12 +1,19 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { parseFragment } from "parse5";
 import { prepareMarkdown } from "./markdown.mjs";
+
+function assertNoScriptElements(node) {
+  assert.notEqual(node.tagName, "script");
+  for (const child of node.childNodes ?? []) assertNoScriptElements(child);
+}
 
 test("keeps code literal in the page and the search index", () => {
   const code = [
     'import { start } from "app";',
     "@example",
     'const text = "<script>{{ value }}</script>";',
+    'const mixed = "<ScRiPt defer>example()</ScRiPt>";',
     'const href = "[Example](../intro/)";',
   ].join("\n");
   const page = prepareMarkdown(
@@ -17,7 +24,8 @@ test("keeps code literal in the page and the search index", () => {
   const html = page.restore(page.markdown, "html");
   assert.match(html, /<pre><code class="hljs language-ts">/);
   assert.match(html, /&lt;script&gt;{{ value }}&lt;\/script&gt;/);
-  assert.doesNotMatch(html, /<script>/);
+  assert.ok(html.includes("&lt;ScRiPt defer&gt;example()&lt;/ScRiPt&gt;"));
+  assertNoScriptElements(parseFragment(html));
   const text = page.restore(page.markdown, "text");
   assert.ok(text.includes(code));
   assert.ok(text.includes("Use `{{ value }}`."));

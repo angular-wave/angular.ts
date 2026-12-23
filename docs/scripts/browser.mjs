@@ -30,6 +30,17 @@ try {
   await page.goto("./");
   await checkTabIcon();
   await page.evaluate(() => document.fonts.ready);
+  for (const [selector, decoration] of [
+    ["header .brand", "none"],
+    ["header nav a", "underline"],
+  ]) {
+    const link = page.locator(selector).first();
+    await link.hover();
+    assert.equal(
+      await link.evaluate((el) => getComputedStyle(el).textDecorationLine),
+      decoration,
+    );
+  }
   for (const selector of [".brand", "h1"]) {
     const mark = page.locator(selector + " .wordmark");
     assert.equal(await mark.textContent(), "AngularTS");

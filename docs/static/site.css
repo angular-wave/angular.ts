@@ -42,7 +42,7 @@ nav a {
   text-decoration: none;
   color: inherit;
 }
-:is(header, nav) a:hover {
+:is(header, nav) a:not(.brand):hover {
   color: var(--blue);
   text-decoration: underline;
 }
