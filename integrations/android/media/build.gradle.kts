@@ -34,7 +34,7 @@ kotlin { compilerOptions { jvmTarget.set(JvmTarget.JVM_17) } }
 dependencies {
     api(project(":navigation-fragments"))
     implementation("androidx.startup:startup-runtime:1.2.0")
-    implementation("androidx.media3:media3-exoplayer:1.11.1")
+    implementation("androidx.media3:media3-exoplayer:1.11.2")
     kapt(project(":native-elements-compiler"))
     testImplementation("androidx.test:core:1.7.0")
     testImplementation("junit:junit:4.13.2")

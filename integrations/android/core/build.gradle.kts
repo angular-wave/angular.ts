@@ -106,7 +106,7 @@ dependencies {
 
     // Exported AndroidX dependencies
     api("androidx.appcompat:appcompat:1.8.0")
-    api("androidx.core:core-ktx:1.19.1")
+    api("androidx.core:core-ktx:1.20.0")
     api("androidx.webkit:webkit:1.18.0")
 
     // Tests

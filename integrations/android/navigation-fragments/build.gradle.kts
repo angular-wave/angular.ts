@@ -110,8 +110,8 @@ dependencies {
     implementation("androidx.compose.ui:ui-tooling-preview")
 
     // Exported AndroidX dependencies
-    api("androidx.activity:activity-ktx:1.13.0")
-    api("androidx.fragment:fragment-ktx:1.9.1")
+    api("androidx.activity:activity-ktx:1.13.1")
+    api("androidx.fragment:fragment-ktx:1.9.2")
     api("androidx.navigation:navigation-fragment-ktx:2.10.2")
     api("androidx.navigation:navigation-ui-ktx:2.10.2")
 

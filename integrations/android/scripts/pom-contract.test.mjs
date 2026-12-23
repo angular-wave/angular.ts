@@ -30,7 +30,7 @@ const mediaDependencies = (version = "0.35.1") => [
     "compile",
   ),
   dependency("androidx.startup", "startup-runtime", "1.2.0", "runtime"),
-  dependency("androidx.media3", "media3-exoplayer", "1.11.1", "runtime"),
+  dependency("androidx.media3", "media3-exoplayer", "1.11.2", "runtime"),
 ];
 
 const media = {
