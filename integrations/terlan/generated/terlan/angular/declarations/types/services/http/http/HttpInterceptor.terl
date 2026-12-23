@@ -1,8 +1,11 @@
+import std.js.{Promise, Unknown}.
+import terlan.angular.declarations.types.services.http.http.{HttpRequestConfig, HttpResponse}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface HttpInterceptor
  */
 module terlan.angular.declarations.types.services.http.http.HttpInterceptor.
-
-import type std.js.{Promise, Unknown}.
-import type terlan.angular.declarations.types.services.http.http.{HttpRequestConfig, HttpResponse}.
 
 /**
  * Interceptor hooks registered through app-level `$http` configuration.
@@ -26,23 +26,23 @@ pub opaque type HttpInterceptor.
 /**
  * Inspect or replace the request config before transport.
  */
-pub (receiver: HttpInterceptor) request(config: HttpRequestConfig): Promise[HttpRequestConfig] | HttpRequestConfig ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpInterceptor) request(config: HttpRequestConfig): Promise[HttpRequestConfig] | HttpRequestConfig.
 
 /**
  * Recover from a previous request interceptor failure.
  */
-pub (receiver: HttpInterceptor) request_error(rejection: Unknown): Promise[HttpRequestConfig] | HttpRequestConfig ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpInterceptor) request_error(rejection: Unknown): Promise[HttpRequestConfig] | HttpRequestConfig.
 
 /**
  * Inspect or replace a successful response.
  */
-pub (receiver: HttpInterceptor) response[T](response: HttpResponse[T]): Promise[HttpResponse[T]] | HttpResponse[T] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpInterceptor) response[T](response: HttpResponse[T]): Promise[HttpResponse[T]] | HttpResponse[T].
 
 /**
  * Recover from a rejected request, including transport, HTTP, transform, and interceptor failures.
  */
-pub (receiver: HttpInterceptor) response_error[T](rejection: Unknown): Promise[HttpResponse[T]] | HttpResponse[T] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpInterceptor) response_error[T](rejection: Unknown): Promise[HttpResponse[T]] | HttpResponse[T].

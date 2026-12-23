@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{ReadonlyArray}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,20 +16,16 @@
  */
 module terlan.angular.Function.
 
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{ReadonlyArray}.
-
 pub opaque type Function.
 
-pub (receiver: Function) inject(): Option[ReadonlyArray[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Function) inject(): Option[ReadonlyArray[JsString]].
 
-pub (receiver: Function) nonscope(): Option[Bool | ReadonlyArray[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Function) nonscope(): Option[Bool | ReadonlyArray[JsString]].
 
+@compiler.intrinsic
 pub construct(
     inject: Option[ReadonlyArray[JsString]],
     nonscope: Option[Bool | ReadonlyArray[JsString]],
-): Function ->
-    native.
+): Function.

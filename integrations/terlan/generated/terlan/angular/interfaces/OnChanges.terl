@@ -1,8 +1,11 @@
+import std.core.{Unit}.
+import terlan.angular.interfaces.{OnChangesObject}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface OnChanges
  */
 module terlan.angular.interfaces.OnChanges.
-
-import type std.core.{Unit}.
-import type terlan.angular.interfaces.{OnChangesObject}.
 
 /**
  * Interface for the onChanges lifecycle hook
@@ -27,11 +27,11 @@ pub opaque type OnChanges.
  * { currentValue, firstChange }. Use this hook to trigger updates within a component such as
  * cloning the bound value to prevent accidental mutation of the outer value.
  */
-pub (receiver: OnChanges) on_changes(on_changes_obj: OnChangesObject): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: OnChanges) on_changes(on_changes_obj: OnChangesObject): Unit.
 
+@compiler.intrinsic
 pub with_members[BindingTarget](
     binding_target: BindingTarget,
     on_changes: (OnChangesObject) -> Unit,
-): BindingTarget ->
-    native.
+): BindingTarget.

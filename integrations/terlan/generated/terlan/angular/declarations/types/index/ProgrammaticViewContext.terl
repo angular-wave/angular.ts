@@ -1,8 +1,10 @@
+import std.core.{Unit}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,43 +14,41 @@
  */
 module terlan.angular.declarations.types.index.ProgrammaticViewContext.
 
-import type std.core.{Unit}.
-
 pub type ProgrammaticViewContext[TController, TRequired, TScope, TElement] =
       terlan.angular.interfaces.ProgrammaticViewContext[TController, TRequired, TScope, TElement].
 
 /**
  * Controller associated with the view.
  */
-pub (receiver: ProgrammaticViewContext[TController, TRequired, TScope, TElement]) controller(): TController ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewContext[TController, TRequired, TScope, TElement]) controller(): TController.
 
 /**
  * Controllers resolved through a directive's require declaration.
  */
-pub (receiver: ProgrammaticViewContext[TController, TRequired, TScope, TElement]) required(): TRequired ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewContext[TController, TRequired, TScope, TElement]) required(): TRequired.
 
 /**
  * Scope that owns the generated DOM and reactive readers.
  */
-pub (receiver: ProgrammaticViewContext[TController, TRequired, TScope, TElement]) scope(): TScope ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewContext[TController, TRequired, TScope, TElement]) scope(): TScope.
 
 /**
  * Native host element matched by the component or directive.
  */
-pub (receiver: ProgrammaticViewContext[TController, TRequired, TScope, TElement]) host(): TElement ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewContext[TController, TRequired, TScope, TElement]) host(): TElement.
 
 /**
  * Transclusion function, when transclusion is enabled.
  */
-pub (receiver: ProgrammaticViewContext[TController, TRequired, TScope, TElement]) transclude(): std.core.Option[terlan.angular.ng.TranscludeFn] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewContext[TController, TRequired, TScope, TElement]) transclude(): std.core.Option[terlan.angular.ng.TranscludeFn].
 
 /**
  * Registers cleanup and returns a cancellation function.
  */
-pub (receiver: ProgrammaticViewContext[TController, TRequired, TScope, TElement]) on_destroy(): ((() -> Unit) -> (() -> Unit)) ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewContext[TController, TRequired, TScope, TElement]) on_destroy(): ((() -> Unit) -> (() -> Unit)).

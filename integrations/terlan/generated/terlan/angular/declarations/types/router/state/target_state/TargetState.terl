@@ -1,8 +1,14 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.router.params.interface.{RawParams}.
+import terlan.angular.declarations.types.router.state.interface.{StateOrName}.
+import terlan.angular.declarations.types.router.transition.interface.{TransitionOptions}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,12 +17,6 @@
  * @source-interface TargetState
  */
 module terlan.angular.declarations.types.router.state.target_state.TargetState.
-
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.router.params.interface.{RawParams}.
-import type terlan.angular.declarations.types.router.state.interface.{StateOrName}.
-import type terlan.angular.declarations.types.router.transition.interface.{TransitionOptions}.
 
 /**
  * Encapsulate the target (destination) state/params/options of a [[Transition]].
@@ -52,53 +52,53 @@ pub opaque type TargetState.
 /**
  * The name of the state this object targets
  */
-pub (receiver: TargetState) name(): StateOrName ->
-    native.
+@compiler.intrinsic
+pub (receiver: TargetState) name(): StateOrName.
 
 /**
  * The identifier used when creating this TargetState
  */
-pub (receiver: TargetState) identifier(): StateOrName ->
-    native.
+@compiler.intrinsic
+pub (receiver: TargetState) identifier(): StateOrName.
 
 /**
  * The target parameter values
  */
-pub (receiver: TargetState) params(): RawParams ->
-    native.
+@compiler.intrinsic
+pub (receiver: TargetState) params(): RawParams.
 
 /**
  * The internal state declaration (if it was found)
  */
-pub (receiver: TargetState) state(): Option[terlan.angular.declarations.types.router.state.interface.StateDeclaration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: TargetState) state(): Option[terlan.angular.declarations.types.router.state.interface.StateDeclaration].
 
 /**
  * The target options
  */
-pub (receiver: TargetState) options(): TransitionOptions ->
-    native.
+@compiler.intrinsic
+pub (receiver: TargetState) options(): TransitionOptions.
 
 /**
  * True if the target state was found
  */
-pub (receiver: TargetState) exists(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: TargetState) exists(): Bool.
 
 /**
  * True if the object is valid
  */
-pub (receiver: TargetState) valid(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: TargetState) valid(): Bool.
 
 /**
  * If the object is invalid, returns the reason why
  */
-pub (receiver: TargetState) error(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: TargetState) error(): Option[JsString].
 
-pub (receiver: TargetState) to_string(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: TargetState) to_string(): JsString.
 
 /**
  * Returns a copy of this TargetState which targets a different state.
@@ -107,10 +107,10 @@ pub (receiver: TargetState) to_string(): JsString ->
  * @param {StateOrName} state The new state that should be targeted
  * @returns {TargetState} A new TargetState instance which targets the desired state
  */
+@compiler.intrinsic
 pub (receiver: TargetState) with_state(
     state: StateOrName,
-): terlan.angular.declarations.types.router.state.target_state.TargetState ->
-    native.
+): terlan.angular.declarations.types.router.state.target_state.TargetState.
 
 /**
  * Returns a copy of this TargetState, using the specified parameter values.
@@ -120,11 +120,11 @@ pub (receiver: TargetState) with_state(
  *                When true the parameter values will be used instead of the current values.
  * @returns {TargetState} A new TargetState instance which targets the same state with the desired parameters
  */
+@compiler.intrinsic
 pub (receiver: TargetState) with_params(
     params: RawParams,
     replace: Option[Bool],
-): terlan.angular.declarations.types.router.state.target_state.TargetState ->
-    native.
+): terlan.angular.declarations.types.router.state.target_state.TargetState.
 
 /**
  * Returns a copy of this TargetState, using the specified Transition Options.
@@ -134,11 +134,11 @@ pub (receiver: TargetState) with_params(
  *                When true the options will be used instead of the current options.
  * @returns {TargetState} A new TargetState instance which targets the same state with the desired options
  */
+@compiler.intrinsic
 pub (receiver: TargetState) with_options(
     options: TransitionOptions,
     replace: Option[Bool],
-): terlan.angular.declarations.types.router.state.target_state.TargetState ->
-    native.
+): terlan.angular.declarations.types.router.state.target_state.TargetState.
 
 /**
  * Returns a copy of this TargetState, using the specified parameter values.
@@ -148,10 +148,10 @@ pub (receiver: TargetState) with_options(
  *                When true the parameter values will be used instead of the current values.
  * @returns {TargetState} A new TargetState instance which targets the same state with the desired parameters
  */
+@compiler.intrinsic
 pub (receiver: TargetState) with_params_without_replace(
     params: RawParams,
-): terlan.angular.declarations.types.router.state.target_state.TargetState ->
-    native.
+): terlan.angular.declarations.types.router.state.target_state.TargetState.
 
 /**
  * Returns a copy of this TargetState, using the specified Transition Options.
@@ -161,7 +161,7 @@ pub (receiver: TargetState) with_params_without_replace(
  *                When true the options will be used instead of the current options.
  * @returns {TargetState} A new TargetState instance which targets the same state with the desired options
  */
+@compiler.intrinsic
 pub (receiver: TargetState) with_options_without_replace(
     options: TransitionOptions,
-): terlan.angular.declarations.types.router.state.target_state.TargetState ->
-    native.
+): terlan.angular.declarations.types.router.state.target_state.TargetState.

@@ -1,8 +1,15 @@
+import std.core.{Option}.
+import std.js.Dom.{CustomElementConstructor, HTMLElement}.
+import std.js.Record.{ObjectLike}.
+import std.js.String.{JsString}.
+import std.js.{Intersection}.
+import terlan.angular.ng.{Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,57 +19,50 @@
  */
 module terlan.angular.ng.WebComponentService.
 
-import type std.core.{Option}.
-import type std.js.Dom.{CustomElementConstructor, HTMLElement}.
-import type std.js.Record.{ObjectLike}.
-import type std.js.String.{JsString}.
-import type std.js.{Intersection}.
-import type terlan.angular.ng.{Scope}.
-
 pub type WebComponentService =
       terlan.angular.declarations.types.services.web_component.web_component.WebComponentService.
 
 /**
  * Define an options-backed application host custom element.
  */
-pub (receiver: WebComponentService) define_app_component[T](
+@compiler.intrinsic
+pub (receiver: WebComponentService) define_app_component[T: ObjectLike[T]](
     name: JsString,
     options: terlan.angular.declarations.types.services.web_component.web_component.AppComponentOptions[T],
-)[ObjectLike[T]]: CustomElementConstructor ->
-    native.
+): CustomElementConstructor.
 
 /**
  * Define a native custom element backed by an AngularTS child scope.
  */
-pub (receiver: WebComponentService) define_element[T](
+@compiler.intrinsic
+pub (receiver: WebComponentService) define_element[T: ObjectLike[T]](
     name: JsString,
     element_class: terlan.angular.declarations.types.services.web_component.web_component.ScopeElementConstructor[T],
-)[ObjectLike[T]]: CustomElementConstructor ->
-    native.
+): CustomElementConstructor.
 
 /**
  * Create and attach a normal AngularTS child scope for a custom element.
  */
-pub (receiver: WebComponentService) create_element_scope[T](
+@compiler.intrinsic
+pub (receiver: WebComponentService) create_element_scope[T: ObjectLike[T]](
     host: HTMLElement,
     initial_state: Option[T],
     options: Option[terlan.angular.declarations.types.services.web_component.web_component.ElementScopeOptions],
-)[ObjectLike[T]]: Intersection[Scope, T] ->
-    native.
+): Intersection[Scope, T].
 
 /**
  * Create and attach a normal AngularTS child scope for a custom element.
  */
-pub (receiver: WebComponentService) create_element_scope_without_options[T](
+@compiler.intrinsic
+pub (receiver: WebComponentService) create_element_scope_without_options[T: ObjectLike[T]](
     host: HTMLElement,
     initial_state: Option[T],
-)[ObjectLike[T]]: Intersection[Scope, T] ->
-    native.
+): Intersection[Scope, T].
 
 /**
  * Create and attach a normal AngularTS child scope for a custom element.
  */
-pub (receiver: WebComponentService) create_element_scope_without_initial_state_and_options[T](
+@compiler.intrinsic
+pub (receiver: WebComponentService) create_element_scope_without_initial_state_and_options[T: ObjectLike[T]](
     host: HTMLElement,
-)[ObjectLike[T]]: Intersection[Scope, T] ->
-    native.
+): Intersection[Scope, T].

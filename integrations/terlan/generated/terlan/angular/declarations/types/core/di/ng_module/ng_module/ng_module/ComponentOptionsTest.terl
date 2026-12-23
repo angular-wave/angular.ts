@@ -1,8 +1,17 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, NeverArguments, UndefinedOr, VariadicConstructorOf, VariadicFunction}.
+import std.js.String.{JsString}.
+import std.js.{Record}.
+import terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.ComponentOptions.
+import terlan.angular.interfaces.{AnnotatedFactory, ControllerConstructor}.
+import terlan.angular.ng.{Controller}.
+import terlan.angular.tuples.{RestTail}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,15 +20,6 @@
  * @source-interface NgModule.component.options
  */
 module terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.ComponentOptionsTest.
-
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, NeverArguments, UndefinedOr, VariadicConstructorOf, VariadicFunction}.
-import type std.js.String.{JsString}.
-import type std.js.{Record}.
-import type terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.ComponentOptions.
-import type terlan.angular.interfaces.{AnnotatedFactory, ControllerConstructor}.
-import type terlan.angular.ng.{Controller}.
-import type terlan.angular.tuples.{RestTail}.
 
 pub from_view_typechecks(
     controller: Option[VariadicConstructorOf[AnyArguments, Controller] | VariadicFunction[AnyArguments, UndefinedOr[Controller]] | JsString | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[Controller]] | VariadicFunction[AnyArguments, Controller]] | RestTail[JsString, ControllerConstructor[Controller]]],

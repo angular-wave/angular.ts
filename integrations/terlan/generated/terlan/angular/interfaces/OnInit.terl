@@ -1,8 +1,10 @@
+import std.core.{Unit}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface OnInit
  */
 module terlan.angular.interfaces.OnInit.
-
-import type std.core.{Unit}.
 
 /**
  * Interface for the onInit lifecycle hook
@@ -25,8 +25,8 @@ pub opaque type OnInit.
  * initialized (and before the pre & post linking functions for the directives on this element). This is a good
  * place to put initialization code for your controller.
  */
-pub (receiver: OnInit) on_init(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: OnInit) on_init(): Unit.
 
-pub with_members[BindingTarget](binding_target: BindingTarget, on_init: () -> Unit): BindingTarget ->
-    native.
+@compiler.intrinsic
+pub with_members[BindingTarget](binding_target: BindingTarget, on_init: () -> Unit): BindingTarget.

@@ -1,8 +1,15 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
+import std.js.Record.{FieldType}.
+import std.js.{ReadonlyArray}.
+import terlan.angular.declarations.types.services.workflow.workflow.{WorkflowFailureContext, WorkflowLifecycleContext, WorkflowLifecycleTarget, WorkflowSuccessContext}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,71 +19,64 @@
  */
 module terlan.angular.declarations.types.services.workflow.workflow.WorkflowCommandDefinition.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
-import type std.js.Record.{FieldType}.
-import type std.js.{ReadonlyArray}.
-import type terlan.angular.declarations.types.services.workflow.workflow.{WorkflowFailureContext, WorkflowLifecycleContext, WorkflowLifecycleTarget, WorkflowSuccessContext}.
-
 pub opaque type WorkflowCommandDefinition[TContract, TCommand].
 
-pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) from_[TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}, TCommand => {input: std.js.Unknown, output: std.js.Unknown}]()[FieldType[TContract, Atom["state"], TFieldValue]]: TFieldValue | ReadonlyArray[TFieldValue] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) from_[TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["state"], TFieldValue], TCommand => {input: std.js.Unknown, output: std.js.Unknown}](): TFieldValue | ReadonlyArray[TFieldValue].
 
-pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) pending[TFieldValue, TFieldValue_, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}, TCommand => {input: std.js.Unknown, output: std.js.Unknown}]()[FieldType[TContract, Atom["state"], TFieldValue], FieldType[TCommand, Atom["input"], TFieldValue_]]: WorkflowLifecycleTarget[TFieldValue, WorkflowLifecycleContext[TContract, TFieldValue_]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) pending[TFieldValue, TFieldValue_, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["state"], TFieldValue], TCommand => {input: std.js.Unknown, output: std.js.Unknown}: FieldType[TCommand, Atom["input"], TFieldValue_]](): WorkflowLifecycleTarget[TFieldValue, WorkflowLifecycleContext[TContract, TFieldValue_]].
 
-pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) execute(): Option[terlan.angular.declarations.types.services.workflow.workflow.WorkflowCommand[TContract, TCommand]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) execute(): Option[terlan.angular.declarations.types.services.workflow.workflow.WorkflowCommand[TContract, TCommand]].
 
-pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) success[TFieldValue, TFieldValue_, TFieldValue__, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}, TCommand => {input: std.js.Unknown, output: std.js.Unknown}]()[FieldType[TContract, Atom["state"], TFieldValue], FieldType[TCommand, Atom["input"], TFieldValue_], FieldType[TCommand, Atom["output"], TFieldValue__]]: WorkflowLifecycleTarget[TFieldValue, WorkflowSuccessContext[TContract, TFieldValue_, TFieldValue__]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) success[TFieldValue, TFieldValue_, TFieldValue__, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["state"], TFieldValue], TCommand => {input: std.js.Unknown, output: std.js.Unknown}: FieldType[TCommand, Atom["input"], TFieldValue_] + FieldType[TCommand, Atom["output"], TFieldValue__]](): WorkflowLifecycleTarget[TFieldValue, WorkflowSuccessContext[TContract, TFieldValue_, TFieldValue__]].
 
-pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) failure[TFieldValue, TFieldValue_, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}, TCommand => {input: std.js.Unknown, output: std.js.Unknown}]()[FieldType[TContract, Atom["state"], TFieldValue], FieldType[TCommand, Atom["input"], TFieldValue_]]: WorkflowLifecycleTarget[TFieldValue, WorkflowFailureContext[TContract, TFieldValue_]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) failure[TFieldValue, TFieldValue_, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["state"], TFieldValue], TCommand => {input: std.js.Unknown, output: std.js.Unknown}: FieldType[TCommand, Atom["input"], TFieldValue_]](): WorkflowLifecycleTarget[TFieldValue, WorkflowFailureContext[TContract, TFieldValue_]].
 
-pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) cancelled[TFieldValue, TFieldValue_, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}, TCommand => {input: std.js.Unknown, output: std.js.Unknown}]()[FieldType[TContract, Atom["state"], TFieldValue], FieldType[TCommand, Atom["input"], TFieldValue_]]: Option[WorkflowLifecycleTarget[TFieldValue, WorkflowFailureContext[TContract, TFieldValue_]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) cancelled[TFieldValue, TFieldValue_, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["state"], TFieldValue], TCommand => {input: std.js.Unknown, output: std.js.Unknown}: FieldType[TCommand, Atom["input"], TFieldValue_]](): Option[WorkflowLifecycleTarget[TFieldValue, WorkflowFailureContext[TContract, TFieldValue_]]].
 
-pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) timeout[TFieldValue, TFieldValue_, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}, TCommand => {input: std.js.Unknown, output: std.js.Unknown}]()[FieldType[TContract, Atom["state"], TFieldValue], FieldType[TCommand, Atom["input"], TFieldValue_]]: Option[WorkflowLifecycleTarget[TFieldValue, WorkflowFailureContext[TContract, TFieldValue_]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) timeout[TFieldValue, TFieldValue_, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["state"], TFieldValue], TCommand => {input: std.js.Unknown, output: std.js.Unknown}: FieldType[TCommand, Atom["input"], TFieldValue_]](): Option[WorkflowLifecycleTarget[TFieldValue, WorkflowFailureContext[TContract, TFieldValue_]]].
 
-pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) concurrency(): Option[terlan.angular.declarations.types.services.workflow.workflow.WorkflowConcurrencyMode] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) concurrency(): Option[terlan.angular.declarations.types.services.workflow.workflow.WorkflowConcurrencyMode].
 
-pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) command_timeout(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) command_timeout(): Option[JsNumber].
 
-pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) retry(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) retry(): Option[JsNumber].
 
-pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) set_from_[TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}, TCommand => {input: std.js.Unknown, output: std.js.Unknown}](
+@compiler.intrinsic
+pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) set_from_[TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["state"], TFieldValue], TCommand => {input: std.js.Unknown, output: std.js.Unknown}](
     value: TFieldValue | ReadonlyArray[TFieldValue],
-)[FieldType[TContract, Atom["state"], TFieldValue]]: Unit ->
-    native.
+): Unit.
 
-pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) set_pending[TFieldValue, TFieldValue_, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}, TCommand => {input: std.js.Unknown, output: std.js.Unknown}](
+@compiler.intrinsic
+pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) set_pending[TFieldValue, TFieldValue_, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["state"], TFieldValue], TCommand => {input: std.js.Unknown, output: std.js.Unknown}: FieldType[TCommand, Atom["input"], TFieldValue_]](
     value: WorkflowLifecycleTarget[TFieldValue, WorkflowLifecycleContext[TContract, TFieldValue_]],
-)[FieldType[TContract, Atom["state"], TFieldValue], FieldType[TCommand, Atom["input"], TFieldValue_]]: Unit ->
-    native.
+): Unit.
 
-pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) set_success[TFieldValue, TFieldValue_, TFieldValue__, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}, TCommand => {input: std.js.Unknown, output: std.js.Unknown}](
+@compiler.intrinsic
+pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) set_success[TFieldValue, TFieldValue_, TFieldValue__, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["state"], TFieldValue], TCommand => {input: std.js.Unknown, output: std.js.Unknown}: FieldType[TCommand, Atom["input"], TFieldValue_] + FieldType[TCommand, Atom["output"], TFieldValue__]](
     value: WorkflowLifecycleTarget[TFieldValue, WorkflowSuccessContext[TContract, TFieldValue_, TFieldValue__]],
-)[FieldType[TContract, Atom["state"], TFieldValue], FieldType[TCommand, Atom["input"], TFieldValue_], FieldType[TCommand, Atom["output"], TFieldValue__]]: Unit ->
-    native.
+): Unit.
 
-pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) set_failure[TFieldValue, TFieldValue_, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}, TCommand => {input: std.js.Unknown, output: std.js.Unknown}](
+@compiler.intrinsic
+pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) set_failure[TFieldValue, TFieldValue_, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["state"], TFieldValue], TCommand => {input: std.js.Unknown, output: std.js.Unknown}: FieldType[TCommand, Atom["input"], TFieldValue_]](
     value: WorkflowLifecycleTarget[TFieldValue, WorkflowFailureContext[TContract, TFieldValue_]],
-)[FieldType[TContract, Atom["state"], TFieldValue], FieldType[TCommand, Atom["input"], TFieldValue_]]: Unit ->
-    native.
+): Unit.
 
-pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) set_cancelled[TFieldValue, TFieldValue_, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}, TCommand => {input: std.js.Unknown, output: std.js.Unknown}](
+@compiler.intrinsic
+pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) set_cancelled[TFieldValue, TFieldValue_, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["state"], TFieldValue], TCommand => {input: std.js.Unknown, output: std.js.Unknown}: FieldType[TCommand, Atom["input"], TFieldValue_]](
     value: Option[WorkflowLifecycleTarget[TFieldValue, WorkflowFailureContext[TContract, TFieldValue_]]],
-)[FieldType[TContract, Atom["state"], TFieldValue], FieldType[TCommand, Atom["input"], TFieldValue_]]: Unit ->
-    native.
+): Unit.
 
-pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) set_timeout[TFieldValue, TFieldValue_, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}, TCommand => {input: std.js.Unknown, output: std.js.Unknown}](
+@compiler.intrinsic
+pub (receiver: WorkflowCommandDefinition[TContract, TCommand]) set_timeout[TFieldValue, TFieldValue_, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["state"], TFieldValue], TCommand => {input: std.js.Unknown, output: std.js.Unknown}: FieldType[TCommand, Atom["input"], TFieldValue_]](
     value: Option[WorkflowLifecycleTarget[TFieldValue, WorkflowFailureContext[TContract, TFieldValue_]]],
-)[FieldType[TContract, Atom["state"], TFieldValue], FieldType[TCommand, Atom["input"], TFieldValue_]]: Unit ->
-    native.
+): Unit.

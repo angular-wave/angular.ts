@@ -1,8 +1,11 @@
+import std.js.Record.{ReadonlyField}.
+import terlan.angular.records.{EmptyRecord}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,59 +15,56 @@
  */
 module terlan.angular.ng.NativeCapabilityEventMap.
 
-import type std.js.Record.{ReadonlyField}.
-import type terlan.angular.records.{EmptyRecord}.
-
 pub type NativeCapabilityEventMap =
       terlan.angular.declarations.types.runtime.native_capabilities.NativeCapabilityEventMap.
 
-pub (receiver: NativeCapabilityEventMap) navigation(): {change: ReadonlyField[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeNavigationChange]} ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityEventMap) navigation(): {change: ReadonlyField[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeNavigationChange]}.
 
-pub (receiver: NativeCapabilityEventMap) platform(): EmptyRecord ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityEventMap) platform(): EmptyRecord.
 
-pub (receiver: NativeCapabilityEventMap) permissions(): EmptyRecord ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityEventMap) permissions(): EmptyRecord.
 
-pub (receiver: NativeCapabilityEventMap) clipboard(): EmptyRecord ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityEventMap) clipboard(): EmptyRecord.
 
-pub (receiver: NativeCapabilityEventMap) sharing(): EmptyRecord ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityEventMap) sharing(): EmptyRecord.
 
-pub (receiver: NativeCapabilityEventMap) intents(): EmptyRecord ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityEventMap) intents(): EmptyRecord.
 
-pub (receiver: NativeCapabilityEventMap) haptics(): EmptyRecord ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityEventMap) haptics(): EmptyRecord.
 
-pub (receiver: NativeCapabilityEventMap) connectivity(): {change: ReadonlyField[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeConnectivityStatus]} ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityEventMap) connectivity(): {change: ReadonlyField[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeConnectivityStatus]}.
 
-pub (receiver: NativeCapabilityEventMap) lifecycle(): {change: ReadonlyField[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeLifecycleStatus]} ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityEventMap) lifecycle(): {change: ReadonlyField[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeLifecycleStatus]}.
 
-pub (receiver: NativeCapabilityEventMap) window(): {change: ReadonlyField[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeWindowStatus]} ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityEventMap) window(): {change: ReadonlyField[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeWindowStatus]}.
 
-pub (receiver: NativeCapabilityEventMap) notifications(): EmptyRecord ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityEventMap) notifications(): EmptyRecord.
 
-pub (receiver: NativeCapabilityEventMap) geolocation(): EmptyRecord ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityEventMap) geolocation(): EmptyRecord.
 
-pub (receiver: NativeCapabilityEventMap) biometrics(): EmptyRecord ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityEventMap) biometrics(): EmptyRecord.
 
-pub (receiver: NativeCapabilityEventMap) camera(): EmptyRecord ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityEventMap) camera(): EmptyRecord.
 
-pub (receiver: NativeCapabilityEventMap) files(): {progress: ReadonlyField[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeFileUploadProgress]} ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityEventMap) files(): {progress: ReadonlyField[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeFileUploadProgress]}.
 
-pub (receiver: NativeCapabilityEventMap) credentials(): EmptyRecord ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityEventMap) credentials(): EmptyRecord.
 
-pub (receiver: NativeCapabilityEventMap) media(): EmptyRecord ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityEventMap) media(): EmptyRecord.

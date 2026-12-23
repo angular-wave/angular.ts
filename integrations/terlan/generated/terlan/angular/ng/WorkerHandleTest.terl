@@ -1,8 +1,15 @@
+import std.core.{Option, Unit}.
+import std.js.Record.{StringKeyed}.
+import std.js.{Promise}.
+import terlan.angular.declarations.types.core.app_context.app_context.{ModelSyncTarget}.
+import terlan.angular.declarations.types.services.worker.worker.{WorkerError}.
+import terlan.angular.ng.WorkerHandle.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,13 +18,6 @@
  * @source-interface WorkerHandle
  */
 module terlan.angular.ng.WorkerHandleTest.
-
-import type std.core.{Option, Unit}.
-import type std.js.Record.{StringKeyed}.
-import type std.js.{Promise}.
-import type terlan.angular.declarations.types.core.app_context.app_context.{ModelSyncTarget}.
-import type terlan.angular.declarations.types.services.worker.worker.{WorkerError}.
-import type terlan.angular.ng.WorkerHandle.
 
 pub status_typechecks[TSend, TReceive](
     receiver: WorkerHandle[TSend, TReceive],
@@ -46,10 +46,10 @@ pub request_typechecks[TSend, TReceive](
 ): Promise[TReceive] ->
     receiver.request(message, options).
 
-pub model_typechecks[TSend, TReceive, T](
+pub model_typechecks[TSend, TReceive, T: StringKeyed[T]](
     receiver: WorkerHandle[TSend, TReceive],
     channel: Option[std.js.String.JsString],
-)[StringKeyed[T]]: ModelSyncTarget[T] ->
+): ModelSyncTarget[T] ->
     terlan.angular.ng.WorkerHandle.model[T](receiver, channel).
 
 pub on_message_typechecks[TSend, TReceive](
@@ -82,7 +82,7 @@ pub request_without_options_typechecks[TSend, TReceive](
 ): Promise[TReceive] ->
     receiver.request_without_options(message).
 
-pub model_without_channel_typechecks[TSend, TReceive, T](
+pub model_without_channel_typechecks[TSend, TReceive, T: StringKeyed[T]](
     receiver: WorkerHandle[TSend, TReceive],
-)[StringKeyed[T]]: ModelSyncTarget[T] ->
+): ModelSyncTarget[T] ->
     terlan.angular.ng.WorkerHandle.model_without_channel[T](receiver).

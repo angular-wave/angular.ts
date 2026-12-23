@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.Dom.{Node}.
+import std.js.{Unknown}.
+import terlan.angular.interfaces.TemplateLinkingFunction.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface TemplateLinkingFunction
  */
 module terlan.angular.interfaces.TemplateLinkingFunctionTest.
-
-import type std.core.{Option}.
-import type std.js.Dom.{Node}.
-import type std.js.{Unknown}.
-import type terlan.angular.interfaces.TemplateLinkingFunction.
 
 pub call_typechecks(
     receiver: TemplateLinkingFunction,

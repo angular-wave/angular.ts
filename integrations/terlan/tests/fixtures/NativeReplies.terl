@@ -1,11 +1,11 @@
 module probe.NativeReplies.
 
 import std.core.Option.{None, Some}.
-import type std.core.Option.{Option}.
-import type std.js.Promise.{Promise}.
-import type std.js.String.{Literal}.
-import type terlan.angular.ng.{NativeCallOptions, NativeConnectivityStatus, NativeService, NativeWindowStatus}.
-import type terlan.angular.ng.{NativeNavigationRouteParameters, NativeNavigationRouteResult}.
+import std.core.Option.{Option}.
+import std.js.Promise.{Promise}.
+import std.js.String.{Literal}.
+import terlan.angular.ng.{NativeCallOptions, NativeConnectivityStatus, NativeService, NativeWindowStatus}.
+import terlan.angular.ng.{NativeNavigationRouteParameters, NativeNavigationRouteResult}.
 
 type Target = Literal[Atom["connectivity"]] | Literal[Atom["window"]].
 type Method = Literal[Atom["status"]] | Literal[Atom["watch"]].

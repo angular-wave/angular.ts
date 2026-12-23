@@ -1,8 +1,15 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.router.state.interface.{StateDeclaration}.
+import terlan.angular.declarations.types.router.state.state_object.{StateObject}.
+import terlan.angular.literals.{TransitionOptionsLocation}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,13 +18,6 @@
  * @source-interface TransitionOptions
  */
 module terlan.angular.declarations.types.router.transition.transition.TransitionOptions.
-
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.router.state.interface.{StateDeclaration}.
-import type terlan.angular.declarations.types.router.state.state_object.{StateObject}.
-import type terlan.angular.literals.{TransitionOptionsLocation}.
 
 pub type TransitionOptions = terlan.angular.declarations.types.router.transition.interface.TransitionOptions.
 
@@ -30,15 +30,15 @@ pub type TransitionOptions = terlan.angular.declarations.types.router.transition
  *
  * @default `true`
  */
-pub (receiver: TransitionOptions) location(): Option[Bool | TransitionOptionsLocation] ->
-    native.
+@compiler.intrinsic
+pub (receiver: TransitionOptions) location(): Option[Bool | TransitionOptionsLocation].
 
 /**
  * When transitioning to relative path (e.g '`^`'), this option defines which state to be relative from.
  * @default `$state.current`
  */
-pub (receiver: TransitionOptions) relative(): Option[JsString | StateDeclaration | StateObject] ->
-    native.
+@compiler.intrinsic
+pub (receiver: TransitionOptions) relative(): Option[JsString | StateDeclaration | StateObject].
 
 /**
  * This option sets whether or not the transition's parameter values should be inherited from
@@ -49,8 +49,8 @@ pub (receiver: TransitionOptions) relative(): Option[JsString | StateDeclaration
  *
  * @default `true`
  */
-pub (receiver: TransitionOptions) inherit(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: TransitionOptions) inherit(): Option[Bool].
 
 /**
  * This option may be used to force states which are currently active to reload.
@@ -72,25 +72,25 @@ pub (receiver: TransitionOptions) inherit(): Option[Bool] ->
  *
  * @default `false`
  */
-pub (receiver: TransitionOptions) reload(): Option[Bool | JsString | StateDeclaration | StateObject] ->
-    native.
+@compiler.intrinsic
+pub (receiver: TransitionOptions) reload(): Option[Bool | JsString | StateDeclaration | StateObject].
 
+@compiler.intrinsic
 pub construct(
     location: Option[Bool],
     relative: Option[JsString],
     inherit: Option[Bool],
     reload: Option[Bool | JsString],
-): TransitionOptions ->
-    native.
+): TransitionOptions.
 
-pub (receiver: TransitionOptions) set_location(value: Option[Bool | TransitionOptionsLocation]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: TransitionOptions) set_location(value: Option[Bool | TransitionOptionsLocation]): Unit.
 
-pub (receiver: TransitionOptions) set_relative(value: Option[JsString | StateDeclaration | StateObject]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: TransitionOptions) set_relative(value: Option[JsString | StateDeclaration | StateObject]): Unit.
 
-pub (receiver: TransitionOptions) set_inherit(value: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: TransitionOptions) set_inherit(value: Option[Bool]): Unit.
 
-pub (receiver: TransitionOptions) set_reload(value: Option[Bool | JsString | StateDeclaration | StateObject]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: TransitionOptions) set_reload(value: Option[Bool | JsString | StateDeclaration | StateObject]): Unit.

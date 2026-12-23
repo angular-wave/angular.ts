@@ -1,8 +1,13 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,34 +17,30 @@
  */
 module terlan.angular.declarations.types.core.compile.incremental_fragment.CompiledFragmentDiagnostics.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-
 pub opaque type CompiledFragmentDiagnostics.
 
-pub (receiver: CompiledFragmentDiagnostics) label(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentDiagnostics) label(): Option[JsString].
 
-pub (receiver: CompiledFragmentDiagnostics) source(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentDiagnostics) source(): Option[JsString].
 
-pub (receiver: CompiledFragmentDiagnostics) created_at_generation(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentDiagnostics) created_at_generation(): JsNumber.
 
-pub (receiver: CompiledFragmentDiagnostics) linked_at_generation(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentDiagnostics) linked_at_generation(): Option[JsNumber].
 
-pub (receiver: CompiledFragmentDiagnostics) disposed_at_generation(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentDiagnostics) disposed_at_generation(): Option[JsNumber].
 
-pub (receiver: CompiledFragmentDiagnostics) duplicate_link_attempts(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentDiagnostics) duplicate_link_attempts(): JsNumber.
 
-pub (receiver: CompiledFragmentDiagnostics) late_callbacks(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentDiagnostics) late_callbacks(): JsNumber.
 
+@compiler.intrinsic
 pub construct(
     label: Option[JsString],
     source: Option[JsString],
@@ -48,26 +49,25 @@ pub construct(
     disposed_at_generation: Option[JsNumber],
     duplicate_link_attempts: JsNumber,
     late_callbacks: JsNumber,
-): CompiledFragmentDiagnostics ->
-    native.
+): CompiledFragmentDiagnostics.
 
-pub (receiver: CompiledFragmentDiagnostics) set_label(value: Option[JsString]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentDiagnostics) set_label(value: Option[JsString]): Unit.
 
-pub (receiver: CompiledFragmentDiagnostics) set_source(value: Option[JsString]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentDiagnostics) set_source(value: Option[JsString]): Unit.
 
-pub (receiver: CompiledFragmentDiagnostics) set_created_at_generation(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentDiagnostics) set_created_at_generation(value: JsNumber): Unit.
 
-pub (receiver: CompiledFragmentDiagnostics) set_linked_at_generation(value: Option[JsNumber]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentDiagnostics) set_linked_at_generation(value: Option[JsNumber]): Unit.
 
-pub (receiver: CompiledFragmentDiagnostics) set_disposed_at_generation(value: Option[JsNumber]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentDiagnostics) set_disposed_at_generation(value: Option[JsNumber]): Unit.
 
-pub (receiver: CompiledFragmentDiagnostics) set_duplicate_link_attempts(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentDiagnostics) set_duplicate_link_attempts(value: JsNumber): Unit.
 
-pub (receiver: CompiledFragmentDiagnostics) set_late_callbacks(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentDiagnostics) set_late_callbacks(value: JsNumber): Unit.

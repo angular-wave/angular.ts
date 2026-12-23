@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import terlan.angular.declarations.types.core.compile.binding_policy.{UrlPolicy}.
+import terlan.angular.declarations.types.core.compile.html_policy.{HtmlPolicy}.
+import terlan.angular.declarations.types.core.compile.script_policy.{ScriptPolicy, ScriptUrlPolicy}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,52 +17,48 @@
  */
 module terlan.angular.declarations.types.index.BindingPolicyConfig.
 
-import type std.core.{Option}.
-import type terlan.angular.declarations.types.core.compile.binding_policy.{UrlPolicy}.
-import type terlan.angular.declarations.types.core.compile.html_policy.{HtmlPolicy}.
-import type terlan.angular.declarations.types.core.compile.script_policy.{ScriptPolicy, ScriptUrlPolicy}.
-
 pub type BindingPolicyConfig = terlan.angular.declarations.types.core.compile.binding_policy.BindingPolicyConfig.
 
 /**
  * Sanitizes HTML strings or throws to reject them.
  */
-pub (receiver: BindingPolicyConfig) html_policy(): Option[HtmlPolicy] ->
-    native.
+@compiler.intrinsic
+pub (receiver: BindingPolicyConfig) html_policy(): Option[HtmlPolicy].
 
 /**
  * Validates link URLs. The default blocks dangerous schemes.
  */
-pub (receiver: BindingPolicyConfig) url_policy(): Option[UrlPolicy] ->
-    native.
+@compiler.intrinsic
+pub (receiver: BindingPolicyConfig) url_policy(): Option[UrlPolicy].
 
 /**
  * Validates media URLs, including each URL in `srcset`.
  */
-pub (receiver: BindingPolicyConfig) media_url_policy(): Option[UrlPolicy] ->
-    native.
+@compiler.intrinsic
+pub (receiver: BindingPolicyConfig) media_url_policy(): Option[UrlPolicy].
 
 /**
  * Validates resource URLs. The default permits same-origin resources.
  */
-pub (receiver: BindingPolicyConfig) resource_url_policy(): Option[UrlPolicy] ->
-    native.
+@compiler.intrinsic
+pub (receiver: BindingPolicyConfig) resource_url_policy(): Option[UrlPolicy].
 
 /**
  * Approves executable source. Nonempty strings are rejected by default.
  */
-pub (receiver: BindingPolicyConfig) script_policy(): Option[ScriptPolicy] ->
-    native.
+@compiler.intrinsic
+pub (receiver: BindingPolicyConfig) script_policy(): Option[ScriptPolicy].
 
 /**
  * Validates script-loading URLs. The default permits same-origin scripts.
  */
-pub (receiver: BindingPolicyConfig) script_url_policy(): Option[ScriptUrlPolicy] ->
-    native.
+@compiler.intrinsic
+pub (receiver: BindingPolicyConfig) script_url_policy(): Option[ScriptUrlPolicy].
 
-pub construct(): BindingPolicyConfig ->
-    native.
+@compiler.intrinsic
+pub construct(): BindingPolicyConfig.
 
+@compiler.intrinsic
 pub construct_2(
     html_policy: Option[HtmlPolicy],
     url_policy: Option[UrlPolicy],
@@ -65,5 +66,4 @@ pub construct_2(
     resource_url_policy: Option[UrlPolicy],
     script_policy: Option[ScriptPolicy],
     script_url_policy: Option[ScriptUrlPolicy],
-): BindingPolicyConfig ->
-    native.
+): BindingPolicyConfig.

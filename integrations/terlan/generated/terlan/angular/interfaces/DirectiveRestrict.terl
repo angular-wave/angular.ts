@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -20,17 +20,17 @@ pub opaque type DirectiveRestrict.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: DirectiveRestrict) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveRestrict) as_string(): std.js.String.JsString.
 
-pub a(): DirectiveRestrict ->
-    native.
+@compiler.intrinsic
+pub a(): DirectiveRestrict.
 
-pub ae(): DirectiveRestrict ->
-    native.
+@compiler.intrinsic
+pub ae(): DirectiveRestrict.
 
-pub e(): DirectiveRestrict ->
-    native.
+@compiler.intrinsic
+pub e(): DirectiveRestrict.
 
-pub ea(): DirectiveRestrict ->
-    native.
+@compiler.intrinsic
+pub ea(): DirectiveRestrict.

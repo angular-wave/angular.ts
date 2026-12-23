@@ -1,8 +1,17 @@
+import std.core.{Option, Unit}.
+import std.js.Record.{FieldType, NoRequiredFields, RawValue, RecordPropertyType, StringKey, StringKeyed}.
+import std.js.String.{JsString}.
+import std.js.{Promise}.
+import terlan.angular.declarations.types.router.params.interface.{RawParams}.
+import terlan.angular.declarations.types.router.state.interface.{HrefOptions, StateDeclaration, StateOrName, TransitionPromise}.
+import terlan.angular.declarations.types.router.state.target_state.{TargetState}.
+import terlan.angular.declarations.types.router.transition.interface.{TransitionOptions}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,306 +21,297 @@
  */
 module terlan.angular.declarations.types.router.state.state_service.StateService.
 
-import type std.core.{Option, Unit}.
-import type std.js.Record.{FieldType, NoRequiredFields, RawValue, RecordPropertyType, StringKey, StringKeyed}.
-import type std.js.String.{JsString}.
-import type std.js.{Promise}.
-import type terlan.angular.declarations.types.router.params.interface.{RawParams}.
-import type terlan.angular.declarations.types.router.state.interface.{HrefOptions, StateDeclaration, StateOrName, TransitionPromise}.
-import type terlan.angular.declarations.types.router.state.target_state.{TargetState}.
-import type terlan.angular.declarations.types.router.transition.interface.{TransitionOptions}.
-
 pub opaque type StateService[TRouteMap].
 
 /**
  * The latest successful state parameters.
  */
-pub (receiver: StateService[TRouteMap]) params(): RawParams ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) params(): RawParams.
 
 /**
  * The current state declaration, when navigation has selected one.
  */
-pub (receiver: StateService[TRouteMap]) current(): Option[StateDeclaration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) current(): Option[StateDeclaration].
 
 /**
  * Overload for typed route names and params.
  */
-pub (receiver: StateService[TRouteMap]) go[TRouteName, TEntry, TValue](
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) go[TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue]](
     to: TRouteName,
     params: TValue,
     options: Option[TransitionOptions],
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue]]: TransitionPromise ->
-    native.
+): TransitionPromise.
 
 /**
  * Prefetch lazy declarations and templates for a typed route.
  */
-pub (receiver: StateService[TRouteMap]) prefetch[TRouteName, TEntry, TValue](
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) prefetch[TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue]](
     state_or_name: TRouteName,
     params: TValue,
     options: Option[TransitionOptions],
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue]]: Promise[Unit] ->
-    native.
+): Promise[Unit].
 
 /**
  * Overload for typed route names and params.
  */
-pub (receiver: StateService[TRouteMap]) href[TRouteName, TEntry, TValue](
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) href[TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue]](
     state_or_name: TRouteName,
     params: TValue,
     options: Option[HrefOptions],
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue]]: Option[JsString] ->
-    native.
+): Option[JsString].
 
 /**
  * Build a target that can be returned from a transition hook.
  */
+@compiler.intrinsic
 pub (receiver: StateService[TRouteMap]) target_(
     identifier: StateOrName,
     params: Option[RawParams],
     options: Option[TransitionOptions],
-): TargetState ->
-    native.
+): TargetState.
 
 /**
  * Return every public state declaration.
  */
-pub (receiver: StateService[TRouteMap]) get_states(): std.js.Array[StateDeclaration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) get_states(): std.js.Array[StateDeclaration].
 
 /**
  * Return one matching public state declaration.
  */
-pub (receiver: StateService[TRouteMap]) get_state(state_or_name: StateOrName, base: Option[StateOrName]): Option[StateDeclaration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) get_state(state_or_name: StateOrName, base: Option[StateOrName]): Option[StateDeclaration].
 
 /**
  * Check whether the current state matches a state, ancestor, or glob.
  */
+@compiler.intrinsic
 pub (receiver: StateService[TRouteMap]) matches(
     state_or_name: StateOrName,
     params: Option[RawParams],
     options: Option[{exact: Option[Bool], relative: Option[StateOrName]}],
-): Bool ->
-    native.
+): Bool.
 
 /**
  * Untyped overload used when no route map is supplied.
  */
+@compiler.intrinsic
 pub (receiver: StateService[TRouteMap]) go_overload_2[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.declarations.types.router.state.state_service.StateService.CheckGo"], Atom["TArgument"], {TRouteMap, TArgument}]](
     to: TArgument,
     params: Option[RawParams],
     options: Option[TransitionOptions],
-): TransitionPromise ->
-    native.
+): TransitionPromise.
 
 /**
  * Prefetch lazy declarations and templates without navigating.
  */
+@compiler.intrinsic
 pub (receiver: StateService[TRouteMap]) prefetch_overload_2[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.declarations.types.router.state.state_service.StateService.CheckPrefetch"], Atom["TArgument"], {TRouteMap, TArgument}]](
     state_or_name: TArgument,
     params: Option[RawParams],
     options: Option[TransitionOptions],
-): Promise[Unit] ->
-    native.
+): Promise[Unit].
 
 /**
  * Untyped overload used when no route map is supplied.
  */
+@compiler.intrinsic
 pub (receiver: StateService[TRouteMap]) href_overload_2[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.declarations.types.router.state.state_service.StateService.CheckHref"], Atom["TArgument"], {TRouteMap, TArgument}]](
     state_or_name: TArgument,
     params: Option[RawParams],
     options: Option[HrefOptions],
-): Option[JsString] ->
-    native.
+): Option[JsString].
 
 /**
  * Overload for typed route names and params.
  */
-pub (receiver: StateService[TRouteMap]) go_overload_3[TRouteName, TEntry, TValue](
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) go_overload_3[TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](
     to: TRouteName,
     params: Option[TValue],
     options: Option[TransitionOptions],
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue], NoRequiredFields[TValue]]: TransitionPromise ->
-    native.
+): TransitionPromise.
 
 /**
  * Prefetch lazy declarations and templates for a typed route.
  */
-pub (receiver: StateService[TRouteMap]) prefetch_overload_3[TRouteName, TEntry, TValue](
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) prefetch_overload_3[TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](
     state_or_name: TRouteName,
     params: Option[TValue],
     options: Option[TransitionOptions],
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue], NoRequiredFields[TValue]]: Promise[Unit] ->
-    native.
+): Promise[Unit].
 
 /**
  * Overload for typed route names and params.
  */
-pub (receiver: StateService[TRouteMap]) href_overload_3[TRouteName, TEntry, TValue](
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) href_overload_3[TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](
     state_or_name: TRouteName,
     params: Option[TValue],
     options: Option[HrefOptions],
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue], NoRequiredFields[TValue]]: Option[JsString] ->
-    native.
+): Option[JsString].
 
 /**
  * Overload for typed route names and params.
  */
-pub (receiver: StateService[TRouteMap]) go_without_options[TRouteName, TEntry, TValue](
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) go_without_options[TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue]](
     to: TRouteName,
     params: TValue,
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue]]: TransitionPromise ->
-    native.
+): TransitionPromise.
 
 /**
  * Overload for typed route names and params.
  */
-pub (receiver: StateService[TRouteMap]) go_without_params_and_options[TRouteName, TEntry, TValue](
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) go_without_params_and_options[TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](
     to: TRouteName,
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue], NoRequiredFields[TValue]]: TransitionPromise ->
-    native.
+): TransitionPromise.
 
 /**
  * Prefetch lazy declarations and templates for a typed route.
  */
-pub (receiver: StateService[TRouteMap]) prefetch_without_options[TRouteName, TEntry, TValue](
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) prefetch_without_options[TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue]](
     state_or_name: TRouteName,
     params: TValue,
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue]]: Promise[Unit] ->
-    native.
+): Promise[Unit].
 
 /**
  * Prefetch lazy declarations and templates for a typed route.
  */
-pub (receiver: StateService[TRouteMap]) prefetch_without_params_and_options[TRouteName, TEntry, TValue](
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) prefetch_without_params_and_options[TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](
     state_or_name: TRouteName,
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue], NoRequiredFields[TValue]]: Promise[Unit] ->
-    native.
+): Promise[Unit].
 
 /**
  * Overload for typed route names and params.
  */
-pub (receiver: StateService[TRouteMap]) href_without_options[TRouteName, TEntry, TValue](
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) href_without_options[TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue]](
     state_or_name: TRouteName,
     params: TValue,
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue]]: Option[JsString] ->
-    native.
+): Option[JsString].
 
 /**
  * Overload for typed route names and params.
  */
-pub (receiver: StateService[TRouteMap]) href_without_params_and_options[TRouteName, TEntry, TValue](
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) href_without_params_and_options[TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](
     state_or_name: TRouteName,
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue], NoRequiredFields[TValue]]: Option[JsString] ->
-    native.
+): Option[JsString].
 
 /**
  * Build a target that can be returned from a transition hook.
  */
-pub (receiver: StateService[TRouteMap]) target__without_options(identifier: StateOrName, params: Option[RawParams]): TargetState ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) target__without_options(identifier: StateOrName, params: Option[RawParams]): TargetState.
 
 /**
  * Build a target that can be returned from a transition hook.
  */
-pub (receiver: StateService[TRouteMap]) target__without_params_and_options(identifier: StateOrName): TargetState ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) target__without_params_and_options(identifier: StateOrName): TargetState.
 
 /**
  * Return one matching public state declaration.
  */
-pub (receiver: StateService[TRouteMap]) get_state_without_base(state_or_name: StateOrName): Option[StateDeclaration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) get_state_without_base(state_or_name: StateOrName): Option[StateDeclaration].
 
 /**
  * Check whether the current state matches a state, ancestor, or glob.
  */
-pub (receiver: StateService[TRouteMap]) matches_without_options(state_or_name: StateOrName, params: Option[RawParams]): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) matches_without_options(state_or_name: StateOrName, params: Option[RawParams]): Bool.
 
 /**
  * Check whether the current state matches a state, ancestor, or glob.
  */
-pub (receiver: StateService[TRouteMap]) matches_without_params_and_options(state_or_name: StateOrName): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) matches_without_params_and_options(state_or_name: StateOrName): Bool.
 
 /**
  * Untyped overload used when no route map is supplied.
  */
+@compiler.intrinsic
 pub (receiver: StateService[TRouteMap]) go_overload_2_without_options[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.declarations.types.router.state.state_service.StateService.CheckGo"], Atom["TArgument"], {TRouteMap, TArgument}]](
     to: TArgument,
     params: Option[RawParams],
-): TransitionPromise ->
-    native.
+): TransitionPromise.
 
 /**
  * Untyped overload used when no route map is supplied.
  */
+@compiler.intrinsic
 pub (receiver: StateService[TRouteMap]) go_overload_2_without_params_and_options[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.declarations.types.router.state.state_service.StateService.CheckGo"], Atom["TArgument"], {TRouteMap, TArgument}]](
     to: TArgument,
-): TransitionPromise ->
-    native.
+): TransitionPromise.
 
 /**
  * Prefetch lazy declarations and templates without navigating.
  */
+@compiler.intrinsic
 pub (receiver: StateService[TRouteMap]) prefetch_overload_2_without_options[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.declarations.types.router.state.state_service.StateService.CheckPrefetch"], Atom["TArgument"], {TRouteMap, TArgument}]](
     state_or_name: TArgument,
     params: Option[RawParams],
-): Promise[Unit] ->
-    native.
+): Promise[Unit].
 
 /**
  * Prefetch lazy declarations and templates without navigating.
  */
+@compiler.intrinsic
 pub (receiver: StateService[TRouteMap]) prefetch_overload_2_without_params_and_options[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.declarations.types.router.state.state_service.StateService.CheckPrefetch"], Atom["TArgument"], {TRouteMap, TArgument}]](
     state_or_name: TArgument,
-): Promise[Unit] ->
-    native.
+): Promise[Unit].
 
 /**
  * Untyped overload used when no route map is supplied.
  */
+@compiler.intrinsic
 pub (receiver: StateService[TRouteMap]) href_overload_2_without_options[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.declarations.types.router.state.state_service.StateService.CheckHref"], Atom["TArgument"], {TRouteMap, TArgument}]](
     state_or_name: TArgument,
     params: Option[RawParams],
-): Option[JsString] ->
-    native.
+): Option[JsString].
 
 /**
  * Untyped overload used when no route map is supplied.
  */
+@compiler.intrinsic
 pub (receiver: StateService[TRouteMap]) href_overload_2_without_params_and_options[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.declarations.types.router.state.state_service.StateService.CheckHref"], Atom["TArgument"], {TRouteMap, TArgument}]](
     state_or_name: TArgument,
-): Option[JsString] ->
-    native.
+): Option[JsString].
 
 /**
  * Overload for typed route names and params.
  */
-pub (receiver: StateService[TRouteMap]) go_overload_3_without_options[TRouteName, TEntry, TValue](
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) go_overload_3_without_options[TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](
     to: TRouteName,
     params: Option[TValue],
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue], NoRequiredFields[TValue]]: TransitionPromise ->
-    native.
+): TransitionPromise.
 
 /**
  * Prefetch lazy declarations and templates for a typed route.
  */
-pub (receiver: StateService[TRouteMap]) prefetch_overload_3_without_options[TRouteName, TEntry, TValue](
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) prefetch_overload_3_without_options[TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](
     state_or_name: TRouteName,
     params: Option[TValue],
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue], NoRequiredFields[TValue]]: Promise[Unit] ->
-    native.
+): Promise[Unit].
 
 /**
  * Overload for typed route names and params.
  */
-pub (receiver: StateService[TRouteMap]) href_overload_3_without_options[TRouteName, TEntry, TValue](
+@compiler.intrinsic
+pub (receiver: StateService[TRouteMap]) href_overload_3_without_options[TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](
     state_or_name: TRouteName,
     params: Option[TValue],
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue], NoRequiredFields[TValue]]: Option[JsString] ->
-    native.
+): Option[JsString].

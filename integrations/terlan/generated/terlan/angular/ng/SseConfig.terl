@@ -1,8 +1,15 @@
+import std.core.{Option, Unit}.
+import std.js.Dom.{CloseEvent, Event, MessageEvent}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{Array, Record, Unknown}.
+import terlan.angular.declarations.types.services.connection.connection_manager.{ConnectionEvent}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,93 +19,87 @@
  */
 module terlan.angular.ng.SseConfig.
 
-import type std.core.{Option, Unit}.
-import type std.js.Dom.{CloseEvent, Event, MessageEvent}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Record, Unknown}.
-import type terlan.angular.declarations.types.services.connection.connection_manager.{ConnectionEvent}.
-
 pub type SseConfig = terlan.angular.declarations.types.services.sse.sse.SseConfig.
 
 /**
  * Include cookies/credentials when connecting
  */
-pub (receiver: SseConfig) with_credentials(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SseConfig) with_credentials(): Option[Bool].
 
 /**
  * Optional query parameters appended to the URL
  */
-pub (receiver: SseConfig) params(): Option[Record[Unknown]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SseConfig) params(): Option[Record[Unknown]].
 
 /**
  * Called when the connection opens
  */
-pub (receiver: SseConfig) on_open(): Option[(Event) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SseConfig) on_open(): Option[(Event) -> Unit].
 
 /**
  * Called when a message is received
  */
-pub (receiver: SseConfig) on_message(): Option[(Unknown, Event | MessageEvent) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SseConfig) on_message(): Option[(Unknown, Event | MessageEvent) -> Unit].
 
 /**
  * Called with every registered connection message, including custom SSE event types
  */
-pub (receiver: SseConfig) on_event(): Option[(ConnectionEvent[Unknown]) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SseConfig) on_event(): Option[(ConnectionEvent[Unknown]) -> Unit].
 
 /**
  * Called when an error occurs
  */
-pub (receiver: SseConfig) on_error(): Option[(Event) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SseConfig) on_error(): Option[(Event) -> Unit].
 
 /**
  * Called when a WebSocket connection closes
  */
-pub (receiver: SseConfig) on_close(): Option[(CloseEvent) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SseConfig) on_close(): Option[(CloseEvent) -> Unit].
 
 /**
  * Called when a reconnect attempt happens
  */
-pub (receiver: SseConfig) on_reconnect(): Option[(JsNumber) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SseConfig) on_reconnect(): Option[(JsNumber) -> Unit].
 
 /**
  * Delay between reconnect attempts in milliseconds
  */
-pub (receiver: SseConfig) retry_delay(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SseConfig) retry_delay(): Option[JsNumber].
 
 /**
  * Maximum number of reconnect attempts
  */
-pub (receiver: SseConfig) max_retries(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SseConfig) max_retries(): Option[JsNumber].
 
 /**
  * Timeout in milliseconds to detect heartbeat inactivity
  */
-pub (receiver: SseConfig) heartbeat_timeout(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SseConfig) heartbeat_timeout(): Option[JsNumber].
 
 /**
  * Function to transform incoming messages
  */
-pub (receiver: SseConfig) transform_message(): Option[(JsString) -> Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SseConfig) transform_message(): Option[(JsString) -> Unknown].
 
 /**
  * Additional EventSource event names to subscribe to
  */
-pub (receiver: SseConfig) event_types(): Option[Array[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SseConfig) event_types(): Option[Array[JsString]].
 
+@compiler.intrinsic
 pub construct(
     with_credentials: Option[Bool],
     params: Option[Record[Unknown]],
@@ -106,9 +107,9 @@ pub construct(
     retry_delay: Option[JsNumber],
     max_retries: Option[JsNumber],
     heartbeat_timeout: Option[JsNumber],
-): SseConfig ->
-    native.
+): SseConfig.
 
+@compiler.intrinsic
 pub construct_2(
     with_credentials: Option[Bool],
     params: Option[Record[Unknown]],
@@ -123,5 +124,4 @@ pub construct_2(
     heartbeat_timeout: Option[JsNumber],
     transform_message: Option[(JsString) -> Unknown],
     event_types: Option[Array[JsString]],
-): SseConfig ->
-    native.
+): SseConfig.

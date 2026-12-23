@@ -1,8 +1,16 @@
+import std.core.{Option}.
+import std.js.Callable.{NeverArguments, VariadicCallable}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{Object, Record}.
+import terlan.angular.declarations.types.core.di.ng_module.ng_module.NamedWorkflowDefinition.
+import terlan.angular.records.{NamedWorkflowDefinitionCommands}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,14 +19,6 @@
  * @source-interface NamedWorkflowDefinition
  */
 module terlan.angular.declarations.types.core.di.ng_module.ng_module.NamedWorkflowDefinitionTest.
-
-import type std.core.{Option}.
-import type std.js.Callable.{NeverArguments, VariadicCallable}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{Object, Record}.
-import type terlan.angular.declarations.types.core.di.ng_module.ng_module.NamedWorkflowDefinition.
-import type terlan.angular.records.{NamedWorkflowDefinitionCommands}.
 
 pub id_typechecks(receiver: NamedWorkflowDefinition): Option[JsString] ->
     receiver.id().

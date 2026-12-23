@@ -1,8 +1,17 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable, VariadicFunction}.
+import std.js.String.{JsString}.
+import std.js.{Array, ReadonlyArray, Record}.
+import terlan.angular.declarations.types.angular_runtime.{RuntimeModule}.
+import terlan.angular.declarations.types.runtime.custom_ng.{DirectiveRegistrations, ProviderRegistration}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,72 +21,64 @@
  */
 module terlan.angular.declarations.types.index.AngularComposition.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable, VariadicFunction}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, ReadonlyArray, Record}.
-import type terlan.angular.declarations.types.angular_runtime.{RuntimeModule}.
-import type terlan.angular.declarations.types.runtime.custom_ng.{DirectiveRegistrations, ProviderRegistration}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
-
 pub type AngularComposition = terlan.angular.declarations.types.runtime.index.AngularComposition.
 
 /**
  * Treat this runtime as a sub-application of the current host runtime.
  */
-pub (receiver: AngularComposition) subapp(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularComposition) subapp(): Option[Bool].
 
 /**
  * Framework modules included by the composed `ng` module.
  */
-pub (receiver: AngularComposition) modules(): Option[ReadonlyArray[RuntimeModule]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularComposition) modules(): Option[ReadonlyArray[RuntimeModule]].
 
 /**
  * Name of the composed root module. Defaults to `ng`.
  */
-pub (receiver: AngularComposition) name(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularComposition) name(): Option[JsString].
 
 /**
  * Additional application modules required by the composed root module.
  */
-pub (receiver: AngularComposition) requires(): Option[Array[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularComposition) requires(): Option[Array[JsString]].
 
 /**
  * Additional providers registered in the composed root module.
  */
-pub (receiver: AngularComposition) providers(): Option[ProviderRegistration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularComposition) providers(): Option[ProviderRegistration].
 
 /**
  * Services registered in the composed root module.
  */
-pub (receiver: AngularComposition) services(): Option[Array[Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]] | Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularComposition) services(): Option[Array[Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]] | Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]].
 
 /**
  * Filters registered in the composed root module.
  */
-pub (receiver: AngularComposition) filters(): Option[Array[Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]] | Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularComposition) filters(): Option[Array[Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]] | Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]].
 
 /**
  * Directives registered in the composed root module.
  */
-pub (receiver: AngularComposition) directives(): Option[DirectiveRegistrations] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularComposition) directives(): Option[DirectiveRegistrations].
 
+@compiler.intrinsic
 pub construct(
     subapp: Option[Bool],
     modules: Option[ReadonlyArray[RuntimeModule]],
     name: Option[JsString],
-): AngularComposition ->
-    native.
+): AngularComposition.
 
+@compiler.intrinsic
 pub construct_2(
     subapp: Option[Bool | std.js.Undefined],
     modules: Option[ReadonlyArray[RuntimeModule]],
@@ -87,30 +88,29 @@ pub construct_2(
     services: Option[Array[Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]] | Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]],
     filters: Option[Array[Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]] | Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]],
     directives: Option[DirectiveRegistrations],
-): AngularComposition ->
-    native.
+): AngularComposition.
 
-pub (receiver: AngularComposition) set_subapp(value: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularComposition) set_subapp(value: Option[Bool]): Unit.
 
-pub (receiver: AngularComposition) set_modules(value: Option[ReadonlyArray[RuntimeModule]]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularComposition) set_modules(value: Option[ReadonlyArray[RuntimeModule]]): Unit.
 
-pub (receiver: AngularComposition) set_name(value: Option[JsString]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularComposition) set_name(value: Option[JsString]): Unit.
 
-pub (receiver: AngularComposition) set_requires(value: Option[Array[JsString]]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularComposition) set_requires(value: Option[Array[JsString]]): Unit.
 
+@compiler.intrinsic
 pub (receiver: AngularComposition) set_services(
     value: Option[Array[Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]] | Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]],
-): Unit ->
-    native.
+): Unit.
 
+@compiler.intrinsic
 pub (receiver: AngularComposition) set_filters(
     value: Option[Array[Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]] | Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]],
-): Unit ->
-    native.
+): Unit.
 
-pub (receiver: AngularComposition) set_directives(value: Option[DirectiveRegistrations]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularComposition) set_directives(value: Option[DirectiveRegistrations]): Unit.

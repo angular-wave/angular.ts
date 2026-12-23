@@ -1,8 +1,14 @@
+import std.js.Number.{JsNumber}.
+import std.js.Record.{ConditionalFieldType, FieldType, RawValue, StringKey}.
+import std.js.{Promise, ReadonlyArray}.
+import terlan.angular.Workflow.
+import terlan.angular.declarations.types.services.workflow.workflow.{WorkflowResult}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -12,23 +18,17 @@
  */
 module terlan.angular.WorkflowTest.
 
-import type std.js.Number.{JsNumber}.
-import type std.js.Record.{ConditionalFieldType, FieldType, RawValue, StringKey}.
-import type std.js.{Promise, ReadonlyArray}.
-import type terlan.angular.Workflow.
-import type terlan.angular.declarations.types.services.workflow.workflow.{WorkflowResult}.
-
 pub id_typechecks[TContract](receiver: Workflow[TContract]): std.js.String.JsString ->
     receiver.id().
 
-pub state_typechecks[TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}](
+pub state_typechecks[TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["state"], TFieldValue]](
     receiver: Workflow[TContract],
-)[FieldType[TContract, Atom["state"], TFieldValue]]: TFieldValue ->
+): TFieldValue ->
     receiver.state().
 
-pub data_typechecks[TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}](
+pub data_typechecks[TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["data"], TFieldValue]](
     receiver: Workflow[TContract],
-)[FieldType[TContract, Atom["data"], TFieldValue]]: TFieldValue ->
+): TFieldValue ->
     receiver.data().
 
 pub diagnostics_typechecks[TContract](
@@ -41,26 +41,26 @@ pub history_typechecks[TContract](
 ): ReadonlyArray[terlan.angular.declarations.types.services.workflow.workflow.WorkflowHistoryEntry] ->
     receiver.history().
 
-pub can_typechecks[TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}, TFieldValue, TRecordKey](
+pub can_typechecks[TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["commands"], TFieldValue], TFieldValue: StringKey[TFieldValue, TRecordKey], TRecordKey](
     receiver: Workflow[TContract],
     command: TRecordKey,
-)[FieldType[TContract, Atom["commands"], TFieldValue], StringKey[TFieldValue, TRecordKey]]: Bool ->
+): Bool ->
     receiver.can(command).
 
-pub run_typechecks[TName, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}, TFieldValue, TEntry, TOutput, TPayload](
+pub run_typechecks[TName, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["commands"], TFieldValue], TFieldValue: FieldType[TFieldValue, TName, TEntry] + StringKey[TFieldValue, TName], TEntry: ConditionalFieldType[TEntry, {Atom["output"], Atom["input"]}, TOutput] + ConditionalFieldType[TEntry, {Atom["input"], Atom["output"]}, TPayload], TOutput: RawValue[TOutput], TPayload: RawValue[TPayload]](
     receiver: Workflow[TContract],
     command: TName,
     input: TPayload,
-)[FieldType[TContract, Atom["commands"], TFieldValue], FieldType[TFieldValue, TName, TEntry], ConditionalFieldType[TEntry, {Atom["output"], Atom["input"]}, TOutput], ConditionalFieldType[TEntry, {Atom["input"], Atom["output"]}, TPayload], StringKey[TFieldValue, TName], RawValue[TOutput], RawValue[TPayload]]: Promise[WorkflowResult[TOutput]] ->
+): Promise[WorkflowResult[TOutput]] ->
     receiver.run(command, input).
 
 pub cancel_typechecks[TContract](receiver: Workflow[TContract]): JsNumber ->
     receiver.cancel().
 
-pub cancel_command_typechecks[TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}, TFieldValue, TRecordKey](
+pub cancel_command_typechecks[TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["commands"], TFieldValue], TFieldValue: StringKey[TFieldValue, TRecordKey], TRecordKey](
     receiver: Workflow[TContract],
     command: TRecordKey,
-)[FieldType[TContract, Atom["commands"], TFieldValue], StringKey[TFieldValue, TRecordKey]]: JsNumber ->
+): JsNumber ->
     receiver.cancel_command(command).
 
 pub snapshot_typechecks[TContract](
@@ -74,8 +74,8 @@ pub restore_typechecks[TContract](
 ): std.core.Unit ->
     receiver.restore(snapshot).
 
-pub run_without_input_typechecks[TName, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}, TFieldValue, TEntry, TOutput, TPayload](
+pub run_without_input_typechecks[TName, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["commands"], TFieldValue], TFieldValue: FieldType[TFieldValue, TName, TEntry] + StringKey[TFieldValue, TName], TEntry: ConditionalFieldType[TEntry, {Atom["output"], Atom["input"]}, TOutput] + ConditionalFieldType[TEntry, {Atom["input"], Atom["output"]}, TPayload], TOutput: RawValue[TOutput], TPayload: std.js.Record.Omittable[TPayload]](
     receiver: Workflow[TContract],
     command: TName,
-)[FieldType[TContract, Atom["commands"], TFieldValue], FieldType[TFieldValue, TName, TEntry], ConditionalFieldType[TEntry, {Atom["output"], Atom["input"]}, TOutput], ConditionalFieldType[TEntry, {Atom["input"], Atom["output"]}, TPayload], StringKey[TFieldValue, TName], RawValue[TOutput], std.js.Record.Omittable[TPayload]]: Promise[WorkflowResult[TOutput]] ->
+): Promise[WorkflowResult[TOutput]] ->
     receiver.run_without_input(command).

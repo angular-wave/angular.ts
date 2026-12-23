@@ -1,8 +1,11 @@
+import std.core.Unit.{Unit}.
+import std.js.Number.{JsNumber}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,49 +15,46 @@
  */
 module terlan.angular.declarations.types.directive.canvas.canvas.CanvasSize.
 
-import type std.core.Unit.{Unit}.
-import type std.js.Number.{JsNumber}.
-
 /**
  * CSS dimensions and the corresponding canvas backing-store dimensions.
  */
 pub opaque type CanvasSize.
 
-pub (receiver: CanvasSize) width(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasSize) width(): JsNumber.
 
-pub (receiver: CanvasSize) height(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasSize) height(): JsNumber.
 
-pub (receiver: CanvasSize) pixel_ratio(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasSize) pixel_ratio(): JsNumber.
 
-pub (receiver: CanvasSize) pixel_width(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasSize) pixel_width(): JsNumber.
 
-pub (receiver: CanvasSize) pixel_height(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasSize) pixel_height(): JsNumber.
 
+@compiler.intrinsic
 pub construct(
     width: JsNumber,
     height: JsNumber,
     pixel_ratio: JsNumber,
     pixel_width: JsNumber,
     pixel_height: JsNumber,
-): CanvasSize ->
-    native.
+): CanvasSize.
 
-pub (receiver: CanvasSize) set_width(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasSize) set_width(value: JsNumber): Unit.
 
-pub (receiver: CanvasSize) set_height(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasSize) set_height(value: JsNumber): Unit.
 
-pub (receiver: CanvasSize) set_pixel_ratio(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasSize) set_pixel_ratio(value: JsNumber): Unit.
 
-pub (receiver: CanvasSize) set_pixel_width(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasSize) set_pixel_width(value: JsNumber): Unit.
 
-pub (receiver: CanvasSize) set_pixel_height(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasSize) set_pixel_height(value: JsNumber): Unit.

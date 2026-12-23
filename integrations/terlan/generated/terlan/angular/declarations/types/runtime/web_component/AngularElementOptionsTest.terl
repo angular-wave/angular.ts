@@ -1,8 +1,18 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable, VariadicFunction}.
+import std.js.String.{JsString}.
+import std.js.{Array, ReadonlyArray, Record}.
+import terlan.angular.declarations.types.angular_runtime.{RuntimeModule}.
+import terlan.angular.declarations.types.runtime.custom_ng.{DirectiveRegistrations, ProviderRegistration}.
+import terlan.angular.declarations.types.runtime.web_component.{AngularElementModuleOptions, AngularElementOptions}.
+import terlan.angular.declarations.types.services.web_component.web_component.{AppComponentOptions}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,16 +21,6 @@
  * @source-interface AngularElementOptions
  */
 module terlan.angular.declarations.types.runtime.web_component.AngularElementOptionsTest.
-
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable, VariadicFunction}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, ReadonlyArray, Record}.
-import type terlan.angular.declarations.types.angular_runtime.{RuntimeModule}.
-import type terlan.angular.declarations.types.runtime.custom_ng.{DirectiveRegistrations, ProviderRegistration}.
-import type terlan.angular.declarations.types.runtime.web_component.{AngularElementModuleOptions, AngularElementOptions}.
-import type terlan.angular.declarations.types.services.web_component.web_component.{AppComponentOptions}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
 
 pub element_module_typechecks[T](
     receiver: AngularElementOptions[T],
@@ -58,7 +58,7 @@ pub filters_typechecks[T](
 pub directives_typechecks[T](receiver: AngularElementOptions[T]): Option[DirectiveRegistrations] ->
     receiver.directives().
 
-pub construct_typechecks[T](
+pub construct_typechecks[T: std.js.Record.ObjectLike[T]](
     element_module: Option[AngularElementModuleOptions],
     component: AppComponentOptions[T],
     subapp: Option[Bool | std.js.Undefined],
@@ -69,7 +69,7 @@ pub construct_typechecks[T](
     services: Option[Array[Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]] | Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]],
     filters: Option[Array[Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]] | Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]],
     directives: Option[DirectiveRegistrations],
-)[std.js.Record.ObjectLike[T]]: AngularElementOptions[T] ->
+): AngularElementOptions[T] ->
     terlan.angular.declarations.types.runtime.web_component.AngularElementOptions.construct[T](
         element_module,
         component,

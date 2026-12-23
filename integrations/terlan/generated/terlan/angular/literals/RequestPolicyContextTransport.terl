@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -20,17 +20,17 @@ pub opaque type RequestPolicyContextTransport.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: RequestPolicyContextTransport) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: RequestPolicyContextTransport) as_string(): std.js.String.JsString.
 
-pub beacon(): RequestPolicyContextTransport ->
-    native.
+@compiler.intrinsic
+pub beacon(): RequestPolicyContextTransport.
 
-pub http(): RequestPolicyContextTransport ->
-    native.
+@compiler.intrinsic
+pub http(): RequestPolicyContextTransport.
 
-pub service_worker(): RequestPolicyContextTransport ->
-    native.
+@compiler.intrinsic
+pub service_worker(): RequestPolicyContextTransport.
 
-pub worker(): RequestPolicyContextTransport ->
-    native.
+@compiler.intrinsic
+pub worker(): RequestPolicyContextTransport.

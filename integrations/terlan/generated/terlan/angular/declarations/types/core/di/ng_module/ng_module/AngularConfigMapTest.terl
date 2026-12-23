@@ -1,8 +1,29 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import terlan.angular.declarations.types.core.compile.compile.{CompileConfig}.
+import terlan.angular.declarations.types.core.di.ng_module.ng_module.{AngularConfigMap, SseModuleConfig, WebSocketModuleConfig, WebTransportModuleConfig}.
+import terlan.angular.declarations.types.core.interpolate.interpolate.{InterpolateConfig}.
+import terlan.angular.declarations.types.router.router.{RouterConfig}.
+import terlan.angular.declarations.types.services.anchor_scroll.anchor_scroll.{AnchorScrollConfig}.
+import terlan.angular.declarations.types.services.cookie.cookie.{CookieConfig}.
+import terlan.angular.declarations.types.services.event_bus.event_bus.{EventBusConfig}.
+import terlan.angular.declarations.types.services.exception.exception.{ExceptionHandlerConfig}.
+import terlan.angular.declarations.types.services.html_canvas.html_canvas.{HtmlCanvasConfig}.
+import terlan.angular.declarations.types.services.http.http.{HttpConfig}.
+import terlan.angular.declarations.types.services.location.location.{LocationConfig}.
+import terlan.angular.declarations.types.services.log.log.{LogConfig}.
+import terlan.angular.declarations.types.services.native_.native_.{NativeConfig}.
+import terlan.angular.declarations.types.services.rest.rest.{RestConfig}.
+import terlan.angular.declarations.types.services.security.security.{SecurityConfig}.
+import terlan.angular.declarations.types.services.template_cache.template_cache.{TemplateCacheConfig}.
+import terlan.angular.declarations.types.services.template_request.template_request.{TemplateRequestConfig}.
+import terlan.angular.declarations.types.services.web_component.web_component.{WebComponentConfig}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,27 +32,6 @@
  * @source-interface AngularConfigMap
  */
 module terlan.angular.declarations.types.core.di.ng_module.ng_module.AngularConfigMapTest.
-
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type terlan.angular.declarations.types.core.compile.compile.{CompileConfig}.
-import type terlan.angular.declarations.types.core.di.ng_module.ng_module.{AngularConfigMap, SseModuleConfig, WebSocketModuleConfig, WebTransportModuleConfig}.
-import type terlan.angular.declarations.types.core.interpolate.interpolate.{InterpolateConfig}.
-import type terlan.angular.declarations.types.router.router.{RouterConfig}.
-import type terlan.angular.declarations.types.services.anchor_scroll.anchor_scroll.{AnchorScrollConfig}.
-import type terlan.angular.declarations.types.services.cookie.cookie.{CookieConfig}.
-import type terlan.angular.declarations.types.services.event_bus.event_bus.{EventBusConfig}.
-import type terlan.angular.declarations.types.services.exception.exception.{ExceptionHandlerConfig}.
-import type terlan.angular.declarations.types.services.html_canvas.html_canvas.{HtmlCanvasConfig}.
-import type terlan.angular.declarations.types.services.http.http.{HttpConfig}.
-import type terlan.angular.declarations.types.services.location.location.{LocationConfig}.
-import type terlan.angular.declarations.types.services.log.log.{LogConfig}.
-import type terlan.angular.declarations.types.services.native_.native_.{NativeConfig}.
-import type terlan.angular.declarations.types.services.rest.rest.{RestConfig}.
-import type terlan.angular.declarations.types.services.security.security.{SecurityConfig}.
-import type terlan.angular.declarations.types.services.template_cache.template_cache.{TemplateCacheConfig}.
-import type terlan.angular.declarations.types.services.template_request.template_request.{TemplateRequestConfig}.
-import type terlan.angular.declarations.types.services.web_component.web_component.{WebComponentConfig}.
 
 pub compile_typechecks(receiver: AngularConfigMap): Option[CompileConfig] ->
     receiver.compile().

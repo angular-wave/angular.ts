@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,21 +17,21 @@ module terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCa
  */
 pub opaque type HtmlCanvasActiveConfig.
 
-pub (receiver: HtmlCanvasActiveConfig) enabled(): terlan.angular.literals.BooleanTrue | terlan.angular.literals.HtmlCanvasActiveConfigEnabled ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasActiveConfig) enabled(): terlan.angular.literals.BooleanTrue | terlan.angular.literals.HtmlCanvasActiveConfigEnabled.
 
-pub (receiver: HtmlCanvasActiveConfig) throw_on_unsupported(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasActiveConfig) throw_on_unsupported(): Bool.
 
-pub (receiver: HtmlCanvasActiveConfig) default_scheduler(): terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasScheduler ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasActiveConfig) default_scheduler(): terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasScheduler.
 
-pub (receiver: HtmlCanvasActiveConfig) default_mode(): terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasMode ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasActiveConfig) default_mode(): terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasMode.
 
 /**
  * Require an explicit browser/engine feature flag before activation.
  * This stays strict by default while the browser API is experimental.
  */
-pub (receiver: HtmlCanvasActiveConfig) require_flag(): std.core.Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasActiveConfig) require_flag(): std.core.Option[Bool].

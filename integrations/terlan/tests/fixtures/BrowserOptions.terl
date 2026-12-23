@@ -8,15 +8,15 @@ import std.js.Dom.RequestCredentials.
 import terlan.angular.literals.{RouterScrollConfigValue, SecurityCredentialsConfigOrder}.
 import terlan.angular.ng.{CookieOptions, HttpRequestConfig, HttpRequestOptions, HttpResponse, HttpService, InjectorService, SecurityCredentialsConfig}.
 import terlan.angular.ng.HtmlCanvasRuntimeSupport.Modes.
-import type std.core.Option.{Option}.
-import type std.js.{Date, Promise, Unknown}.
-import type std.js.Number.{JsNumber}.
-import type std.js.Object.{Object as JsObject}.
-import type std.js.ReadonlyArray.{ReadonlyArray}.
-import type std.js.String.{JsString}.
-import type terlan.angular.literals.{AriaConfigAriaCurrentToken, SecurityCredentialsConfigOrder}.
-import type terlan.angular.ng.{CookieOptions, HttpResponse, InjectorService, RouterConfig, SecurityCredentialsConfig}.
-import type terlan.angular.ng.HtmlCanvasRuntimeSupport.{Modes}.
+import std.core.Option.{Option}.
+import std.js.{Date, Promise, Unknown}.
+import std.js.Number.{JsNumber}.
+import std.js.Object.{Object as JsObject}.
+import std.js.ReadonlyArray.{ReadonlyArray}.
+import std.js.String.{JsString}.
+import terlan.angular.literals.{AriaConfigAriaCurrentToken, SecurityCredentialsConfigOrder}.
+import terlan.angular.ng.{CookieOptions, HttpResponse, InjectorService, RouterConfig, SecurityCredentialsConfig}.
+import terlan.angular.ng.HtmlCanvasRuntimeSupport.{Modes}.
 
 type AriaKey = Atom["ariaHidden"] | Atom["ariaCurrentToken"].
 

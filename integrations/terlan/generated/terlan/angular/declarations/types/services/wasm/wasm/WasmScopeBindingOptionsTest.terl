@@ -1,8 +1,14 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{ReadonlyArray}.
+import terlan.angular.declarations.types.services.wasm.wasm.WasmScopeBindingOptions.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,12 +17,6 @@
  * @source-interface WasmScopeBindingOptions
  */
 module terlan.angular.declarations.types.services.wasm.wasm.WasmScopeBindingOptionsTest.
-
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{ReadonlyArray}.
-import type terlan.angular.declarations.types.services.wasm.wasm.WasmScopeBindingOptions.
 
 pub watch_typechecks(receiver: WasmScopeBindingOptions): Option[ReadonlyArray[JsString]] ->
     receiver.watch().

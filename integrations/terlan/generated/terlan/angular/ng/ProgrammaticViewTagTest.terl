@@ -1,8 +1,11 @@
+import terlan.angular.interfaces.{ProgrammaticViewChild}.
+import terlan.angular.ng.ProgrammaticViewTag.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface ProgrammaticViewTag
  */
 module terlan.angular.ng.ProgrammaticViewTagTest.
-
-import type terlan.angular.interfaces.{ProgrammaticViewChild}.
-import type terlan.angular.ng.ProgrammaticViewTag.
 
 pub call_typechecks[TElement](
     receiver: ProgrammaticViewTag[TElement],

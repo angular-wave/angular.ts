@@ -1,8 +1,11 @@
+import std.js.Callable.{NeverArguments, VariadicFunction}.
+import terlan.angular.declarations.types.core.di.ng_module.ng_module.{InferredDirectiveRegistration}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface InferredDirectiveFactory
  */
 module terlan.angular.declarations.types.core.di.ng_module.ng_module.InferredDirectiveFactory.
-
-import type std.js.Callable.{NeverArguments, VariadicFunction}.
-import type terlan.angular.declarations.types.core.di.ng_module.ng_module.{InferredDirectiveRegistration}.
 
 pub type InferredDirectiveFactory[TRecipe, TBindings, TScope] =
       std.js.Array[VariadicFunction[NeverArguments, InferredDirectiveRegistration[TRecipe, TBindings, TScope]] | std.js.String.JsString]

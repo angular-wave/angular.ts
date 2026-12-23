@@ -1,8 +1,14 @@
+import std.core.{Option}.
+import std.js.Dom.{Document, Element}.
+import std.js.{Object}.
+import terlan.angular.declarations.types.core.app_context.app_context.AppRootCreateOptions.
+import terlan.angular.ng.{InjectorService, Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,12 +17,6 @@
  * @source-interface AppRootCreateOptions
  */
 module terlan.angular.declarations.types.core.app_context.app_context.AppRootCreateOptionsTest.
-
-import type std.core.{Option}.
-import type std.js.Dom.{Document, Element}.
-import type std.js.{Object}.
-import type terlan.angular.declarations.types.core.app_context.app_context.AppRootCreateOptions.
-import type terlan.angular.ng.{InjectorService, Scope}.
 
 pub root_scope_typechecks(receiver: AppRootCreateOptions): Scope ->
     receiver.root_scope().

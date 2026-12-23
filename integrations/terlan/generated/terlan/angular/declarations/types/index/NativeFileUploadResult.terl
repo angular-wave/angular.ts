@@ -1,8 +1,12 @@
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.runtime.native_capability_contracts.{NativeJsonValue}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,29 +16,25 @@
  */
 module terlan.angular.declarations.types.index.NativeFileUploadResult.
 
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.runtime.native_capability_contracts.{NativeJsonValue}.
-
 pub type NativeFileUploadResult =
       terlan.angular.declarations.types.runtime.native_capability_contracts.NativeFileUploadResult.
 
-pub (receiver: NativeFileUploadResult) status(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeFileUploadResult) status(): JsNumber.
 
-pub (receiver: NativeFileUploadResult) body(): NativeJsonValue ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeFileUploadResult) body(): NativeJsonValue.
 
-pub (receiver: NativeFileUploadResult) name(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeFileUploadResult) name(): JsString.
 
-pub (receiver: NativeFileUploadResult) type_(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeFileUploadResult) type_(): JsString.
 
+@compiler.intrinsic
 pub construct(
     status: JsNumber,
     body: NativeJsonValue,
     name: JsString,
     type_: JsString,
-): NativeFileUploadResult ->
-    native.
+): NativeFileUploadResult.

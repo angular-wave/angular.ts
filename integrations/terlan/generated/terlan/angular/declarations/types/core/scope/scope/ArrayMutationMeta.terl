@@ -1,8 +1,12 @@
+import std.core.Unit.{Unit}.
+import std.js.Number.{JsNumber}.
+import terlan.angular.literals.{ArrayMutationMetaKind}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface ArrayMutationMeta
  */
 module terlan.angular.declarations.types.core.scope.scope.ArrayMutationMeta.
-
-import type std.core.Unit.{Unit}.
-import type std.js.Number.{JsNumber}.
-import type terlan.angular.literals.{ArrayMutationMetaKind}.
 
 /**
  * Metadata describing the most recent array mutation.
@@ -25,39 +25,40 @@ import type terlan.angular.literals.{ArrayMutationMetaKind}.
  */
 pub opaque type ArrayMutationMeta.
 
-pub (receiver: ArrayMutationMeta) version(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: ArrayMutationMeta) version(): JsNumber.
 
-pub (receiver: ArrayMutationMeta) kind(): ArrayMutationMetaKind ->
-    native.
+@compiler.intrinsic
+pub (receiver: ArrayMutationMeta) kind(): ArrayMutationMetaKind.
 
-pub (receiver: ArrayMutationMeta) index(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: ArrayMutationMeta) index(): JsNumber.
 
-pub (receiver: ArrayMutationMeta) delete_count(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: ArrayMutationMeta) delete_count(): JsNumber.
 
-pub (receiver: ArrayMutationMeta) insert_count(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: ArrayMutationMeta) insert_count(): JsNumber.
 
-pub (receiver: ArrayMutationMeta) previous_length(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: ArrayMutationMeta) previous_length(): JsNumber.
 
-pub (receiver: ArrayMutationMeta) current_length(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: ArrayMutationMeta) current_length(): JsNumber.
 
-pub (receiver: ArrayMutationMeta) head_deletes(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: ArrayMutationMeta) head_deletes(): Bool.
 
-pub (receiver: ArrayMutationMeta) tail_deletes(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: ArrayMutationMeta) tail_deletes(): Bool.
 
-pub (receiver: ArrayMutationMeta) swap_from_index(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: ArrayMutationMeta) swap_from_index(): JsNumber.
 
-pub (receiver: ArrayMutationMeta) swap_to_index(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: ArrayMutationMeta) swap_to_index(): JsNumber.
 
+@compiler.intrinsic
 pub construct(
     version: JsNumber,
     kind: ArrayMutationMetaKind,
@@ -70,38 +71,37 @@ pub construct(
     tail_deletes: Bool,
     swap_from_index: JsNumber,
     swap_to_index: JsNumber,
-): ArrayMutationMeta ->
-    native.
+): ArrayMutationMeta.
 
-pub (receiver: ArrayMutationMeta) set_version(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ArrayMutationMeta) set_version(value: JsNumber): Unit.
 
-pub (receiver: ArrayMutationMeta) set_kind(value: ArrayMutationMetaKind): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ArrayMutationMeta) set_kind(value: ArrayMutationMetaKind): Unit.
 
-pub (receiver: ArrayMutationMeta) set_index(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ArrayMutationMeta) set_index(value: JsNumber): Unit.
 
-pub (receiver: ArrayMutationMeta) set_delete_count(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ArrayMutationMeta) set_delete_count(value: JsNumber): Unit.
 
-pub (receiver: ArrayMutationMeta) set_insert_count(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ArrayMutationMeta) set_insert_count(value: JsNumber): Unit.
 
-pub (receiver: ArrayMutationMeta) set_previous_length(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ArrayMutationMeta) set_previous_length(value: JsNumber): Unit.
 
-pub (receiver: ArrayMutationMeta) set_current_length(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ArrayMutationMeta) set_current_length(value: JsNumber): Unit.
 
-pub (receiver: ArrayMutationMeta) set_head_deletes(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ArrayMutationMeta) set_head_deletes(value: Bool): Unit.
 
-pub (receiver: ArrayMutationMeta) set_tail_deletes(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ArrayMutationMeta) set_tail_deletes(value: Bool): Unit.
 
-pub (receiver: ArrayMutationMeta) set_swap_from_index(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ArrayMutationMeta) set_swap_from_index(value: JsNumber): Unit.
 
-pub (receiver: ArrayMutationMeta) set_swap_to_index(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ArrayMutationMeta) set_swap_to_index(value: JsNumber): Unit.

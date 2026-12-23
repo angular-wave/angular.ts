@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,14 +17,14 @@ pub opaque type WorkflowConcurrencyMode.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: WorkflowConcurrencyMode) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowConcurrencyMode) as_string(): std.js.String.JsString.
 
-pub parallel(): WorkflowConcurrencyMode ->
-    native.
+@compiler.intrinsic
+pub parallel(): WorkflowConcurrencyMode.
 
-pub queue(): WorkflowConcurrencyMode ->
-    native.
+@compiler.intrinsic
+pub queue(): WorkflowConcurrencyMode.
 
-pub reject(): WorkflowConcurrencyMode ->
-    native.
+@compiler.intrinsic
+pub reject(): WorkflowConcurrencyMode.

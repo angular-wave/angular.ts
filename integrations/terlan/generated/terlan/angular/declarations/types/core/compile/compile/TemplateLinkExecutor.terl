@@ -1,8 +1,10 @@
+import std.core.{Option}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,13 +14,11 @@
  */
 module terlan.angular.declarations.types.core.compile.compile.TemplateLinkExecutor.
 
-import type std.core.{Option}.
-
 pub type TemplateLinkExecutor = terlan.angular.declarations.types.core.compile.compile.CompositeLinkFn.
 
+@compiler.intrinsic
 pub (receiver: TemplateLinkExecutor) call(
     scope: terlan.angular.declarations.types.core.scope.scope.Scope,
     link_node: terlan.angular.declarations.types.core.compile.compile.TemplatePlanNodeList,
     parent_bound_transclude_fn: Option[Option[terlan.angular.declarations.types.core.compile.compile.BoundTranscludeFn]],
-): std.core.Unit ->
-    native.
+): std.core.Unit.

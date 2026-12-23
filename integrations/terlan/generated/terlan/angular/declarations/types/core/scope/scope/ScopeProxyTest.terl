@@ -1,8 +1,16 @@
+import std.core.{Option, Unit}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{Array, Object, Symbol, Undefined, Unknown}.
+import terlan.angular.declarations.types.core.scope.scope.ScopeProxy.{ScopeTarget}.
+import terlan.angular.declarations.types.core.scope.scope.{ScopeEvent, ScopeProxy}.
+import terlan.angular.ng.{Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,14 +19,6 @@
  * @source-interface ScopeProxy
  */
 module terlan.angular.declarations.types.core.scope.scope.ScopeProxyTest.
-
-import type std.core.{Option, Unit}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Object, Symbol, Undefined, Unknown}.
-import type terlan.angular.declarations.types.core.scope.scope.ScopeProxy.{ScopeTarget}.
-import type terlan.angular.declarations.types.core.scope.scope.{ScopeEvent, ScopeProxy}.
-import type terlan.angular.ng.{Scope}.
 
 pub get_string_index_typechecks(receiver: ScopeProxy, key: JsString): Unknown ->
     receiver.get_string_index(key).
@@ -55,7 +55,7 @@ pub set_typechecks(
     target_: ScopeTarget,
     property: JsString,
     value: Unknown,
-    proxy: ScopeProxy,
+    proxy: terlan.angular.declarations.types.core.scope.scope.ScopeProxy,
 ): Bool ->
     receiver.set(target_, property, value, proxy).
 
@@ -63,7 +63,7 @@ pub get_typechecks(
     receiver: ScopeProxy,
     target_: ScopeTarget,
     property: JsNumber | JsString | Symbol,
-    proxy: ScopeProxy,
+    proxy: terlan.angular.declarations.types.core.scope.scope.ScopeProxy,
 ): Unknown ->
     receiver.get(target_, property, proxy).
 

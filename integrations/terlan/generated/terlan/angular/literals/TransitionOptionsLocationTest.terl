@@ -1,8 +1,10 @@
+import terlan.angular.literals.TransitionOptionsLocation.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface TransitionOptionsLocation
  */
 module terlan.angular.literals.TransitionOptionsLocationTest.
-
-import type terlan.angular.literals.TransitionOptionsLocation.
 
 pub as_string_typechecks(receiver: TransitionOptionsLocation): std.js.String.JsString ->
     receiver.as_string().

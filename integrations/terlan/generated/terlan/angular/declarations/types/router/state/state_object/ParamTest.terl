@@ -1,8 +1,12 @@
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+import terlan.angular.declarations.types.router.state.state_object.Param.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface Param
  */
 module terlan.angular.declarations.types.router.state.state_object.ParamTest.
-
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-import type terlan.angular.declarations.types.router.state.state_object.Param.
 
 pub is_optional_typechecks(receiver: Param): Bool ->
     receiver.is_optional().

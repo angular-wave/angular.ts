@@ -7,10 +7,10 @@ import terlan.angular.interfaces.AnnotatedFactory.
 import terlan.angular.ng.{InjectorService, Machine, MachineSendResult, MachineService, NgModule, RouterModule}.
 import terlan.angular.ng.MachineService.{call_overload_3 as build_without_data}.
 
-import type std.js.Object.{Object as JsObject}.
-import type terlan.angular.ng.InjectorService.{InjectorService}.
-import type terlan.angular.ng.NgModule.{NgModule}.
-import type terlan.angular.ng.RouterModule.{RouterModule}.
+import std.js.Object.{Object as JsObject}.
+import terlan.angular.ng.InjectorService.{InjectorService}.
+import terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.RouterModule.{RouterModule}.
 
 pub register(app: NgModule): NgModule ->
     app.machine_("terlanInlineMachine", {

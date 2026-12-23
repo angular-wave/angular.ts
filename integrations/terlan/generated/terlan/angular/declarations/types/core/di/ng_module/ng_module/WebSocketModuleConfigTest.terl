@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import terlan.angular.declarations.types.core.di.ng_module.ng_module.WebSocketModuleConfig.
+import terlan.angular.declarations.types.services.websocket.websocket.{WebSocketConfig}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface WebSocketModuleConfig
  */
 module terlan.angular.declarations.types.core.di.ng_module.ng_module.WebSocketModuleConfigTest.
-
-import type std.core.{Option}.
-import type terlan.angular.declarations.types.core.di.ng_module.ng_module.WebSocketModuleConfig.
-import type terlan.angular.declarations.types.services.websocket.websocket.{WebSocketConfig}.
 
 pub defaults_typechecks(receiver: WebSocketModuleConfig): Option[WebSocketConfig] ->
     receiver.defaults().

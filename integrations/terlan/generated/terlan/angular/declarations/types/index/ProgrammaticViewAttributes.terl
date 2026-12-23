@@ -1,8 +1,12 @@
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{BigInt, Null, Undefined}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,22 +16,18 @@
  */
 module terlan.angular.declarations.types.index.ProgrammaticViewAttributes.
 
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{BigInt, Null, Undefined}.
-
 pub type ProgrammaticViewAttributes =
       terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewAttributes.
 
+@compiler.intrinsic
 pub (receiver: ProgrammaticViewAttributes) get_string_index(
     key: JsString,
-): ((() -> (Bool | BigInt | Null | JsNumber | JsString | Undefined)) | Bool | BigInt | Null | JsNumber | JsString | Undefined) ->
-    native.
+): ((() -> (Bool | BigInt | Null | JsNumber | JsString | Undefined)) | Bool | BigInt | Null | JsNumber | JsString | Undefined).
 
 /**
  * Constructs a JavaScript record from key-value pairs.
  */
+@compiler.intrinsic
 pub from_entries(
     entries: List[{JsString, (() -> (Bool | BigInt | Null | JsNumber | JsString | Undefined)) | Bool | BigInt | Null | JsNumber | JsString | Undefined}],
-): ProgrammaticViewAttributes ->
-    native.
+): ProgrammaticViewAttributes.

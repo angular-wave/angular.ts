@@ -1,8 +1,12 @@
+import std.js.String.{JsString}.
+import std.js.{Null, Undefined}.
+import terlan.angular.interfaces.InjectionTokenMap.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface InjectionTokenMap
  */
 module terlan.angular.interfaces.InjectionTokenMapTest.
-
-import type std.js.String.{JsString}.
-import type std.js.{Null, Undefined}.
-import type terlan.angular.interfaces.InjectionTokenMap.
 
 pub angular_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.AngularService ->
     receiver.angular().

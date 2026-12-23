@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.{Promise}.
+import terlan.angular.declarations.types.services.wasm.wasm.{WasmBinding}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,57 +16,53 @@
  */
 module terlan.angular.declarations.types.services.wasm.wasm.WasmResource.
 
-import type std.core.{Option}.
-import type std.js.{Promise}.
-import type terlan.angular.declarations.types.services.wasm.wasm.{WasmBinding}.
-
 /**
  * Loaded WebAssembly module with owned reactive bindings and lifecycle.
  */
 pub opaque type WasmResource[TExports].
 
-pub (receiver: WasmResource[TExports]) source(): terlan.angular.declarations.types.services.wasm.wasm.WasmSource ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmResource[TExports]) source(): terlan.angular.declarations.types.services.wasm.wasm.WasmSource.
 
-pub (receiver: WasmResource[TExports]) status(): terlan.angular.declarations.types.services.wasm.wasm.WasmResourceStatus ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmResource[TExports]) status(): terlan.angular.declarations.types.services.wasm.wasm.WasmResourceStatus.
 
-pub (receiver: WasmResource[TExports]) ready(): Promise[terlan.angular.declarations.types.services.wasm.wasm.WasmResource[TExports]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmResource[TExports]) ready(): Promise[terlan.angular.declarations.types.services.wasm.wasm.WasmResource[TExports]].
 
-pub (receiver: WasmResource[TExports]) error(): Option[terlan.angular.declarations.types.services.wasm.wasm.WasmError] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmResource[TExports]) error(): Option[terlan.angular.declarations.types.services.wasm.wasm.WasmError].
 
-pub (receiver: WasmResource[TExports]) instance(): std.js.Dom.WebAssembly.Instance ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmResource[TExports]) instance(): std.js.Dom.WebAssembly.Instance.
 
-pub (receiver: WasmResource[TExports]) module_(): std.js.Dom.WebAssembly.Module ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmResource[TExports]) module_(): std.js.Dom.WebAssembly.Module.
 
-pub (receiver: WasmResource[TExports]) exports(): TExports ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmResource[TExports]) exports(): TExports.
 
-pub (receiver: WasmResource[TExports]) disposed(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmResource[TExports]) disposed(): Bool.
 
+@compiler.intrinsic
 pub (receiver: WasmResource[TExports]) bind[TTarget => terlan.angular.declarations.types.services.wasm.wasm.WasmTarget](
     target_: TTarget,
     options: Option[terlan.angular.declarations.types.services.wasm.wasm.WasmBindingOptions],
-): Promise[WasmBinding[TTarget]] ->
-    native.
+): Promise[WasmBinding[TTarget]].
 
 /**
  * Consumes a guest-created programmatic view handle.
  */
+@compiler.intrinsic
 pub (receiver: WasmResource[TExports]) take_view(
     handle: terlan.angular.declarations.types.services.wasm.wasm.WasmViewHandle,
-): std.js.Dom.Node ->
-    native.
+): std.js.Dom.Node.
 
-pub (receiver: WasmResource[TExports]) dispose(): std.core.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmResource[TExports]) dispose(): std.core.Unit.
 
+@compiler.intrinsic
 pub (receiver: WasmResource[TExports]) bind_without_options[TTarget => terlan.angular.declarations.types.services.wasm.wasm.WasmTarget](
     target_: TTarget,
-): Promise[WasmBinding[TTarget]] ->
-    native.
+): Promise[WasmBinding[TTarget]].

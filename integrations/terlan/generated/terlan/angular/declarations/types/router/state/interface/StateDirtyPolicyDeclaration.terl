@@ -1,8 +1,14 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.router.state.interface.{StateTransitionPolicyContext}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,30 +18,24 @@
  */
 module terlan.angular.declarations.types.router.state.interface.StateDirtyPolicyDeclaration.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.router.state.interface.{StateTransitionPolicyContext}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
-
 pub opaque type StateDirtyPolicyDeclaration.
 
-pub (receiver: StateDirtyPolicyDeclaration) when_(): (((StateTransitionPolicyContext) -> Bool) | AnnotatedFactory[(StateTransitionPolicyContext) -> Bool]) ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateDirtyPolicyDeclaration) when_(): (((StateTransitionPolicyContext) -> Bool) | AnnotatedFactory[(StateTransitionPolicyContext) -> Bool]).
 
-pub (receiver: StateDirtyPolicyDeclaration) prompt(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateDirtyPolicyDeclaration) prompt(): Option[JsString].
 
-pub (receiver: StateDirtyPolicyDeclaration) redirect_to(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateDirtyPolicyDeclaration) redirect_to(): Option[JsString].
 
+@compiler.intrinsic
 pub (receiver: StateDirtyPolicyDeclaration) set_when_(
     value: ((StateTransitionPolicyContext) -> Bool) | AnnotatedFactory[(StateTransitionPolicyContext) -> Bool],
-): Unit ->
-    native.
+): Unit.
 
-pub (receiver: StateDirtyPolicyDeclaration) set_prompt(value: Option[JsString]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateDirtyPolicyDeclaration) set_prompt(value: Option[JsString]): Unit.
 
-pub (receiver: StateDirtyPolicyDeclaration) set_redirect_to(value: Option[JsString]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateDirtyPolicyDeclaration) set_redirect_to(value: Option[JsString]): Unit.

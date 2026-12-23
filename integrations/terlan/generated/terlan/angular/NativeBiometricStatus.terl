@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -15,11 +15,11 @@ module terlan.angular.NativeBiometricStatus.
 pub type NativeBiometricStatus =
       terlan.angular.declarations.types.runtime.native_capability_contracts.NativeBiometricStatus.
 
-pub (receiver: NativeBiometricStatus) available(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeBiometricStatus) available(): Bool.
 
-pub (receiver: NativeBiometricStatus) enrolled(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeBiometricStatus) enrolled(): Bool.
 
-pub (receiver: NativeBiometricStatus) permission(): std.core.Option[std.js.String.JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeBiometricStatus) permission(): std.core.Option[std.js.String.JsString].

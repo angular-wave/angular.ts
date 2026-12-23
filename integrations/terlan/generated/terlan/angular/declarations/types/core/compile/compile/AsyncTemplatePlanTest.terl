@@ -1,8 +1,10 @@
+import terlan.angular.declarations.types.core.compile.compile.AsyncTemplatePlan.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface AsyncTemplatePlan
  */
 module terlan.angular.declarations.types.core.compile.compile.AsyncTemplatePlanTest.
-
-import type terlan.angular.declarations.types.core.compile.compile.AsyncTemplatePlan.
 
 pub construct_typechecks(): AsyncTemplatePlan ->
     terlan.angular.declarations.types.core.compile.compile.AsyncTemplatePlan.construct().

@@ -2,9 +2,9 @@ module probe.EventBus.
 
 import probe.recipe.{ProbeDefaultEventListener, ProbeEventListener}.
 import terlan.angular.ng.EventBusService.
-import type probe.recipe.{ProbeDefaultEventListener, ProbeEventContext, ProbeEventListener}.
-import type std.js.{Array, Unknown}.
-import type terlan.angular.ng.{EventBusService}.
+import probe.recipe.{ProbeDefaultEventListener, ProbeEventContext, ProbeEventListener}.
+import std.js.{Array, Unknown}.
+import terlan.angular.ng.{EventBusService}.
 
 pub subscribe(bus: EventBusService, topic: String, receive: (Unknown, Array[Unknown]) -> Unknown): ProbeDefaultEventListener ->
     let listener = ProbeDefaultEventListener.from_function(receive);

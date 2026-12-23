@@ -1,8 +1,11 @@
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.services.sse.sse.{SseConfig, SseConnection}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface SseService
  */
 module terlan.angular.declarations.types.services.sse.sse.SseService.
-
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.services.sse.sse.{SseConfig, SseConnection}.
 
 /**
  * $sse service type
@@ -24,5 +24,5 @@ import type terlan.angular.declarations.types.services.sse.sse.{SseConfig, SseCo
  */
 pub type SseService = (JsString, std.js.Undefined | SseConfig) -> SseConnection.
 
-pub (receiver: SseService) call(url: JsString, config: std.core.Option[SseConfig]): SseConnection ->
-    native.
+@compiler.intrinsic
+pub (receiver: SseService) call(url: JsString, config: std.core.Option[SseConfig]): SseConnection.

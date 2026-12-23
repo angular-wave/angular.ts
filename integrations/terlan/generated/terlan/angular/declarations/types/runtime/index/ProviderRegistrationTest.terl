@@ -1,8 +1,12 @@
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.runtime.custom_ng.{ProviderFactory}.
+import terlan.angular.declarations.types.runtime.index.ProviderRegistration.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface ProviderRegistration
  */
 module terlan.angular.declarations.types.runtime.index.ProviderRegistrationTest.
-
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.runtime.custom_ng.{ProviderFactory}.
-import type terlan.angular.declarations.types.runtime.index.ProviderRegistration.
 
 pub get_string_index_typechecks(
     receiver: ProviderRegistration,

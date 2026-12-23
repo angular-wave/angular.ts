@@ -1,8 +1,14 @@
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{Record, Unknown}.
+import terlan.angular.declarations.types.services.location.location.Location.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,12 +17,6 @@
  * @source-interface Location
  */
 module terlan.angular.declarations.types.services.location.location.LocationTest.
-
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{Record, Unknown}.
-import type terlan.angular.declarations.types.services.location.location.Location.
 
 pub app_base_typechecks(receiver: Location): JsString ->
     receiver.app_base().
@@ -36,19 +36,28 @@ pub hash_prefix_typechecks(receiver: Location): Option[JsString] ->
 pub abs_url_typechecks(receiver: Location): JsString ->
     receiver.abs_url().
 
-pub set_url_typechecks(receiver: Location, url: JsString): Location ->
+pub set_url_typechecks(
+    receiver: Location,
+    url: JsString,
+): terlan.angular.declarations.types.services.location.location.Location ->
     receiver.set_url(url).
 
 pub get_url_typechecks(receiver: Location): JsString ->
     receiver.get_url().
 
-pub set_path_typechecks(receiver: Location, path: Option[JsNumber | JsString]): Location ->
+pub set_path_typechecks(
+    receiver: Location,
+    path: Option[JsNumber | JsString],
+): terlan.angular.declarations.types.services.location.location.Location ->
     receiver.set_path(path).
 
 pub get_path_typechecks(receiver: Location): JsString ->
     receiver.get_path().
 
-pub set_hash_typechecks(receiver: Location, hash: Option[JsNumber | JsString]): Location ->
+pub set_hash_typechecks(
+    receiver: Location,
+    hash: Option[JsNumber | JsString],
+): terlan.angular.declarations.types.services.location.location.Location ->
     receiver.set_hash(hash).
 
 pub get_hash_typechecks(receiver: Location): JsString ->
@@ -57,20 +66,23 @@ pub get_hash_typechecks(receiver: Location): JsString ->
 pub set_search_typechecks(
     receiver: Location,
     search: JsNumber | Record[Unknown] | JsString,
-): Location ->
+): terlan.angular.declarations.types.services.location.location.Location ->
     receiver.set_search(search).
 
 pub set_search_param_typechecks(
     receiver: Location,
     name: JsNumber | JsString,
     value: Option[Bool | std.js.Array[JsString] | JsNumber | JsString],
-): Location ->
+): terlan.angular.declarations.types.services.location.location.Location ->
     receiver.set_search_param(name, value).
 
 pub get_search_typechecks(receiver: Location): Record[Unknown] ->
     receiver.get_search().
 
-pub set_state_typechecks(receiver: Location, state: Unknown): Location ->
+pub set_state_typechecks(
+    receiver: Location,
+    state: Unknown,
+): terlan.angular.declarations.types.services.location.location.Location ->
     receiver.set_state(state).
 
 pub get_state_typechecks(receiver: Location): Unknown ->

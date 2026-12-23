@@ -1,8 +1,13 @@
+import std.core.{Unit}.
+import std.js.String.{JsString}.
+import std.js.{Promise}.
+import terlan.angular.declarations.types.services.rest.rest.{RestResponse}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,11 +17,6 @@
  */
 module terlan.angular.ng.RestCacheStore.
 
-import type std.core.{Unit}.
-import type std.js.String.{JsString}.
-import type std.js.{Promise}.
-import type terlan.angular.declarations.types.services.rest.rest.{RestResponse}.
-
 pub type RestCacheStore = terlan.angular.declarations.types.services.rest.rest.RestCacheStore.
 
 /**
@@ -24,8 +24,8 @@ pub type RestCacheStore = terlan.angular.declarations.types.services.rest.rest.R
  *
  * @param key - Opaque cache key supplied by {@link CachedRestBackend}.
  */
-pub (receiver: RestCacheStore) get[T](key: JsString): Promise[std.js.Undefined | RestResponse[T]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestCacheStore) get[T](key: JsString): Promise[std.js.Undefined | RestResponse[T]].
 
 /**
  * Store a REST response by deterministic key.
@@ -33,16 +33,16 @@ pub (receiver: RestCacheStore) get[T](key: JsString): Promise[std.js.Undefined |
  * @param key - Opaque cache key supplied by {@link CachedRestBackend}.
  * @param response - Response to persist.
  */
-pub (receiver: RestCacheStore) set[T](key: JsString, response: RestResponse[T]): Promise[Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestCacheStore) set[T](key: JsString, response: RestResponse[T]): Promise[Unit].
 
 /**
  * Delete one cached REST response.
  *
  * @param key - Exact cache key to remove.
  */
-pub (receiver: RestCacheStore) delete(key: JsString): Promise[Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestCacheStore) delete(key: JsString): Promise[Unit].
 
 /**
  * Delete cached REST responses whose keys start with the prefix.
@@ -50,8 +50,8 @@ pub (receiver: RestCacheStore) delete(key: JsString): Promise[Unit] ->
  * `CachedRestBackend` uses prefixes such as `GET /api/users` to invalidate
  * collection and entity entries after successful writes.
  */
-pub (receiver: RestCacheStore) delete_prefix(prefix: JsString): Promise[Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestCacheStore) delete_prefix(prefix: JsString): Promise[Unit].
 
 /**
  * Store a REST response by deterministic key.
@@ -59,8 +59,8 @@ pub (receiver: RestCacheStore) delete_prefix(prefix: JsString): Promise[Unit] ->
  * @param key - Opaque cache key supplied by {@link CachedRestBackend}.
  * @param response - Response to persist.
  */
+@compiler.intrinsic
 pub (receiver: RestCacheStore) set_overload_2[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.declarations.types.services.rest.rest.RestCacheStore.CheckSet"], Atom["TArgument"], {TArgument}]](
     key: JsString,
     response: TArgument,
-): Promise[Unit] ->
-    native.
+): Promise[Unit].

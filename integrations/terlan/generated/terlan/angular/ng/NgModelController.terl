@@ -1,8 +1,12 @@
+import std.core.{Option, Unit}.
+import std.js.String.{JsString}.
+import std.js.{Array, Record, Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,90 +16,86 @@
  */
 module terlan.angular.ng.NgModelController.
 
-import type std.core.{Option, Unit}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Record, Unknown}.
-
 pub type NgModelController[TModel, TView] =
       terlan.angular.declarations.types.directive.model.model.NgModelController[TModel, TView].
 
-pub (receiver: NgModelController[TModel, TView]) get_string_index(key: JsString): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) get_string_index(key: JsString): Unknown.
 
-pub (receiver: NgModelController[TModel, TView]) set_string_index(key: JsString, value: Unknown): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) set_string_index(key: JsString, value: Unknown): Unit.
 
-pub (receiver: NgModelController[TModel, TView]) view_value(): Option[TView] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) view_value(): Option[TView].
 
-pub (receiver: NgModelController[TModel, TView]) model_value(): Option[TModel] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) model_value(): Option[TModel].
 
-pub (receiver: NgModelController[TModel, TView]) validators(): terlan.angular.declarations.types.directive.model.model.ModelValidators[TModel, TView] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) validators(): terlan.angular.declarations.types.directive.model.model.ModelValidators[TModel, TView].
 
-pub (receiver: NgModelController[TModel, TView]) async_validators(): terlan.angular.declarations.types.directive.model.model.AsyncModelValidators[TModel, TView] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) async_validators(): terlan.angular.declarations.types.directive.model.model.AsyncModelValidators[TModel, TView].
 
-pub (receiver: NgModelController[TModel, TView]) parsers(): Array[terlan.angular.declarations.types.directive.model.model.ModelParser[TModel, TView]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) parsers(): Array[terlan.angular.declarations.types.directive.model.model.ModelParser[TModel, TView]].
 
-pub (receiver: NgModelController[TModel, TView]) formatters(): Array[terlan.angular.declarations.types.directive.model.model.ModelFormatter[TModel, TView]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) formatters(): Array[terlan.angular.declarations.types.directive.model.model.ModelFormatter[TModel, TView]].
 
-pub (receiver: NgModelController[TModel, TView]) view_change_listeners(): Array[() -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) view_change_listeners(): Array[() -> Unit].
 
-pub (receiver: NgModelController[TModel, TView]) untouched(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) untouched(): Bool.
 
-pub (receiver: NgModelController[TModel, TView]) touched(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) touched(): Bool.
 
-pub (receiver: NgModelController[TModel, TView]) pristine(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) pristine(): Bool.
 
-pub (receiver: NgModelController[TModel, TView]) dirty(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) dirty(): Bool.
 
-pub (receiver: NgModelController[TModel, TView]) valid(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) valid(): Option[Bool].
 
-pub (receiver: NgModelController[TModel, TView]) invalid(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) invalid(): Option[Bool].
 
-pub (receiver: NgModelController[TModel, TView]) validity(): Option[std.js.Dom.ValidityState] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) validity(): Option[std.js.Dom.ValidityState].
 
-pub (receiver: NgModelController[TModel, TView]) validation_message(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) validation_message(): JsString.
 
-pub (receiver: NgModelController[TModel, TView]) error(): Record[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) error(): Record[Bool].
 
-pub (receiver: NgModelController[TModel, TView]) pending(): Option[Record[Bool]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) pending(): Option[Record[Bool]].
 
-pub (receiver: NgModelController[TModel, TView]) control_name(): terlan.angular.declarations.types.directive.form.form.ControlName ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) control_name(): terlan.angular.declarations.types.directive.form.form.ControlName.
 
-pub (receiver: NgModelController[TModel, TView]) target_(): terlan.angular.declarations.types.directive.form.form.FormControlTarget ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) target_(): terlan.angular.declarations.types.directive.form.form.FormControlTarget.
 
-pub (receiver: NgModelController[TModel, TView]) options(): terlan.angular.declarations.types.directive.model_options.model_options.ModelOptions ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) options(): terlan.angular.declarations.types.directive.model_options.model_options.ModelOptions.
 
 /**
  * Updates the validation state of the control and propagates it to the parent form.
  */
+@compiler.intrinsic
 pub (receiver: NgModelController[TModel, TView]) set_validity(
     validation_error_key: JsString,
     state: terlan.angular.declarations.types.directive.form.form.PublicValidationState,
-): Unit ->
-    native.
+): Unit.
 
-pub (receiver: NgModelController[TModel, TView]) set_native_validity(state: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) set_native_validity(state: Option[Bool]): Unit.
 
 /**
  * Sets the control's single native custom-validity message.
@@ -103,8 +103,8 @@ pub (receiver: NgModelController[TModel, TView]) set_native_validity(state: Opti
  * Native controls expose this through `ValidityState.customError`; an empty
  * message clears the custom error.
  */
-pub (receiver: NgModelController[TModel, TView]) set_custom_validity(message: JsString): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) set_custom_validity(message: JsString): Unit.
 
 /**
  * Called when the view needs to be updated. It is expected that the user of the ng-model
@@ -122,8 +122,8 @@ pub (receiver: NgModelController[TModel, TView]) set_custom_validity(message: Js
  * or `viewValue` are objects (rather than a string or number) then `render()` will not be
  * invoked if you only change a property on the objects.
  */
-pub (receiver: NgModelController[TModel, TView]) render(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) render(): Unit.
 
 /**
  * This is called when we need to determine if the value of an input is empty.
@@ -139,8 +139,8 @@ pub (receiver: NgModelController[TModel, TView]) render(): Unit ->
  * @param  value The value of the input to check for emptiness.
  * @returns True if `value` is "empty".
  */
-pub (receiver: NgModelController[TModel, TView]) is_empty(value: Unknown): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) is_empty(value: Unknown): Bool.
 
 /**
  * Sets the control to its pristine state.
@@ -149,8 +149,8 @@ pub (receiver: NgModelController[TModel, TView]) is_empty(value: Unknown): Bool 
  * state (`ng-pristine` class). A model is considered to be pristine when the control
  * has not been changed from when first compiled.
  */
-pub (receiver: NgModelController[TModel, TView]) set_pristine(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) set_pristine(): Unit.
 
 /**
  * Sets the control to its dirty state.
@@ -159,8 +159,8 @@ pub (receiver: NgModelController[TModel, TView]) set_pristine(): Unit ->
  * state (`ng-dirty` class). A model is considered to be dirty when the control has been changed
  * from when first compiled.
  */
-pub (receiver: NgModelController[TModel, TView]) set_dirty(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) set_dirty(): Unit.
 
 /**
  * Sets the control to its untouched state.
@@ -170,8 +170,8 @@ pub (receiver: NgModelController[TModel, TView]) set_dirty(): Unit ->
  * by default, however this function can be used to restore that state if the model has
  * already been touched by the user.
  */
-pub (receiver: NgModelController[TModel, TView]) set_untouched(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) set_untouched(): Unit.
 
 /**
  * Sets the control to its touched state.
@@ -180,8 +180,8 @@ pub (receiver: NgModelController[TModel, TView]) set_untouched(): Unit ->
  * touched state (`ng-touched` class). A model is considered to be touched when the user has
  * first focused the control element and then shifted focus away from the control (blur event).
  */
-pub (receiver: NgModelController[TModel, TView]) set_touched(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) set_touched(): Unit.
 
 /**
  * Cancel an update and reset the input element's value to prevent an update to the `modelValue`,
@@ -268,8 +268,8 @@ pub (receiver: NgModelController[TModel, TView]) set_touched(): Unit ->
  *  </file>
  * </example>
  */
-pub (receiver: NgModelController[TModel, TView]) rollback_view_value(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) rollback_view_value(): Unit.
 
 /**
  * Runs each of the registered validators (first synchronous validators and then
@@ -279,8 +279,8 @@ pub (receiver: NgModelController[TModel, TView]) rollback_view_value(): Unit ->
  * If the validity changes to valid, it will set the model to the last available valid
  * `modelValue`, i.e. either the last parsed value or the last value set from the scope.
  */
-pub (receiver: NgModelController[TModel, TView]) validate(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) validate(): Unit.
 
 /**
  * Commit a pending update to the `modelValue`.
@@ -289,8 +289,8 @@ pub (receiver: NgModelController[TModel, TView]) validate(): Unit ->
  * event defined in `ng-model-options`. this method is rarely needed as `NgModelController`
  * usually handles calling this in response to input events.
  */
-pub (receiver: NgModelController[TModel, TView]) commit_view_value(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) commit_view_value(): Unit.
 
 /**
  * Update the view value.
@@ -340,8 +340,8 @@ pub (receiver: NgModelController[TModel, TView]) commit_view_value(): Unit ->
  * @param  value value from the view.
  * @param  [trigger] Event that triggered the update.
  */
-pub (receiver: NgModelController[TModel, TView]) set_view_value(value: TView, trigger: Option[JsString]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) set_view_value(value: TView, trigger: Option[JsString]): Unit.
 
 /**
  * Override the current model options settings programmatically.
@@ -361,10 +361,10 @@ pub (receiver: NgModelController[TModel, TView]) set_view_value(value: TView, tr
  *
  * @param  options a hash of settings to override the previous options
  */
+@compiler.intrinsic
 pub (receiver: NgModelController[TModel, TView]) override_model_options(
     options: terlan.angular.declarations.types.directive.model_options.model_options.ModelOptionsConfig,
-): Unit ->
-    native.
+): Unit.
 
 /**
  * Runs the model -> view pipeline on the current
@@ -470,8 +470,8 @@ pub (receiver: NgModelController[TModel, TView]) override_model_options(
  * </file>
  * </example>
  */
-pub (receiver: NgModelController[TModel, TView]) process_model_value(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) process_model_value(): Unit.
 
 /**
  * Update the view value.
@@ -521,5 +521,5 @@ pub (receiver: NgModelController[TModel, TView]) process_model_value(): Unit ->
  * @param  value value from the view.
  * @param  [trigger] Event that triggered the update.
  */
-pub (receiver: NgModelController[TModel, TView]) set_view_value_without_trigger(value: TView): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: NgModelController[TModel, TView]) set_view_value_without_trigger(value: TView): Unit.

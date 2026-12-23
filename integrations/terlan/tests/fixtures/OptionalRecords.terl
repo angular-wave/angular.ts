@@ -4,10 +4,9 @@ import std.core.Option.{None, Some, map}.
 import terlan.angular.ng.{NativeFileUploadParameters, NativeReplyMessage, NativeService, RouterConfig}.
 import terlan.angular.records.NativeReplyMessageError.
 import terlan.angular.records.ReadonlyDictionary.
-import type std.js.{ReadonlyArray, Undefined, Unknown}.
-import type terlan.angular.ng.{NativeFileUploadParameters, NativeReplyMessage, NativeService, RouterConfig}.
-import type terlan.angular.records.{ReadonlyDictionary}.
-import type terlan.angular.records.NativeReplyMessageError.{NativeReplyMessageError}.
+import std.js.{ReadonlyArray, Undefined, Unknown}.
+import terlan.angular.records.{ReadonlyDictionary}.
+import terlan.angular.records.NativeReplyMessageError.{NativeReplyMessageError}.
 
 pub has_error_boundary(config: RouterConfig): Bool ->
     config.error_boundary().is_some().

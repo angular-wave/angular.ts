@@ -1,8 +1,15 @@
+import std.core.{Option}.
+import std.js.Dom.{RequestCredentials}.
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+import terlan.angular.literals.{RequestPolicyContextOperation, RequestPolicyContextTransport}.
+import terlan.angular.records.{ReadonlyDictionary}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,42 +19,36 @@
  */
 module terlan.angular.ng.SecurityPolicy.RequestPolicyContext.
 
-import type std.core.{Option}.
-import type std.js.Dom.{RequestCredentials}.
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-import type terlan.angular.literals.{RequestPolicyContextOperation, RequestPolicyContextTransport}.
-import type terlan.angular.records.{ReadonlyDictionary}.
-
 pub type RequestPolicyContext = terlan.angular.declarations.types.services.security.security.RequestPolicyContext.
 
 /**
  * Framework transport performing the request.
  */
-pub (receiver: RequestPolicyContext) transport(): RequestPolicyContextTransport ->
-    native.
+@compiler.intrinsic
+pub (receiver: RequestPolicyContext) transport(): RequestPolicyContextTransport.
 
-pub (receiver: RequestPolicyContext) method(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: RequestPolicyContext) method(): JsString.
 
-pub (receiver: RequestPolicyContext) url(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: RequestPolicyContext) url(): JsString.
 
-pub (receiver: RequestPolicyContext) credentials(): Option[RequestCredentials] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RequestPolicyContext) credentials(): Option[RequestCredentials].
 
-pub (receiver: RequestPolicyContext) headers(): Option[ReadonlyDictionary[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RequestPolicyContext) headers(): Option[ReadonlyDictionary[JsString]].
 
-pub (receiver: RequestPolicyContext) has_body(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RequestPolicyContext) has_body(): Option[Bool].
 
-pub (receiver: RequestPolicyContext) operation(): RequestPolicyContextOperation ->
-    native.
+@compiler.intrinsic
+pub (receiver: RequestPolicyContext) operation(): RequestPolicyContextOperation.
 
-pub (receiver: RequestPolicyContext) meta(): Option[ReadonlyDictionary[Unknown]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RequestPolicyContext) meta(): Option[ReadonlyDictionary[Unknown]].
 
+@compiler.intrinsic
 pub construct(
     transport: RequestPolicyContextTransport,
     method: JsString,
@@ -55,9 +56,9 @@ pub construct(
     credentials: Option[RequestCredentials],
     has_body: Option[Bool],
     operation: RequestPolicyContextOperation,
-): RequestPolicyContext ->
-    native.
+): RequestPolicyContext.
 
+@compiler.intrinsic
 pub construct_2(
     transport: RequestPolicyContextTransport,
     method: JsString,
@@ -67,5 +68,4 @@ pub construct_2(
     has_body: Option[Bool],
     operation: RequestPolicyContextOperation,
     meta: Option[ReadonlyDictionary[Unknown]],
-): RequestPolicyContext ->
-    native.
+): RequestPolicyContext.

@@ -1,8 +1,10 @@
+import terlan.angular.declarations.types.services.workflow.workflow.{WorkflowDiagnostic}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,25 +14,23 @@
  */
 module terlan.angular.WorkflowCommandDefinition.WorkflowFailureContext.
 
-import type terlan.angular.declarations.types.services.workflow.workflow.{WorkflowDiagnostic}.
-
 /**
  * @inline
  */
 pub type WorkflowFailureContext[TContract, TInput] =
       terlan.angular.declarations.types.services.workflow.workflow.WorkflowFailureContext[TContract, TInput].
 
-pub (receiver: WorkflowFailureContext[TContract, TInput]) diagnostic(): WorkflowDiagnostic ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowFailureContext[TContract, TInput]) diagnostic(): WorkflowDiagnostic.
 
-pub (receiver: WorkflowFailureContext[TContract, TInput]) diagnostics(): std.js.ReadonlyArray[WorkflowDiagnostic] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowFailureContext[TContract, TInput]) diagnostics(): std.js.ReadonlyArray[WorkflowDiagnostic].
 
-pub (receiver: WorkflowFailureContext[TContract, TInput]) command(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowFailureContext[TContract, TInput]) command(): std.js.String.JsString.
 
-pub (receiver: WorkflowFailureContext[TContract, TInput]) input(): TInput ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowFailureContext[TContract, TInput]) input(): TInput.
 
-pub (receiver: WorkflowFailureContext[TContract, TInput]) data[TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}]()[std.js.Record.FieldType[TContract, Atom["data"], TFieldValue]]: TFieldValue ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowFailureContext[TContract, TInput]) data[TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: std.js.Record.FieldType[TContract, Atom["data"], TFieldValue]](): TFieldValue.

@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.{Promise}.
+import terlan.angular.declarations.types.services.wasm.wasm.{WasmBinding}.
+import terlan.angular.ng.WasmResource.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface WasmResource
  */
 module terlan.angular.ng.WasmResourceTest.
-
-import type std.core.{Option}.
-import type std.js.{Promise}.
-import type terlan.angular.declarations.types.services.wasm.wasm.{WasmBinding}.
-import type terlan.angular.ng.WasmResource.
 
 pub source_typechecks[TExports](
     receiver: WasmResource[TExports],

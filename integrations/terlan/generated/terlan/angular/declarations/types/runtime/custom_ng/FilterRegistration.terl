@@ -1,8 +1,12 @@
+import std.js.Callable.{AnyArguments, VariadicCallable, VariadicFunction}.
+import std.js.String.{JsString}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,20 +16,16 @@
  */
 module terlan.angular.declarations.types.runtime.custom_ng.FilterRegistration.
 
-import type std.js.Callable.{AnyArguments, VariadicCallable, VariadicFunction}.
-import type std.js.String.{JsString}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
-
 pub type FilterRegistration =
       std.js.Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]].
 
+@compiler.intrinsic
 pub (receiver: FilterRegistration) get_string_index(
     key: JsString,
-): VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | std.js.Undefined | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]] ->
-    native.
+): VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | std.js.Undefined | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]].
 
+@compiler.intrinsic
 pub (receiver: FilterRegistration) set_string_index(
     key: JsString,
     value: VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]],
-): std.core.Unit ->
-    native.
+): std.core.Unit.

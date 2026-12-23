@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.Callable.{UnknownArguments, VariadicCallable}.
+import std.js.{Array}.
+import terlan.angular.declarations.types.router.resolve.interface.{ResolvableData, ResolvableToken}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface ResolvableLiteral
  */
 module terlan.angular.declarations.types.router.resolve.interface.ResolvableLiteral.
-
-import type std.core.{Option}.
-import type std.js.Callable.{UnknownArguments, VariadicCallable}.
-import type std.js.{Array}.
-import type terlan.angular.declarations.types.router.resolve.interface.{ResolvableData, ResolvableToken}.
 
 /**
  * A plain object used to describe a [[Resolvable]]
@@ -42,8 +42,8 @@ pub opaque type ResolvableLiteral.
  * This Resolvable's DI token.
  * The Resolvable will be injectable elsewhere using the token.
  */
-pub (receiver: ResolvableLiteral) token(): ResolvableToken ->
-    native.
+@compiler.intrinsic
+pub (receiver: ResolvableLiteral) token(): ResolvableToken.
 
 /**
  * A function which fetches the Resolvable's data
@@ -57,16 +57,16 @@ pub (receiver: ResolvableLiteral) token(): ResolvableToken ->
  * This function will be provided the dependencies listed in [[deps]] as its arguments.
  * The resolve system will asynchronously fetch the dependencies before invoking this function.
  */
-pub (receiver: ResolvableLiteral) resolve_fn(): Option[VariadicCallable[UnknownArguments]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ResolvableLiteral) resolve_fn(): Option[VariadicCallable[UnknownArguments]].
 
 /**
  * Starts resolving at transition start instead of waiting until the state is entered.
  *
  * Default: `false`
  */
-pub (receiver: ResolvableLiteral) eager(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ResolvableLiteral) eager(): Option[Bool].
 
 /**
  * The Dependency Injection tokens
@@ -76,23 +76,23 @@ pub (receiver: ResolvableLiteral) eager(): Option[Bool] ->
  * The DI tokens are references to other `Resolvables`, or to other
  * services from the native DI system.
  */
-pub (receiver: ResolvableLiteral) deps(): Option[Array[ResolvableToken]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ResolvableLiteral) deps(): Option[Array[ResolvableToken]].
 
 /**
  * Pre-resolved data.
  */
-pub (receiver: ResolvableLiteral) data(): Option[ResolvableData] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ResolvableLiteral) data(): Option[ResolvableData].
 
+@compiler.intrinsic
 pub construct(
     token: ResolvableToken,
     resolve_fn: Option[VariadicCallable[UnknownArguments]],
     eager: Option[Bool],
     deps: Option[Array[ResolvableToken]],
     data: Option[ResolvableData],
-): ResolvableLiteral ->
-    native.
+): ResolvableLiteral.
 
-pub (receiver: ResolvableLiteral) set_eager(value: Option[Bool]): std.core.Unit.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ResolvableLiteral) set_eager(value: Option[Bool]): std.core.Unit.Unit.

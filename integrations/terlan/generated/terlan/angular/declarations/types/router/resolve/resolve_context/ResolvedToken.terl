@@ -1,8 +1,10 @@
+import terlan.angular.declarations.types.router.resolve.interface.{ResolvableData, ResolvableToken}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,15 +14,13 @@
  */
 module terlan.angular.declarations.types.router.resolve.resolve_context.ResolvedToken.
 
-import type terlan.angular.declarations.types.router.resolve.interface.{ResolvableData, ResolvableToken}.
-
 pub opaque type ResolvedToken.
 
-pub (receiver: ResolvedToken) token(): ResolvableToken ->
-    native.
+@compiler.intrinsic
+pub (receiver: ResolvedToken) token(): ResolvableToken.
 
-pub (receiver: ResolvedToken) value(): ResolvableData ->
-    native.
+@compiler.intrinsic
+pub (receiver: ResolvedToken) value(): ResolvableData.
 
-pub construct(token: ResolvableToken, value: ResolvableData): ResolvedToken ->
-    native.
+@compiler.intrinsic
+pub construct(token: ResolvableToken, value: ResolvableData): ResolvedToken.

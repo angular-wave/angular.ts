@@ -1,8 +1,15 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.Dom.{RequestCredentials}.
+import std.js.String.{JsString}.
+import std.js.{Array, Record, Undefined, Unknown}.
+import terlan.angular.declarations.types.services.http.http.{HttpCacheOption, HttpRequestConfigHeaders, HttpRequestTransformer, HttpResponseTransformer}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,70 +19,64 @@
  */
 module terlan.angular.ng.HttpDefaults.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.Dom.{RequestCredentials}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Record, Undefined, Unknown}.
-import type terlan.angular.declarations.types.services.http.http.{HttpCacheOption, HttpRequestConfigHeaders, HttpRequestTransformer, HttpResponseTransformer}.
-
 pub type HttpDefaults = terlan.angular.declarations.types.services.http.http.HttpDefaults.
 
 /**
  * GET caching: `true` enables the URL cache; a strategy selects strategy-aware caching.
  */
-pub (receiver: HttpDefaults) cache(): Option[HttpCacheOption] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpDefaults) cache(): Option[HttpCacheOption].
 
 /**
  * Request body transform pipeline.
  */
-pub (receiver: HttpDefaults) transform_request(): Option[Array[HttpRequestTransformer] | HttpRequestTransformer] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpDefaults) transform_request(): Option[Array[HttpRequestTransformer] | HttpRequestTransformer].
 
 /**
  * Response body transform pipeline.
  */
-pub (receiver: HttpDefaults) transform_response(): Option[Array[HttpResponseTransformer] | HttpResponseTransformer] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpDefaults) transform_response(): Option[Array[HttpResponseTransformer] | HttpResponseTransformer].
 
 /**
  * Default headers grouped by method and merged into each request case-insensitively.
  */
-pub (receiver: HttpDefaults) headers(): Option[HttpRequestConfigHeaders] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpDefaults) headers(): Option[HttpRequestConfigHeaders].
 
 /**
  * Header name used when sending the XSRF token.
  */
-pub (receiver: HttpDefaults) xsrf_header_name(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpDefaults) xsrf_header_name(): Option[JsString].
 
 /**
  * Cookie name used when reading the XSRF token.
  */
-pub (receiver: HttpDefaults) xsrf_cookie_name(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpDefaults) xsrf_cookie_name(): Option[JsString].
 
 /**
  * Fetch credential mode. Defaults to `"same-origin"`.
  */
-pub (receiver: HttpDefaults) credentials(): Option[RequestCredentials] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpDefaults) credentials(): Option[RequestCredentials].
 
 /**
  * Query parameter serializer token or function.
  */
-pub (receiver: HttpDefaults) param_serializer(): Option[((Record[Unknown]) -> JsString) | JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpDefaults) param_serializer(): Option[((Record[Unknown]) -> JsString) | JsString].
 
+@compiler.intrinsic
 pub construct(
     xsrf_header_name: Option[JsString],
     xsrf_cookie_name: Option[JsString],
     param_serializer: Option[JsString],
-): HttpDefaults ->
-    native.
+): HttpDefaults.
 
+@compiler.intrinsic
 pub construct_2(
     cache: Option[HttpCacheOption],
     transform_request: Option[Array[HttpRequestTransformer] | Undefined | HttpRequestTransformer],
@@ -85,14 +86,13 @@ pub construct_2(
     xsrf_cookie_name: Option[JsString | Undefined],
     credentials: Option[RequestCredentials | Undefined],
     param_serializer: Option[((Record[Unknown]) -> JsString) | JsString | Undefined],
-): HttpDefaults ->
-    native.
+): HttpDefaults.
 
-pub (receiver: HttpDefaults) set_cache(value: Option[HttpCacheOption]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpDefaults) set_cache(value: Option[HttpCacheOption]): Unit.
 
-pub (receiver: HttpDefaults) set_xsrf_header_name(value: Option[JsString]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpDefaults) set_xsrf_header_name(value: Option[JsString]): Unit.
 
-pub (receiver: HttpDefaults) set_xsrf_cookie_name(value: Option[JsString]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpDefaults) set_xsrf_cookie_name(value: Option[JsString]): Unit.

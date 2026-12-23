@@ -1,8 +1,13 @@
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.router.params.param.{Param}.
+import terlan.angular.declarations.types.router.params.param_type.{ParamType}.
+import terlan.angular.ng.{StateDeclaration}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,36 +17,31 @@
  */
 module terlan.angular.declarations.types.router.params.param_factory.ParamFactory.
 
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.router.params.param.{Param}.
-import type terlan.angular.declarations.types.router.params.param_type.{ParamType}.
-import type terlan.angular.ng.{StateDeclaration}.
-
 pub opaque type ParamFactory.
 
-pub (receiver: ParamFactory) url_service_config(): terlan.angular.declarations.types.router.params.param_factory.UrlParamConfig ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamFactory) url_service_config(): terlan.angular.declarations.types.router.params.param_factory.UrlParamConfig.
 
 /**
  * @param {string} id
  * @param {ParamType | null} type
  * @param {ng.StateDeclaration} state
  */
-pub (receiver: ParamFactory) from_config(id: JsString, type_: std.core.Option[ParamType], state: StateDeclaration): Param ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamFactory) from_config(id: JsString, type_: std.core.Option[ParamType], state: StateDeclaration): Param.
 
 /**
  * @param {string} id
  * @param {ParamType} type
  * @param {ng.StateDeclaration} state
  */
-pub (receiver: ParamFactory) from_path(id: JsString, type_: ParamType, state: StateDeclaration): Param ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamFactory) from_path(id: JsString, type_: ParamType, state: StateDeclaration): Param.
 
 /**
  * @param {string} id
  * @param {ParamType} type
  * @param {ng.StateDeclaration} state
  */
-pub (receiver: ParamFactory) from_search(id: JsString, type_: ParamType, state: StateDeclaration): Param ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamFactory) from_search(id: JsString, type_: ParamType, state: StateDeclaration): Param.

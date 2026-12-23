@@ -1,8 +1,18 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, UndefinedOr, VariadicConstructorOf, VariadicFunction}.
+import std.js.Dom.{HTMLElement}.
+import std.js.String.{JsString}.
+import std.js.{Record}.
+import terlan.angular.declarations.types.router.state.interface.{TemplateFactory, TemplateUrlFactory}.
+import terlan.angular.interfaces.{AnnotatedFactory, Controller}.
+import terlan.angular.ng.{Component, Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,16 +21,6 @@
  * @source-interface ViewDeclarationCommon
  */
 module terlan.angular.declarations.types.router.state.interface.ViewDeclarationCommon.
-
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, UndefinedOr, VariadicConstructorOf, VariadicFunction}.
-import type std.js.Dom.{HTMLElement}.
-import type std.js.String.{JsString}.
-import type std.js.{Record}.
-import type terlan.angular.declarations.types.router.state.interface.{TemplateFactory, TemplateUrlFactory}.
-import type terlan.angular.interfaces.{AnnotatedFactory, Controller}.
-import type terlan.angular.ng.{Component, Scope}.
 
 /**
  * Public view options shared by state-level view shorthand and named view declarations.
@@ -49,8 +49,8 @@ pub opaque type ViewDeclarationCommon.
  *
  * Note: When using `component` to define a view, you may _not_ use any of: `template`, `templateUrl`, `controller`.
  */
-pub (receiver: ViewDeclarationCommon) component(): Option[JsString | Component[Controller, Scope, HTMLElement]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ViewDeclarationCommon) component(): Option[JsString | Component[Controller, Scope, HTMLElement]].
 
 /**
  * An object which maps `resolve`s to [[component]] `bindings`.
@@ -89,8 +89,8 @@ pub (receiver: ViewDeclarationCommon) component(): Option[JsString | Component[C
  * });
  * ```
  */
-pub (receiver: ViewDeclarationCommon) bindings(): Option[Record[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ViewDeclarationCommon) bindings(): Option[Record[JsString]].
 
 /**
  * The view's controller function or name
@@ -100,8 +100,8 @@ pub (receiver: ViewDeclarationCommon) bindings(): Option[Record[JsString]] ->
  *
  * See: [[Ng1Controller]] for information about component-level router hooks.
  */
-pub (receiver: ViewDeclarationCommon) controller(): Option[VariadicConstructorOf[AnyArguments, Controller] | VariadicFunction[AnyArguments, UndefinedOr[Controller]] | JsString | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[Controller]] | VariadicFunction[AnyArguments, Controller]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ViewDeclarationCommon) controller(): Option[VariadicConstructorOf[AnyArguments, Controller] | VariadicFunction[AnyArguments, UndefinedOr[Controller]] | JsString | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[Controller]] | VariadicFunction[AnyArguments, Controller]]].
 
 /**
  * The HTML template for the view.
@@ -125,8 +125,8 @@ pub (receiver: ViewDeclarationCommon) controller(): Option[VariadicConstructorOf
  * }
  * ```
  */
-pub (receiver: ViewDeclarationCommon) template_(): Option[JsString | TemplateFactory] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ViewDeclarationCommon) template_(): Option[JsString | TemplateFactory].
 
 /**
  * The URL for the HTML template for the view.
@@ -148,28 +148,28 @@ pub (receiver: ViewDeclarationCommon) template_(): Option[JsString | TemplateFac
  * }
  * ```
  */
-pub (receiver: ViewDeclarationCommon) template_url(): Option[JsString | TemplateUrlFactory] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ViewDeclarationCommon) template_url(): Option[JsString | TemplateUrlFactory].
 
+@compiler.intrinsic
 pub construct(
     component: Option[JsString],
     bindings: Option[Record[JsString]],
     controller: Option[JsString],
     template_: Option[JsString],
     template_url: Option[JsString],
-): ViewDeclarationCommon ->
-    native.
+): ViewDeclarationCommon.
 
-pub (receiver: ViewDeclarationCommon) set_component(value: Option[JsString | Component[Controller, Scope, HTMLElement]]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ViewDeclarationCommon) set_component(value: Option[JsString | Component[Controller, Scope, HTMLElement]]): Unit.
 
+@compiler.intrinsic
 pub (receiver: ViewDeclarationCommon) set_controller(
     value: Option[VariadicConstructorOf[AnyArguments, Controller] | VariadicFunction[AnyArguments, UndefinedOr[Controller]] | JsString | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[Controller]] | VariadicFunction[AnyArguments, Controller]]],
-): Unit ->
-    native.
+): Unit.
 
-pub (receiver: ViewDeclarationCommon) set_template_(value: Option[JsString | TemplateFactory]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ViewDeclarationCommon) set_template_(value: Option[JsString | TemplateFactory]): Unit.
 
-pub (receiver: ViewDeclarationCommon) set_template_url(value: Option[JsString | TemplateUrlFactory]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ViewDeclarationCommon) set_template_url(value: Option[JsString | TemplateUrlFactory]): Unit.

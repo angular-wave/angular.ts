@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,23 +17,23 @@ pub type MachineSendStatus = terlan.angular.declarations.types.services.machine_
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: MachineSendStatus) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineSendStatus) as_string(): std.js.String.JsString.
 
-pub guard_denied(): MachineSendStatus ->
-    native.
+@compiler.intrinsic
+pub guard_denied(): MachineSendStatus.
 
-pub invalid_event(): MachineSendStatus ->
-    native.
+@compiler.intrinsic
+pub invalid_event(): MachineSendStatus.
 
-pub missing_transition(): MachineSendStatus ->
-    native.
+@compiler.intrinsic
+pub missing_transition(): MachineSendStatus.
 
-pub policy_denied(): MachineSendStatus ->
-    native.
+@compiler.intrinsic
+pub policy_denied(): MachineSendStatus.
 
-pub transitioned(): MachineSendStatus ->
-    native.
+@compiler.intrinsic
+pub transitioned(): MachineSendStatus.
 
-pub updated(): MachineSendStatus ->
-    native.
+@compiler.intrinsic
+pub updated(): MachineSendStatus.

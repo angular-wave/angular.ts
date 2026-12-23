@@ -8,17 +8,17 @@ import terlan.angular.interfaces.Controller.
 import terlan.angular.ng.{HttpResponse, HttpService}.
 import terlan.angular.ng.NgModule.
 
-import type std.js.Dom.{HTMLElement}.
-import type std.js.Number.{JsNumber}.
-import type std.js.Object.{Object as JsObject}.
-import type std.js.Promise.{Promise}.
-import type std.js.Unknown.{Unknown}.
-import type terlan.angular.interfaces.Controller.{Controller}.
-import type terlan.angular.ng.HttpResponse.{HttpResponse}.
-import type terlan.angular.ng.HttpService.{HttpService}.
-import type terlan.angular.ng.InjectorService.{InjectorService}.
-import type terlan.angular.ng.Model.{Model}.
-import type terlan.angular.ng.Scope.{Scope}.
+import std.js.Dom.{HTMLElement}.
+import std.js.Number.{JsNumber}.
+import std.js.Object.{Object as JsObject}.
+import std.js.Promise.{Promise}.
+import std.js.Unknown.{Unknown}.
+import terlan.angular.interfaces.Controller.{Controller}.
+import terlan.angular.ng.HttpResponse.{HttpResponse}.
+import terlan.angular.ng.HttpService.{HttpService}.
+import terlan.angular.ng.InjectorService.{InjectorService}.
+import terlan.angular.ng.Model.{Model}.
+import terlan.angular.ng.Scope.{Scope}.
 
 struct Todo {
     task: String,

@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.Dom.{AbortSignal}.
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,29 +16,25 @@
  */
 module terlan.angular.declarations.types.services.stream.readable_stream.StreamReadOptions.
 
-import type std.core.{Option}.
-import type std.js.Dom.{AbortSignal}.
-import type std.js.String.{JsString}.
-
 pub opaque type StreamReadOptions.
 
 /**
  * TextDecoder encoding. Defaults to utf-8.
  */
-pub (receiver: StreamReadOptions) encoding(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StreamReadOptions) encoding(): Option[JsString].
 
 /**
  * Optional cancellation signal.
  */
-pub (receiver: StreamReadOptions) signal(): Option[AbortSignal] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StreamReadOptions) signal(): Option[AbortSignal].
 
-pub construct(encoding: Option[JsString]): StreamReadOptions ->
-    native.
+@compiler.intrinsic
+pub construct(encoding: Option[JsString]): StreamReadOptions.
 
-pub construct_2(encoding: Option[JsString], signal: Option[AbortSignal]): StreamReadOptions ->
-    native.
+@compiler.intrinsic
+pub construct_2(encoding: Option[JsString], signal: Option[AbortSignal]): StreamReadOptions.
 
-pub (receiver: StreamReadOptions) set_encoding(value: Option[JsString]): std.core.Unit.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: StreamReadOptions) set_encoding(value: Option[JsString]): std.core.Unit.Unit.

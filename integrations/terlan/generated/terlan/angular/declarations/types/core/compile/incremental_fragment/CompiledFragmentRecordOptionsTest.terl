@@ -1,8 +1,17 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.Dom.{Node}.
+import std.js.String.{JsString}.
+import std.js.{Iterable, Unknown}.
+import terlan.angular.declarations.types.core.app_context.app_context.{AppRootRecord}.
+import terlan.angular.declarations.types.core.compile.incremental_fragment.{CompiledFragmentAsyncWork, CompiledFragmentDisposer, CompiledFragmentRecord, CompiledFragmentRecordOptions}.
+import terlan.angular.ng.{Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,15 +20,6 @@
  * @source-interface CompiledFragmentRecordOptions
  */
 module terlan.angular.declarations.types.core.compile.incremental_fragment.CompiledFragmentRecordOptionsTest.
-
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.Dom.{Node}.
-import type std.js.String.{JsString}.
-import type std.js.{Iterable, Unknown}.
-import type terlan.angular.declarations.types.core.app_context.app_context.{AppRootRecord}.
-import type terlan.angular.declarations.types.core.compile.incremental_fragment.{CompiledFragmentAsyncWork, CompiledFragmentDisposer, CompiledFragmentRecord, CompiledFragmentRecordOptions}.
-import type terlan.angular.ng.{Scope}.
 
 pub id_typechecks(receiver: CompiledFragmentRecordOptions): Option[JsString] ->
     receiver.id().

@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import std.js.{Array, Null, Promise, Record, Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,9 +15,6 @@
  */
 module terlan.angular.ng.RestService.
 
-import type std.core.{Option}.
-import type std.js.{Array, Null, Promise, Record, Unknown}.
-
 pub type RestService[T, ID] = terlan.angular.declarations.types.services.rest.rest.RestService[T, ID].
 
 /**
@@ -23,8 +23,8 @@ pub type RestService[T, ID] = terlan.angular.declarations.types.services.rest.re
  * Parameters are used for URI template expansion and are also forwarded to
  * `$http` as query params. Non-array responses resolve to an empty array.
  */
-pub (receiver: RestService[T, ID]) list(params: Option[Record[Unknown]]): Promise[Array[T]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestService[T, ID]) list(params: Option[Record[Unknown]]): Promise[Array[T]].
 
 /**
  * Fetch one resource by ID using `GET`.
@@ -34,8 +34,8 @@ pub (receiver: RestService[T, ID]) list(params: Option[Record[Unknown]]): Promis
  * @returns The mapped entity, raw response value, or `null` when empty.
  * @throws Error when `id` is null or undefined.
  */
-pub (receiver: RestService[T, ID]) get(id: ID, params: Option[Record[Unknown]]): Promise[T | Null] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestService[T, ID]) get(id: ID, params: Option[Record[Unknown]]): Promise[T | Null].
 
 /**
  * Create a resource using `POST`.
@@ -44,8 +44,8 @@ pub (receiver: RestService[T, ID]) get(id: ID, params: Option[Record[Unknown]]):
  * @returns The server representation, mapped through `entityClass` when set.
  * @throws Error when `item` is null or undefined.
  */
-pub (receiver: RestService[T, ID]) create(item: T): Promise[T | Null] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestService[T, ID]) create(item: T): Promise[T | Null].
 
 /**
  * Update a resource using `PUT`.
@@ -55,8 +55,8 @@ pub (receiver: RestService[T, ID]) create(item: T): Promise[T | Null] ->
  * @returns The updated entity, raw value, or `null` for an empty response.
  * @throws Error when `id` is null or undefined.
  */
-pub (receiver: RestService[T, ID]) update[TPatch => std.js.Record.Partial[T]](id: ID, item: TPatch): Promise[T | Null] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestService[T, ID]) update[TPatch => std.js.Record.Partial[T]](id: ID, item: TPatch): Promise[T | Null].
 
 /**
  * Delete a resource by ID.
@@ -65,8 +65,8 @@ pub (receiver: RestService[T, ID]) update[TPatch => std.js.Record.Partial[T]](id
  * @returns A promise that fulfills when the request succeeds.
  * @throws Error when `id` is null or undefined.
  */
-pub (receiver: RestService[T, ID]) delete(id: ID): Promise[std.core.Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestService[T, ID]) delete(id: ID): Promise[std.core.Unit].
 
 /**
  * Fetch a collection.
@@ -74,8 +74,8 @@ pub (receiver: RestService[T, ID]) delete(id: ID): Promise[std.core.Unit] ->
  * Parameters are used for URI template expansion and are also forwarded to
  * `$http` as query params. Non-array responses resolve to an empty array.
  */
-pub (receiver: RestService[T, ID]) list_without_params(): Promise[Array[T]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestService[T, ID]) list_without_params(): Promise[Array[T]].
 
 /**
  * Fetch one resource by ID using `GET`.
@@ -85,5 +85,5 @@ pub (receiver: RestService[T, ID]) list_without_params(): Promise[Array[T]] ->
  * @returns The mapped entity, raw response value, or `null` when empty.
  * @throws Error when `id` is null or undefined.
  */
-pub (receiver: RestService[T, ID]) get_without_params(id: ID): Promise[T | Null] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestService[T, ID]) get_without_params(id: ID): Promise[T | Null].

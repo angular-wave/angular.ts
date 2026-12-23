@@ -1,8 +1,15 @@
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{ReadonlyArray, Unknown}.
+import terlan.angular.literals.{EventDeliveryPolicyContextOperation}.
+import terlan.angular.records.{ReadonlyDictionary}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,37 +19,31 @@
  */
 module terlan.angular.ng.EventDeliveryPolicyContext.
 
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{ReadonlyArray, Unknown}.
-import type terlan.angular.literals.{EventDeliveryPolicyContextOperation}.
-import type terlan.angular.records.{ReadonlyDictionary}.
-
 pub type EventDeliveryPolicyContext =
       terlan.angular.declarations.types.services.event_bus.event_bus.EventDeliveryPolicyContext.
 
-pub (receiver: EventDeliveryPolicyContext) topic(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: EventDeliveryPolicyContext) topic(): JsString.
 
-pub (receiver: EventDeliveryPolicyContext) args(): ReadonlyArray[Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: EventDeliveryPolicyContext) args(): ReadonlyArray[Unknown].
 
-pub (receiver: EventDeliveryPolicyContext) listener_index(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: EventDeliveryPolicyContext) listener_index(): JsNumber.
 
-pub (receiver: EventDeliveryPolicyContext) scope_owned(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: EventDeliveryPolicyContext) scope_owned(): Bool.
 
-pub (receiver: EventDeliveryPolicyContext) target_alive(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: EventDeliveryPolicyContext) target_alive(): Bool.
 
-pub (receiver: EventDeliveryPolicyContext) operation(): EventDeliveryPolicyContextOperation ->
-    native.
+@compiler.intrinsic
+pub (receiver: EventDeliveryPolicyContext) operation(): EventDeliveryPolicyContextOperation.
 
-pub (receiver: EventDeliveryPolicyContext) meta(): Option[ReadonlyDictionary[Unknown]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: EventDeliveryPolicyContext) meta(): Option[ReadonlyDictionary[Unknown]].
 
+@compiler.intrinsic
 pub construct(
     topic: JsString,
     args: ReadonlyArray[Unknown],
@@ -50,9 +51,9 @@ pub construct(
     scope_owned: Bool,
     target_alive: Bool,
     operation: EventDeliveryPolicyContextOperation,
-): EventDeliveryPolicyContext ->
-    native.
+): EventDeliveryPolicyContext.
 
+@compiler.intrinsic
 pub construct_2(
     topic: JsString,
     args: ReadonlyArray[Unknown],
@@ -61,5 +62,4 @@ pub construct_2(
     target_alive: Bool,
     operation: EventDeliveryPolicyContextOperation,
     meta: Option[ReadonlyDictionary[Unknown]],
-): EventDeliveryPolicyContext ->
-    native.
+): EventDeliveryPolicyContext.

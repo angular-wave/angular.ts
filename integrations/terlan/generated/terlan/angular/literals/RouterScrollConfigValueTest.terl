@@ -1,8 +1,10 @@
+import terlan.angular.literals.RouterScrollConfigValue.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface RouterScrollConfigValue
  */
 module terlan.angular.literals.RouterScrollConfigValueTest.
-
-import type terlan.angular.literals.RouterScrollConfigValue.
 
 pub as_string_typechecks(receiver: RouterScrollConfigValue): std.js.String.JsString ->
     receiver.as_string().

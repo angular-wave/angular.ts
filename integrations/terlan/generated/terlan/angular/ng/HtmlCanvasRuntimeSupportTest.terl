@@ -1,8 +1,12 @@
+import std.core.Unit.{Unit}.
+import terlan.angular.ng.HtmlCanvasRuntimeSupport.
+import terlan.angular.ng.HtmlCanvasRuntimeSupport.{Modes, construct, set_copy_element_image_to_texture, set_draw_element_image, set_layout_subtree, set_modes, set_paint_event, set_request_paint, set_supported, set_tex_element_image2_d}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface HtmlCanvasRuntimeSupport
  */
 module terlan.angular.ng.HtmlCanvasRuntimeSupportTest.
-
-import type std.core.Unit.{Unit}.
-import type terlan.angular.ng.HtmlCanvasRuntimeSupport.
-import type terlan.angular.ng.HtmlCanvasRuntimeSupport.{Modes}.
 
 pub layout_subtree_typechecks(receiver: HtmlCanvasRuntimeSupport): Bool ->
     receiver.layout_subtree().
@@ -50,7 +50,7 @@ pub construct_typechecks(
     modes: terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasRuntimeSupport.Modes,
     supported: Bool,
 ): HtmlCanvasRuntimeSupport ->
-    terlan.angular.ng.HtmlCanvasRuntimeSupport.construct(
+    construct(
         layout_subtree,
         paint_event,
         request_paint,
@@ -62,28 +62,28 @@ pub construct_typechecks(
     ).
 
 pub set_layout_subtree_typechecks(receiver: HtmlCanvasRuntimeSupport, value: Bool): Unit ->
-    terlan.angular.ng.HtmlCanvasRuntimeSupport.set_layout_subtree(receiver, value).
+    set_layout_subtree(receiver, value).
 
 pub set_paint_event_typechecks(receiver: HtmlCanvasRuntimeSupport, value: Bool): Unit ->
-    terlan.angular.ng.HtmlCanvasRuntimeSupport.set_paint_event(receiver, value).
+    set_paint_event(receiver, value).
 
 pub set_request_paint_typechecks(receiver: HtmlCanvasRuntimeSupport, value: Bool): Unit ->
-    terlan.angular.ng.HtmlCanvasRuntimeSupport.set_request_paint(receiver, value).
+    set_request_paint(receiver, value).
 
 pub set_draw_element_image_typechecks(receiver: HtmlCanvasRuntimeSupport, value: Bool): Unit ->
-    terlan.angular.ng.HtmlCanvasRuntimeSupport.set_draw_element_image(receiver, value).
+    set_draw_element_image(receiver, value).
 
 pub set_tex_element_image2_d_typechecks(receiver: HtmlCanvasRuntimeSupport, value: Bool): Unit ->
-    terlan.angular.ng.HtmlCanvasRuntimeSupport.set_tex_element_image2_d(receiver, value).
+    set_tex_element_image2_d(receiver, value).
 
 pub set_copy_element_image_to_texture_typechecks(
     receiver: HtmlCanvasRuntimeSupport,
     value: Bool,
 ): Unit ->
-    terlan.angular.ng.HtmlCanvasRuntimeSupport.set_copy_element_image_to_texture(receiver, value).
+    set_copy_element_image_to_texture(receiver, value).
 
 pub set_modes_typechecks(receiver: HtmlCanvasRuntimeSupport, value: Modes): Unit ->
-    terlan.angular.ng.HtmlCanvasRuntimeSupport.set_modes(receiver, value).
+    set_modes(receiver, value).
 
 pub set_supported_typechecks(receiver: HtmlCanvasRuntimeSupport, value: Bool): Unit ->
-    terlan.angular.ng.HtmlCanvasRuntimeSupport.set_supported(receiver, value).
+    set_supported(receiver, value).

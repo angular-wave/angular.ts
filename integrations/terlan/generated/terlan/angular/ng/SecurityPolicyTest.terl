@@ -1,8 +1,12 @@
+import std.js.{Promise}.
+import terlan.angular.ng.SecurityPolicy.
+import terlan.angular.ng.SecurityPolicy.{SecurityPolicyDecision}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface SecurityPolicy
  */
 module terlan.angular.ng.SecurityPolicyTest.
-
-import type std.js.{Promise}.
-import type terlan.angular.ng.SecurityPolicy.
-import type terlan.angular.ng.SecurityPolicy.{SecurityPolicyDecision}.
 
 pub check_typechecks(
     receiver: SecurityPolicy,

@@ -1,8 +1,11 @@
+import std.js.Record.{FieldType, RawValue}.
+import terlan.angular.declarations.types.index.WorkflowCommand.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -12,11 +15,8 @@
  */
 module terlan.angular.declarations.types.index.WorkflowCommandTest.
 
-import type std.js.Record.{FieldType, RawValue}.
-import type terlan.angular.declarations.types.index.WorkflowCommand.
-
-pub call_typechecks[TFieldValue, TFieldValue_, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}, TCommand => {input: std.js.Unknown, output: std.js.Unknown}](
+pub call_typechecks[TFieldValue: RawValue[TFieldValue], TFieldValue_: RawValue[TFieldValue_], TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}, TCommand => {input: std.js.Unknown, output: std.js.Unknown}: FieldType[TCommand, Atom["input"], TFieldValue] + FieldType[TCommand, Atom["output"], TFieldValue_]](
     receiver: WorkflowCommand[TContract, TCommand],
     argument_1: terlan.angular.declarations.types.services.workflow.workflow.WorkflowCommandContext[TContract, TFieldValue],
-)[FieldType[TCommand, Atom["input"], TFieldValue], FieldType[TCommand, Atom["output"], TFieldValue_], RawValue[TFieldValue], RawValue[TFieldValue_]]: terlan.angular.declarations.types.services.workflow.workflow.WorkflowCommandHandlerResult[TFieldValue_] ->
+): terlan.angular.declarations.types.services.workflow.workflow.WorkflowCommandHandlerResult[TFieldValue_] ->
     receiver.call(argument_1).

@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.Callable.{NeverArguments, VariadicCallable}.
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,20 +16,16 @@
  */
 module terlan.angular.records.NamedWorkflowDefinitionCommandsCancelled.
 
-import type std.core.{Option}.
-import type std.js.Callable.{NeverArguments, VariadicCallable}.
-import type std.js.String.{JsString}.
-
 pub opaque type NamedWorkflowDefinitionCommandsCancelled.
 
-pub (receiver: NamedWorkflowDefinitionCommandsCancelled) to(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: NamedWorkflowDefinitionCommandsCancelled) to(): JsString.
 
-pub (receiver: NamedWorkflowDefinitionCommandsCancelled) update(): Option[VariadicCallable[NeverArguments]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NamedWorkflowDefinitionCommandsCancelled) update(): Option[VariadicCallable[NeverArguments]].
 
+@compiler.intrinsic
 pub construct(
     to: JsString,
     update: Option[VariadicCallable[NeverArguments]],
-): NamedWorkflowDefinitionCommandsCancelled ->
-    native.
+): NamedWorkflowDefinitionCommandsCancelled.

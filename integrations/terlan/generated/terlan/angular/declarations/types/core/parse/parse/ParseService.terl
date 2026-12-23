@@ -1,8 +1,11 @@
+import std.js.String.{JsString}.
+import std.js.{Object, Undefined, Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface ParseService
  */
 module terlan.angular.declarations.types.core.parse.parse.ParseService.
-
-import type std.js.String.{JsString}.
-import type std.js.{Object, Undefined, Unknown}.
 
 /**
  * Parses a string or expression function into a compiled expression.
@@ -24,8 +24,8 @@ import type std.js.{Object, Undefined, Unknown}.
 pub type ParseService =
       (JsString, ((Unknown) -> Unknown) | Undefined) -> ((Unknown, Object | Undefined, Unknown) -> Unknown).
 
+@compiler.intrinsic
 pub (receiver: ParseService) call(
     expression: JsString,
     interceptor_fn: std.core.Option[(Unknown) -> Unknown],
-): ((Unknown, Object | Undefined, Unknown) -> Unknown) ->
-    native.
+): ((Unknown, Object | Undefined, Unknown) -> Unknown).

@@ -1,8 +1,13 @@
+import std.core.Unit.{Unit}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.router.state.interface.{StateDeclaration, StateTransitionPolicyContext}.
+import terlan.angular.literals.{StateTransitionPolicyContextOperation}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface StateTransitionPolicyContext
  */
 module terlan.angular.declarations.types.router.state.interface.StateTransitionPolicyContextTest.
-
-import type std.core.Unit.{Unit}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.router.state.interface.{StateDeclaration, StateTransitionPolicyContext}.
-import type terlan.angular.literals.{StateTransitionPolicyContextOperation}.
 
 pub operation_typechecks(
     receiver: StateTransitionPolicyContext,

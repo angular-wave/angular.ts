@@ -1,8 +1,13 @@
+import std.core.{Option, Unit}.
+import std.js.String.{JsString}.
+import std.js.{Array}.
+import terlan.angular.ng.{Angular, NgModule}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,44 +17,39 @@
  */
 module terlan.angular.ng.AngularElementModuleOptions.
 
-import type std.core.{Option, Unit}.
-import type std.js.String.{JsString}.
-import type std.js.{Array}.
-import type terlan.angular.ng.{Angular, NgModule}.
-
 pub type AngularElementModuleOptions =
       terlan.angular.declarations.types.runtime.web_component.AngularElementModuleOptions.
 
 /**
  * Name of the element application module. Defaults to a name derived from the tag.
  */
-pub (receiver: AngularElementModuleOptions) name(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularElementModuleOptions) name(): Option[JsString].
 
 /**
  * Additional application modules required by the element module.
  */
-pub (receiver: AngularElementModuleOptions) requires(): Option[Array[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularElementModuleOptions) requires(): Option[Array[JsString]].
 
 /**
  * Optional hook for adding services, filters, directives, or config to the element module.
  */
-pub (receiver: AngularElementModuleOptions) configure(): Option[(NgModule, Angular) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularElementModuleOptions) configure(): Option[(NgModule, Angular) -> Unit].
 
-pub construct(name: Option[JsString]): AngularElementModuleOptions ->
-    native.
+@compiler.intrinsic
+pub construct(name: Option[JsString]): AngularElementModuleOptions.
 
+@compiler.intrinsic
 pub construct_2(
     name: Option[JsString],
     requires: Option[Array[JsString]],
     configure: Option[(NgModule, Angular) -> Unit],
-): AngularElementModuleOptions ->
-    native.
+): AngularElementModuleOptions.
 
-pub (receiver: AngularElementModuleOptions) set_name(value: Option[JsString]): std.core.Unit.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularElementModuleOptions) set_name(value: Option[JsString]): std.core.Unit.Unit.
 
-pub (receiver: AngularElementModuleOptions) set_requires(value: Option[Array[JsString]]): std.core.Unit.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularElementModuleOptions) set_requires(value: Option[Array[JsString]]): std.core.Unit.Unit.

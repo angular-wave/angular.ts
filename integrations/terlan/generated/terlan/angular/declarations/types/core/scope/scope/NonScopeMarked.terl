@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import terlan.angular.declarations.types.core.scope.scope.{NonScope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,9 +15,6 @@
  */
 module terlan.angular.declarations.types.core.scope.scope.NonScopeMarked.
 
-import type std.core.{Option}.
-import type terlan.angular.declarations.types.core.scope.scope.{NonScope}.
-
 /**
  * Structural shape for raw objects/classes that may carry `$nonscope` metadata.
  *
@@ -23,14 +23,14 @@ import type terlan.angular.declarations.types.core.scope.scope.{NonScope}.
  */
 pub opaque type NonScopeMarked.
 
-pub (receiver: NonScopeMarked) nonscope(): Option[NonScope] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NonScopeMarked) nonscope(): Option[NonScope].
 
-pub (receiver: NonScopeMarked) constructor_(): Option[{nonscope: Option[NonScope]}] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NonScopeMarked) constructor_(): Option[{nonscope: Option[NonScope]}].
 
-pub construct(): NonScopeMarked ->
-    native.
+@compiler.intrinsic
+pub construct(): NonScopeMarked.
 
-pub (receiver: NonScopeMarked) set_nonscope(value: Option[NonScope]): std.core.Unit.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: NonScopeMarked) set_nonscope(value: Option[NonScope]): std.core.Unit.Unit.

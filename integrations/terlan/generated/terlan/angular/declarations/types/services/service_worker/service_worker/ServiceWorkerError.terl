@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -23,11 +23,11 @@ pub opaque type ServiceWorkerError.
 /**
  * Framework failure category.
  */
-pub (receiver: ServiceWorkerError) code(): terlan.angular.declarations.types.services.service_worker.service_worker.ServiceWorkerErrorCode ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerError) code(): terlan.angular.declarations.types.services.service_worker.service_worker.ServiceWorkerErrorCode.
 
 /**
  * Original browser error when an underlying operation failed.
  */
-pub (receiver: ServiceWorkerError) native_error(): std.core.Option[std.js.Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerError) native_error(): std.core.Option[std.js.Unknown].

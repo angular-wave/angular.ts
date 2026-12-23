@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.Dom.{Keyframe, PropertyIndexedKeyframes}.
+import std.js.{Array}.
+import terlan.angular.declarations.types.animations.animate.{AnimationPresetHandler}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,36 +17,31 @@
  */
 module terlan.angular.declarations.types.animations.animate.AnimationPreset.
 
-import type std.core.{Option}.
-import type std.js.Dom.{Keyframe, PropertyIndexedKeyframes}.
-import type std.js.{Array}.
-import type terlan.angular.declarations.types.animations.animate.{AnimationPresetHandler}.
-
 pub opaque type AnimationPreset.
 
-pub (receiver: AnimationPreset) enter(): Option[Array[Keyframe] | PropertyIndexedKeyframes | AnimationPresetHandler] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationPreset) enter(): Option[Array[Keyframe] | PropertyIndexedKeyframes | AnimationPresetHandler].
 
-pub (receiver: AnimationPreset) leave(): Option[Array[Keyframe] | PropertyIndexedKeyframes | AnimationPresetHandler] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationPreset) leave(): Option[Array[Keyframe] | PropertyIndexedKeyframes | AnimationPresetHandler].
 
-pub (receiver: AnimationPreset) move(): Option[Array[Keyframe] | PropertyIndexedKeyframes | AnimationPresetHandler] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationPreset) move(): Option[Array[Keyframe] | PropertyIndexedKeyframes | AnimationPresetHandler].
 
-pub (receiver: AnimationPreset) add_class(): Option[Array[Keyframe] | PropertyIndexedKeyframes | AnimationPresetHandler] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationPreset) add_class(): Option[Array[Keyframe] | PropertyIndexedKeyframes | AnimationPresetHandler].
 
-pub (receiver: AnimationPreset) remove_class(): Option[Array[Keyframe] | PropertyIndexedKeyframes | AnimationPresetHandler] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationPreset) remove_class(): Option[Array[Keyframe] | PropertyIndexedKeyframes | AnimationPresetHandler].
 
-pub (receiver: AnimationPreset) set_class(): Option[Array[Keyframe] | PropertyIndexedKeyframes | AnimationPresetHandler] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationPreset) set_class(): Option[Array[Keyframe] | PropertyIndexedKeyframes | AnimationPresetHandler].
 
-pub (receiver: AnimationPreset) animate(): Option[Array[Keyframe] | PropertyIndexedKeyframes | AnimationPresetHandler] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationPreset) animate(): Option[Array[Keyframe] | PropertyIndexedKeyframes | AnimationPresetHandler].
 
-pub (receiver: AnimationPreset) options(): Option[std.js.Dom.KeyframeAnimationOptions] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationPreset) options(): Option[std.js.Dom.KeyframeAnimationOptions].
 
-pub construct(): AnimationPreset ->
-    native.
+@compiler.intrinsic
+pub construct(): AnimationPreset.

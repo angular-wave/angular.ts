@@ -1,8 +1,14 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.Callable.{NeverArguments, VariadicFunction}.
+import terlan.angular.declarations.types.services.log.log.{LogBeaconConfig, LogService}.
+import terlan.angular.literals.{BooleanFalse}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,12 +18,6 @@
  */
 module terlan.angular.declarations.types.services.log.log.LogConfig.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.Callable.{NeverArguments, VariadicFunction}.
-import type terlan.angular.declarations.types.services.log.log.{LogBeaconConfig, LogService}.
-import type terlan.angular.literals.{BooleanFalse}.
-
 /**
  * Declarative configuration accepted by `NgModule.config({ $log: ... })`.
  */
@@ -26,33 +26,33 @@ pub opaque type LogConfig.
 /**
  * Configure remote Beacon delivery, or disable an inherited configuration.
  */
-pub (receiver: LogConfig) beacon(): Option[LogBeaconConfig | BooleanFalse] ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogConfig) beacon(): Option[LogBeaconConfig | BooleanFalse].
 
 /**
  * Enable or disable debug logging.
  */
-pub (receiver: LogConfig) debug(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogConfig) debug(): Option[Bool].
 
 /**
  * Replace the default console-backed logger.
  */
-pub (receiver: LogConfig) logger(): Option[VariadicFunction[NeverArguments, LogService]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogConfig) logger(): Option[VariadicFunction[NeverArguments, LogService]].
 
-pub construct(debug: Option[Bool]): LogConfig ->
-    native.
+@compiler.intrinsic
+pub construct(debug: Option[Bool]): LogConfig.
 
+@compiler.intrinsic
 pub construct_2(
     beacon: Option[LogBeaconConfig | BooleanFalse],
     debug: Option[Bool],
     logger: Option[VariadicFunction[NeverArguments, LogService]],
-): LogConfig ->
-    native.
+): LogConfig.
 
-pub (receiver: LogConfig) set_beacon(value: Option[LogBeaconConfig | BooleanFalse]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogConfig) set_beacon(value: Option[LogBeaconConfig | BooleanFalse]): Unit.
 
-pub (receiver: LogConfig) set_debug(value: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogConfig) set_debug(value: Option[Bool]): Unit.

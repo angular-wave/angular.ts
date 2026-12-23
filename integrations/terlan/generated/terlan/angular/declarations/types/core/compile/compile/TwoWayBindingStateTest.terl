@@ -1,8 +1,10 @@
+import terlan.angular.declarations.types.core.compile.compile.TwoWayBindingState.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface TwoWayBindingState
  */
 module terlan.angular.declarations.types.core.compile.compile.TwoWayBindingStateTest.
-
-import type terlan.angular.declarations.types.core.compile.compile.TwoWayBindingState.
 
 pub construct_typechecks(): TwoWayBindingState ->
     terlan.angular.declarations.types.core.compile.compile.TwoWayBindingState.construct().

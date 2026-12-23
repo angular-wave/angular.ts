@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, VariadicCallable}.
+import std.js.{Array, Unknown}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface ProviderDefinition
  */
 module terlan.angular.ng.ProviderDefinition.
-
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, VariadicCallable}.
-import type std.js.{Array, Unknown}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
 
 pub type ProviderDefinition =
       VariadicCallable[AnyArguments]
@@ -26,11 +26,11 @@ pub type ProviderDefinition =
 /**
  * Calls a function that cannot be used as a JavaScript constructor.
  */
-pub (receiver: ProviderDefinition) call[RestValue](arguments: Array[RestValue]): Option[Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProviderDefinition) call[RestValue](arguments: Array[RestValue]): Option[Unknown].
 
 /**
  * Constructs the instance when the value is a JavaScript class.
  */
-pub (receiver: ProviderDefinition) new[RestValue](arguments: Array[RestValue]): Option[Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProviderDefinition) new[RestValue](arguments: Array[RestValue]): Option[Unknown].

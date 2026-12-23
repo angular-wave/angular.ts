@@ -10,14 +10,14 @@ import terlan.angular.records.{ProbeOpenMachineConfigStates, ProbeOpenMachineCon
 import terlan.angular.records.{ProbeOpenMachineConfigStatesIdle, ProbeOpenMachineConfigStatesIdleOn}.
 import terlan.angular.records.{ProbeOpenOptionalMachineConfigStates, ProbeOpenOptionalMachineConfigStatesDone}.
 import terlan.angular.records.{ProbeOpenOptionalMachineConfigStatesIdle, ProbeOpenOptionalMachineConfigStatesIdleOn}.
-import type std.core.Option.{Option}.
-import type std.js.Object.{Object as JsObject}.
-import type terlan.angular.ng.InjectorService.{InjectorService}.
-import type terlan.angular.ng.Machine.{Machine}.
-import type probe.recipe.{ProbeMachineState, ProbeOpenMachine, ProbeOpenOptionalMachine}.
-import type probe.recipe.{ProbeOpenUpdateContext, ProbeOpenOptionalUpdateContext}.
-import type probe.recipe.{ProbeOpenOptionalMachineContract}.
-import type probe.recipe.bindings.ProbeOpenMachineConfigStatesDoneOnGuardArgument1.{ProbeOpenMachineConfigStatesDoneOnGuardArgument1 as GuardContext}.
+import std.core.Option.{Option}.
+import std.js.Object.{Object as JsObject}.
+import terlan.angular.ng.InjectorService.{InjectorService}.
+import terlan.angular.ng.Machine.{Machine}.
+import probe.recipe.{ProbeMachineState, ProbeOpenMachine, ProbeOpenOptionalMachine}.
+import probe.recipe.{ProbeOpenUpdateContext, ProbeOpenOptionalUpdateContext}.
+import probe.recipe.{ProbeOpenOptionalMachineContract}.
+import probe.recipe.bindings.ProbeOpenMachineConfigStatesDoneOnGuardArgument1.{ProbeOpenMachineConfigStatesDoneOnGuardArgument1 as GuardContext}.
 
 required_guard(context: GuardContext): Bool ->
     context.payload().

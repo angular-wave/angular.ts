@@ -1,8 +1,15 @@
+import std.core.{Option}.
+import std.js.{Array}.
+import terlan.angular.declarations.types.core.compile.binding_policy.{UrlPolicy}.
+import terlan.angular.declarations.types.core.compile.compile.{CompilePropertySecurityContext}.
+import terlan.angular.declarations.types.core.compile.html_policy.{HtmlPolicy}.
+import terlan.angular.declarations.types.core.compile.script_policy.{ScriptPolicy, ScriptUrlPolicy}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,66 +19,60 @@
  */
 module terlan.angular.declarations.types.core.compile.compile.CompileConfig.
 
-import type std.core.{Option}.
-import type std.js.{Array}.
-import type terlan.angular.declarations.types.core.compile.binding_policy.{UrlPolicy}.
-import type terlan.angular.declarations.types.core.compile.compile.{CompilePropertySecurityContext}.
-import type terlan.angular.declarations.types.core.compile.html_policy.{HtmlPolicy}.
-import type terlan.angular.declarations.types.core.compile.script_policy.{ScriptPolicy, ScriptUrlPolicy}.
-
 pub opaque type CompileConfig.
 
 /**
  * Enable strict component binding validation.
  */
-pub (receiver: CompileConfig) strict_component_bindings_enabled(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompileConfig) strict_component_bindings_enabled(): Option[Bool].
 
 /**
  * Additional per-element/property binding contexts for destination policy checks.
  */
-pub (receiver: CompileConfig) property_security_contexts(): Option[Array[CompilePropertySecurityContext]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompileConfig) property_security_contexts(): Option[Array[CompilePropertySecurityContext]].
 
 /**
  * Sanitizes HTML strings or throws to reject them.
  */
-pub (receiver: CompileConfig) html_policy(): Option[HtmlPolicy] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompileConfig) html_policy(): Option[HtmlPolicy].
 
 /**
  * Validates link URLs. The default blocks dangerous schemes.
  */
-pub (receiver: CompileConfig) url_policy(): Option[UrlPolicy] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompileConfig) url_policy(): Option[UrlPolicy].
 
 /**
  * Validates media URLs, including each URL in `srcset`.
  */
-pub (receiver: CompileConfig) media_url_policy(): Option[UrlPolicy] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompileConfig) media_url_policy(): Option[UrlPolicy].
 
 /**
  * Validates resource URLs. The default permits same-origin resources.
  */
-pub (receiver: CompileConfig) resource_url_policy(): Option[UrlPolicy] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompileConfig) resource_url_policy(): Option[UrlPolicy].
 
 /**
  * Approves executable source. Nonempty strings are rejected by default.
  */
-pub (receiver: CompileConfig) script_policy(): Option[ScriptPolicy] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompileConfig) script_policy(): Option[ScriptPolicy].
 
 /**
  * Validates script-loading URLs. The default permits same-origin scripts.
  */
-pub (receiver: CompileConfig) script_url_policy(): Option[ScriptUrlPolicy] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompileConfig) script_url_policy(): Option[ScriptUrlPolicy].
 
-pub construct(strict_component_bindings_enabled: Option[Bool]): CompileConfig ->
-    native.
+@compiler.intrinsic
+pub construct(strict_component_bindings_enabled: Option[Bool]): CompileConfig.
 
+@compiler.intrinsic
 pub construct_2(
     strict_component_bindings_enabled: Option[Bool],
     property_security_contexts: Option[Array[CompilePropertySecurityContext]],
@@ -81,5 +82,4 @@ pub construct_2(
     resource_url_policy: Option[UrlPolicy],
     script_policy: Option[ScriptPolicy],
     script_url_policy: Option[ScriptUrlPolicy],
-): CompileConfig ->
-    native.
+): CompileConfig.

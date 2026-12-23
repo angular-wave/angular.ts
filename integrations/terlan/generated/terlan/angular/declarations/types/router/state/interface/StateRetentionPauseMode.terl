@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,14 +17,14 @@ pub opaque type StateRetentionPauseMode.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: StateRetentionPauseMode) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRetentionPauseMode) as_string(): std.js.String.JsString.
 
-pub background(): StateRetentionPauseMode ->
-    native.
+@compiler.intrinsic
+pub background(): StateRetentionPauseMode.
 
-pub none(): StateRetentionPauseMode ->
-    native.
+@compiler.intrinsic
+pub none(): StateRetentionPauseMode.
 
-pub schedulers(): StateRetentionPauseMode ->
-    native.
+@compiler.intrinsic
+pub schedulers(): StateRetentionPauseMode.

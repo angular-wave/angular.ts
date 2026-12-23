@@ -1,8 +1,10 @@
+import std.js.{Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface WebComponentInputType
  */
 module terlan.angular.declarations.types.services.web_component.web_component.WebComponentInputType.
-
-import type std.js.{Unknown}.
 
 pub type WebComponentInputType =
       ((Unknown) -> Unknown)
@@ -23,5 +23,5 @@ pub type WebComponentInputType =
 /**
  * Calls any member of the union with arguments accepted by every signature.
  */
-pub (receiver: WebComponentInputType) call(value: Unknown): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebComponentInputType) call(value: Unknown): Unknown.

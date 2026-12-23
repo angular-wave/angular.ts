@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,23 +17,23 @@ pub type BindingContext = terlan.angular.declarations.types.core.compile.binding
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: BindingContext) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: BindingContext) as_string(): std.js.String.JsString.
 
-pub html_(): BindingContext ->
-    native.
+@compiler.intrinsic
+pub html_(): BindingContext.
 
-pub media_url(): BindingContext ->
-    native.
+@compiler.intrinsic
+pub media_url(): BindingContext.
 
-pub resource_url(): BindingContext ->
-    native.
+@compiler.intrinsic
+pub resource_url(): BindingContext.
 
-pub script(): BindingContext ->
-    native.
+@compiler.intrinsic
+pub script(): BindingContext.
 
-pub script_url(): BindingContext ->
-    native.
+@compiler.intrinsic
+pub script_url(): BindingContext.
 
-pub url(): BindingContext ->
-    native.
+@compiler.intrinsic
+pub url(): BindingContext.

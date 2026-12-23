@@ -2,7 +2,7 @@
 module terlan.angular.probes.ModuleMembers.
 
 import terlan.angular.ng.NgModule.
-import type terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.NgModule.{NgModule}.
 
 pub module_name(value: NgModule): String ->
     NgModule.name(value).

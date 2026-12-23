@@ -1,8 +1,13 @@
+import std.js.String.{JsString}.
+import std.js.{PromiseLike, Undefined, Unknown}.
+import terlan.angular.declarations.types.directive.model.model.{ModelValidationContext}.
+import terlan.angular.ng.AsyncModelValidators.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface AsyncModelValidators
  */
 module terlan.angular.ng.AsyncModelValidatorsTest.
-
-import type std.js.String.{JsString}.
-import type std.js.{PromiseLike, Undefined, Unknown}.
-import type terlan.angular.declarations.types.directive.model.model.{ModelValidationContext}.
-import type terlan.angular.ng.AsyncModelValidators.
 
 pub get_string_index_typechecks[TModel, TView](
     receiver: AsyncModelValidators[TModel, TView],

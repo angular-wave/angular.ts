@@ -1,8 +1,12 @@
+import std.core.Unit.{Unit}.
+import terlan.angular.declarations.types.directive.aria.aria.AriaConfig.
+import terlan.angular.literals.{AriaConfigAriaCurrentToken}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface AriaConfig
  */
 module terlan.angular.declarations.types.directive.aria.aria.AriaConfigTest.
-
-import type std.core.Unit.{Unit}.
-import type terlan.angular.declarations.types.directive.aria.aria.AriaConfig.
-import type terlan.angular.literals.{AriaConfigAriaCurrentToken}.
 
 pub aria_hidden_typechecks(receiver: AriaConfig): Bool ->
     receiver.aria_hidden().

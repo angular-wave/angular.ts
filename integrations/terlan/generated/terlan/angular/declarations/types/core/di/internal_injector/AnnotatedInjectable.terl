@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -14,8 +14,8 @@ module terlan.angular.declarations.types.core.di.internal_injector.AnnotatedInje
 
 pub opaque type AnnotatedInjectable[TResult].
 
+@compiler.intrinsic
 pub pack[TResult](
     item_0: std.js.Array[std.js.String.JsString],
     item_1: std.js.Callable.VariadicConstructorOf[std.js.Callable.AnyArguments, TResult] | std.js.Callable.VariadicFunction[std.js.Callable.NeverArguments, TResult],
-): terlan.angular.declarations.types.core.di.internal_injector.AnnotatedInjectable[TResult] ->
-    native.
+): terlan.angular.declarations.types.core.di.internal_injector.AnnotatedInjectable[TResult].

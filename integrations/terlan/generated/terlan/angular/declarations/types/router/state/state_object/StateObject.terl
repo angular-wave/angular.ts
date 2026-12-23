@@ -1,8 +1,17 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{Array, Record}.
+import terlan.angular.declarations.types.router.params.param.{Param}.
+import terlan.angular.declarations.types.router.state.interface.{RouteMap, StateDeclaration}.
+import terlan.angular.declarations.types.router.state.state_object.{StateParamOptions}.
+import terlan.angular.declarations.types.router.transition.interface.{HookResult}.
+import terlan.angular.declarations.types.router.transition.transition.{Transition}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,15 +20,6 @@
  * @source-interface StateObject
  */
 module terlan.angular.declarations.types.router.state.state_object.StateObject.
-
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Record}.
-import type terlan.angular.declarations.types.router.params.param.{Param}.
-import type terlan.angular.declarations.types.router.state.interface.{RouteMap, StateDeclaration}.
-import type terlan.angular.declarations.types.router.state.state_object.{StateParamOptions}.
-import type terlan.angular.declarations.types.router.transition.interface.{HookResult}.
-import type terlan.angular.declarations.types.router.transition.transition.{Transition}.
 
 /**
  * Internal representation of a ng-router state.
@@ -35,44 +35,44 @@ import type terlan.angular.declarations.types.router.transition.transition.{Tran
  */
 pub opaque type StateObject.
 
-pub (receiver: StateObject) name(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateObject) name(): JsString.
 
-pub (receiver: StateObject) navigable(): Option[terlan.angular.declarations.types.router.state.state_object.StateObject] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateObject) navigable(): Option[terlan.angular.declarations.types.router.state.state_object.StateObject].
 
-pub (receiver: StateObject) parent(): Option[terlan.angular.declarations.types.router.state.state_object.StateObject] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateObject) parent(): Option[terlan.angular.declarations.types.router.state.state_object.StateObject].
 
-pub (receiver: StateObject) params(): Option[Record[Param]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateObject) params(): Option[Record[Param]].
 
-pub (receiver: StateObject) url(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateObject) url(): Option[JsString].
 
-pub (receiver: StateObject) data(): std.js.Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateObject) data(): std.js.Unknown.
 
-pub (receiver: StateObject) includes_(): Record[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateObject) includes_(): Record[Bool].
 
-pub (receiver: StateObject) path(): Option[Array[terlan.angular.declarations.types.router.state.state_object.StateObject]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateObject) path(): Option[Array[terlan.angular.declarations.types.router.state.state_object.StateObject]].
 
-pub (receiver: StateObject) resolvables(): Option[Array[terlan.angular.declarations.types.router.resolve.resolvable.Resolvable]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateObject) resolvables(): Option[Array[terlan.angular.declarations.types.router.resolve.resolvable.Resolvable]].
 
-pub (receiver: StateObject) on_enter(): Option[((Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult)] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateObject) on_enter(): Option[((Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult)].
 
-pub (receiver: StateObject) on_retain(): Option[((Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult)] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateObject) on_retain(): Option[((Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult)].
 
-pub (receiver: StateObject) on_exit(): Option[((Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult)] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateObject) on_exit(): Option[((Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult)].
 
-pub (receiver: StateObject) self(): StateDeclaration ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateObject) self(): StateDeclaration.
 
 /**
  * Returns true if the provided parameter is the same state.
@@ -85,24 +85,24 @@ pub (receiver: StateObject) self(): StateDeclaration ->
  *        into `app.router()`, (c) the fully-qualified name of a state as a string.
  * @returns Returns `true` if `ref` matches the current `State` instance.
  */
+@compiler.intrinsic
 pub (receiver: StateObject) is(
     ref: JsString | StateDeclaration | terlan.angular.declarations.types.router.state.state_object.StateObject,
-): Bool ->
-    native.
+): Bool.
 
 /**
  * Fully qualified state name including all named ancestors.
  */
-pub (receiver: StateObject) qualified_name(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateObject) qualified_name(): JsString.
 
 /**
  * Returns the root node of this state's tree.
  *
  * @returns {StateObject} The root of this state's tree.
  */
-pub (receiver: StateObject) root(): terlan.angular.declarations.types.router.state.state_object.StateObject ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateObject) root(): terlan.angular.declarations.types.router.state.state_object.StateObject.
 
 /**
  * Gets the state's `Param` objects
@@ -114,8 +114,8 @@ pub (receiver: StateObject) root(): terlan.angular.declarations.types.router.sta
  * @param {StateParamOptions} [opts] options
  * @returns {Param[]} the list of [[Param]] objects
  */
-pub (receiver: StateObject) parameters(opts: Option[StateParamOptions]): Array[Param] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateObject) parameters(opts: Option[StateParamOptions]): Array[Param].
 
 /**
  * Returns a single [[Param]] that is owned by the state
@@ -125,11 +125,11 @@ pub (receiver: StateObject) parameters(opts: Option[StateParamOptions]): Array[P
  * @param {StateParamOptions} [opts] options
  * @returns {Param | undefined} the [[Param]] object, or undefined if it does not exist
  */
-pub (receiver: StateObject) parameter(id: JsString, opts: Option[StateParamOptions]): Option[Param] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateObject) parameter(id: JsString, opts: Option[StateParamOptions]): Option[Param].
 
-pub (receiver: StateObject) to_string(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateObject) to_string(): JsString.
 
 /**
  * Gets the state's `Param` objects
@@ -141,8 +141,8 @@ pub (receiver: StateObject) to_string(): JsString ->
  * @param {StateParamOptions} [opts] options
  * @returns {Param[]} the list of [[Param]] objects
  */
-pub (receiver: StateObject) parameters_without_opts(): Array[Param] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateObject) parameters_without_opts(): Array[Param].
 
 /**
  * Returns a single [[Param]] that is owned by the state
@@ -152,5 +152,5 @@ pub (receiver: StateObject) parameters_without_opts(): Array[Param] ->
  * @param {StateParamOptions} [opts] options
  * @returns {Param | undefined} the [[Param]] object, or undefined if it does not exist
  */
-pub (receiver: StateObject) parameter_without_opts(id: JsString): Option[Param] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateObject) parameter_without_opts(id: JsString): Option[Param].

@@ -1,8 +1,12 @@
+import std.core.Unit.{Unit}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.services.cache.cache.{CacheStrategy}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,29 +16,25 @@
  */
 module terlan.angular.declarations.types.services.cache.cache.CacheExecutionOptions.
 
-import type std.core.Unit.{Unit}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.services.cache.cache.{CacheStrategy}.
-
 pub opaque type CacheExecutionOptions[T].
 
-pub (receiver: CacheExecutionOptions[T]) strategy(): CacheStrategy ->
-    native.
+@compiler.intrinsic
+pub (receiver: CacheExecutionOptions[T]) strategy(): CacheStrategy.
 
-pub (receiver: CacheExecutionOptions[T]) store(): terlan.angular.declarations.types.services.cache.cache.CacheStore[T] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CacheExecutionOptions[T]) store(): terlan.angular.declarations.types.services.cache.cache.CacheStore[T].
 
-pub (receiver: CacheExecutionOptions[T]) key(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: CacheExecutionOptions[T]) key(): JsString.
 
-pub (receiver: CacheExecutionOptions[T]) load(): std.js.Promise[T] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CacheExecutionOptions[T]) load(): std.js.Promise[T].
 
-pub (receiver: CacheExecutionOptions[T]) on_revalidate(value: T): std.core.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CacheExecutionOptions[T]) on_revalidate(value: T): std.core.Unit.
 
-pub (receiver: CacheExecutionOptions[T]) set_strategy(value: CacheStrategy): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CacheExecutionOptions[T]) set_strategy(value: CacheStrategy): Unit.
 
-pub (receiver: CacheExecutionOptions[T]) set_key(value: JsString): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CacheExecutionOptions[T]) set_key(value: JsString): Unit.

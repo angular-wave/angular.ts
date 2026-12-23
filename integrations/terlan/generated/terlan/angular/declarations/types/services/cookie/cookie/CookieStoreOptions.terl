@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+import terlan.angular.declarations.types.services.cookie.cookie.{CookieOptions}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,11 +17,6 @@
  */
 module terlan.angular.declarations.types.services.cookie.cookie.CookieStoreOptions.
 
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-import type terlan.angular.declarations.types.services.cookie.cookie.{CookieOptions}.
-
 /**
  * Serialization options for cookie-backed stores.
  */
@@ -25,30 +25,30 @@ pub opaque type CookieStoreOptions.
 /**
  * Convert values to strings before writing.
  */
-pub (receiver: CookieStoreOptions) serialize(): Option[(Unknown) -> JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CookieStoreOptions) serialize(): Option[(Unknown) -> JsString].
 
 /**
  * Convert stored strings back to values after reading.
  */
-pub (receiver: CookieStoreOptions) deserialize(): Option[(JsString) -> Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CookieStoreOptions) deserialize(): Option[(JsString) -> Unknown].
 
 /**
  * Cookie attributes used for writes.
  */
-pub (receiver: CookieStoreOptions) cookie(): Option[CookieOptions] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CookieStoreOptions) cookie(): Option[CookieOptions].
 
-pub construct(): CookieStoreOptions ->
-    native.
+@compiler.intrinsic
+pub construct(): CookieStoreOptions.
 
+@compiler.intrinsic
 pub construct_2(
     serialize: Option[(Unknown) -> JsString],
     deserialize: Option[(JsString) -> Unknown],
     cookie: Option[CookieOptions],
-): CookieStoreOptions ->
-    native.
+): CookieStoreOptions.
 
-pub (receiver: CookieStoreOptions) set_cookie(value: Option[CookieOptions]): std.core.Unit.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CookieStoreOptions) set_cookie(value: Option[CookieOptions]): std.core.Unit.Unit.

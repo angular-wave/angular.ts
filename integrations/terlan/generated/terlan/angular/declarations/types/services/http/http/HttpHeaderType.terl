@@ -1,8 +1,11 @@
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.services.http.http.{HttpHeaderValue}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,13 +15,10 @@
  */
 module terlan.angular.declarations.types.services.http.http.HttpHeaderType.
 
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.services.http.http.{HttpHeaderValue}.
-
 pub type HttpHeaderType = std.js.Record[HttpHeaderValue].
 
-pub (receiver: HttpHeaderType) get_string_index(key: JsString): std.js.Undefined | HttpHeaderValue ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpHeaderType) get_string_index(key: JsString): std.js.Undefined | HttpHeaderValue.
 
-pub (receiver: HttpHeaderType) set_string_index(key: JsString, value: HttpHeaderValue): std.core.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpHeaderType) set_string_index(key: JsString, value: HttpHeaderValue): std.core.Unit.

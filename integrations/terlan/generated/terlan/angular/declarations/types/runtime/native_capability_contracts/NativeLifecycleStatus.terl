@@ -1,8 +1,10 @@
+import terlan.angular.literals.{NativeLifecycleStatusState}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,18 +14,16 @@
  */
 module terlan.angular.declarations.types.runtime.native_capability_contracts.NativeLifecycleStatus.
 
-import type terlan.angular.literals.{NativeLifecycleStatusState}.
-
 /**
  * Current lifecycle state of the native destination.
  */
 pub opaque type NativeLifecycleStatus.
 
-pub (receiver: NativeLifecycleStatus) state(): NativeLifecycleStatusState ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeLifecycleStatus) state(): NativeLifecycleStatusState.
 
-pub (receiver: NativeLifecycleStatus) active(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeLifecycleStatus) active(): Bool.
 
-pub construct(state: NativeLifecycleStatusState, active: Bool): NativeLifecycleStatus ->
-    native.
+@compiler.intrinsic
+pub construct(state: NativeLifecycleStatusState, active: Bool): NativeLifecycleStatus.

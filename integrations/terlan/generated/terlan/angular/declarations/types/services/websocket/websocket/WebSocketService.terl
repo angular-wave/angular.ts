@@ -1,8 +1,11 @@
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.services.websocket.websocket.{WebSocketConfig, WebSocketConnection}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,10 +15,7 @@
  */
 module terlan.angular.declarations.types.services.websocket.websocket.WebSocketService.
 
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.services.websocket.websocket.{WebSocketConfig, WebSocketConnection}.
-
 pub type WebSocketService = (JsString, std.js.Undefined | WebSocketConfig) -> WebSocketConnection.
 
-pub (receiver: WebSocketService) call(url: JsString, config: std.core.Option[WebSocketConfig]): WebSocketConnection ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebSocketService) call(url: JsString, config: std.core.Option[WebSocketConfig]): WebSocketConnection.

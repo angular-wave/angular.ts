@@ -1,8 +1,10 @@
+import terlan.angular.interfaces.PostLink.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface PostLink
  */
 module terlan.angular.interfaces.PostLinkTest.
-
-import type terlan.angular.interfaces.PostLink.
 
 pub post_link_typechecks(receiver: PostLink): std.core.Unit ->
     receiver.post_link().

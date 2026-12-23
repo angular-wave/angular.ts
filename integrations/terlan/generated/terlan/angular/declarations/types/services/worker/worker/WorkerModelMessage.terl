@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.Record.{RawValue, StringKeyed}.
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,48 +16,44 @@
  */
 module terlan.angular.declarations.types.services.worker.worker.WorkerModelMessage.
 
-import type std.core.{Option}.
-import type std.js.Record.{RawValue, StringKeyed}.
-import type std.js.String.{JsString}.
-
 /**
  * Standard messages used by {@link WorkerHandle.model}.
  */
 pub opaque type WorkerModelMessage[T].
 
-pub (receiver: WorkerModelMessage[T]) type_(): terlan.angular.literals.WorkerModelMessageType ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerModelMessage[T]) type_(): terlan.angular.literals.WorkerModelMessageType.
 
-pub (receiver: WorkerModelMessage[T]) channel(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerModelMessage[T]) channel(): JsString.
 
 /**
  * Returns the original record when it matches the `angular-ts:worker:model:update` case.
  */
-pub (receiver: WorkerModelMessage[T]) as_type_angular_ts_worker_model_update(): Option[terlan.angular.declarations.types.services.worker.worker.WorkerModelMessage.TypeAngularTsWorkerModelUpdate[T]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerModelMessage[T]) as_type_angular_ts_worker_model_update(): Option[terlan.angular.declarations.types.services.worker.worker.WorkerModelMessage.TypeAngularTsWorkerModelUpdate[T]].
 
 /**
  * Returns the original record when it matches the `angular-ts:worker:model:snapshot` case.
  */
-pub (receiver: WorkerModelMessage[T]) as_type_angular_ts_worker_model_snapshot(): Option[terlan.angular.declarations.types.services.worker.worker.WorkerModelMessage.TypeAngularTsWorkerModelSnapshot[T]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerModelMessage[T]) as_type_angular_ts_worker_model_snapshot(): Option[terlan.angular.declarations.types.services.worker.worker.WorkerModelMessage.TypeAngularTsWorkerModelSnapshot[T]].
 
-pub from_type_angular_ts_worker_model_subscribe[T](
+@compiler.intrinsic
+pub from_type_angular_ts_worker_model_subscribe[T: StringKeyed[T] + RawValue[T]](
     channel: JsString,
-)[StringKeyed[T], RawValue[T]]: WorkerModelMessage[T] ->
-    native.
+): WorkerModelMessage[T].
 
-pub from_type_angular_ts_worker_model_update[T](
+@compiler.intrinsic
+pub from_type_angular_ts_worker_model_update[T: StringKeyed[T] + RawValue[T]](
     channel: JsString,
     snapshot: T,
     change: terlan.angular.declarations.types.core.app_context.app_context.ModelChange,
-)[StringKeyed[T], RawValue[T]]: WorkerModelMessage[T] ->
-    native.
+): WorkerModelMessage[T].
 
-pub from_type_angular_ts_worker_model_snapshot[T](
+@compiler.intrinsic
+pub from_type_angular_ts_worker_model_snapshot[T: StringKeyed[T] + RawValue[T]](
     channel: JsString,
     snapshot: T,
     options: Option[terlan.angular.declarations.types.core.app_context.app_context.ModelRestoreOptions],
-)[StringKeyed[T], RawValue[T]]: WorkerModelMessage[T] ->
-    native.
+): WorkerModelMessage[T].

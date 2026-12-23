@@ -1,8 +1,12 @@
+import std.core.{Option, Unit}.
+import terlan.angular.declarations.types.core.compile.compile.{BoundTranscludeFn, TemplatePlanNodeList}.
+import terlan.angular.declarations.types.core.scope.scope.{Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,18 +16,14 @@
  */
 module terlan.angular.declarations.types.core.compile.compile.CompositeLinkFn.
 
-import type std.core.{Option, Unit}.
-import type terlan.angular.declarations.types.core.compile.compile.{BoundTranscludeFn, TemplatePlanNodeList}.
-import type terlan.angular.declarations.types.core.scope.scope.{Scope}.
-
 /**
  * Function that aggregates all linking functions for a compilation root (nodeList).
  */
 pub type CompositeLinkFn = (Scope, TemplatePlanNodeList, std.js.Null | std.js.Undefined | BoundTranscludeFn) -> Unit.
 
+@compiler.intrinsic
 pub (receiver: CompositeLinkFn) call(
     scope: Scope,
     link_node: TemplatePlanNodeList,
     parent_bound_transclude_fn: Option[Option[BoundTranscludeFn]],
-): Unit ->
-    native.
+): Unit.

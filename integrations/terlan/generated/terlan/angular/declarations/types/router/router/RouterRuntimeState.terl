@@ -1,8 +1,11 @@
+import std.core.{Unit}.
+import terlan.angular.declarations.types.router.router.{RouterConfig}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,19 +15,16 @@
  */
 module terlan.angular.declarations.types.router.router.RouterRuntimeState.
 
-import type std.core.{Unit}.
-import type terlan.angular.declarations.types.router.router.{RouterConfig}.
-
 /**
  * Mutable router state/config shared across state, URL, and transition services.
  */
 pub opaque type RouterRuntimeState.
 
-pub (receiver: RouterRuntimeState) config(config: RouterConfig): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterRuntimeState) config(config: RouterConfig): Unit.
 
+@compiler.intrinsic
 pub with_members[BindingTarget](
     binding_target: BindingTarget,
     config: (RouterConfig) -> Unit,
-): BindingTarget ->
-    native.
+): BindingTarget.

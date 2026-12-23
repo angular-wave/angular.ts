@@ -1,8 +1,14 @@
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{ReadonlyArray}.
+import terlan.angular.records.{ReadonlyDictionary}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,47 +18,42 @@
  */
 module terlan.angular.declarations.types.services.native_.native_.NativeEnvironment.
 
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{ReadonlyArray}.
-import type terlan.angular.records.{ReadonlyDictionary}.
-
 /**
  * Environment injected into the top-level document by a native shell.
  */
 pub opaque type NativeEnvironment.
 
-pub (receiver: NativeEnvironment) platform(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeEnvironment) platform(): JsString.
 
-pub (receiver: NativeEnvironment) location(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeEnvironment) location(): Option[JsString].
 
-pub (receiver: NativeEnvironment) session(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeEnvironment) session(): Option[JsString].
 
-pub (receiver: NativeEnvironment) css_variables(): Option[ReadonlyDictionary[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeEnvironment) css_variables(): Option[ReadonlyDictionary[JsString]].
 
-pub (receiver: NativeEnvironment) protocol_version(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeEnvironment) protocol_version(): Option[JsNumber].
 
-pub (receiver: NativeEnvironment) max_message_bytes(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeEnvironment) max_message_bytes(): Option[JsNumber].
 
-pub (receiver: NativeEnvironment) capabilities(): Option[ReadonlyDictionary[ReadonlyArray[JsString]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeEnvironment) capabilities(): Option[ReadonlyDictionary[ReadonlyArray[JsString]]].
 
+@compiler.intrinsic
 pub construct(
     platform: JsString,
     location: Option[JsString],
     session: Option[JsString],
     protocol_version: Option[JsNumber],
     max_message_bytes: Option[JsNumber],
-): NativeEnvironment ->
-    native.
+): NativeEnvironment.
 
+@compiler.intrinsic
 pub construct_2(
     platform: JsString,
     location: Option[JsString],
@@ -61,5 +62,4 @@ pub construct_2(
     protocol_version: Option[JsNumber],
     max_message_bytes: Option[JsNumber],
     capabilities: Option[ReadonlyDictionary[ReadonlyArray[JsString]]],
-): NativeEnvironment ->
-    native.
+): NativeEnvironment.

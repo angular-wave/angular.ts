@@ -1,8 +1,11 @@
+import std.core.{Option, Unit}.
+import std.js.{Promise, PromiseLike, Undefined, Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,62 +15,59 @@
  */
 module terlan.angular.ng.AnimationHandle.
 
-import type std.core.{Option, Unit}.
-import type std.js.{Promise, PromiseLike, Undefined, Unknown}.
-
 pub type AnimationHandle = terlan.angular.declarations.types.animations.animate.AnimationHandle.
 
-pub (receiver: AnimationHandle) controller(): std.js.Dom.AbortController ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationHandle) controller(): std.js.Dom.AbortController.
 
-pub (receiver: AnimationHandle) finished(): Promise[Undefined] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationHandle) finished(): Promise[Undefined].
 
+@compiler.intrinsic
 pub (receiver: AnimationHandle) then[TResult1, TResult2](
     onfulfilled: Option[Option[((Undefined) -> (TResult1 | PromiseLike[TResult1]))]],
     onrejected: Option[Option[((Unknown) -> (TResult2 | PromiseLike[TResult2]))]],
-): PromiseLike[TResult1 | TResult2] ->
-    native.
+): PromiseLike[TResult1 | TResult2].
 
+@compiler.intrinsic
 pub (receiver: AnimationHandle) catch_[TResult](
     onrejected: Option[Option[((Unknown) -> (TResult | PromiseLike[TResult]))]],
-): Promise[TResult | Undefined] ->
-    native.
+): Promise[TResult | Undefined].
 
-pub (receiver: AnimationHandle) finally(onfinally: Option[Option[(() -> Unit)]]): Promise[Undefined] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationHandle) finally(onfinally: Option[Option[(() -> Unit)]]): Promise[Undefined].
 
-pub (receiver: AnimationHandle) done(callback: (Bool) -> Unit): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationHandle) done(callback: (Bool) -> Unit): Unit.
 
-pub (receiver: AnimationHandle) cancel(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationHandle) cancel(): Unit.
 
-pub (receiver: AnimationHandle) finish(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationHandle) finish(): Unit.
 
-pub (receiver: AnimationHandle) pause(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationHandle) pause(): Unit.
 
-pub (receiver: AnimationHandle) play(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationHandle) play(): Unit.
 
-pub (receiver: AnimationHandle) complete(status: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationHandle) complete(status: Option[Bool]): Unit.
 
+@compiler.intrinsic
 pub (receiver: AnimationHandle) then_without_onrejected[TResult1, TResult2](
     onfulfilled: Option[Option[((Undefined) -> (TResult1 | PromiseLike[TResult1]))]],
-): PromiseLike[TResult1 | TResult2] ->
-    native.
+): PromiseLike[TResult1 | TResult2].
 
-pub (receiver: AnimationHandle) then_without_onfulfilled_and_onrejected[TResult1, TResult2](): PromiseLike[TResult1 | TResult2] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationHandle) then_without_onfulfilled_and_onrejected[TResult1, TResult2](): PromiseLike[TResult1 | TResult2].
 
-pub (receiver: AnimationHandle) catch__without_onrejected[TResult](): Promise[TResult | Undefined] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationHandle) catch__without_onrejected[TResult](): Promise[TResult | Undefined].
 
-pub (receiver: AnimationHandle) finally_without_onfinally(): Promise[Undefined] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationHandle) finally_without_onfinally(): Promise[Undefined].
 
-pub (receiver: AnimationHandle) complete_without_status(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationHandle) complete_without_status(): Unit.

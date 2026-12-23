@@ -1,8 +1,10 @@
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,8 +14,6 @@
  */
 module terlan.angular.declarations.types.services.http.http.HttpHeadersGetter.
 
-import type std.js.String.{JsString}.
-
 /**
  * Reads response headers returned by {@link HttpResponse.headers}.
  */
@@ -22,11 +22,11 @@ pub opaque type HttpHeadersGetter.
 /**
  * Return all parsed response headers keyed by lowercase header name.
  */
-pub (receiver: HttpHeadersGetter) call(): std.js.Record[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpHeadersGetter) call(): std.js.Record[JsString].
 
 /**
  * Return one response header by name, or an empty string when it is absent.
  */
-pub (receiver: HttpHeadersGetter) call_overload_2(header_name: JsString): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpHeadersGetter) call_overload_2(header_name: JsString): JsString.

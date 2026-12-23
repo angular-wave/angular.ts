@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,19 +15,16 @@
  */
 module terlan.angular.declarations.types.runtime.native_capability_contracts.NativeClipboardWriteParameters.
 
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-
 /**
  * Text and optional label written to the native clipboard.
  */
 pub opaque type NativeClipboardWriteParameters.
 
-pub (receiver: NativeClipboardWriteParameters) text(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeClipboardWriteParameters) text(): JsString.
 
-pub (receiver: NativeClipboardWriteParameters) label(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeClipboardWriteParameters) label(): Option[JsString].
 
-pub construct(text: JsString, label: Option[JsString]): NativeClipboardWriteParameters ->
-    native.
+@compiler.intrinsic
+pub construct(text: JsString, label: Option[JsString]): NativeClipboardWriteParameters.

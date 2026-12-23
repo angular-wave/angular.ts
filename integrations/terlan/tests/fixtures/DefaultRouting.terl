@@ -2,9 +2,9 @@ module probe.DefaultRouting.
 
 import std.core.Option.{None}.
 import terlan.angular.ng.{InjectorService, StateServiceDefault}.
-import type std.js.{Promise, Undefined}.
-import type std.js.Object.{Object as JsObject}.
-import type terlan.angular.ng.{InjectorService, StateDeclaration, StateServiceDefault}.
+import std.js.{Promise, Undefined}.
+import std.js.Object.{Object as JsObject}.
+import terlan.angular.ng.{InjectorService, StateDeclaration, StateServiceDefault}.
 
 pub default_state(injector: InjectorService[JsObject]): StateServiceDefault ->
     injector.get_state().

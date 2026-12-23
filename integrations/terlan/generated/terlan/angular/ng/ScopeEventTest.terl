@@ -1,8 +1,12 @@
+import std.core.{Unit}.
+import terlan.angular.ng.ScopeEvent.
+import terlan.angular.ng.ScopeEvent.{ScopeTarget}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface ScopeEvent
  */
 module terlan.angular.ng.ScopeEventTest.
-
-import type std.core.{Unit}.
-import type terlan.angular.ng.ScopeEvent.
-import type terlan.angular.ng.ScopeEvent.{ScopeTarget}.
 
 pub target_scope_typechecks(receiver: ScopeEvent): ScopeTarget ->
     receiver.target_scope().

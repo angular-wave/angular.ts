@@ -8,9 +8,9 @@ import terlan.angular.interfaces.AnnotatedFactory.
 import terlan.angular.ng.{NgModule, RouterModule}.
 import terlan.angular.records.{NamedWorkflowDefinition, NamedWorkflowDefinitionCommands, NamedWorkflowDefinitionCommandsPending}.
 
-import type terlan.angular.ng.NgModule.{NgModule}.
-import type terlan.angular.ng.RouterModule.{RouterModule}.
-import type terlan.angular.records.NamedWorkflowDefinition.{NamedWorkflowDefinition}.
+import terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.RouterModule.{RouterModule}.
+import terlan.angular.records.NamedWorkflowDefinition.{NamedWorkflowDefinition}.
 
 pub register_workflows(app: NgModule): NgModule ->
     app.workflow("terlanPlainWorkflow", definition("Plain workflow"));

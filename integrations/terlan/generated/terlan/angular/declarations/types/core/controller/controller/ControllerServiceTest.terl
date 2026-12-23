@@ -1,8 +1,15 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, UndefinedOr, VariadicConstructorOf, VariadicFunction}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.core.controller.controller.{ControllerLocals, ControllerService}.
+import terlan.angular.interfaces.{AnnotatedFactory, Controller, ControllerConstructor}.
+import terlan.angular.tuples.{RestTail}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,13 +18,6 @@
  * @source-interface ControllerService
  */
 module terlan.angular.declarations.types.core.controller.controller.ControllerServiceTest.
-
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, UndefinedOr, VariadicConstructorOf, VariadicFunction}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.core.controller.controller.{ControllerLocals, ControllerService}.
-import type terlan.angular.interfaces.{AnnotatedFactory, Controller, ControllerConstructor}.
-import type terlan.angular.tuples.{RestTail}.
 
 pub call_with_later_typechecks(
     receiver: ControllerService,

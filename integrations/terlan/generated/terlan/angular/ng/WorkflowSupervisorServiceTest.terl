@@ -1,8 +1,10 @@
+import terlan.angular.ng.WorkflowSupervisorService.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -12,10 +14,8 @@
  */
 module terlan.angular.ng.WorkflowSupervisorServiceTest.
 
-import type terlan.angular.ng.WorkflowSupervisorService.
-
-pub call_typechecks[TWorkflows](
+pub call_typechecks[TWorkflows: std.js.Record.StringKeyed[TWorkflows]](
     receiver: WorkflowSupervisorService,
     config: terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorConfig[TWorkflows],
-)[std.js.Record.StringKeyed[TWorkflows]]: terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisor[TWorkflows] ->
+): terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisor[TWorkflows] ->
     receiver.call(config).

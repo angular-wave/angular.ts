@@ -1,8 +1,14 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+import terlan.angular.declarations.types.core.scope.scope.{ForeignListenerRef}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,40 +18,34 @@
  */
 module terlan.angular.declarations.types.core.scope.scope.ForeignWatchDescriptor.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-import type terlan.angular.declarations.types.core.scope.scope.{ForeignListenerRef}.
-
 pub opaque type ForeignWatchDescriptor.
 
-pub (receiver: ForeignWatchDescriptor) watch_prop(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: ForeignWatchDescriptor) watch_prop(): JsString.
 
-pub (receiver: ForeignWatchDescriptor) watch_parent_fn(): ((Unknown, std.js.Object | std.js.Undefined, Unknown) -> Unknown) ->
-    native.
+@compiler.intrinsic
+pub (receiver: ForeignWatchDescriptor) watch_parent_fn(): ((Unknown, std.js.Object | std.js.Undefined, Unknown) -> Unknown).
 
-pub (receiver: ForeignWatchDescriptor) parent_key(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ForeignWatchDescriptor) parent_key(): Option[JsString].
 
-pub (receiver: ForeignWatchDescriptor) key(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: ForeignWatchDescriptor) key(): JsString.
 
-pub (receiver: ForeignWatchDescriptor) parent(): Option[Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ForeignWatchDescriptor) parent(): Option[Unknown].
 
-pub (receiver: ForeignWatchDescriptor) dependency(): Option[ForeignListenerRef] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ForeignWatchDescriptor) dependency(): Option[ForeignListenerRef].
 
-pub (receiver: ForeignWatchDescriptor) set_watch_prop(value: JsString): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ForeignWatchDescriptor) set_watch_prop(value: JsString): Unit.
 
-pub (receiver: ForeignWatchDescriptor) set_parent_key(value: Option[JsString]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ForeignWatchDescriptor) set_parent_key(value: Option[JsString]): Unit.
 
-pub (receiver: ForeignWatchDescriptor) set_key(value: JsString): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ForeignWatchDescriptor) set_key(value: JsString): Unit.
 
-pub (receiver: ForeignWatchDescriptor) set_dependency(value: Option[ForeignListenerRef]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ForeignWatchDescriptor) set_dependency(value: Option[ForeignListenerRef]): Unit.

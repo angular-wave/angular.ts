@@ -1,8 +1,15 @@
+import std.core.{Option, Unit}.
+import std.js.Dom.{ReadableStream}.
+import std.js.String.{JsString}.
+import std.js.{Array, ArrayBuffer, Promise, Uint8Array}.
+import terlan.angular.ng.StreamService.
+import terlan.angular.ng.StreamService.{JsonLineStreamReadOptions, TextStreamReadOptions}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,13 +18,6 @@
  * @source-interface StreamService
  */
 module terlan.angular.ng.StreamServiceTest.
-
-import type std.core.{Option, Unit}.
-import type std.js.Dom.{ReadableStream}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, ArrayBuffer, Promise, Uint8Array}.
-import type terlan.angular.ng.StreamService.
-import type terlan.angular.ng.StreamService.{JsonLineStreamReadOptions, TextStreamReadOptions}.
 
 pub is_readable_stream_typechecks(
     receiver: StreamService,

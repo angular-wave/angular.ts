@@ -1,8 +1,11 @@
+import std.js.Callable.{AnyArguments, VariadicCallable}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,9 +15,6 @@
  */
 module terlan.angular.interfaces.ServiceProvider.
 
-import type std.js.Callable.{AnyArguments, VariadicCallable}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
-
 /**
  * An object that defines how a service is constructed.
  *
@@ -23,10 +23,10 @@ import type terlan.angular.interfaces.{AnnotatedFactory}.
  */
 pub opaque type ServiceProvider.
 
-pub (receiver: ServiceProvider) get(): VariadicCallable[AnyArguments] | AnnotatedFactory[VariadicCallable[AnyArguments]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceProvider) get(): VariadicCallable[AnyArguments] | AnnotatedFactory[VariadicCallable[AnyArguments]].
 
+@compiler.intrinsic
 pub (receiver: ServiceProvider) set_get(
     value: VariadicCallable[AnyArguments] | AnnotatedFactory[VariadicCallable[AnyArguments]],
-): std.core.Unit.Unit ->
-    native.
+): std.core.Unit.Unit.

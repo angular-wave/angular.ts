@@ -1,8 +1,12 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import terlan.angular.declarations.types.router.state.interface.{StateOrName}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface HrefOptions
  */
 module terlan.angular.declarations.types.router.state.interface.HrefOptions.
-
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type terlan.angular.declarations.types.router.state.interface.{StateOrName}.
 
 /**
  * An options object for [[StateService.href]]
@@ -26,48 +26,48 @@ pub opaque type HrefOptions.
  *
  * When a relative path is found (e.g `^` or `.bar`), defines which state to be relative from.
  */
-pub (receiver: HrefOptions) relative(): Option[StateOrName] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HrefOptions) relative(): Option[StateOrName].
 
 /**
  * If true, and if there is no url associated with the state provided in the
  *    first parameter, then the constructed href url will be built from the first
  *    ancestor which has a url.
  */
-pub (receiver: HrefOptions) lossy(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HrefOptions) lossy(): Option[Bool].
 
 /**
  * If `true` will inherit parameters from the current parameter values.
  */
-pub (receiver: HrefOptions) inherit(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HrefOptions) inherit(): Option[Bool].
 
 /**
  * If true will generate an absolute url, e.g. `http://www.example.com/fullurl`.
  */
-pub (receiver: HrefOptions) absolute(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HrefOptions) absolute(): Option[Bool].
 
-pub construct(lossy: Option[Bool], inherit: Option[Bool], absolute: Option[Bool]): HrefOptions ->
-    native.
+@compiler.intrinsic
+pub construct(lossy: Option[Bool], inherit: Option[Bool], absolute: Option[Bool]): HrefOptions.
 
+@compiler.intrinsic
 pub construct_2(
     relative: Option[StateOrName],
     lossy: Option[Bool],
     inherit: Option[Bool],
     absolute: Option[Bool],
-): HrefOptions ->
-    native.
+): HrefOptions.
 
-pub (receiver: HrefOptions) set_relative(value: Option[StateOrName]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HrefOptions) set_relative(value: Option[StateOrName]): Unit.
 
-pub (receiver: HrefOptions) set_lossy(value: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HrefOptions) set_lossy(value: Option[Bool]): Unit.
 
-pub (receiver: HrefOptions) set_inherit(value: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HrefOptions) set_inherit(value: Option[Bool]): Unit.
 
-pub (receiver: HrefOptions) set_absolute(value: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HrefOptions) set_absolute(value: Option[Bool]): Unit.

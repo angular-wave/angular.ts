@@ -1,8 +1,10 @@
+import std.core.{Unit}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface AfterRender
  */
 module terlan.angular.interfaces.AfterRender.
-
-import type std.core.{Unit}.
 
 /**
  * Interface for the afterRender lifecycle hook.
@@ -25,11 +25,11 @@ pub opaque type AfterRender.
  * to settle layout. External resources such as fonts and images are not waited
  * on by default.
  */
-pub (receiver: AfterRender) after_render(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AfterRender) after_render(): Unit.
 
+@compiler.intrinsic
 pub with_members[BindingTarget](
     binding_target: BindingTarget,
     after_render: () -> Unit,
-): BindingTarget ->
-    native.
+): BindingTarget.

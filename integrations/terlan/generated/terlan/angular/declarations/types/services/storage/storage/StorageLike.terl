@@ -1,8 +1,11 @@
+import std.core.{Option, Unit}.
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,9 +15,6 @@
  */
 module terlan.angular.declarations.types.services.storage.storage.StorageLike.
 
-import type std.core.{Option, Unit}.
-import type std.js.String.{JsString}.
-
 /**
  * Minimal Web Storage-compatible interface used by persistent stores.
  */
@@ -23,25 +23,25 @@ pub opaque type StorageLike.
 /**
  * Read an item by key.
  */
-pub (receiver: StorageLike) get_item(key: JsString): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StorageLike) get_item(key: JsString): Option[JsString].
 
 /**
  * Store an item by key.
  */
-pub (receiver: StorageLike) set_item(key: JsString, value: JsString): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: StorageLike) set_item(key: JsString, value: JsString): Unit.
 
 /**
  * Remove an item by key.
  */
-pub (receiver: StorageLike) remove_item(key: JsString): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: StorageLike) remove_item(key: JsString): Unit.
 
+@compiler.intrinsic
 pub with_members[BindingTarget](
     binding_target: BindingTarget,
     get_item: (JsString) -> Option[JsString],
     set_item: (JsString, JsString) -> Unit,
     remove_item: (JsString) -> Unit,
-): BindingTarget ->
-    native.
+): BindingTarget.

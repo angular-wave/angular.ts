@@ -1,8 +1,16 @@
+import std.core.{Option, Unit}.
+import std.js.Dom.{CloseEvent, Event, MessageEvent}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{Array, Unknown}.
+import terlan.angular.declarations.types.directive.realtime.protocol.{RealtimeProtocolMessage}.
+import terlan.angular.declarations.types.services.connection.connection_manager.{ConnectionEvent}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,102 +20,95 @@
  */
 module terlan.angular.ng.WebSocketConfig.
 
-import type std.core.{Option, Unit}.
-import type std.js.Dom.{CloseEvent, Event, MessageEvent}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Unknown}.
-import type terlan.angular.declarations.types.directive.realtime.protocol.{RealtimeProtocolMessage}.
-import type terlan.angular.declarations.types.services.connection.connection_manager.{ConnectionEvent}.
-
 pub type WebSocketConfig = terlan.angular.declarations.types.services.websocket.websocket.WebSocketConfig.
 
 /**
  * Optional WebSocket subprotocols
  */
-pub (receiver: WebSocketConfig) protocols(): Option[Array[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebSocketConfig) protocols(): Option[Array[JsString]].
 
 /**
  * Called when a decoded message uses the realtime protocol shape.
  */
-pub (receiver: WebSocketConfig) on_protocol_message(): Option[(RealtimeProtocolMessage, Event | MessageEvent) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebSocketConfig) on_protocol_message(): Option[(RealtimeProtocolMessage, Event | MessageEvent) -> Unit].
 
 /**
  * Called when the connection opens
  */
-pub (receiver: WebSocketConfig) on_open(): Option[(Event) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebSocketConfig) on_open(): Option[(Event) -> Unit].
 
 /**
  * Called when a message is received
  */
-pub (receiver: WebSocketConfig) on_message(): Option[(Unknown, Event | MessageEvent) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebSocketConfig) on_message(): Option[(Unknown, Event | MessageEvent) -> Unit].
 
 /**
  * Called with every registered connection message, including custom SSE event types
  */
-pub (receiver: WebSocketConfig) on_event(): Option[(ConnectionEvent[Unknown]) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebSocketConfig) on_event(): Option[(ConnectionEvent[Unknown]) -> Unit].
 
 /**
  * Called when an error occurs
  */
-pub (receiver: WebSocketConfig) on_error(): Option[(Event) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebSocketConfig) on_error(): Option[(Event) -> Unit].
 
 /**
  * Called when a WebSocket connection closes
  */
-pub (receiver: WebSocketConfig) on_close(): Option[(CloseEvent) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebSocketConfig) on_close(): Option[(CloseEvent) -> Unit].
 
 /**
  * Called when a reconnect attempt happens
  */
-pub (receiver: WebSocketConfig) on_reconnect(): Option[(JsNumber) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebSocketConfig) on_reconnect(): Option[(JsNumber) -> Unit].
 
 /**
  * Delay between reconnect attempts in milliseconds
  */
-pub (receiver: WebSocketConfig) retry_delay(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebSocketConfig) retry_delay(): Option[JsNumber].
 
 /**
  * Maximum number of reconnect attempts
  */
-pub (receiver: WebSocketConfig) max_retries(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebSocketConfig) max_retries(): Option[JsNumber].
 
 /**
  * Timeout in milliseconds to detect heartbeat inactivity
  */
-pub (receiver: WebSocketConfig) heartbeat_timeout(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebSocketConfig) heartbeat_timeout(): Option[JsNumber].
 
 /**
  * Function to transform incoming messages
  */
-pub (receiver: WebSocketConfig) transform_message(): Option[(JsString) -> Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebSocketConfig) transform_message(): Option[(JsString) -> Unknown].
 
 /**
  * Additional EventSource event names to subscribe to
  */
-pub (receiver: WebSocketConfig) event_types(): Option[Array[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebSocketConfig) event_types(): Option[Array[JsString]].
 
+@compiler.intrinsic
 pub construct(
     on_reconnect: Option[(JsNumber) -> Unit],
     retry_delay: Option[JsNumber],
     max_retries: Option[JsNumber],
     heartbeat_timeout: Option[JsNumber],
-): WebSocketConfig ->
-    native.
+): WebSocketConfig.
 
+@compiler.intrinsic
 pub construct_2(
     protocols: Option[Array[JsString]],
     on_protocol_message: Option[(RealtimeProtocolMessage, Event | MessageEvent) -> Unit],
@@ -122,5 +123,4 @@ pub construct_2(
     heartbeat_timeout: Option[JsNumber],
     transform_message: Option[(JsString) -> Unknown],
     event_types: Option[Array[JsString]],
-): WebSocketConfig ->
-    native.
+): WebSocketConfig.

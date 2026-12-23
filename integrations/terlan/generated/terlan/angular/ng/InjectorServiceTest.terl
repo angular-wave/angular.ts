@@ -1,8 +1,16 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable, VariadicConstructorOf, VariadicFunction}.
+import std.js.String.{JsString}.
+import std.js.{Null, Object, Undefined, Unknown}.
+import terlan.angular.declarations.types.core.di.internal_injector.{AnnotatedInjectable, InjectableFn}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+import terlan.angular.ng.InjectorService.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,14 +19,6 @@
  * @source-interface InjectorService
  */
 module terlan.angular.ng.InjectorServiceTest.
-
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable, VariadicConstructorOf, VariadicFunction}.
-import type std.js.String.{JsString}.
-import type std.js.{Null, Object, Undefined, Unknown}.
-import type terlan.angular.declarations.types.core.di.internal_injector.{AnnotatedInjectable, InjectableFn}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
-import type terlan.angular.ng.InjectorService.
 
 pub load_new_modules_typechecks[TCustomServices](
     receiver: InjectorService[TCustomServices],

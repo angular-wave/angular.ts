@@ -1,8 +1,12 @@
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+import terlan.angular.interfaces.{ChangesObject}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,17 +16,13 @@
  */
 module terlan.angular.interfaces.OnChangesObject.
 
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-import type terlan.angular.interfaces.{ChangesObject}.
-
 /**
  * Mapping of binding property names to their change metadata.
  */
 pub type OnChangesObject = std.js.Record[ChangesObject[Unknown]].
 
-pub (receiver: OnChangesObject) get_string_index(key: JsString): std.js.Undefined | ChangesObject[Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: OnChangesObject) get_string_index(key: JsString): std.js.Undefined | ChangesObject[Unknown].
 
-pub (receiver: OnChangesObject) set_string_index(key: JsString, value: ChangesObject[Unknown]): std.core.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: OnChangesObject) set_string_index(key: JsString, value: ChangesObject[Unknown]): std.core.Unit.

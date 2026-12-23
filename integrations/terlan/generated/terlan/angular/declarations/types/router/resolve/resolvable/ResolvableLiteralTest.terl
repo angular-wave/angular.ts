@@ -1,8 +1,14 @@
+import std.core.{Option}.
+import std.js.Callable.{UnknownArguments, VariadicCallable}.
+import std.js.{Array}.
+import terlan.angular.declarations.types.router.resolve.interface.{ResolvableData, ResolvableToken}.
+import terlan.angular.declarations.types.router.resolve.resolvable.ResolvableLiteral.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,12 +17,6 @@
  * @source-interface ResolvableLiteral
  */
 module terlan.angular.declarations.types.router.resolve.resolvable.ResolvableLiteralTest.
-
-import type std.core.{Option}.
-import type std.js.Callable.{UnknownArguments, VariadicCallable}.
-import type std.js.{Array}.
-import type terlan.angular.declarations.types.router.resolve.interface.{ResolvableData, ResolvableToken}.
-import type terlan.angular.declarations.types.router.resolve.resolvable.ResolvableLiteral.
 
 pub token_typechecks(receiver: ResolvableLiteral): ResolvableToken ->
     receiver.token().

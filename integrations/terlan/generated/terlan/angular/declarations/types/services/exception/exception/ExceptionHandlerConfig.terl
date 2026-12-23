@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import terlan.angular.declarations.types.services.exception.exception.{ExceptionHandler}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface ExceptionHandlerConfig
  */
 module terlan.angular.declarations.types.services.exception.exception.ExceptionHandlerConfig.
-
-import type std.core.{Option}.
-import type terlan.angular.declarations.types.services.exception.exception.{ExceptionHandler}.
 
 /**
  * Declarative configuration accepted by
@@ -27,11 +27,11 @@ pub opaque type ExceptionHandlerConfig.
  * Custom handlers should rethrow after reporting because AngularTS treats
  * `$exceptionHandler` as fail-fast.
  */
-pub (receiver: ExceptionHandlerConfig) handler(): Option[ExceptionHandler] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ExceptionHandlerConfig) handler(): Option[ExceptionHandler].
 
-pub construct(): ExceptionHandlerConfig ->
-    native.
+@compiler.intrinsic
+pub construct(): ExceptionHandlerConfig.
 
-pub construct_2(handler: Option[ExceptionHandler]): ExceptionHandlerConfig ->
-    native.
+@compiler.intrinsic
+pub construct_2(handler: Option[ExceptionHandler]): ExceptionHandlerConfig.

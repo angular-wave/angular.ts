@@ -1,8 +1,14 @@
+import std.core.{Option, Unit}.
+import std.js.Dom.{BufferSource}.
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+import terlan.angular.declarations.types.services.wasm.wasm.{WasmScopeTransaction, WasmScopeUpdate, WasmScopeWriteOptions}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,12 +17,6 @@
  * @source-interface WasmScope
  */
 module terlan.angular.declarations.types.services.wasm.wasm.WasmScope.
-
-import type std.core.{Option, Unit}.
-import type std.js.Dom.{BufferSource}.
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-import type terlan.angular.declarations.types.services.wasm.wasm.{WasmScopeTransaction, WasmScopeUpdate, WasmScopeWriteOptions}.
 
 /**
  * Host-side contract for one AngularTS scope exposed to Wasm clients.
@@ -29,125 +29,125 @@ pub opaque type WasmScope.
 /**
  * Numeric host handle passed to Wasm clients.
  */
-pub (receiver: WasmScope) handle(): std.js.Number.JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScope) handle(): std.js.Number.JsNumber.
 
 /**
  * Stable scope name exposed over the ABI.
  */
-pub (receiver: WasmScope) name(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScope) name(): JsString.
 
 /**
  * Whether this wrapper has been disposed.
  */
-pub (receiver: WasmScope) disposed(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScope) disposed(): Bool.
 
 /**
  * Reads a dot-separated path from the wrapped AngularTS scope.
  */
-pub (receiver: WasmScope) get(path: JsString): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScope) get(path: JsString): Unknown.
 
 /**
  * Writes a dot-separated path into the wrapped AngularTS scope.
  */
-pub (receiver: WasmScope) set(path: JsString, value: Unknown, options: Option[WasmScopeWriteOptions]): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScope) set(path: JsString, value: Unknown, options: Option[WasmScopeWriteOptions]): Bool.
 
 /**
  * Deletes a dot-separated path from the wrapped AngularTS scope.
  */
-pub (receiver: WasmScope) delete(path: JsString, options: Option[WasmScopeWriteOptions]): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScope) delete(path: JsString, options: Option[WasmScopeWriteOptions]): Bool.
 
 /**
  * Applies one atomic set/delete transaction.
  */
-pub (receiver: WasmScope) apply(transaction: WasmScopeTransaction, options: Option[WasmScopeWriteOptions]): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScope) apply(transaction: WasmScopeTransaction, options: Option[WasmScopeWriteOptions]): Bool.
 
 /**
  * Reads a scope path as an owned byte array.
  */
-pub (receiver: WasmScope) get_binary(path: JsString): Option[std.js.Uint8Array[std.js.ArrayBuffer]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScope) get_binary(path: JsString): Option[std.js.Uint8Array[std.js.ArrayBuffer]].
 
 /**
  * Writes an owned copy of a byte sequence into a scope path.
  */
-pub (receiver: WasmScope) set_binary(path: JsString, value: BufferSource, options: Option[WasmScopeWriteOptions]): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScope) set_binary(path: JsString, value: BufferSource, options: Option[WasmScopeWriteOptions]): Bool.
 
 /**
  * Runs queued Wasm bridge callbacks for this scope.
  */
-pub (receiver: WasmScope) sync(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScope) sync(): Unit.
 
 /**
  * Registers a callback that runs before this scope syncs.
  */
-pub (receiver: WasmScope) on_sync(callback: () -> Unit): (() -> Unit) ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScope) on_sync(callback: () -> Unit): (() -> Unit).
 
 /**
  * Watches one scope path and returns an operation that removes the watch.
  */
+@compiler.intrinsic
 pub (receiver: WasmScope) watch(
     path: JsString,
     callback: (WasmScopeUpdate) -> Unit,
     options: Option[terlan.angular.declarations.types.services.wasm.wasm.WasmScopeWatchOptions],
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
 /**
  * Binds this scope to guest callbacks and watched paths.
  */
+@compiler.intrinsic
 pub (receiver: WasmScope) bind(
     options: Option[terlan.angular.declarations.types.services.wasm.wasm.WasmScopeBindingOptions],
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
 /**
  * Disposes ABI bindings without destroying the underlying AngularTS scope.
  */
-pub (receiver: WasmScope) dispose(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScope) dispose(): Unit.
 
 /**
  * Writes a dot-separated path into the wrapped AngularTS scope.
  */
-pub (receiver: WasmScope) set_without_options(path: JsString, value: Unknown): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScope) set_without_options(path: JsString, value: Unknown): Bool.
 
 /**
  * Deletes a dot-separated path from the wrapped AngularTS scope.
  */
-pub (receiver: WasmScope) delete_without_options(path: JsString): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScope) delete_without_options(path: JsString): Bool.
 
 /**
  * Applies one atomic set/delete transaction.
  */
-pub (receiver: WasmScope) apply_without_options(transaction: WasmScopeTransaction): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScope) apply_without_options(transaction: WasmScopeTransaction): Bool.
 
 /**
  * Writes an owned copy of a byte sequence into a scope path.
  */
-pub (receiver: WasmScope) set_binary_without_options(path: JsString, value: BufferSource): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScope) set_binary_without_options(path: JsString, value: BufferSource): Bool.
 
 /**
  * Watches one scope path and returns an operation that removes the watch.
  */
-pub (receiver: WasmScope) watch_without_options(path: JsString, callback: (WasmScopeUpdate) -> Unit): (() -> Unit) ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScope) watch_without_options(path: JsString, callback: (WasmScopeUpdate) -> Unit): (() -> Unit).
 
 /**
  * Binds this scope to guest callbacks and watched paths.
  */
-pub (receiver: WasmScope) bind_without_options(): (() -> Unit) ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScope) bind_without_options(): (() -> Unit).

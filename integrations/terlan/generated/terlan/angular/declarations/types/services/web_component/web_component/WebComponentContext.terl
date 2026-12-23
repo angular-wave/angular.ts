@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.Dom.{HTMLElement, ShadowRoot}.
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,61 +17,56 @@
  */
 module terlan.angular.declarations.types.services.web_component.web_component.WebComponentContext.
 
-import type std.core.{Option}.
-import type std.js.Dom.{HTMLElement, ShadowRoot}.
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-
 pub opaque type WebComponentContext[T].
 
 /**
  * Custom element host.
  */
-pub (receiver: WebComponentContext[T]) host(): HTMLElement ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebComponentContext[T]) host(): HTMLElement.
 
 /**
  * Scope owned by the custom element.
  */
-pub (receiver: WebComponentContext[T]) scope(): std.js.Intersection[terlan.angular.ng.Scope, T] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebComponentContext[T]) scope(): std.js.Intersection[terlan.angular.ng.Scope, T].
 
 /**
  * Injector used by the AngularTS app that registered the element.
  */
-pub (receiver: WebComponentContext[T]) injector(): terlan.angular.ng.InjectorService[std.js.Object] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebComponentContext[T]) injector(): terlan.angular.ng.InjectorService[std.js.Object].
 
 /**
  * Render root used for template content.
  */
-pub (receiver: WebComponentContext[T]) root(): HTMLElement | ShadowRoot ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebComponentContext[T]) root(): HTMLElement | ShadowRoot.
 
 /**
  * Shadow root when `shadow` is enabled.
  */
-pub (receiver: WebComponentContext[T]) shadow_root(): Option[ShadowRoot] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebComponentContext[T]) shadow_root(): Option[ShadowRoot].
 
 /**
  * Dispatch a composed bubbling DOM event from the host.
  */
+@compiler.intrinsic
 pub (receiver: WebComponentContext[T]) dispatch(
     type_: JsString,
     detail: Option[Unknown],
     init: Option[std.js.Dom.CustomEventInit],
-): Bool ->
-    native.
+): Bool.
 
 /**
  * Dispatch a composed bubbling DOM event from the host.
  */
-pub (receiver: WebComponentContext[T]) dispatch_without_init(type_: JsString, detail: Option[Unknown]): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebComponentContext[T]) dispatch_without_init(type_: JsString, detail: Option[Unknown]): Bool.
 
 /**
  * Dispatch a composed bubbling DOM event from the host.
  */
-pub (receiver: WebComponentContext[T]) dispatch_without_detail_and_init(type_: JsString): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebComponentContext[T]) dispatch_without_detail_and_init(type_: JsString): Bool.

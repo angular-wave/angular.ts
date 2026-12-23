@@ -1,8 +1,10 @@
+import terlan.angular.interfaces.ChangesObject.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface ChangesObject
  */
 module terlan.angular.interfaces.ChangesObjectTest.
-
-import type terlan.angular.interfaces.ChangesObject.
 
 pub current_value_typechecks[T](receiver: ChangesObject[T]): T ->
     receiver.current_value().

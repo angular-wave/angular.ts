@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -15,11 +15,11 @@ module terlan.angular.declarations.types.index.NativePermissionStatus.
 pub type NativePermissionStatus =
       terlan.angular.declarations.types.runtime.native_capability_contracts.NativePermissionStatus.
 
-pub (receiver: NativePermissionStatus) permission(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativePermissionStatus) permission(): std.js.String.JsString.
 
-pub (receiver: NativePermissionStatus) granted(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativePermissionStatus) granted(): Bool.
 
-pub (receiver: NativePermissionStatus) can_request(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativePermissionStatus) can_request(): Bool.

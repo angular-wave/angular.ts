@@ -1,8 +1,12 @@
+import std.js.{Promise, Undefined}.
+import terlan.angular.declarations.types.services.workflow.workflow.{WorkflowSupervisorSnapshot, WorkflowSupervisorSnapshotMap}.
+import terlan.angular.ng.WorkflowSupervisor.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface WorkflowSupervisor
  */
 module terlan.angular.ng.WorkflowSupervisorTest.
-
-import type std.js.{Promise, Undefined}.
-import type terlan.angular.declarations.types.services.workflow.workflow.{WorkflowSupervisorSnapshot, WorkflowSupervisorSnapshotMap}.
-import type terlan.angular.ng.WorkflowSupervisor.
 
 pub id_typechecks[TWorkflows](receiver: WorkflowSupervisor[TWorkflows]): std.js.String.JsString ->
     receiver.id().

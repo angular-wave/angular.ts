@@ -1,8 +1,12 @@
+import std.core.{Unit}.
+import std.js.Dom.{MessageEvent}.
+import std.js.{Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,17 +16,13 @@
  */
 module terlan.angular.declarations.types.services.service_worker.service_worker.ServiceWorkerRouterRelay.
 
-import type std.core.{Unit}.
-import type std.js.Dom.{MessageEvent}.
-import type std.js.{Unknown}.
-
 pub opaque type ServiceWorkerRouterRelay.
 
-pub (receiver: ServiceWorkerRouterRelay) handle_message(event: MessageEvent[Unknown]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerRouterRelay) handle_message(event: MessageEvent[Unknown]): Unit.
 
+@compiler.intrinsic
 pub with_members[BindingTarget](
     binding_target: BindingTarget,
     handle_message: (MessageEvent[Unknown]) -> Unit,
-): BindingTarget ->
-    native.
+): BindingTarget.

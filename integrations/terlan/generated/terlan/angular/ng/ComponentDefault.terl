@@ -1,8 +1,16 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, NeverArguments, UndefinedOr, VariadicFunction}.
+import std.js.Dom.{HTMLElement}.
+import std.js.String.{JsString}.
+import std.js.{Record}.
+import terlan.angular.interfaces.{AnnotatedFactory, Controller}.
+import terlan.angular.ng.{Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,14 +19,6 @@
  * @source-interface ComponentDefault
  */
 module terlan.angular.ng.ComponentDefault.
-
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, NeverArguments, UndefinedOr, VariadicFunction}.
-import type std.js.Dom.{HTMLElement}.
-import type std.js.String.{JsString}.
-import type std.js.{Record}.
-import type terlan.angular.interfaces.{AnnotatedFactory, Controller}.
-import type terlan.angular.ng.{Scope}.
 
 /**
  * Operations for the declared default type arguments.
@@ -29,20 +29,20 @@ pub type ComponentDefault = terlan.angular.interfaces.Component[Controller, Scop
  * An identifier name for a reference to the controller. If present, the controller will be published to its scope under
  * the specified name. If not present, this will default to '$ctrl'.
  */
-pub (receiver: ComponentDefault) controller_as(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefault) controller_as(): Option[JsString].
 
 /**
  * Replaces the generated component host element with the component template.
  */
-pub (receiver: ComponentDefault) replace(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefault) replace(): Option[Bool].
 
 /**
  * Whether transclusion is enabled. Disabled by default.
  */
-pub (receiver: ComponentDefault) transclude(): Option[Bool | Record[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefault) transclude(): Option[Bool | Record[JsString]].
 
 /**
  * Requires the controllers of other directives and binds them to this component's controller.
@@ -50,14 +50,14 @@ pub (receiver: ComponentDefault) transclude(): Option[Bool | Record[JsString]] -
  * Note that the required controllers will not be available during the instantiation of the controller,
  * but they are guaranteed to be available just before the onInit method is executed!
  */
-pub (receiver: ComponentDefault) require(): Option[Record[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefault) require(): Option[Record[JsString]].
 
 /**
  * Controller constructor or factory. Its instance type supplies binding names and view context.
  */
-pub (receiver: ComponentDefault) controller(): Option[std.js.Callable.VariadicConstructorOf[AnyArguments, Controller] | VariadicFunction[AnyArguments, UndefinedOr[Controller]] | JsString | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[Controller]] | VariadicFunction[AnyArguments, Controller]] | terlan.angular.tuples.RestTail[JsString, terlan.angular.interfaces.ControllerConstructor[Controller]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefault) controller(): Option[std.js.Callable.VariadicConstructorOf[AnyArguments, Controller] | VariadicFunction[AnyArguments, UndefinedOr[Controller]] | JsString | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[Controller]] | VariadicFunction[AnyArguments, Controller]] | terlan.angular.tuples.RestTail[JsString, terlan.angular.interfaces.ControllerConstructor[Controller]]].
 
 /**
  * html template as a string or a function that returns an html template as a string which should be used as the
@@ -66,8 +66,8 @@ pub (receiver: ComponentDefault) controller(): Option[std.js.Callable.VariadicCo
  * $element - Current element
  * Use the array form to define dependencies.
  */
-pub (receiver: ComponentDefault) template_(): Option[VariadicFunction[NeverArguments, JsString] | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, JsString]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefault) template_(): Option[VariadicFunction[NeverArguments, JsString] | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, JsString]]].
 
 /**
  * Path or function that returns a path to an html template that should be used as the contents of this component.
@@ -75,16 +75,16 @@ pub (receiver: ComponentDefault) template_(): Option[VariadicFunction[NeverArgum
  * $element - Current element
  * Use the array form to define dependencies.
  */
-pub (receiver: ComponentDefault) template_url(): Option[VariadicFunction[NeverArguments, JsString] | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, JsString]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefault) template_url(): Option[VariadicFunction[NeverArguments, JsString] | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, JsString]]].
 
 /**
  * Programmatic real-DOM view factory. It runs during linking after controller
  * bindings and `onInit`, and is mutually exclusive with template, templateUrl,
  * and replace.
  */
-pub (receiver: ComponentDefault) view(): Option[((terlan.angular.interfaces.ProgrammaticViewContext[Controller, std.js.Undefined, Scope, HTMLElement]) -> terlan.angular.interfaces.ProgrammaticViewChild)] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefault) view(): Option[((terlan.angular.interfaces.ProgrammaticViewContext[Controller, std.js.Undefined, Scope, HTMLElement]) -> terlan.angular.interfaces.ProgrammaticViewChild)].
 
 /**
  * Bind DOM attributes to controller properties. Known controller types restrict
@@ -92,5 +92,5 @@ pub (receiver: ComponentDefault) view(): Option[((terlan.angular.interfaces.Prog
  * `NgModule.component()` also checks literal `&` bindings against callable
  * properties. Existing binding modes, aliases, and optional markers are preserved.
  */
-pub (receiver: ComponentDefault) bindings(): Option[Record[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefault) bindings(): Option[Record[JsString]].

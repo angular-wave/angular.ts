@@ -1,8 +1,15 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, UndefinedOr, VariadicConstructorOf, VariadicFunction}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.core.controller.controller.{ControllerLocals}.
+import terlan.angular.interfaces.{AnnotatedFactory, Controller, ControllerConstructor}.
+import terlan.angular.tuples.{RestTail}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,27 +19,20 @@
  */
 module terlan.angular.declarations.types.core.controller.controller.ControllerService.
 
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, UndefinedOr, VariadicConstructorOf, VariadicFunction}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.core.controller.controller.{ControllerLocals}.
-import type terlan.angular.interfaces.{AnnotatedFactory, Controller, ControllerConstructor}.
-import type terlan.angular.tuples.{RestTail}.
-
 pub opaque type ControllerService.
 
+@compiler.intrinsic
 pub (receiver: ControllerService) call_with_later(
     expression: VariadicConstructorOf[AnyArguments, Controller] | VariadicFunction[AnyArguments, UndefinedOr[Controller]] | JsString | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[Controller]] | VariadicFunction[AnyArguments, Controller]] | RestTail[JsString, ControllerConstructor[Controller]],
     locals: std.js.Undefined | ControllerLocals,
     later: terlan.angular.literals.BooleanTrue,
     ident: Option[JsString],
-): terlan.angular.declarations.types.core.controller.controller.DeferredControllerInitializer ->
-    native.
+): terlan.angular.declarations.types.core.controller.controller.DeferredControllerInitializer.
 
+@compiler.intrinsic
 pub (receiver: ControllerService) call(
     expression: VariadicConstructorOf[AnyArguments, Controller] | VariadicFunction[AnyArguments, UndefinedOr[Controller]] | JsString | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[Controller]] | VariadicFunction[AnyArguments, Controller]] | RestTail[JsString, ControllerConstructor[Controller]],
     locals: Option[ControllerLocals],
     later: Option[Bool],
     ident: Option[JsString],
-): std.js.Unknown ->
-    native.
+): std.js.Unknown.

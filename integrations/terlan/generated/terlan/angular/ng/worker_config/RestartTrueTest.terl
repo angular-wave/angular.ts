@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
+import terlan.angular.ng.WorkerConfig.RestartTrue.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface WorkerConfig
  */
 module terlan.angular.ng.WorkerConfig.RestartTrueTest.
-
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
-import type terlan.angular.ng.WorkerConfig.RestartTrue.
 
 pub restart_delay_typechecks[TReceive](receiver: RestartTrue[TReceive]): Option[JsNumber] ->
     receiver.restart_delay().

@@ -1,8 +1,10 @@
+import terlan.angular.literals.RequestPolicyContextTransport.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface RequestPolicyContextTransport
  */
 module terlan.angular.literals.RequestPolicyContextTransportTest.
-
-import type terlan.angular.literals.RequestPolicyContextTransport.
 
 pub as_string_typechecks(receiver: RequestPolicyContextTransport): std.js.String.JsString ->
     receiver.as_string().

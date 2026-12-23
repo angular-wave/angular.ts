@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.services.machine_.machine_.MachineTransitionPolicy.Context.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface Context
  */
 module terlan.angular.declarations.types.services.machine_.machine_.MachineTransitionPolicy.ContextTest.
-
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.services.machine_.machine_.MachineTransitionPolicy.Context.
 
 pub machine_id_typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](
     receiver: Context[TData, TEvents, TState],
@@ -56,8 +56,8 @@ pub meta_typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => 
 ): Option[terlan.angular.records.ReadonlyDictionary[std.js.Unknown]] ->
     receiver.meta().
 
-pub as_type_typechecks[TKey, TPayload, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](
+pub as_type_typechecks[TKey, TPayload: std.js.Record.RawValue[TPayload], TData => std.js.Object, TEvents => std.js.Object: std.js.Record.FieldType[TEvents, TKey, TPayload] + std.js.Record.StringKey[TEvents, TKey], TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](
     receiver: Context[TData, TEvents, TState],
     key: TKey,
-)[std.js.Record.FieldType[TEvents, TKey, TPayload], std.js.Record.StringKey[TEvents, TKey], std.js.Record.RawValue[TPayload]]: Option[terlan.angular.declarations.types.services.machine_.machine_.MachineTransitionPolicy.Context.Case[TData, TEvents, TState, TKey, TPayload]] ->
+): Option[terlan.angular.declarations.types.services.machine_.machine_.MachineTransitionPolicy.Context.Case[TData, TEvents, TState, TKey, TPayload]] ->
     receiver.as_type(key).

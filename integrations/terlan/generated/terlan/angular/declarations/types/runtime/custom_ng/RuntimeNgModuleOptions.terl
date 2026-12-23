@@ -1,8 +1,16 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable, VariadicFunction}.
+import std.js.String.{JsString}.
+import std.js.{Array, Record}.
+import terlan.angular.declarations.types.runtime.custom_ng.{DirectiveRegistrations, ProviderRegistration}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,55 +20,48 @@
  */
 module terlan.angular.declarations.types.runtime.custom_ng.RuntimeNgModuleOptions.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable, VariadicFunction}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Record}.
-import type terlan.angular.declarations.types.runtime.custom_ng.{DirectiveRegistrations, ProviderRegistration}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
-
 pub opaque type RuntimeNgModuleOptions.
 
 /**
  * Name of the module to create. Defaults to `ng`.
  */
-pub (receiver: RuntimeNgModuleOptions) name(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RuntimeNgModuleOptions) name(): Option[JsString].
 
 /**
  * Modules required by the custom module.
  */
-pub (receiver: RuntimeNgModuleOptions) requires(): Option[Array[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RuntimeNgModuleOptions) requires(): Option[Array[JsString]].
 
 /**
  * Additional or replacement providers to register.
  */
-pub (receiver: RuntimeNgModuleOptions) providers(): Option[ProviderRegistration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RuntimeNgModuleOptions) providers(): Option[ProviderRegistration].
 
 /**
  * Services to register with the runtime provider registry.
  */
-pub (receiver: RuntimeNgModuleOptions) services(): Option[Array[Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]] | Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RuntimeNgModuleOptions) services(): Option[Array[Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]] | Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]].
 
 /**
  * Filters to register with the runtime filter registry.
  */
-pub (receiver: RuntimeNgModuleOptions) filters(): Option[Array[Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]] | Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RuntimeNgModuleOptions) filters(): Option[Array[Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]] | Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]].
 
 /**
  * Directives to register with the runtime compile registry.
  */
-pub (receiver: RuntimeNgModuleOptions) directives(): Option[DirectiveRegistrations] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RuntimeNgModuleOptions) directives(): Option[DirectiveRegistrations].
 
-pub construct(name: Option[JsString]): RuntimeNgModuleOptions ->
-    native.
+@compiler.intrinsic
+pub construct(name: Option[JsString]): RuntimeNgModuleOptions.
 
+@compiler.intrinsic
 pub construct_2(
     name: Option[JsString],
     requires: Option[Array[JsString]],
@@ -68,24 +69,23 @@ pub construct_2(
     services: Option[Array[Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]] | Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]],
     filters: Option[Array[Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]] | Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]],
     directives: Option[DirectiveRegistrations],
-): RuntimeNgModuleOptions ->
-    native.
+): RuntimeNgModuleOptions.
 
-pub (receiver: RuntimeNgModuleOptions) set_name(value: Option[JsString]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: RuntimeNgModuleOptions) set_name(value: Option[JsString]): Unit.
 
-pub (receiver: RuntimeNgModuleOptions) set_requires(value: Option[Array[JsString]]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: RuntimeNgModuleOptions) set_requires(value: Option[Array[JsString]]): Unit.
 
+@compiler.intrinsic
 pub (receiver: RuntimeNgModuleOptions) set_services(
     value: Option[Array[Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]] | Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]],
-): Unit ->
-    native.
+): Unit.
 
+@compiler.intrinsic
 pub (receiver: RuntimeNgModuleOptions) set_filters(
     value: Option[Array[Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]] | Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]],
-): Unit ->
-    native.
+): Unit.
 
-pub (receiver: RuntimeNgModuleOptions) set_directives(value: Option[DirectiveRegistrations]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: RuntimeNgModuleOptions) set_directives(value: Option[DirectiveRegistrations]): Unit.

@@ -1,8 +1,16 @@
+import std.core.{Option, Unit}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{Array, Object, Symbol, Undefined, Unknown}.
+import terlan.angular.declarations.types.core.scope.scope.{ScopeEvent, ScopeProxy}.
+import terlan.angular.ng.WasmTarget.{ScopeTarget}.
+import terlan.angular.ng.{Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,45 +20,37 @@
  */
 module terlan.angular.ng.WasmTarget.
 
-import type std.core.{Option, Unit}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Object, Symbol, Undefined, Unknown}.
-import type terlan.angular.declarations.types.core.scope.scope.{ScopeEvent, ScopeProxy}.
-import type terlan.angular.ng.WasmTarget.{ScopeTarget}.
-import type terlan.angular.ng.{Scope}.
-
 pub type WasmTarget = terlan.angular.declarations.types.services.wasm.wasm.WasmTarget.
 
-pub (receiver: WasmTarget) get_string_index(key: JsString): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) get_string_index(key: JsString): Unknown.
 
-pub (receiver: WasmTarget) set_string_index(key: JsString, value: Unknown): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) set_string_index(key: JsString, value: Unknown): Unit.
 
-pub (receiver: WasmTarget) get_number_index(key: JsNumber): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) get_number_index(key: JsNumber): Unknown.
 
-pub (receiver: WasmTarget) set_number_index(key: JsNumber, value: Unknown): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) set_number_index(key: JsNumber, value: Unknown): Unit.
 
-pub (receiver: WasmTarget) get_symbol_index(key: Symbol): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) get_symbol_index(key: Symbol): Unknown.
 
-pub (receiver: WasmTarget) set_symbol_index(key: Symbol, value: Unknown): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) set_symbol_index(key: Symbol, value: Unknown): Unit.
 
-pub (receiver: WasmTarget) id(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) id(): JsNumber.
 
-pub (receiver: WasmTarget) root(): Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) root(): Scope.
 
-pub (receiver: WasmTarget) parent(): Option[Scope] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) parent(): Option[Scope].
 
-pub (receiver: WasmTarget) scope_name(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) scope_name(): Option[JsString].
 
 /**
  * Intercepts and handles property assignments on the target object. Scopeable
@@ -62,8 +62,8 @@ pub (receiver: WasmTarget) scope_name(): Option[JsString] ->
  * @param proxy - The proxy intercepting property access.
  * @returns Returns true to indicate success of the operation.
  */
-pub (receiver: WasmTarget) set(target_: ScopeTarget, property: JsString, value: Unknown, proxy: ScopeProxy): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) set(target_: ScopeTarget, property: JsString, value: Unknown, proxy: ScopeProxy): Bool.
 
 /**
  * Intercepts property access on the target object. It checks for specific
@@ -75,23 +75,23 @@ pub (receiver: WasmTarget) set(target_: ScopeTarget, property: JsString, value: 
  * @param proxy - The proxy object being invoked.
  * @returns The value of the property or a method if accessing `watch` or `sync`.
  */
-pub (receiver: WasmTarget) get(target_: ScopeTarget, property: JsNumber | JsString | Symbol, proxy: ScopeProxy): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) get(target_: ScopeTarget, property: JsNumber | JsString | Symbol, proxy: ScopeProxy): Unknown.
 
 /**
  * @param target - The target object.
  * @param property - The name of the property being deleted.
  */
-pub (receiver: WasmTarget) delete_property(target_: ScopeTarget, property: JsNumber | JsString | Symbol): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) delete_property(target_: ScopeTarget, property: JsNumber | JsString | Symbol): Bool.
 
 /**
  * Runs synchronous scope mutations as one batch. Listener notifications are
  * queued while the callback runs and flushed once after the outermost batch
  * exits. Mutations are not rolled back if the callback throws.
  */
-pub (receiver: WasmTarget) batch[T](fn: () -> T): T ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) batch[T](fn: () -> T): T.
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -103,6 +103,7 @@ pub (receiver: WasmTarget) batch[T](fn: () -> T): T ->
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: WasmTarget) watch(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
@@ -113,73 +114,72 @@ pub (receiver: WasmTarget) watch(
     resolved_value: Option[Unknown],
     has_resolved_value: Option[Bool],
     listener_context: Option[Unknown],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Creates a prototypically inherited child scope.
  */
-pub (receiver: WasmTarget) new(child_instance: Option[Scope]): Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) new(child_instance: Option[Scope]): Scope.
 
 /**
  * Creates an isolate child scope that does not inherit watchable properties directly.
  */
-pub (receiver: WasmTarget) new_isolate(instance: Option[Scope]): Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) new_isolate(instance: Option[Scope]): Scope.
 
 /**
  * Creates a transcluded child scope linked to this scope and an optional parent instance.
  */
-pub (receiver: WasmTarget) transcluded(parent_instance: Option[Scope]): Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) transcluded(parent_instance: Option[Scope]): Scope.
 
 /**
  * Merges enumerable properties from the provided object into the current scope target.
  */
-pub (receiver: WasmTarget) merge(new_target: Object): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) merge(new_target: Object): Unit.
 
 /**
  * Registers an event listener on this scope and returns a deregistration function.
  */
+@compiler.intrinsic
 pub (receiver: WasmTarget) on(
     name: JsString,
     listener: std.js.Callable.VariadicCallable[std.js.Callable.UnknownArguments],
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
 /**
  * Emits an event upward through the scope hierarchy.
  */
-pub (receiver: WasmTarget) emit(name: JsString, args: Array[Unknown]): ScopeEvent ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) emit(name: JsString, args: Array[Unknown]): ScopeEvent.
 
 /**
  * Broadcasts an event downward through the scope hierarchy.
  */
-pub (receiver: WasmTarget) broadcast(name: JsString, args: Array[Unknown]): ScopeEvent ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) broadcast(name: JsString, args: Array[Unknown]): ScopeEvent.
 
 /**
  * Destroys this scope and its descendants.
  */
-pub (receiver: WasmTarget) destroy(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) destroy(): Unit.
 
 /**
  * Searches this scope tree for a scope with the given id.
  */
+@compiler.intrinsic
 pub (receiver: WasmTarget) get_by_id(
     id: JsNumber | JsString,
-): Option[terlan.angular.declarations.types.core.scope.scope.Scope] ->
-    native.
+): Option[terlan.angular.declarations.types.core.scope.scope.Scope].
 
 /**
  * Searches the scope tree for a scope registered under the provided name.
  */
-pub (receiver: WasmTarget) search_by_name(name: JsString): Option[Scope] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) search_by_name(name: JsString): Option[Scope].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -191,6 +191,7 @@ pub (receiver: WasmTarget) search_by_name(name: JsString): Option[Scope] ->
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: WasmTarget) watch_without_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
@@ -200,8 +201,7 @@ pub (receiver: WasmTarget) watch_without_listener_context(
     synchronous_initial: Option[Bool],
     resolved_value: Option[Unknown],
     has_resolved_value: Option[Bool],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -213,6 +213,7 @@ pub (receiver: WasmTarget) watch_without_listener_context(
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: WasmTarget) watch_without_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
@@ -221,8 +222,7 @@ pub (receiver: WasmTarget) watch_without_has_resolved_value_and_listener_context
     return_deregister: Option[Bool],
     synchronous_initial: Option[Bool],
     resolved_value: Option[Unknown],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -234,6 +234,7 @@ pub (receiver: WasmTarget) watch_without_has_resolved_value_and_listener_context
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: WasmTarget) watch_without_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
@@ -241,8 +242,7 @@ pub (receiver: WasmTarget) watch_without_resolved_value_and_has_resolved_value_a
     direct_leaf: Option[Bool],
     return_deregister: Option[Bool],
     synchronous_initial: Option[Bool],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -254,14 +254,14 @@ pub (receiver: WasmTarget) watch_without_resolved_value_and_has_resolved_value_a
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: WasmTarget) watch_without_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
     lazy: Option[Bool],
     direct_leaf: Option[Bool],
     return_deregister: Option[Bool],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -273,13 +273,13 @@ pub (receiver: WasmTarget) watch_without_synchronous_initial_and_resolved_value_
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: WasmTarget) watch_without_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
     lazy: Option[Bool],
     direct_leaf: Option[Bool],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -291,12 +291,12 @@ pub (receiver: WasmTarget) watch_without_return_deregister_and_synchronous_initi
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: WasmTarget) watch_without_direct_leaf_and_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
     lazy: Option[Bool],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -308,11 +308,11 @@ pub (receiver: WasmTarget) watch_without_direct_leaf_and_return_deregister_and_s
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: WasmTarget) watch_without_lazy_and_direct_leaf_and_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -324,25 +324,25 @@ pub (receiver: WasmTarget) watch_without_lazy_and_direct_leaf_and_return_deregis
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: WasmTarget) watch_without_listener_fn_and_lazy_and_direct_leaf_and_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Creates a prototypically inherited child scope.
  */
-pub (receiver: WasmTarget) new_without_child_instance(): Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) new_without_child_instance(): Scope.
 
 /**
  * Creates an isolate child scope that does not inherit watchable properties directly.
  */
-pub (receiver: WasmTarget) new_isolate_without_instance(): Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) new_isolate_without_instance(): Scope.
 
 /**
  * Creates a transcluded child scope linked to this scope and an optional parent instance.
  */
-pub (receiver: WasmTarget) transcluded_without_parent_instance(): Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmTarget) transcluded_without_parent_instance(): Scope.

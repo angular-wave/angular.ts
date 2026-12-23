@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -18,8 +18,8 @@ module terlan.angular.declarations.types.index.WorkflowResult.OkFalse.
 pub type OkFalse[TOutput] =
       terlan.angular.declarations.types.services.workflow.workflow.WorkflowResult.OkFalse[TOutput].
 
-pub (receiver: OkFalse[TOutput]) status(): terlan.angular.declarations.types.services.workflow.workflow.WorkflowFailureStatus ->
-    native.
+@compiler.intrinsic
+pub (receiver: OkFalse[TOutput]) status(): terlan.angular.declarations.types.services.workflow.workflow.WorkflowFailureStatus.
 
-pub (receiver: OkFalse[TOutput]) diagnostics(): std.js.ReadonlyArray[terlan.angular.declarations.types.services.workflow.workflow.WorkflowDiagnostic] ->
-    native.
+@compiler.intrinsic
+pub (receiver: OkFalse[TOutput]) diagnostics(): std.js.ReadonlyArray[terlan.angular.declarations.types.services.workflow.workflow.WorkflowDiagnostic].

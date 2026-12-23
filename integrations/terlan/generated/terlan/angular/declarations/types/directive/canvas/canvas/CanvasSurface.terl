@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,11 +17,11 @@ module terlan.angular.declarations.types.directive.canvas.canvas.CanvasSurface.
  */
 pub opaque type CanvasSurface.
 
-pub (receiver: CanvasSurface) canvas(): std.js.Dom.HTMLCanvasElement ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasSurface) canvas(): std.js.Dom.HTMLCanvasElement.
 
-pub (receiver: CanvasSurface) context(): std.js.Dom.RenderingContext ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasSurface) context(): std.js.Dom.RenderingContext.
 
-pub (receiver: CanvasSurface) invalidate(): std.core.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasSurface) invalidate(): std.core.Unit.

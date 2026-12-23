@@ -1,8 +1,14 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{Undefined}.
+import terlan.angular.declarations.types.router.transition.interface.{HookMatchCriterion}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,12 +17,6 @@
  * @source-interface HookMatchCriteria
  */
 module terlan.angular.ng.TransitionsService.HookMatchCriteria.
-
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{Undefined}.
-import type terlan.angular.declarations.types.router.transition.interface.{HookMatchCriterion}.
 
 /**
  * This object is used to configure whether or not a Transition Hook is invoked for a particular transition,
@@ -66,62 +66,62 @@ import type terlan.angular.declarations.types.router.transition.interface.{HookM
  */
 pub type HookMatchCriteria = terlan.angular.declarations.types.router.transition.interface.HookMatchCriteria.
 
-pub (receiver: HookMatchCriteria) get_string_index(key: JsString): Undefined | HookMatchCriterion ->
-    native.
+@compiler.intrinsic
+pub (receiver: HookMatchCriteria) get_string_index(key: JsString): Undefined | HookMatchCriterion.
 
-pub (receiver: HookMatchCriteria) set_string_index(key: JsString, value: Undefined | HookMatchCriterion): std.core.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HookMatchCriteria) set_string_index(key: JsString, value: Undefined | HookMatchCriterion): std.core.Unit.
 
 /**
  * A [[HookMatchCriterion]] to match the destination state
  */
-pub (receiver: HookMatchCriteria) to(): Option[HookMatchCriterion] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HookMatchCriteria) to(): Option[HookMatchCriterion].
 
 /**
  * A [[HookMatchCriterion]] to match the original (from) state
  */
-pub (receiver: HookMatchCriteria) from_(): Option[HookMatchCriterion] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HookMatchCriteria) from_(): Option[HookMatchCriterion].
 
 /**
  * A [[HookMatchCriterion]] to match any state that would be exiting
  */
-pub (receiver: HookMatchCriteria) exiting(): Option[HookMatchCriterion] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HookMatchCriteria) exiting(): Option[HookMatchCriterion].
 
 /**
  * A [[HookMatchCriterion]] to match any state that would be retained
  */
-pub (receiver: HookMatchCriteria) retained(): Option[HookMatchCriterion] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HookMatchCriteria) retained(): Option[HookMatchCriterion].
 
 /**
  * A [[HookMatchCriterion]] to match any state that would be entering
  */
-pub (receiver: HookMatchCriteria) entering(): Option[HookMatchCriterion] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HookMatchCriteria) entering(): Option[HookMatchCriterion].
 
+@compiler.intrinsic
 pub construct(
     to: Option[HookMatchCriterion],
     from_: Option[HookMatchCriterion],
     exiting: Option[HookMatchCriterion],
     retained: Option[HookMatchCriterion],
     entering: Option[HookMatchCriterion],
-): HookMatchCriteria ->
-    native.
+): HookMatchCriteria.
 
-pub (receiver: HookMatchCriteria) set_to(value: Option[HookMatchCriterion]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HookMatchCriteria) set_to(value: Option[HookMatchCriterion]): Unit.
 
-pub (receiver: HookMatchCriteria) set_from_(value: Option[HookMatchCriterion]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HookMatchCriteria) set_from_(value: Option[HookMatchCriterion]): Unit.
 
-pub (receiver: HookMatchCriteria) set_exiting(value: Option[HookMatchCriterion]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HookMatchCriteria) set_exiting(value: Option[HookMatchCriterion]): Unit.
 
-pub (receiver: HookMatchCriteria) set_retained(value: Option[HookMatchCriterion]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HookMatchCriteria) set_retained(value: Option[HookMatchCriterion]): Unit.
 
-pub (receiver: HookMatchCriteria) set_entering(value: Option[HookMatchCriterion]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HookMatchCriteria) set_entering(value: Option[HookMatchCriterion]): Unit.

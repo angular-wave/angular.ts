@@ -1,8 +1,17 @@
+import std.core.{Option, Unit}.
+import std.js.Callable.{AnyArguments, UndefinedOr, VariadicFunction}.
+import std.js.Dom.{HTMLElement}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{Intersection, Record, Undefined}.
+import terlan.angular.interfaces.{Controller, Directive, DirectivePrePost, TController}.
+import terlan.angular.ng.{Scope, TranscludeFn}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,15 +20,6 @@
  * @source-interface Directive
  */
 module terlan.angular.interfaces.DirectiveTest.
-
-import type std.core.{Option, Unit}.
-import type std.js.Callable.{AnyArguments, UndefinedOr, VariadicFunction}.
-import type std.js.Dom.{HTMLElement}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{Intersection, Record, Undefined}.
-import type terlan.angular.interfaces.{Controller, Directive, DirectivePrePost, TController}.
-import type terlan.angular.ng.{Scope, TranscludeFn}.
 
 pub name_typechecks[TCtrl, TRequired, TScope, TElement](
     receiver: Directive[TCtrl, TRequired, TScope, TElement],

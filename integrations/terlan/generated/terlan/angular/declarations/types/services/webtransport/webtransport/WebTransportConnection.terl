@@ -1,8 +1,12 @@
+import std.core.{Unit}.
+import std.js.{Promise}.
+import terlan.angular.declarations.types.services.webtransport.webtransport.{WebTransportBufferInput}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface WebTransportConnection
  */
 module terlan.angular.declarations.types.services.webtransport.webtransport.WebTransportConnection.
-
-import type std.core.{Unit}.
-import type std.js.{Promise}.
-import type terlan.angular.declarations.types.services.webtransport.webtransport.{WebTransportBufferInput}.
 
 /**
  * Managed WebTransport connection returned by `$webTransport`.
@@ -28,53 +28,53 @@ pub opaque type WebTransportConnection.
 /**
  * Resolves after the current native WebTransport session is ready.
  */
-pub (receiver: WebTransportConnection) ready(): Promise[terlan.angular.declarations.types.services.webtransport.webtransport.WebTransportConnection] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportConnection) ready(): Promise[terlan.angular.declarations.types.services.webtransport.webtransport.WebTransportConnection].
 
 /**
  * Resolves or rejects when the managed connection closes permanently.
  */
-pub (receiver: WebTransportConnection) closed(): Promise[Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportConnection) closed(): Promise[Unit].
 
 /**
  * Current browser-native WebTransport instance. Replaced after reconnects.
  */
-pub (receiver: WebTransportConnection) transport(): std.js.Dom.WebTransport ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportConnection) transport(): std.js.Dom.WebTransport.
 
 /**
  * Send one unreliable datagram.
  */
-pub (receiver: WebTransportConnection) send_datagram(data: WebTransportBufferInput): Promise[Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportConnection) send_datagram(data: WebTransportBufferInput): Promise[Unit].
 
 /**
  * Send UTF-8 text as one unreliable datagram.
  */
-pub (receiver: WebTransportConnection) send_text(data: std.js.String.JsString): Promise[Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportConnection) send_text(data: std.js.String.JsString): Promise[Unit].
 
 /**
  * Send data on a client-opened reliable unidirectional stream.
  */
-pub (receiver: WebTransportConnection) send_stream(data: WebTransportBufferInput): Promise[Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportConnection) send_stream(data: WebTransportBufferInput): Promise[Unit].
 
 /**
  * Open a reliable bidirectional stream.
  */
-pub (receiver: WebTransportConnection) create_bidirectional_stream(): Promise[std.js.Dom.WebTransportBidirectionalStream] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportConnection) create_bidirectional_stream(): Promise[std.js.Dom.WebTransportBidirectionalStream].
 
 /**
  * Close the WebTransport session.
  */
-pub (receiver: WebTransportConnection) close(close_info: std.core.Option[std.js.Dom.WebTransportCloseInfo]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportConnection) close(close_info: std.core.Option[std.js.Dom.WebTransportCloseInfo]): Unit.
 
 /**
  * Close the WebTransport session.
  */
-pub (receiver: WebTransportConnection) close_without_close_info(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportConnection) close_without_close_info(): Unit.

@@ -2,8 +2,7 @@ module probe.RealtimeProtocol.
 
 import std.core.Option.{None, Some}.
 import terlan.angular.ng.{RealtimeProtocolMessage, SwapMode}.
-import type std.js.{Unknown}.
-import type terlan.angular.ng.{RealtimeProtocolMessage, SwapMode}.
+import std.js.{Unknown}.
 
 pub text_swap_message(content: Unknown): RealtimeProtocolMessage ->
     RealtimeProtocolMessage.construct_2(

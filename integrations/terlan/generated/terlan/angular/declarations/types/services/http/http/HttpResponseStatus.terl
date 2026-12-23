@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -21,17 +21,17 @@ pub opaque type HttpResponseStatus.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: HttpResponseStatus) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpResponseStatus) as_string(): std.js.String.JsString.
 
-pub abort(): HttpResponseStatus ->
-    native.
+@compiler.intrinsic
+pub abort(): HttpResponseStatus.
 
-pub complete(): HttpResponseStatus ->
-    native.
+@compiler.intrinsic
+pub complete(): HttpResponseStatus.
 
-pub error(): HttpResponseStatus ->
-    native.
+@compiler.intrinsic
+pub error(): HttpResponseStatus.
 
-pub timeout(): HttpResponseStatus ->
-    native.
+@compiler.intrinsic
+pub timeout(): HttpResponseStatus.

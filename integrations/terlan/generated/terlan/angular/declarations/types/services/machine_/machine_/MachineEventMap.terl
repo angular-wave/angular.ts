@@ -1,8 +1,11 @@
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,13 +15,10 @@
  */
 module terlan.angular.declarations.types.services.machine_.machine_.MachineEventMap.
 
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-
 pub type MachineEventMap = std.js.Record[Unknown].
 
-pub (receiver: MachineEventMap) get_string_index(key: JsString): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineEventMap) get_string_index(key: JsString): Unknown.
 
-pub (receiver: MachineEventMap) set_string_index(key: JsString, value: Unknown): std.core.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineEventMap) set_string_index(key: JsString, value: Unknown): std.core.Unit.

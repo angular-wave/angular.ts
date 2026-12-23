@@ -1,8 +1,10 @@
+import std.js.Record.{FieldType}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,12 +14,10 @@
  */
 module terlan.angular.declarations.types.services.machine_.machine_.MachineSnapshot.
 
-import type std.js.Record.{FieldType}.
-
 pub opaque type MachineSnapshot[TContract].
 
-pub (receiver: MachineSnapshot[TContract]) state[TFieldValue, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}]()[FieldType[TContract, Atom["state"], TFieldValue]]: TFieldValue ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineSnapshot[TContract]) state[TFieldValue, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}: FieldType[TContract, Atom["state"], TFieldValue]](): TFieldValue.
 
-pub (receiver: MachineSnapshot[TContract]) data[TFieldValue, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}]()[FieldType[TContract, Atom["data"], TFieldValue]]: TFieldValue ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineSnapshot[TContract]) data[TFieldValue, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}: FieldType[TContract, Atom["data"], TFieldValue]](): TFieldValue.

@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import terlan.angular.declarations.types.core.scope.scope.{Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,15 +15,13 @@
  */
 module terlan.angular.declarations.types.core.compile.compile.BoundTranscludeFn.
 
-import type std.core.{Option}.
-import type terlan.angular.declarations.types.core.scope.scope.{Scope}.
-
 /**
  * A specialized version of `TranscludeFn` with the parent scope already bound.
  * Used internally to thread controller context and future parent elements.
  */
 pub opaque type BoundTranscludeFn.
 
+@compiler.intrinsic
 pub (receiver: BoundTranscludeFn) call(
     transcluded_scope: Option[Option[Scope]],
     clone_attach_fn: Option[terlan.angular.declarations.types.core.compile.compile.CloneAttachFn],
@@ -28,5 +29,4 @@ pub (receiver: BoundTranscludeFn) call(
     future_parent_element: Option[Option[std.js.Dom.Element | std.js.Dom.Node]],
     containing_scope: Option[Scope],
     external_node_owner: Option[Bool],
-): Option[terlan.angular.declarations.types.core.compile.compile.TranscludedNodes] ->
-    native.
+): Option[terlan.angular.declarations.types.core.compile.compile.TranscludedNodes].

@@ -1,8 +1,10 @@
+import terlan.angular.literals.AriaConfigAriaCurrentToken.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface AriaConfigAriaCurrentToken
  */
 module terlan.angular.literals.AriaConfigAriaCurrentTokenTest.
-
-import type terlan.angular.literals.AriaConfigAriaCurrentToken.
 
 pub as_string_typechecks(receiver: AriaConfigAriaCurrentToken): std.js.String.JsString ->
     receiver.as_string().

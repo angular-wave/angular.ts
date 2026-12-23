@@ -1,8 +1,14 @@
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{Record, Unknown}.
+import terlan.angular.declarations.types.services.location.location.{Location}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,31 +18,25 @@
  */
 module terlan.angular.ng.LocationService.
 
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{Record, Unknown}.
-import type terlan.angular.declarations.types.services.location.location.{Location}.
-
 pub type LocationService = Location.
 
-pub (receiver: LocationService) app_base(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: LocationService) app_base(): JsString.
 
-pub (receiver: LocationService) app_base_no_file(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: LocationService) app_base_no_file(): JsString.
 
-pub (receiver: LocationService) html5(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: LocationService) html5(): Bool.
 
-pub (receiver: LocationService) base_prefix(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: LocationService) base_prefix(): Option[JsString].
 
-pub (receiver: LocationService) hash_prefix(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: LocationService) hash_prefix(): Option[JsString].
 
-pub (receiver: LocationService) abs_url(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: LocationService) abs_url(): JsString.
 
 /**
  * Set the path, search, and hash, then return `$location`.
@@ -44,45 +44,45 @@ pub (receiver: LocationService) abs_url(): JsString ->
  * @param url - New URL without base prefix (e.g. `/path?a=b#hash`).
  * @returns The `Location` instance.
  */
-pub (receiver: LocationService) set_url(url: JsString): Location ->
-    native.
+@compiler.intrinsic
+pub (receiver: LocationService) set_url(url: JsString): Location.
 
 /**
  * Return the current URL (for example, `/path?a=b#hash`).
  *
  * @returns The current path/search/hash string.
  */
-pub (receiver: LocationService) get_url(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: LocationService) get_url(): JsString.
 
 /**
  * Changes the path parameter and returns `$location`.
  *
  * @param path - New path.
  */
-pub (receiver: LocationService) set_path(path: Option[JsNumber | JsString]): Location ->
-    native.
+@compiler.intrinsic
+pub (receiver: LocationService) set_path(path: Option[JsNumber | JsString]): Location.
 
 /**
  * Returns the path of the current URL.
  */
-pub (receiver: LocationService) get_path(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: LocationService) get_path(): JsString.
 
 /**
  * Set the hash fragment and return `$location`.
  * @param hash - New hash fragment.
  * @returns The `Location` instance.
  */
-pub (receiver: LocationService) set_hash(hash: Option[JsNumber | JsString]): Location ->
-    native.
+@compiler.intrinsic
+pub (receiver: LocationService) set_hash(hash: Option[JsNumber | JsString]): Location.
 
 /**
  * Return the current hash fragment.
  * @returns The current hash fragment.
  */
-pub (receiver: LocationService) get_hash(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: LocationService) get_hash(): JsString.
 
 /**
  * Sets the search part of the current URL as an object.
@@ -90,25 +90,25 @@ pub (receiver: LocationService) get_hash(): JsString ->
  * @param search - New search params as a string or object.
  * @returns The `Location` instance.
  */
-pub (receiver: LocationService) set_search(search: JsNumber | Record[Unknown] | JsString): Location ->
-    native.
+@compiler.intrinsic
+pub (receiver: LocationService) set_search(search: JsNumber | Record[Unknown] | JsString): Location.
 
 /**
  * Set or remove one search parameter.
  */
+@compiler.intrinsic
 pub (receiver: LocationService) set_search_param(
     name: JsNumber | JsString,
     value: Option[Bool | std.js.Array[JsString] | JsNumber | JsString],
-): Location ->
-    native.
+): Location.
 
 /**
  * Returns the search part of the current URL as an object.
  *
  * @returns The current search object.
  */
-pub (receiver: LocationService) get_search(): Record[Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: LocationService) get_search(): Record[Unknown].
 
 /**
  * Set the history state object and return `$location`.
@@ -119,24 +119,24 @@ pub (receiver: LocationService) get_search(): Record[Unknown] ->
  *
  * @returns The `Location` instance.
  */
-pub (receiver: LocationService) set_state(state: Unknown): Location ->
-    native.
+@compiler.intrinsic
+pub (receiver: LocationService) set_state(state: Unknown): Location.
 
 /**
  * Returns the current history state object.
  */
-pub (receiver: LocationService) get_state(): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: LocationService) get_state(): Unknown.
 
 /**
  * Attempts to parse a clicked link into an app-relative URL update.
  */
-pub (receiver: LocationService) parse_link_url(url: JsString, rel_href: Option[JsString]): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: LocationService) parse_link_url(url: JsString, rel_href: Option[JsString]): Bool.
 
 /**
  * Parse given HTML5 (regular) URL string into properties
  * @param url HTML5 URL
  */
-pub (receiver: LocationService) parse(url: JsString): std.core.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: LocationService) parse(url: JsString): std.core.Unit.

@@ -1,8 +1,11 @@
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,27 +15,24 @@
  */
 module terlan.angular.ng.InterpolationFunction.
 
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-
 pub type InterpolationFunction = terlan.angular.declarations.types.core.interpolate.interpolate.InterpolationFunction.
 
 /**
  * Expressions extracted from the interpolation text.
  */
-pub (receiver: InterpolationFunction) expressions(): std.js.Array[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InterpolationFunction) expressions(): std.js.Array[JsString].
 
 /**
  * Evaluate the interpolation.
  * @param context - The scope/context
  * @param cb - Optional callback when expressions change
  */
-pub (receiver: InterpolationFunction) call(context: Unknown, cb: std.core.Option[(Unknown) -> std.core.Unit]): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: InterpolationFunction) call(context: Unknown, cb: std.core.Option[(Unknown) -> std.core.Unit]): Unknown.
 
 /**
  * Original interpolation text.
  */
-pub (receiver: InterpolationFunction) exp(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: InterpolationFunction) exp(): JsString.

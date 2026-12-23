@@ -1,8 +1,11 @@
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface RawParams
  */
 module terlan.angular.declarations.types.router.params.interface.RawParams.
-
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
 
 /**
  * Parameter values
@@ -30,8 +30,8 @@ import type std.js.{Unknown}.
  */
 pub type RawParams = std.js.Record[Unknown].
 
-pub (receiver: RawParams) get_string_index(key: JsString): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: RawParams) get_string_index(key: JsString): Unknown.
 
-pub (receiver: RawParams) set_string_index(key: JsString, value: Unknown): std.core.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: RawParams) set_string_index(key: JsString, value: Unknown): std.core.Unit.

@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{ReadonlyArray}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,33 +16,30 @@
  */
 module terlan.angular.declarations.types.services.security.security.NavigationPolicyRequirements.
 
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{ReadonlyArray}.
-
 /**
  * Effective inherited security requirements supplied by the router.
  */
 pub opaque type NavigationPolicyRequirements.
 
-pub (receiver: NavigationPolicyRequirements) authenticated(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: NavigationPolicyRequirements) authenticated(): Bool.
 
-pub (receiver: NavigationPolicyRequirements) permissions(): ReadonlyArray[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NavigationPolicyRequirements) permissions(): ReadonlyArray[JsString].
 
-pub (receiver: NavigationPolicyRequirements) redirect_to(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NavigationPolicyRequirements) redirect_to(): Option[JsString].
 
-pub (receiver: NavigationPolicyRequirements) reason(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NavigationPolicyRequirements) reason(): Option[JsString].
 
-pub (receiver: NavigationPolicyRequirements) public(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NavigationPolicyRequirements) public(): Option[Bool].
 
-pub (receiver: NavigationPolicyRequirements) states(): ReadonlyArray[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NavigationPolicyRequirements) states(): ReadonlyArray[JsString].
 
+@compiler.intrinsic
 pub construct(
     authenticated: Bool,
     permissions: ReadonlyArray[JsString],
@@ -46,5 +47,4 @@ pub construct(
     reason: Option[JsString],
     public: Option[Bool],
     states: ReadonlyArray[JsString],
-): NavigationPolicyRequirements ->
-    native.
+): NavigationPolicyRequirements.

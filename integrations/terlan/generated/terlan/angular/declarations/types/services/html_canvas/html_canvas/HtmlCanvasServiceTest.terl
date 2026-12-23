@@ -1,8 +1,12 @@
+import std.core.{Option, Unit}.
+import std.js.Dom.{Element, HTMLCanvasElement}.
+import terlan.angular.declarations.types.services.html_canvas.html_canvas.{HtmlCanvasRoot, HtmlCanvasService}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface HtmlCanvasService
  */
 module terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasServiceTest.
-
-import type std.core.{Option, Unit}.
-import type std.js.Dom.{Element, HTMLCanvasElement}.
-import type terlan.angular.declarations.types.services.html_canvas.html_canvas.{HtmlCanvasRoot, HtmlCanvasService}.
 
 pub config_typechecks(
     receiver: HtmlCanvasService,

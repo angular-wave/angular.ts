@@ -1,8 +1,17 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, NeverArguments, UndefinedOr, VariadicConstructorOf, VariadicFunction}.
+import std.js.Dom.{HTMLElement}.
+import std.js.String.{JsString}.
+import std.js.{Record, Undefined}.
+import terlan.angular.interfaces.{AnnotatedFactory, Controller, ControllerConstructor, ProgrammaticViewChild, ProgrammaticViewContext}.
+import terlan.angular.ng.{Scope}.
+import terlan.angular.tuples.{RestTail}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,47 +21,39 @@
  */
 module terlan.angular.ng.ComponentDefinitionDefault.
 
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, NeverArguments, UndefinedOr, VariadicConstructorOf, VariadicFunction}.
-import type std.js.Dom.{HTMLElement}.
-import type std.js.String.{JsString}.
-import type std.js.{Record, Undefined}.
-import type terlan.angular.interfaces.{AnnotatedFactory, Controller, ControllerConstructor, ProgrammaticViewChild, ProgrammaticViewContext}.
-import type terlan.angular.ng.{Scope}.
-import type terlan.angular.tuples.{RestTail}.
-
 /**
  * Operations for the declared default type arguments.
  */
 pub opaque type ComponentDefinitionDefault.
 
-pub (receiver: ComponentDefinitionDefault) controller(): Option[VariadicConstructorOf[AnyArguments, Controller] | VariadicFunction[AnyArguments, UndefinedOr[Controller]] | JsString | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[Controller]] | VariadicFunction[AnyArguments, Controller]] | RestTail[JsString, ControllerConstructor[Controller]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefinitionDefault) controller(): Option[VariadicConstructorOf[AnyArguments, Controller] | VariadicFunction[AnyArguments, UndefinedOr[Controller]] | JsString | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[Controller]] | VariadicFunction[AnyArguments, Controller]] | RestTail[JsString, ControllerConstructor[Controller]]].
 
-pub (receiver: ComponentDefinitionDefault) controller_as(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefinitionDefault) controller_as(): Option[JsString].
 
-pub (receiver: ComponentDefinitionDefault) bindings(): Option[Record[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefinitionDefault) bindings(): Option[Record[JsString]].
 
-pub (receiver: ComponentDefinitionDefault) transclude(): Option[Bool | Record[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefinitionDefault) transclude(): Option[Bool | Record[JsString]].
 
-pub (receiver: ComponentDefinitionDefault) require(): Option[Record[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefinitionDefault) require(): Option[Record[JsString]].
 
-pub (receiver: ComponentDefinitionDefault) view(): Option[(ProgrammaticViewContext[Controller, Undefined, Scope, HTMLElement]) -> ProgrammaticViewChild] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefinitionDefault) view(): Option[(ProgrammaticViewContext[Controller, Undefined, Scope, HTMLElement]) -> ProgrammaticViewChild].
 
-pub (receiver: ComponentDefinitionDefault) template_(): Option[VariadicFunction[NeverArguments, JsString] | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, JsString]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefinitionDefault) template_(): Option[VariadicFunction[NeverArguments, JsString] | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, JsString]]].
 
-pub (receiver: ComponentDefinitionDefault) template_url(): Option[VariadicFunction[NeverArguments, JsString] | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, JsString]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefinitionDefault) template_url(): Option[VariadicFunction[NeverArguments, JsString] | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, JsString]]].
 
-pub (receiver: ComponentDefinitionDefault) replace(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefinitionDefault) replace(): Option[Bool].
 
+@compiler.intrinsic
 pub from_view(
     controller: Option[VariadicConstructorOf[AnyArguments, Controller] | VariadicFunction[AnyArguments, UndefinedOr[Controller]] | JsString | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[Controller]] | VariadicFunction[AnyArguments, Controller]] | RestTail[JsString, ControllerConstructor[Controller]]],
     controller_as: Option[JsString],
@@ -60,9 +61,9 @@ pub from_view(
     transclude: Option[Bool | Record[JsString]],
     require: Option[Record[JsString]],
     view: (ProgrammaticViewContext[Controller, Undefined, Scope, HTMLElement]) -> ProgrammaticViewChild,
-): ComponentDefinitionDefault ->
-    native.
+): ComponentDefinitionDefault.
 
+@compiler.intrinsic
 pub from_template(
     controller: Option[VariadicConstructorOf[AnyArguments, Controller] | VariadicFunction[AnyArguments, UndefinedOr[Controller]] | JsString | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[Controller]] | VariadicFunction[AnyArguments, Controller]] | RestTail[JsString, ControllerConstructor[Controller]]],
     controller_as: Option[JsString],
@@ -71,9 +72,9 @@ pub from_template(
     require: Option[Record[JsString]],
     template_: Option[VariadicFunction[NeverArguments, JsString] | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, JsString]]],
     replace: Option[Bool],
-): ComponentDefinitionDefault ->
-    native.
+): ComponentDefinitionDefault.
 
+@compiler.intrinsic
 pub from_template_url(
     controller: Option[VariadicConstructorOf[AnyArguments, Controller] | VariadicFunction[AnyArguments, UndefinedOr[Controller]] | JsString | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[Controller]] | VariadicFunction[AnyArguments, Controller]] | RestTail[JsString, ControllerConstructor[Controller]]],
     controller_as: Option[JsString],
@@ -82,5 +83,4 @@ pub from_template_url(
     require: Option[Record[JsString]],
     template_url: VariadicFunction[NeverArguments, JsString] | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, JsString]],
     replace: Option[Bool],
-): ComponentDefinitionDefault ->
-    native.
+): ComponentDefinitionDefault.

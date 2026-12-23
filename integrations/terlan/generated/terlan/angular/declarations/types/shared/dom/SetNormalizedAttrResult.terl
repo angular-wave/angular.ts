@@ -1,8 +1,12 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,35 +16,31 @@
  */
 module terlan.angular.declarations.types.shared.dom.SetNormalizedAttrResult.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-
 pub opaque type SetNormalizedAttrResult.
 
-pub (receiver: SetNormalizedAttrResult) element(): std.js.Dom.Element ->
-    native.
+@compiler.intrinsic
+pub (receiver: SetNormalizedAttrResult) element(): std.js.Dom.Element.
 
-pub (receiver: SetNormalizedAttrResult) normalized_name(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: SetNormalizedAttrResult) normalized_name(): JsString.
 
-pub (receiver: SetNormalizedAttrResult) observer_name(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: SetNormalizedAttrResult) observer_name(): JsString.
 
-pub (receiver: SetNormalizedAttrResult) attr_name(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SetNormalizedAttrResult) attr_name(): Option[JsString].
 
-pub (receiver: SetNormalizedAttrResult) observed_value(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SetNormalizedAttrResult) observed_value(): Option[JsString].
 
-pub (receiver: SetNormalizedAttrResult) set_normalized_name(value: JsString): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: SetNormalizedAttrResult) set_normalized_name(value: JsString): Unit.
 
-pub (receiver: SetNormalizedAttrResult) set_observer_name(value: JsString): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: SetNormalizedAttrResult) set_observer_name(value: JsString): Unit.
 
-pub (receiver: SetNormalizedAttrResult) set_attr_name(value: Option[JsString]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: SetNormalizedAttrResult) set_attr_name(value: Option[JsString]): Unit.
 
-pub (receiver: SetNormalizedAttrResult) set_observed_value(value: Option[JsString]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: SetNormalizedAttrResult) set_observed_value(value: Option[JsString]): Unit.

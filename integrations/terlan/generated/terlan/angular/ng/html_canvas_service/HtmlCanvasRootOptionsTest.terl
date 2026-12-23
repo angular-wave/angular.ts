@@ -1,8 +1,13 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import terlan.angular.declarations.types.services.html_canvas.html_canvas.{HtmlCanvasMode, HtmlCanvasScheduler}.
+import terlan.angular.ng.HtmlCanvasService.HtmlCanvasRootOptions.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface HtmlCanvasRootOptions
  */
 module terlan.angular.ng.HtmlCanvasService.HtmlCanvasRootOptionsTest.
-
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type terlan.angular.declarations.types.services.html_canvas.html_canvas.{HtmlCanvasMode, HtmlCanvasScheduler}.
-import type terlan.angular.ng.HtmlCanvasService.HtmlCanvasRootOptions.
 
 pub mode_typechecks(receiver: HtmlCanvasRootOptions): Option[HtmlCanvasMode] ->
     receiver.mode().

@@ -1,8 +1,12 @@
+import std.core.Unit.{Unit}.
+import terlan.angular.declarations.types.services.html_canvas.html_canvas.{HtmlCanvasMode, HtmlCanvasScheduler}.
+import terlan.angular.literals.{NormalizedHtmlCanvasConfigEnabled}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,47 +16,43 @@
  */
 module terlan.angular.declarations.types.services.html_canvas.html_canvas.NormalizedHtmlCanvasConfig.
 
-import type std.core.Unit.{Unit}.
-import type terlan.angular.declarations.types.services.html_canvas.html_canvas.{HtmlCanvasMode, HtmlCanvasScheduler}.
-import type terlan.angular.literals.{NormalizedHtmlCanvasConfigEnabled}.
-
 pub opaque type NormalizedHtmlCanvasConfig.
 
-pub (receiver: NormalizedHtmlCanvasConfig) enabled(): Bool | NormalizedHtmlCanvasConfigEnabled ->
-    native.
+@compiler.intrinsic
+pub (receiver: NormalizedHtmlCanvasConfig) enabled(): Bool | NormalizedHtmlCanvasConfigEnabled.
 
-pub (receiver: NormalizedHtmlCanvasConfig) throw_on_unsupported(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: NormalizedHtmlCanvasConfig) throw_on_unsupported(): Bool.
 
-pub (receiver: NormalizedHtmlCanvasConfig) default_scheduler(): HtmlCanvasScheduler ->
-    native.
+@compiler.intrinsic
+pub (receiver: NormalizedHtmlCanvasConfig) default_scheduler(): HtmlCanvasScheduler.
 
-pub (receiver: NormalizedHtmlCanvasConfig) default_mode(): HtmlCanvasMode ->
-    native.
+@compiler.intrinsic
+pub (receiver: NormalizedHtmlCanvasConfig) default_mode(): HtmlCanvasMode.
 
-pub (receiver: NormalizedHtmlCanvasConfig) require_flag(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: NormalizedHtmlCanvasConfig) require_flag(): Bool.
 
+@compiler.intrinsic
 pub construct(
     enabled: Bool,
     throw_on_unsupported: Bool,
     default_scheduler: HtmlCanvasScheduler,
     default_mode: HtmlCanvasMode,
     require_flag: Bool,
-): NormalizedHtmlCanvasConfig ->
-    native.
+): NormalizedHtmlCanvasConfig.
 
-pub (receiver: NormalizedHtmlCanvasConfig) set_enabled(value: Bool | NormalizedHtmlCanvasConfigEnabled): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: NormalizedHtmlCanvasConfig) set_enabled(value: Bool | NormalizedHtmlCanvasConfigEnabled): Unit.
 
-pub (receiver: NormalizedHtmlCanvasConfig) set_throw_on_unsupported(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: NormalizedHtmlCanvasConfig) set_throw_on_unsupported(value: Bool): Unit.
 
-pub (receiver: NormalizedHtmlCanvasConfig) set_default_scheduler(value: HtmlCanvasScheduler): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: NormalizedHtmlCanvasConfig) set_default_scheduler(value: HtmlCanvasScheduler): Unit.
 
-pub (receiver: NormalizedHtmlCanvasConfig) set_default_mode(value: HtmlCanvasMode): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: NormalizedHtmlCanvasConfig) set_default_mode(value: HtmlCanvasMode): Unit.
 
-pub (receiver: NormalizedHtmlCanvasConfig) set_require_flag(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: NormalizedHtmlCanvasConfig) set_require_flag(value: Bool): Unit.

@@ -1,8 +1,15 @@
+import std.core.{Option, Unit}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{Array, Object, Symbol, Undefined, Unknown}.
+import terlan.angular.declarations.types.core.scope.scope.{Scope, ScopeEvent, ScopeProxy}.
+import terlan.angular.ng.ScopeService.{ScopeTarget}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,44 +19,37 @@
  */
 module terlan.angular.ng.ScopeService.
 
-import type std.core.{Option, Unit}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Object, Symbol, Undefined, Unknown}.
-import type terlan.angular.declarations.types.core.scope.scope.{Scope, ScopeEvent, ScopeProxy}.
-import type terlan.angular.ng.ScopeService.{ScopeTarget}.
-
 pub type ScopeService = Scope.
 
-pub (receiver: ScopeService) get_string_index(key: JsString): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) get_string_index(key: JsString): Unknown.
 
-pub (receiver: ScopeService) set_string_index(key: JsString, value: Unknown): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) set_string_index(key: JsString, value: Unknown): Unit.
 
-pub (receiver: ScopeService) get_number_index(key: JsNumber): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) get_number_index(key: JsNumber): Unknown.
 
-pub (receiver: ScopeService) set_number_index(key: JsNumber, value: Unknown): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) set_number_index(key: JsNumber, value: Unknown): Unit.
 
-pub (receiver: ScopeService) get_symbol_index(key: Symbol): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) get_symbol_index(key: Symbol): Unknown.
 
-pub (receiver: ScopeService) set_symbol_index(key: Symbol, value: Unknown): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) set_symbol_index(key: Symbol, value: Unknown): Unit.
 
-pub (receiver: ScopeService) id(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) id(): JsNumber.
 
-pub (receiver: ScopeService) root(): terlan.angular.ng.Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) root(): terlan.angular.ng.Scope.
 
-pub (receiver: ScopeService) parent(): Option[terlan.angular.ng.Scope] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) parent(): Option[terlan.angular.ng.Scope].
 
-pub (receiver: ScopeService) scope_name(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) scope_name(): Option[JsString].
 
 /**
  * Intercepts and handles property assignments on the target object. Scopeable
@@ -61,8 +61,8 @@ pub (receiver: ScopeService) scope_name(): Option[JsString] ->
  * @param proxy - The proxy intercepting property access.
  * @returns Returns true to indicate success of the operation.
  */
-pub (receiver: ScopeService) set(target_: ScopeTarget, property: JsString, value: Unknown, proxy: ScopeProxy): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) set(target_: ScopeTarget, property: JsString, value: Unknown, proxy: ScopeProxy): Bool.
 
 /**
  * Intercepts property access on the target object. It checks for specific
@@ -74,23 +74,23 @@ pub (receiver: ScopeService) set(target_: ScopeTarget, property: JsString, value
  * @param proxy - The proxy object being invoked.
  * @returns The value of the property or a method if accessing `watch` or `sync`.
  */
-pub (receiver: ScopeService) get(target_: ScopeTarget, property: JsNumber | JsString | Symbol, proxy: ScopeProxy): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) get(target_: ScopeTarget, property: JsNumber | JsString | Symbol, proxy: ScopeProxy): Unknown.
 
 /**
  * @param target - The target object.
  * @param property - The name of the property being deleted.
  */
-pub (receiver: ScopeService) delete_property(target_: ScopeTarget, property: JsNumber | JsString | Symbol): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) delete_property(target_: ScopeTarget, property: JsNumber | JsString | Symbol): Bool.
 
 /**
  * Runs synchronous scope mutations as one batch. Listener notifications are
  * queued while the callback runs and flushed once after the outermost batch
  * exits. Mutations are not rolled back if the callback throws.
  */
-pub (receiver: ScopeService) batch[T](fn: () -> T): T ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) batch[T](fn: () -> T): T.
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -102,6 +102,7 @@ pub (receiver: ScopeService) batch[T](fn: () -> T): T ->
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: ScopeService) watch(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
@@ -112,71 +113,70 @@ pub (receiver: ScopeService) watch(
     resolved_value: Option[Unknown],
     has_resolved_value: Option[Bool],
     listener_context: Option[Unknown],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Creates a prototypically inherited child scope.
  */
-pub (receiver: ScopeService) new(child_instance: Option[terlan.angular.ng.Scope]): terlan.angular.ng.Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) new(child_instance: Option[terlan.angular.ng.Scope]): terlan.angular.ng.Scope.
 
 /**
  * Creates an isolate child scope that does not inherit watchable properties directly.
  */
-pub (receiver: ScopeService) new_isolate(instance: Option[terlan.angular.ng.Scope]): terlan.angular.ng.Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) new_isolate(instance: Option[terlan.angular.ng.Scope]): terlan.angular.ng.Scope.
 
 /**
  * Creates a transcluded child scope linked to this scope and an optional parent instance.
  */
-pub (receiver: ScopeService) transcluded(parent_instance: Option[terlan.angular.ng.Scope]): terlan.angular.ng.Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) transcluded(parent_instance: Option[terlan.angular.ng.Scope]): terlan.angular.ng.Scope.
 
 /**
  * Merges enumerable properties from the provided object into the current scope target.
  */
-pub (receiver: ScopeService) merge(new_target: Object): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) merge(new_target: Object): Unit.
 
 /**
  * Registers an event listener on this scope and returns a deregistration function.
  */
+@compiler.intrinsic
 pub (receiver: ScopeService) on(
     name: JsString,
     listener: std.js.Callable.VariadicCallable[std.js.Callable.UnknownArguments],
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
 /**
  * Emits an event upward through the scope hierarchy.
  */
-pub (receiver: ScopeService) emit(name: JsString, args: Array[Unknown]): ScopeEvent ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) emit(name: JsString, args: Array[Unknown]): ScopeEvent.
 
 /**
  * Broadcasts an event downward through the scope hierarchy.
  */
-pub (receiver: ScopeService) broadcast(name: JsString, args: Array[Unknown]): ScopeEvent ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) broadcast(name: JsString, args: Array[Unknown]): ScopeEvent.
 
 /**
  * Destroys this scope and its descendants.
  */
-pub (receiver: ScopeService) destroy(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) destroy(): Unit.
 
 /**
  * Searches this scope tree for a scope with the given id.
  */
-pub (receiver: ScopeService) get_by_id(id: JsNumber | JsString): Option[Scope] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) get_by_id(id: JsNumber | JsString): Option[Scope].
 
 /**
  * Searches the scope tree for a scope registered under the provided name.
  */
-pub (receiver: ScopeService) search_by_name(name: JsString): Option[terlan.angular.ng.Scope] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) search_by_name(name: JsString): Option[terlan.angular.ng.Scope].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -188,6 +188,7 @@ pub (receiver: ScopeService) search_by_name(name: JsString): Option[terlan.angul
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: ScopeService) watch_without_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
@@ -197,8 +198,7 @@ pub (receiver: ScopeService) watch_without_listener_context(
     synchronous_initial: Option[Bool],
     resolved_value: Option[Unknown],
     has_resolved_value: Option[Bool],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -210,6 +210,7 @@ pub (receiver: ScopeService) watch_without_listener_context(
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: ScopeService) watch_without_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
@@ -218,8 +219,7 @@ pub (receiver: ScopeService) watch_without_has_resolved_value_and_listener_conte
     return_deregister: Option[Bool],
     synchronous_initial: Option[Bool],
     resolved_value: Option[Unknown],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -231,6 +231,7 @@ pub (receiver: ScopeService) watch_without_has_resolved_value_and_listener_conte
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: ScopeService) watch_without_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
@@ -238,8 +239,7 @@ pub (receiver: ScopeService) watch_without_resolved_value_and_has_resolved_value
     direct_leaf: Option[Bool],
     return_deregister: Option[Bool],
     synchronous_initial: Option[Bool],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -251,14 +251,14 @@ pub (receiver: ScopeService) watch_without_resolved_value_and_has_resolved_value
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: ScopeService) watch_without_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
     lazy: Option[Bool],
     direct_leaf: Option[Bool],
     return_deregister: Option[Bool],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -270,13 +270,13 @@ pub (receiver: ScopeService) watch_without_synchronous_initial_and_resolved_valu
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: ScopeService) watch_without_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
     lazy: Option[Bool],
     direct_leaf: Option[Bool],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -288,12 +288,12 @@ pub (receiver: ScopeService) watch_without_return_deregister_and_synchronous_ini
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: ScopeService) watch_without_direct_leaf_and_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
     lazy: Option[Bool],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -305,11 +305,11 @@ pub (receiver: ScopeService) watch_without_direct_leaf_and_return_deregister_and
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: ScopeService) watch_without_lazy_and_direct_leaf_and_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -321,25 +321,25 @@ pub (receiver: ScopeService) watch_without_lazy_and_direct_leaf_and_return_dereg
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: ScopeService) watch_without_listener_fn_and_lazy_and_direct_leaf_and_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Creates a prototypically inherited child scope.
  */
-pub (receiver: ScopeService) new_without_child_instance(): terlan.angular.ng.Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) new_without_child_instance(): terlan.angular.ng.Scope.
 
 /**
  * Creates an isolate child scope that does not inherit watchable properties directly.
  */
-pub (receiver: ScopeService) new_isolate_without_instance(): terlan.angular.ng.Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) new_isolate_without_instance(): terlan.angular.ng.Scope.
 
 /**
  * Creates a transcluded child scope linked to this scope and an optional parent instance.
  */
-pub (receiver: ScopeService) transcluded_without_parent_instance(): terlan.angular.ng.Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeService) transcluded_without_parent_instance(): terlan.angular.ng.Scope.

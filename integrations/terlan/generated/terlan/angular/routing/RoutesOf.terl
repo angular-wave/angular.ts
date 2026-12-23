@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -21,18 +21,18 @@ pub type RoutesOf[TTree => std.js.TypeScript.Argument[Atom["terlan.angular.routi
 /**
  * Reads the original JavaScript value for a key in the projected record.
  */
-pub get_string_index[TTree => std.js.TypeScript.Argument[Atom["terlan.angular.routing.RoutesOf"], Atom["TTree"], {TTree, TParamTypes}], TParamTypes => std.js.TypeScript.Argument[Atom["terlan.angular.routing.RoutesOf"], Atom["TParamTypes"], {TTree, TParamTypes}], Key](
+@compiler.intrinsic
+pub get_string_index[TTree => std.js.TypeScript.Argument[Atom["terlan.angular.routing.RoutesOf"], Atom["TTree"], {TTree, TParamTypes}]: std.js.Record.StringKey[terlan.angular.routing.RoutesOf[TTree, TParamTypes], Key], TParamTypes => std.js.TypeScript.Argument[Atom["terlan.angular.routing.RoutesOf"], Atom["TParamTypes"], {TTree, TParamTypes}], Key](
     receiver: terlan.angular.routing.RoutesOf[TTree, TParamTypes],
     key: Key,
-)[std.js.Record.StringKey[terlan.angular.routing.RoutesOf[TTree, TParamTypes], Key]]: std.js.Record.ReadIndex[terlan.angular.routing.RoutesOf[TTree, TParamTypes], Key] ->
-    native.
+): std.js.Record.ReadIndex[terlan.angular.routing.RoutesOf[TTree, TParamTypes], Key].
 
 /**
  * Writes a value compatible with every field selected by the key.
  */
-pub set_string_index[TTree => std.js.TypeScript.Argument[Atom["terlan.angular.routing.RoutesOf"], Atom["TTree"], {TTree, TParamTypes}], TParamTypes => std.js.TypeScript.Argument[Atom["terlan.angular.routing.RoutesOf"], Atom["TParamTypes"], {TTree, TParamTypes}], Key](
+@compiler.intrinsic
+pub set_string_index[TTree => std.js.TypeScript.Argument[Atom["terlan.angular.routing.RoutesOf"], Atom["TTree"], {TTree, TParamTypes}]: std.js.Record.WritableKey[terlan.angular.routing.RoutesOf[TTree, TParamTypes], Key], TParamTypes => std.js.TypeScript.Argument[Atom["terlan.angular.routing.RoutesOf"], Atom["TParamTypes"], {TTree, TParamTypes}], Key](
     receiver: terlan.angular.routing.RoutesOf[TTree, TParamTypes],
     key: Key,
     value: std.js.Record.WriteIndex[terlan.angular.routing.RoutesOf[TTree, TParamTypes], Key],
-)[std.js.Record.WritableKey[terlan.angular.routing.RoutesOf[TTree, TParamTypes], Key]]: std.core.Unit ->
-    native.
+): std.core.Unit.

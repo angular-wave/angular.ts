@@ -1,8 +1,11 @@
+import std.js.{Promise, Undefined}.
+import terlan.angular.declarations.types.services.workflow.workflow.{WorkflowSupervisorSnapshot, WorkflowSupervisorSnapshotMap}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,35 +15,32 @@
  */
 module terlan.angular.declarations.types.index.WorkflowSupervisor.
 
-import type std.js.{Promise, Undefined}.
-import type terlan.angular.declarations.types.services.workflow.workflow.{WorkflowSupervisorSnapshot, WorkflowSupervisorSnapshotMap}.
-
 pub type WorkflowSupervisor[TWorkflows] =
       terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisor[TWorkflows].
 
-pub (receiver: WorkflowSupervisor[TWorkflows]) id(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSupervisor[TWorkflows]) id(): std.js.String.JsString.
 
-pub (receiver: WorkflowSupervisor[TWorkflows]) status(): terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorStatus ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSupervisor[TWorkflows]) status(): terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorStatus.
 
-pub (receiver: WorkflowSupervisor[TWorkflows]) diagnostics(): std.js.ReadonlyArray[terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorDiagnostic] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSupervisor[TWorkflows]) diagnostics(): std.js.ReadonlyArray[terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorDiagnostic].
 
-pub (receiver: WorkflowSupervisor[TWorkflows]) ready(): Promise[Undefined | WorkflowSupervisorSnapshot[WorkflowSupervisorSnapshotMap[TWorkflows]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSupervisor[TWorkflows]) ready(): Promise[Undefined | WorkflowSupervisorSnapshot[WorkflowSupervisorSnapshotMap[TWorkflows]]].
 
-pub (receiver: WorkflowSupervisor[TWorkflows]) cancel_all(): std.js.Number.JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSupervisor[TWorkflows]) cancel_all(): std.js.Number.JsNumber.
 
-pub (receiver: WorkflowSupervisor[TWorkflows]) snapshot(): WorkflowSupervisorSnapshot[WorkflowSupervisorSnapshotMap[TWorkflows]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSupervisor[TWorkflows]) snapshot(): WorkflowSupervisorSnapshot[WorkflowSupervisorSnapshotMap[TWorkflows]].
 
-pub (receiver: WorkflowSupervisor[TWorkflows]) restore(snapshot: std.js.Unknown): std.core.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSupervisor[TWorkflows]) restore(snapshot: std.js.Unknown): std.core.Unit.
 
-pub (receiver: WorkflowSupervisor[TWorkflows]) persist(): Promise[WorkflowSupervisorSnapshot[WorkflowSupervisorSnapshotMap[TWorkflows]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSupervisor[TWorkflows]) persist(): Promise[WorkflowSupervisorSnapshot[WorkflowSupervisorSnapshotMap[TWorkflows]]].
 
-pub (receiver: WorkflowSupervisor[TWorkflows]) recover(): Promise[Undefined | WorkflowSupervisorSnapshot[WorkflowSupervisorSnapshotMap[TWorkflows]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSupervisor[TWorkflows]) recover(): Promise[Undefined | WorkflowSupervisorSnapshot[WorkflowSupervisorSnapshotMap[TWorkflows]]].

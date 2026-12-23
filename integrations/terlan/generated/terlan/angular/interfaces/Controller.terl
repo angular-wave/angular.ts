@@ -1,8 +1,13 @@
+import std.core.{Option, Unit}.
+import std.js.String.{JsString}.
+import std.js.{Record, Unknown}.
+import terlan.angular.interfaces.{ChangesObject}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface Controller
  */
 module terlan.angular.interfaces.Controller.
-
-import type std.core.{Option, Unit}.
-import type std.js.String.{JsString}.
-import type std.js.{Record, Unknown}.
-import type terlan.angular.interfaces.{ChangesObject}.
 
 /**
  * AngularTS component lifecycle interface.
@@ -26,24 +26,25 @@ import type terlan.angular.interfaces.{ChangesObject}.
  */
 pub opaque type Controller.
 
-pub (receiver: Controller) name(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Controller) name(): Option[JsString].
 
-pub (receiver: Controller) on_init(): Option[() -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Controller) on_init(): Option[() -> Unit].
 
-pub (receiver: Controller) on_changes(): Option[(Record[ChangesObject[Unknown]]) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Controller) on_changes(): Option[(Record[ChangesObject[Unknown]]) -> Unit].
 
-pub (receiver: Controller) on_destroy(): Option[() -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Controller) on_destroy(): Option[() -> Unit].
 
-pub (receiver: Controller) post_link(): Option[() -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Controller) post_link(): Option[() -> Unit].
 
-pub (receiver: Controller) after_render(): Option[() -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Controller) after_render(): Option[() -> Unit].
 
+@compiler.intrinsic
 pub construct(
     name: Option[JsString],
     on_init: Option[() -> Unit],
@@ -51,5 +52,4 @@ pub construct(
     on_destroy: Option[() -> Unit],
     post_link: Option[() -> Unit],
     after_render: Option[() -> Unit],
-): Controller ->
-    native.
+): Controller.

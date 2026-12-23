@@ -1,8 +1,13 @@
+import std.core.Unit.{Unit}.
+import std.js.Record.{StringKey}.
+import std.js.{StringKeys}.
+import terlan.angular.declarations.types.router.transition.transition.TransitionRouteContract.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -12,30 +17,25 @@
  */
 module terlan.angular.declarations.types.router.transition.transition.TransitionRouteContractTest.
 
-import type std.core.Unit.{Unit}.
-import type std.js.Record.{StringKey}.
-import type std.js.{StringKeys}.
-import type terlan.angular.declarations.types.router.transition.transition.TransitionRouteContract.
-
 pub from__typechecks[TRouteMap](receiver: TransitionRouteContract[TRouteMap]): StringKeys[TRouteMap] ->
     receiver.from_().
 
 pub to_typechecks[TRouteMap](receiver: TransitionRouteContract[TRouteMap]): StringKeys[TRouteMap] ->
     receiver.to().
 
-pub set_from__typechecks[TRouteMap, TKey](
+pub set_from__typechecks[TRouteMap: StringKey[TRouteMap, TKey], TKey](
     receiver: TransitionRouteContract[TRouteMap],
     value: TKey,
-)[StringKey[TRouteMap, TKey]]: Unit ->
+): Unit ->
     terlan.angular.declarations.types.router.transition.transition.TransitionRouteContract.set_from_(
         receiver,
         value,
     ).
 
-pub set_to_typechecks[TRouteMap, TKey](
+pub set_to_typechecks[TRouteMap: StringKey[TRouteMap, TKey], TKey](
     receiver: TransitionRouteContract[TRouteMap],
     value: TKey,
-)[StringKey[TRouteMap, TKey]]: Unit ->
+): Unit ->
     terlan.angular.declarations.types.router.transition.transition.TransitionRouteContract.set_to(
         receiver,
         value,

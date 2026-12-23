@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,17 +17,17 @@ pub opaque type NativeNavigationRouteResultMethod.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: NativeNavigationRouteResultMethod) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationRouteResultMethod) as_string(): std.js.String.JsString.
 
-pub deep_link(): NativeNavigationRouteResultMethod ->
-    native.
+@compiler.intrinsic
+pub deep_link(): NativeNavigationRouteResultMethod.
 
-pub modal(): NativeNavigationRouteResultMethod ->
-    native.
+@compiler.intrinsic
+pub modal(): NativeNavigationRouteResultMethod.
 
-pub push(): NativeNavigationRouteResultMethod ->
-    native.
+@compiler.intrinsic
+pub push(): NativeNavigationRouteResultMethod.
 
-pub replace(): NativeNavigationRouteResultMethod ->
-    native.
+@compiler.intrinsic
+pub replace(): NativeNavigationRouteResultMethod.

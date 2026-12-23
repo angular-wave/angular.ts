@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,20 +17,20 @@ pub opaque type NativeWindowStatusWidthClass.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: NativeWindowStatusWidthClass) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeWindowStatusWidthClass) as_string(): std.js.String.JsString.
 
-pub compact(): NativeWindowStatusWidthClass ->
-    native.
+@compiler.intrinsic
+pub compact(): NativeWindowStatusWidthClass.
 
-pub expanded(): NativeWindowStatusWidthClass ->
-    native.
+@compiler.intrinsic
+pub expanded(): NativeWindowStatusWidthClass.
 
-pub extra_large(): NativeWindowStatusWidthClass ->
-    native.
+@compiler.intrinsic
+pub extra_large(): NativeWindowStatusWidthClass.
 
-pub large(): NativeWindowStatusWidthClass ->
-    native.
+@compiler.intrinsic
+pub large(): NativeWindowStatusWidthClass.
 
-pub medium(): NativeWindowStatusWidthClass ->
-    native.
+@compiler.intrinsic
+pub medium(): NativeWindowStatusWidthClass.

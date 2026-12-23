@@ -4,7 +4,7 @@ import std.core.Option.{None, Some, map, with_default}.
 import terlan.angular.literals.WorkerModelMessageType.
 import terlan.angular.ng.{ModelRestoreOptions, WorkerModelMessage}.
 
-import type terlan.angular.ng.WorkerModelMessage.{WorkerModelMessage}.
+import terlan.angular.ng.WorkerModelMessage.{WorkerModelMessage}.
 
 type State = { label: String }.
 

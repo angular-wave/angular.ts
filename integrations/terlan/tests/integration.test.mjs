@@ -1233,13 +1233,13 @@ function prepareFixtures() {
 import std.core.Option.{None}.
 import terlan.angular.Lifecycle.
 import probe.Runtime.
-import type terlan.angular.ng.Angular.{Angular}.
+import terlan.angular.ng.Angular.{Angular}.
 import terlan.angular.ng.NgModule.
-import type terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.NgModule.{NgModule}.
 import terlan.angular.ng.SseConnection.
-import type terlan.angular.ng.SseConnection.{SseConnection}.
+import terlan.angular.ng.SseConnection.{SseConnection}.
 import terlan.angular.ng.SseService.
-import type terlan.angular.ng.SseService.{SseService}.
+import terlan.angular.ng.SseService.{SseService}.
 
 pub struct View {
     label: String,
@@ -1280,7 +1280,7 @@ pub close_events(connection: SseConnection): Unit ->
         "build",
         input,
         "--target",
-        "js.shared",
+        "js.browser",
         "--out-dir",
         compiled,
         "--cache-dir",
@@ -1396,13 +1396,13 @@ import std.js.Array.{ToArray}.
 import std.core.Option.{Some, with_default}.
 import std.js.{Array}.
 import terlan.angular.ng.Angular.
-import type std.js.Dom.{Element, HTMLElement}.
-import type std.js.Object.{Object as JsObject}.
-import type std.core.Option.{Option}.
-import type terlan.angular.di.ModuleLike.{ModuleLike}.
-import type terlan.angular.ng.Angular.{Angular}.
-import type terlan.angular.ng.InjectorService.{InjectorService}.
-import type terlan.angular.ng.Scope.{Scope}.
+import std.js.Dom.{Element, HTMLElement}.
+import std.js.Object.{Object as JsObject}.
+import std.core.Option.{Option}.
+import terlan.angular.di.ModuleLike.{ModuleLike}.
+import terlan.angular.ng.Angular.{Angular}.
+import terlan.angular.ng.InjectorService.{InjectorService}.
+import terlan.angular.ng.Scope.{Scope}.
 pub launch(runtime: Angular, root: HTMLElement, application: String): InjectorService[JsObject] ->
     Angular.bootstrap(runtime, root, Some(([application]).to_array())).
 
@@ -1443,8 +1443,8 @@ pub element_attribute(runtime: Angular, element: Element, name: String): String 
       name: "InvalidModuleArrayLiteral",
       command: "check",
       source: `module probe.InvalidModuleArrayLiteral.
-import type terlan.angular.ng.Angular.{Angular}.
-import type terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.Angular.{Angular}.
+import terlan.angular.ng.NgModule.{NgModule}.
 pub invalid(runtime: Angular): NgModule ->
     runtime.create_module("invalid", ["dependency", 123]).
 `,
@@ -1455,8 +1455,8 @@ pub invalid(runtime: Angular): NgModule ->
       name: "WrongInjectorDictionaryResult",
       source: `module probe.WrongInjectorDictionaryResult.
 import terlan.angular.ng.InjectorService.
-import type std.js.Record.{Record}.
-import type terlan.angular.ng.InjectorService.{InjectorService}.
+import std.js.Record.{Record}.
+import terlan.angular.ng.InjectorService.{InjectorService}.
 
 pub invalid(injector: InjectorService[Record[String]], key: String): Bool ->
     injector.get(key).
@@ -1467,8 +1467,8 @@ pub invalid(injector: InjectorService[Record[String]], key: String): Bool ->
     {
       name: "WrongExplicitInjectorResult",
       source: `module probe.WrongExplicitInjectorResult.
-import type std.js.String.{Literal}.
-import type terlan.angular.ng.{InjectorService}.
+import std.js.String.{Literal}.
+import terlan.angular.ng.{InjectorService}.
 type HttpKey = Literal[Atom["$http"]].
 
 pub wrong(injector: InjectorService[{flag: Bool}]): HttpKey ->
@@ -1482,8 +1482,8 @@ pub wrong(injector: InjectorService[{flag: Bool}]): HttpKey ->
       source: `module probe.WrongQualifiedInjectorResult.
 import terlan.angular.ng.InjectorService.
 import terlan.angular.ng.InjectorService.{get as imported_get}.
-import type std.js.Record.{Record}.
-import type terlan.angular.ng.{InjectorService}.
+import std.js.Record.{Record}.
+import terlan.angular.ng.{InjectorService}.
 
 pub wrong_qualified(injector: InjectorService[Record[String]], key: String): Bool ->
     InjectorService.get(injector, key).
@@ -1499,8 +1499,8 @@ pub wrong_selected(injector: InjectorService[Record[String]], key: String): Bool
       source: `module probe.WrongOptionalInjectorResult.
 import terlan.angular.ng.InjectorService.
 import terlan.angular.ng.InjectorService.{get as imported_get}.
-import type probe.recipe.{ProbeOptionalServices}.
-import type terlan.angular.ng.{InjectorService}.
+import probe.recipe.{ProbeOptionalServices}.
+import terlan.angular.ng.{InjectorService}.
 
 pub wrong_receiver(injector: InjectorService[ProbeOptionalServices]): String ->
     injector.get("probeMaybe").
@@ -1511,14 +1511,14 @@ pub wrong_qualified(injector: InjectorService[ProbeOptionalServices]): String ->
 pub wrong_selected(injector: InjectorService[ProbeOptionalServices]): String ->
     imported_get(injector, "probeMaybe").
 `,
-      diagnostic: /(?:expected:\s+Binary\s*= found:\s+std\.js\.Undefined \| Binary[\s\S]*?){3}/,
+      diagnostic: /(?:expected:\s+Binary\s*= found:\s+Binary \| std\.js\.Undefined[\s\S]*?){3}/,
       errorCode: "type_mismatch",
     },
     {
       name: "WrongNullishLookupResult",
       source: `module probe.WrongNullishLookupResult.
-import type probe.recipe.{ProbeNullishServices, ProbeOnlyNull}.
-import type terlan.angular.ng.{InjectorService}.
+import probe.recipe.{ProbeNullishServices, ProbeOnlyNull}.
+import terlan.angular.ng.{InjectorService}.
 
 pub invalid(injector: InjectorService[ProbeNullishServices]): ProbeOnlyNull ->
     injector.get("probeUndefinedOnly").
@@ -1529,9 +1529,9 @@ pub invalid(injector: InjectorService[ProbeNullishServices]): ProbeOnlyNull ->
     {
       name: "WrongBuiltinOverlapResult",
       source: `module probe.WrongBuiltinOverlapResult.
-import type probe.recipe.{ProbeBuiltinTag, ProbeFlaggedBuiltin, ProbeOptionalBuiltin}.
-import type std.js.Intersection.{Intersection}.
-import type terlan.angular.ng.{HttpService, InjectorService}.
+import probe.recipe.{ProbeBuiltinTag, ProbeFlaggedBuiltin, ProbeOptionalBuiltin}.
+import std.js.Intersection.{Intersection}.
+import terlan.angular.ng.{HttpService, InjectorService}.
 
 pub invalid(injector: InjectorService[ProbeOptionalBuiltin | ProbeFlaggedBuiltin]): Intersection[HttpService, ProbeBuiltinTag] ->
     injector.get("$http").
@@ -1542,20 +1542,20 @@ pub invalid(injector: InjectorService[ProbeOptionalBuiltin | ProbeFlaggedBuiltin
     {
       name: "WrongOptionalWorkflowResult",
       source: `module probe.WrongOptionalWorkflowResult.
-import type probe.recipe.{ProbeOptionalWorkflowSlot, ProbeOptionalWorkflowSlotContract}.
-import type terlan.angular.ng.{Workflow, WorkflowSupervisor}.
+import probe.recipe.{ProbeOptionalWorkflowSlot, ProbeOptionalWorkflowSlotContract}.
+import terlan.angular.ng.{Workflow, WorkflowSupervisor}.
 
 pub invalid(supervisor: WorkflowSupervisor[ProbeOptionalWorkflowSlot]): Workflow[ProbeOptionalWorkflowSlotContract] ->
     supervisor.workflow("entry").
 `,
-      diagnostic: /found:\s+[^\n]*\.Workflow\[#\{data: std\.js\.Object,[^\n]*\] \| [^\n]*\.Workflow\[/,
+      diagnostic: /found:\s+[^\n]*\.Workflow\[#\{data: #\{label: Binary\},[^\n]*\] \| [^\n]*\.Workflow\[#\{data: std\.js\.Object,/,
       errorCode: "type_mismatch",
     },
     {
       name: "WrongExplicitWorkflowResult",
       source: `module probe.WrongExplicitWorkflowResult.
-import type std.js.String.{Literal}.
-import type terlan.angular.ng.{Workflow, WorkflowSupervisor}.
+import std.js.String.{Literal}.
+import terlan.angular.ng.{Workflow, WorkflowSupervisor}.
 
 type Primary = {data: {label: String}, commands: {}, state: String}.
 type Alternate = {data: {count: Bool}, commands: {}, state: String}.
@@ -1572,9 +1572,8 @@ pub invalid(supervisor: WorkflowSupervisor[Workflows]): Workflow[Primary] ->
       name: "InvalidExplicitWorkflowKey",
       source: `module probe.InvalidExplicitWorkflowKey.
 import terlan.angular.ng.WorkflowSupervisor.
-import terlan.angular.ng.WorkflowSupervisor.{workflow as selected_workflow}.
-import type std.js.String.{Literal}.
-import type terlan.angular.ng.{Workflow, WorkflowSupervisor}.
+import std.js.String.{Literal}.
+import terlan.angular.ng.{Workflow, WorkflowSupervisor}.
 
 type Contract = {data: {label: String}, commands: {}, state: String}.
 type Workflows = {primary: Workflow[Contract], alternate: Workflow[Contract]}.
@@ -1588,7 +1587,7 @@ pub missing_key(supervisor: WorkflowSupervisor[Workflows]): Workflow[Contract] -
     WorkflowSupervisor.workflow[MissingKey](supervisor, "primary").
 
 pub unbounded(supervisor: WorkflowSupervisor[Workflows]): Workflow[Contract] ->
-    selected_workflow[String](supervisor, "primary").
+    supervisor.workflow[String]("primary").
 `,
       diagnostic: /key must belong to its explicit string key type[\s\S]*(?:explicit key type for .workflow. includes a key unavailable on the receiver[\s\S]*?){2}/,
       errorCode: "type_error",
@@ -1597,9 +1596,9 @@ pub unbounded(supervisor: WorkflowSupervisor[Workflows]): Workflow[Contract] ->
       name: "WrongQualifiedWorkflowNamespace",
       source: `module probe.WrongQualifiedWorkflowNamespace.
 import terlan.angular.ng.InjectorService.
-import type probe.recipe.{ProbeOptionalWorkflowSlot, ProbeOptionalWorkflowSlotContract}.
-import type std.js.Object.{Object as JsObject}.
-import type terlan.angular.ng.{Workflow, WorkflowSupervisor}.
+import probe.recipe.{ProbeOptionalWorkflowSlot, ProbeOptionalWorkflowSlotContract}.
+import std.js.Object.{Object as JsObject}.
+import terlan.angular.ng.{Workflow, WorkflowSupervisor}.
 
 type DefaultContract = {data: JsObject, commands: {}, state: String}.
 type LookupResult = Workflow[ProbeOptionalWorkflowSlotContract] | Workflow[DefaultContract].
@@ -1614,10 +1613,9 @@ pub invalid(supervisor: WorkflowSupervisor[ProbeOptionalWorkflowSlot]): LookupRe
       name: "PureQualifiedWorkflowLookup",
       source: `module probe.PureQualifiedWorkflowLookup.
 import terlan.angular.ng.WorkflowSupervisor.
-import terlan.angular.ng.WorkflowSupervisor.{workflow as selected_workflow}.
-import type probe.recipe.{ProbeOptionalWorkflowSlot, ProbeOptionalWorkflowSlotContract}.
-import type std.js.Object.{Object as JsObject}.
-import type terlan.angular.ng.{Workflow, WorkflowSupervisor}.
+import probe.recipe.{ProbeOptionalWorkflowSlot, ProbeOptionalWorkflowSlotContract}.
+import std.js.Object.{Object as JsObject}.
+import terlan.angular.ng.{Workflow, WorkflowSupervisor}.
 
 type DefaultContract = {data: JsObject, commands: {}, state: String}.
 type LookupResult = Workflow[ProbeOptionalWorkflowSlotContract] | Workflow[DefaultContract].
@@ -1627,10 +1625,10 @@ pub invalid_qualified(supervisor: WorkflowSupervisor[ProbeOptionalWorkflowSlot])
     WorkflowSupervisor.workflow(supervisor, "entry").
 
 @pure
-pub invalid_selected(supervisor: WorkflowSupervisor[ProbeOptionalWorkflowSlot]): LookupResult ->
-    selected_workflow(supervisor, "entry").
+pub invalid_receiver(supervisor: WorkflowSupervisor[ProbeOptionalWorkflowSlot]): LookupResult ->
+    supervisor.workflow("entry").
 `,
-      diagnostic: /function invalid_qualified annotated @pure.*effectful imported function call[\s\S]*function invalid_selected annotated @pure.*effectful imported function call/,
+      diagnostic: /function invalid_qualified annotated @pure.*effectful imported function call[\s\S]*function invalid_receiver annotated @pure.*effectful imported receiver method call/,
       errorCode: "type_error",
     },
     {
@@ -1639,9 +1637,9 @@ pub invalid_selected(supervisor: WorkflowSupervisor[ProbeOptionalWorkflowSlot]):
       source: `module probe.KeyedViewWithBooleanKey.
 import std.js.Iterable.
 import terlan.angular.ng.Angular.
-import type std.js.Array.{Array}.
-import type terlan.angular.interfaces.ProgrammaticViewChild.{ProgrammaticViewChild}.
-import type terlan.angular.ng.Angular.{Angular}.
+import std.js.Array.{Array}.
+import terlan.angular.interfaces.ProgrammaticViewChild.{ProgrammaticViewChild}.
+import terlan.angular.ng.Angular.{Angular}.
 type Item = { id: String }.
 pub invalid(runtime: Angular, read: () -> Array[Item], render: (() -> Item) -> ProgrammaticViewChild): Unit ->
     let keyed = runtime.view().each(
@@ -1651,16 +1649,16 @@ pub invalid(runtime: Angular, read: () -> Array[Item], render: (() -> Item) -> P
     );
     Unit.
 `,
-      diagnostic: /no receiver method \`each\` \/ 3/,
-      errorCode: "type_error",
+      diagnostic: /expected: std\.js\.Number\.JsNumber \| Binary \| std\.js\.Symbol\n\s*= found:\s+Bool/,
+      errorCode: "type_mismatch",
     },
     {
       name: "MachineEventWithWrongPayload",
       command: "check",
       source: `module probe.MachineEventWithWrongPayload.
 import terlan.angular.ng.Machine.
-import type terlan.angular.ng.Machine.{Machine}.
-import type probe.recipe.{ProbeMachineContract}.
+import terlan.angular.ng.Machine.{Machine}.
+import probe.recipe.{ProbeMachineContract}.
 pub invalid(machine: Machine[ProbeMachineContract]): Bool ->
     machine.can("finish", true).
 `,
@@ -1672,8 +1670,8 @@ pub invalid(machine: Machine[ProbeMachineContract]): Bool ->
       command: "check",
       source: `module probe.MachineEventWithoutRequiredPayload.
 import terlan.angular.ng.Machine.
-import type terlan.angular.ng.Machine.{Machine}.
-import type probe.recipe.{ProbeMachineContract}.
+import terlan.angular.ng.Machine.{Machine}.
+import probe.recipe.{ProbeMachineContract}.
 pub invalid(machine: Machine[ProbeMachineContract]): Bool ->
     machine.can("finish").
 `,
@@ -1685,8 +1683,8 @@ pub invalid(machine: Machine[ProbeMachineContract]): Bool ->
       command: "check",
       source: `module probe.UnknownWorkflowCommandKey.
 import terlan.angular.ng.Workflow.
-import type terlan.angular.ng.Workflow.{Workflow}.
-import type probe.recipe.{ProbeWorkflowContract}.
+import terlan.angular.ng.Workflow.{Workflow}.
+import probe.recipe.{ProbeWorkflowContract}.
 pub invalid(workflow: Workflow[ProbeWorkflowContract]): Bool ->
     workflow.can("missing").
 `,
@@ -1697,8 +1695,8 @@ pub invalid(workflow: Workflow[ProbeWorkflowContract]): Bool ->
       name: "RestrictedFilterFactory",
       command: "check",
       source: `module probe.RestrictedFilterFactory.
-import type std.js.Callable.{NeverArguments, VariadicFunction}.
-import type terlan.angular.ng.{FilterFactory, FilterFn}.
+import std.js.Callable.{NeverArguments, VariadicFunction}.
+import terlan.angular.ng.{FilterFactory, FilterFn}.
 pub invalid(value: VariadicFunction[NeverArguments, FilterFn]): FilterFactory ->
     value.
 `,
@@ -1710,22 +1708,22 @@ pub invalid(value: VariadicFunction[NeverArguments, FilterFn]): FilterFactory ->
       command: "check",
       source: `module probe.IncompatibleController.
 import terlan.angular.ng.DirectiveLinkFn.
-import type std.js.Dom.HTMLElement.{HTMLElement}.
-import type terlan.angular.ng.{DirectiveLinkFn, Scope, TranscludeFn}.
+import std.js.Dom.HTMLElement.{HTMLElement}.
+import terlan.angular.ng.{DirectiveLinkFn, Scope, TranscludeFn}.
 pub invalid(link: DirectiveLinkFn[Bool], scope: Scope, element: HTMLElement, transclude: TranscludeFn): Unit ->
     link.call(scope, element, transclude).
 `,
-      diagnostic: /no receiver method `call` \/ 3/,
-      errorCode: "type_error",
+      diagnostic: /expected: std\.js\.Intersection\[Bool, [^\n]*\.TranscludeFn\]\n\s*= found:\s+[^\n]*\.TranscludeFn/,
+      errorCode: "type_mismatch",
     },
     {
       name: "MissingController",
       command: "check",
       source: `module probe.MissingController.
 import terlan.angular.ng.DirectiveLinkFn.
-import type std.js.{Unknown}.
-import type std.js.Dom.HTMLElement.{HTMLElement}.
-import type terlan.angular.ng.{DirectiveLinkFn, Scope}.
+import std.js.{Unknown}.
+import std.js.Dom.HTMLElement.{HTMLElement}.
+import terlan.angular.ng.{DirectiveLinkFn, Scope}.
 pub invalid(link: DirectiveLinkFn[Unknown], scope: Scope, element: HTMLElement): Unit ->
     link.call(scope, element).
 `,
@@ -1737,9 +1735,9 @@ pub invalid(link: DirectiveLinkFn[Unknown], scope: Scope, element: HTMLElement):
       command: "check",
       source: `module probe.InvalidRetryDelayAttempt.
 import terlan.angular.ng.WebTransportRetryDelay.
-import type terlan.angular.ng.{WebTransportRetryDelay}.
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
+import terlan.angular.ng.{WebTransportRetryDelay}.
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
 pub invalid(value: WebTransportRetryDelay): Option[JsNumber] ->
     value.call(false).
 `,
@@ -1750,60 +1748,60 @@ pub invalid(value: WebTransportRetryDelay): Option[JsNumber] ->
       name: "UnknownGenericSupervisorWorkflow",
       command: "check",
       source: `module probe.UnknownGenericSupervisorWorkflow.
-import type probe.recipe.{ProbeWorkflow}.
-import type terlan.angular.ng.{WorkflowSupervisor}.
+import probe.recipe.{ProbeWorkflow}.
+import terlan.angular.ng.{WorkflowSupervisor}.
 pub invalid(supervisor: WorkflowSupervisor[{primary: ProbeWorkflow}]): ProbeWorkflow ->
     supervisor.workflow("missing").
 `,
-      diagnostic: /field access requires struct receiver, found .*\.WorkflowSupervisor/,
+      diagnostic: /no receiver method `workflow` in scope or callable field on [^\n]*\.WorkflowSupervisor/,
       errorCode: "type_error",
     },
     {
       name: "RejectedWorkflowKey",
       command: "check",
       source: `module probe.RejectedWorkflowKey.
-import type probe.recipe.{ProbeOtherWorkflowKey, ProbeWorkflow}.
-import type terlan.angular.ng.WorkflowSupervisor.{WorkflowSupervisor}.
+import probe.recipe.{ProbeOtherWorkflowKey, ProbeWorkflow}.
+import terlan.angular.ng.WorkflowSupervisor.{WorkflowSupervisor}.
 pub invalid(supervisor: WorkflowSupervisor[{primary: ProbeWorkflow}], key: ProbeOtherWorkflowKey): ProbeWorkflow ->
     supervisor.workflow(key).
 `,
-      diagnostic: /field access requires struct receiver, found .*\.WorkflowSupervisor/,
+      diagnostic: /no receiver method `workflow` in scope or callable field on [^\n]*\.WorkflowSupervisor/,
       errorCode: "type_error",
     },
     {
       name: "RejectedOpenWorkflowKey",
       command: "check",
       source: `module probe.RejectedOpenWorkflowKey.
-import type probe.recipe.ProbeWorkflow.{ProbeWorkflow}.
-import type terlan.angular.ng.WorkflowSupervisor.{WorkflowSupervisor}.
+import probe.recipe.ProbeWorkflow.{ProbeWorkflow}.
+import terlan.angular.ng.WorkflowSupervisor.{WorkflowSupervisor}.
 pub invalid(supervisor: WorkflowSupervisor[{primary: ProbeWorkflow}], key: String): ProbeWorkflow ->
     supervisor.workflow(key).
 `,
-      diagnostic: /field access requires struct receiver, found .*\.WorkflowSupervisor/,
+      diagnostic: /no receiver method `workflow` in scope or callable field on [^\n]*\.WorkflowSupervisor/,
       errorCode: "type_error",
     },
     {
       name: "WrongSupervisorResult",
       command: "check",
       source: `module probe.WrongSupervisorResult.
-import type probe.recipe.{ProbeWorkflow}.
-import type terlan.angular.ng.{Workflow, WorkflowSupervisor}.
+import probe.recipe.{ProbeWorkflow}.
+import terlan.angular.ng.{Workflow, WorkflowSupervisor}.
 
 type WrongContract = {data: {count: Int}, state: String, commands: {step: {input: Int, output: Int}}}.
 
 pub invalid(supervisor: WorkflowSupervisor[{primary: ProbeWorkflow}]): Workflow[WrongContract] ->
     supervisor.workflow("primary").
 `,
-      diagnostic: /missing required map field: label/,
+      diagnostic: /missing required map field `count`\. Supplied fields: \{label\}/,
       errorCode: "type_error",
     },
     {
       name: "WrongSupervisorUnionResult",
       command: "check",
       source: `module probe.WrongSupervisorUnionResult.
-import type probe.recipe.{ProbeWorkflow, ProbeWorkflowConfig}.
-import type std.js.Number.{JsNumber}.
-import type terlan.angular.ng.{Workflow, WorkflowSupervisor}.
+import probe.recipe.{ProbeWorkflow, ProbeWorkflowConfig}.
+import std.js.Number.{JsNumber}.
+import terlan.angular.ng.{Workflow, WorkflowSupervisor}.
 
 type OtherContract = {
     data: {count: JsNumber},
@@ -1821,9 +1819,9 @@ pub invalid(supervisor: WorkflowSupervisor[{selected: ProbeWorkflowConfig | Work
       name: "WrongSupervisorDefaultResult",
       command: "check",
       source: `module probe.WrongSupervisorDefaultResult.
-import type std.js.String.{Literal}.
-import type std.js.Unknown.{Unknown}.
-import type terlan.angular.ng.{Workflow, WorkflowSupervisor}.
+import std.js.String.{Literal}.
+import std.js.Unknown.{Unknown}.
+import terlan.angular.ng.{Workflow, WorkflowSupervisor}.
 
 type KnownContract = {data: {label: String}, commands: {}, state: String}.
 type Mixed = {primary: Workflow[KnownContract], alternate: Unknown}.
@@ -1839,7 +1837,7 @@ pub invalid(supervisor: WorkflowSupervisor[Mixed], key: Key): Workflow[KnownCont
       name: "WrongStructuralWorkflowResult",
       command: "check",
       source: `module probe.WrongStructuralWorkflowResult.
-import type terlan.angular.ng.{Workflow, WorkflowSupervisor}.
+import terlan.angular.ng.{Workflow, WorkflowSupervisor}.
 
 type Definition = {id: String, initial: String, commands: {}, data: {label: String}}.
 type NarrowContract = {data: {label: String}, commands: {}, state: String}.
@@ -1854,34 +1852,34 @@ pub narrowed(supervisor: WorkflowSupervisor[{entry: Definition}]): Workflow[Narr
       name: "UnknownGenericMachinePolicyEvent",
       command: "check",
       source: `module probe.UnknownGenericMachinePolicyEvent.
-import type terlan.angular.ng.MachineConfig.MachineTransitionPolicy.{Context}.
+import terlan.angular.ng.MachineConfig.MachineTransitionPolicy.{Context}.
 pub invalid(context: Context[{label: String}, {finish: String}, String]): Unit ->
     let selected = context.as_type("unknown");
     Unit.
 `,
-      diagnostic: /no receiver method `as_type` \/ 1/,
+      diagnostic: /unproven record key: `as_type` cannot use unknown as a key of #\{finish: Binary\}/,
       errorCode: "type_error",
     },
     {
       name: "InvalidMachinePolicyPayload",
       command: "check",
       source: `module probe.InvalidMachinePolicyPayload.
-import type probe.recipe.{ProbeMachinePolicyArgument1}.
-import type std.core.Option.{Option}.
+import probe.recipe.{ProbeMachinePolicyArgument1}.
+import std.core.Option.{Option}.
 pub invalid(context: ProbeMachinePolicyArgument1): Option[String] ->
     context.as_type_reset().map((event) -> event.payload()).
 `,
-      diagnostic: /found:\s+\(some, std\.js\.Number\.JsNumber\)/,
+      diagnostic: /found:\s+none \| \(some, std\.js\.Number\.JsNumber\)/,
       errorCode: "type_mismatch",
     },
     {
       name: "InvalidPolicyResult",
       command: "check",
       source: `module probe.InvalidPolicyResult.
-import type std.js.Promise.{Promise}.
-import type std.js.Object.{Object as JsObject}.
-import type terlan.angular.ng.InjectorService.{InjectorService}.
-import type terlan.angular.ng.SecurityPolicy.{RequestPolicyContext, SecurityPolicyDecision}.
+import std.js.Promise.{Promise}.
+import std.js.Object.{Object as JsObject}.
+import terlan.angular.ng.InjectorService.{InjectorService}.
+import terlan.angular.ng.SecurityPolicy.{RequestPolicyContext, SecurityPolicyDecision}.
 
 pub invalid(injector: InjectorService[JsObject], context: RequestPolicyContext): Promise[SecurityPolicyDecision] ->
     injector.get_security().check(context).
@@ -1897,7 +1895,7 @@ pub invalid(injector: InjectorService[JsObject], context: RequestPolicyContext):
 import std.js.Array.{ToArray}.
 import std.core.Option.{Some}.
 import std.js.Array.
-import type terlan.angular.ng.SecurityCredentialsConfig.{SecurityCredentialsConfig}.
+import terlan.angular.ng.SecurityCredentialsConfig.{SecurityCredentialsConfig}.
 
 pub invalid(settings: SecurityCredentialsConfig): Unit ->
     let order = (["unsupported"]).to_array().as_readonly();
@@ -1910,8 +1908,8 @@ pub invalid(settings: SecurityCredentialsConfig): Unit ->
       name: "InvalidRestPatch",
       command: "check",
       source: `module probe.InvalidRestPatch.
-import type std.js.{Null, Promise}.
-import type terlan.angular.ng.{RestService}.
+import std.js.{Null, Promise}.
+import terlan.angular.ng.{RestService}.
 
 type Task = {title: String, done: Bool}.
 
@@ -1925,9 +1923,9 @@ pub invalid(service: RestService[Task, String]): Promise[Task | Null] ->
       name: "InvalidWorkflowSourceStates",
       command: "check",
       source: `module probe.InvalidWorkflowSourceStates.
-import type probe.recipe.{ProbeWorkflowCommandContract, ProbeWorkflowContract}.
-import type std.js.{ReadonlyArray}.
-import type terlan.angular.ng.{WorkflowCommandDefinition}.
+import probe.recipe.{ProbeWorkflowCommandContract, ProbeWorkflowContract}.
+import std.js.{ReadonlyArray}.
+import terlan.angular.ng.{WorkflowCommandDefinition}.
 pub invalid(
     command: WorkflowCommandDefinition[ProbeWorkflowContract, ProbeWorkflowCommandContract],
     states: ReadonlyArray[Bool],
@@ -1940,8 +1938,8 @@ pub invalid(
       name: "UnknownWorkflowSourceState",
       command: "check",
       source: `module probe.UnknownWorkflowSourceState.
-import type probe.recipe.{ProbeWorkflowCommandContract, ProbeWorkflowContract}.
-import type terlan.angular.ng.{WorkflowCommandDefinition}.
+import probe.recipe.{ProbeWorkflowCommandContract, ProbeWorkflowContract}.
+import terlan.angular.ng.{WorkflowCommandDefinition}.
 pub invalid(
     command: WorkflowCommandDefinition[ProbeWorkflowContract, ProbeWorkflowCommandContract],
 ): Unit -> command.set_from_("unknown").
@@ -1953,8 +1951,8 @@ pub invalid(
       name: "UnknownWorkflowLifecycleState",
       command: "check",
       source: `module probe.UnknownWorkflowLifecycleState.
-import type probe.recipe.{ProbeWorkflowCommandContract, ProbeWorkflowContract}.
-import type terlan.angular.ng.{WorkflowCommandDefinition}.
+import probe.recipe.{ProbeWorkflowCommandContract, ProbeWorkflowContract}.
+import terlan.angular.ng.{WorkflowCommandDefinition}.
 pub invalid(
     command: WorkflowCommandDefinition[ProbeWorkflowContract, ProbeWorkflowCommandContract],
 ): Unit -> command.set_pending("unknown").
@@ -1966,9 +1964,9 @@ pub invalid(
       name: "InvalidWorkflowCommandContext",
       command: "check",
       source: `module probe.InvalidWorkflowCommandContext.
-import type probe.recipe.{ProbeWorkflowCommandContract, ProbeWorkflowContract}.
-import type std.js.{Promise}.
-import type terlan.angular.ng.{WorkflowCommand, WorkflowCommandContext}.
+import probe.recipe.{ProbeWorkflowCommandContract, ProbeWorkflowContract}.
+import std.js.{Promise}.
+import terlan.angular.ng.{WorkflowCommand, WorkflowCommandContext}.
 pub invalid(
     handler: WorkflowCommand[ProbeWorkflowContract, ProbeWorkflowCommandContract],
     context: WorkflowCommandContext[ProbeWorkflowContract, Bool],
@@ -1982,11 +1980,11 @@ pub invalid(
       command: "check",
       source: `module probe.InvalidWorkflowRunInput.
 import terlan.angular.ng.Workflow.
-import type probe.recipe.{ProbeWorkflowContract}.
-import type std.js.{Promise}.
-import type std.js.String.{JsString}.
-import type terlan.angular.ng.Workflow.{Workflow}.
-import type terlan.angular.ng.WorkflowResult.{WorkflowResult}.
+import probe.recipe.{ProbeWorkflowContract}.
+import std.js.{Promise}.
+import std.js.String.{JsString}.
+import terlan.angular.ng.Workflow.{Workflow}.
+import terlan.angular.ng.WorkflowResult.{WorkflowResult}.
 pub invalid(workflow: Workflow[ProbeWorkflowContract]): Promise[WorkflowResult[JsString]] ->
     workflow.run("finish", true).
 `,
@@ -1998,10 +1996,10 @@ pub invalid(workflow: Workflow[ProbeWorkflowContract]): Promise[WorkflowResult[J
       command: "check",
       source: `module probe.InvalidWorkflowRunResult.
 import terlan.angular.ng.Workflow.
-import type probe.recipe.{ProbeWorkflowContract}.
-import type std.js.{Promise}.
-import type terlan.angular.ng.Workflow.{Workflow}.
-import type terlan.angular.ng.WorkflowResult.{WorkflowResult}.
+import probe.recipe.{ProbeWorkflowContract}.
+import std.js.{Promise}.
+import terlan.angular.ng.Workflow.{Workflow}.
+import terlan.angular.ng.WorkflowResult.{WorkflowResult}.
 pub invalid(workflow: Workflow[ProbeWorkflowContract]): Promise[WorkflowResult[Bool]] ->
     workflow.run("finish", "ready").
 `,
@@ -2013,11 +2011,11 @@ pub invalid(workflow: Workflow[ProbeWorkflowContract]): Promise[WorkflowResult[B
       command: "check",
       source: `module probe.WorkflowRunWithoutRequiredInput.
 import terlan.angular.ng.Workflow.
-import type probe.recipe.{ProbeWorkflowContract}.
-import type std.js.{Promise}.
-import type std.js.String.{JsString}.
-import type terlan.angular.ng.Workflow.{Workflow}.
-import type terlan.angular.ng.WorkflowResult.{WorkflowResult}.
+import probe.recipe.{ProbeWorkflowContract}.
+import std.js.{Promise}.
+import std.js.String.{JsString}.
+import terlan.angular.ng.Workflow.{Workflow}.
+import terlan.angular.ng.WorkflowResult.{WorkflowResult}.
 pub invalid(workflow: Workflow[ProbeWorkflowContract]): Promise[WorkflowResult[JsString]] ->
     workflow.run("finish").
 `,
@@ -2029,8 +2027,8 @@ pub invalid(workflow: Workflow[ProbeWorkflowContract]): Promise[WorkflowResult[J
       command: "check",
       source: `module probe.InvalidMachineMatches.
 import terlan.angular.ng.Machine.
-import type terlan.angular.ng.Machine.{Machine}.
-import type probe.recipe.{ProbeMachineContract}.
+import terlan.angular.ng.Machine.{Machine}.
+import probe.recipe.{ProbeMachineContract}.
 pub invalid(machine: Machine[ProbeMachineContract]): Bool ->
     machine.matches("unrecognized").
 `,
@@ -2042,8 +2040,8 @@ pub invalid(machine: Machine[ProbeMachineContract]): Bool ->
       command: "check",
       source: `module probe.InvalidMachineStateResult.
 import terlan.angular.ng.Machine.
-import type terlan.angular.ng.Machine.{Machine}.
-import type probe.recipe.{ProbeMachineContract}.
+import terlan.angular.ng.Machine.{Machine}.
+import probe.recipe.{ProbeMachineContract}.
 pub invalid(machine: Machine[ProbeMachineContract]): Bool ->
     machine.state().
 `,
@@ -2054,9 +2052,9 @@ pub invalid(machine: Machine[ProbeMachineContract]): Bool ->
       name: "KeylessMachineDataAsRequired",
       command: "check",
       source: `module probe.KeylessMachineDataAsRequired.
-import type probe.recipe.{ProbeKeylessMachineContract}.
-import type std.js.Object.{Object as JsObject}.
-import type terlan.angular.ng.{MachineConfig}.
+import probe.recipe.{ProbeKeylessMachineContract}.
+import std.js.Object.{Object as JsObject}.
+import terlan.angular.ng.{MachineConfig}.
 pub invalid(config: MachineConfig[ProbeKeylessMachineContract]): JsObject ->
     config.data().
 `,
@@ -2068,8 +2066,8 @@ pub invalid(config: MachineConfig[ProbeKeylessMachineContract]): JsObject ->
       command: "check",
       source: `module probe.IncompleteMachineContract.
 import terlan.angular.ng.Machine.
-import type terlan.angular.ng.Machine.{Machine}.
-import type probe.recipe.{ProbeMachineState}.
+import terlan.angular.ng.Machine.{Machine}.
+import probe.recipe.{ProbeMachineState}.
 pub invalid(machine: Machine[{state: ProbeMachineState}]): ProbeMachineState ->
     machine.state().
 `,
@@ -2081,7 +2079,7 @@ pub invalid(machine: Machine[{state: ProbeMachineState}]): ProbeMachineState ->
       command: "check",
       source: `module probe.InvalidDirectiveResult.
 import terlan.angular.ng.NgModule.
-import type terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.NgModule.{NgModule}.
 pub invalid(app: NgModule): NgModule ->
     NgModule.directive(app, "badDirective", () -> "not a valid directive").
 `,
@@ -2094,7 +2092,7 @@ pub invalid(app: NgModule): NgModule ->
       source: `module probe.InvalidWorkflowInput.
 import probe.recipe.RunProbeWorkflow.
 import terlan.angular.literals.RunProbeWorkflowCommand.
-import type probe.recipe.ProbeWorkflow.{ProbeWorkflow}.
+import probe.recipe.ProbeWorkflow.{ProbeWorkflow}.
 pub invalid(workflow: ProbeWorkflow): Unit ->
     RunProbeWorkflow.invoke(workflow, RunProbeWorkflowCommand.finish(), true);
     Unit.
@@ -2109,12 +2107,12 @@ pub invalid(workflow: ProbeWorkflow): Unit ->
 import probe.recipe.RunProbeOptionalWorkflow.
 import terlan.angular.literals.RunProbeOptionalWorkflowCommand.
 import std.core.Option.{None}.
-import type probe.recipe.ProbeWorkflow.{ProbeWorkflow}.
+import probe.recipe.ProbeWorkflow.{ProbeWorkflow}.
 pub invalid(workflow: ProbeWorkflow): Unit ->
     RunProbeOptionalWorkflow.invoke(workflow, RunProbeOptionalWorkflowCommand.finish(), None);
     Unit.
 `,
-      diagnostic: /expected: \(some, Bool\) \| none\n\s*= found:\s+Binary/,
+      diagnostic: /expected: none \| \(some, Bool\)\n\s*= found:\s+Binary/,
       errorCode: "type_mismatch",
     },
     {
@@ -2124,8 +2122,8 @@ pub invalid(workflow: ProbeWorkflow): Unit ->
 import probe.recipe.ProbeWorkflowState.
 import terlan.angular.records.ProbePendingTransition.{construct}.
 import std.core.Option.{Some}.
-import type probe.recipe.ProbePendingTransition.{ProbePendingTransition}.
-pub invalid(): ProbePendingTransition ->
+import probe.recipe.ProbePendingTransition.{ProbePendingTransition as Pending}.
+pub invalid(): Pending ->
     construct(ProbeWorkflowState.running(), Some((wrong: Int) -> Unit)).
 `,
       diagnostic: /expected: .*WorkflowLifecycleContext[^\n]*\n\s*= found:\s+\(some, \(Int\) -> Unit\)/,
@@ -2136,8 +2134,8 @@ pub invalid(): ProbePendingTransition ->
       command: "check",
       source: `module probe.InvalidWorkflowRegistrationContract.
 import terlan.angular.ng.NgModule.
-import type terlan.angular.ng.NgModule.{NgModule}.
-import type probe.recipe.ProbeWorkflowConfig.{ProbeWorkflowConfig}.
+import terlan.angular.ng.NgModule.{NgModule}.
+import probe.recipe.ProbeWorkflowConfig.{ProbeWorkflowConfig}.
 type OtherContract = {state: String, data: {label: String}, commands: {finish: {input: Bool, output: String}}}.
 pub invalid(app: NgModule, config: ProbeWorkflowConfig): NgModule ->
     NgModule.workflow_overload_2[OtherContract](app, "wrong", config).
@@ -2150,7 +2148,7 @@ pub invalid(app: NgModule, config: ProbeWorkflowConfig): NgModule ->
       source: `module probe.InvalidStructuralWorkflowRegistration.
 import std.js.Record.
 import terlan.angular.ng.NgModule.
-import type terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.NgModule.{NgModule}.
 pub invalid(app: NgModule): NgModule ->
     let command = {from: "idle", pending: 42, success: "done", failure: "failed"};
     let definition = {initial: "idle", commands: Record.from_entries([{"finish", command}])};
@@ -2164,11 +2162,11 @@ pub invalid(app: NgModule): NgModule ->
       command: "check",
       source: `module probe.InvalidSupervisorConfiguration.
 import probe.recipe.ProbeSupervisorConfig.
-import type probe.recipe.{ProbeOptionalWorkflow, ProbeSupervisorConfig, ProbeWorkflowConfig}.
+import probe.recipe.{ProbeOptionalWorkflow, ProbeSupervisorConfig, ProbeWorkflowConfig}.
 pub invalid(primary: ProbeOptionalWorkflow, secondary: ProbeWorkflowConfig): ProbeSupervisorConfig ->
     ProbeSupervisorConfig.without_persistence("invalid", {primary: primary, secondary: secondary}).
 `,
-      diagnostic: /expected: (?:Binary|JsString)[^\n]*\n\s*= found:\s+\(some, Bool\) \| none/,
+      diagnostic: /expected: (?:Binary|JsString)[^\n]*\n\s*= found:\s+none \| \(some, Bool\)/,
       errorCode: "type_mismatch",
     },
     {
@@ -2176,8 +2174,8 @@ pub invalid(primary: ProbeOptionalWorkflow, secondary: ProbeWorkflowConfig): Pro
       command: "check",
       source: `module probe.InvalidEventListenerContext.
 import probe.recipe.SubscribeToProbeEvent.
-import type probe.recipe.{ProbeEventListener}.
-import type terlan.angular.ng.{EventBusService}.
+import probe.recipe.{ProbeEventListener}.
+import terlan.angular.ng.{EventBusService}.
 pub invalid(bus: EventBusService, listener: ProbeEventListener): (() -> Bool) ->
     SubscribeToProbeEvent.invoke(bus, "probe", listener, false).
 `,
@@ -2189,20 +2187,20 @@ pub invalid(bus: EventBusService, listener: ProbeEventListener): (() -> Bool) ->
       command: "check",
       source: `module probe.UninferredEventListenerContext.
 import terlan.angular.ng.EventBusService.
-import type probe.recipe.{ProbeEventListener}.
-import type terlan.angular.ng.{EventBusService}.
-pub invalid(bus: EventBusService, listener: ProbeEventListener, context: Dynamic): (() -> Bool) ->
+import probe.recipe.{ProbeEventListener}.
+import terlan.angular.ng.{EventBusService}.
+pub invalid[T](bus: EventBusService, listener: ProbeEventListener, context: T): (() -> Bool) ->
     EventBusService.subscribe_overload_2(bus, "probe", listener, context).
 `,
-      diagnostic: /a NoInfer argument cannot determine the expected type/,
-      errorCode: "type_error",
+      diagnostic: /expected: generic parameter `T` to remain independent,\n\s*= found:\s+#\{label: Binary\}/,
+      errorCode: "type_mismatch",
     },
     {
       name: "InvalidOpenMachineEventPayload",
       command: "check",
       source: `module probe.InvalidOpenMachineEventPayload.
 import probe.recipe.ProbeOpenMachine.
-import type probe.recipe.ProbeOpenMachine.{ProbeOpenMachine}.
+import probe.recipe.ProbeOpenMachine.{ProbeOpenMachine}.
 pub invalid(machine: ProbeOpenMachine, event: String): Bool ->
     ProbeOpenMachine.can(machine, event, "wrong payload").
 `,
@@ -2214,7 +2212,7 @@ pub invalid(machine: ProbeOpenMachine, event: String): Bool ->
       command: "check",
       source: `module probe.InvalidMachineEventPayload.
 import probe.recipe.ProbeMachine.
-import type probe.recipe.{ProbeMachine, ProbeMachineResult}.
+import probe.recipe.{ProbeMachine, ProbeMachineResult}.
 pub invalid(instance: ProbeMachine): ProbeMachineResult ->
     ProbeMachine.send_finish(instance, true).
 `,
@@ -2226,7 +2224,7 @@ pub invalid(instance: ProbeMachine): ProbeMachineResult ->
       command: "check",
       source: `module probe.InvalidMachineGuardMutation.
 import probe.recipe.bindings.ProbeMachineConfigStatesDoneOnFinishGuardArgument1Data.
-import type probe.recipe.bindings.{ProbeMachineConfigStatesDoneOnFinishGuardArgument1Data as GuardData}.
+import probe.recipe.bindings.{ProbeMachineConfigStatesDoneOnFinishGuardArgument1Data as GuardData}.
 pub invalid(data: GuardData): Unit ->
     data.set_label("changed").
 `,
@@ -2253,9 +2251,9 @@ pub invalid(): Unit ->
       command: "check",
       source: `module probe.InvalidWorkflowKeys.
 import terlan.angular.ng.Workflow.
-import type std.js.{Promise, Undefined}.
-import type std.js.String.{Literal}.
-import type terlan.angular.ng.{Workflow, WorkflowResult}.
+import std.js.{Promise, Undefined}.
+import std.js.String.{Literal}.
+import terlan.angular.ng.{Workflow, WorkflowResult}.
 
 type Contract = {
     data: {label: String},
@@ -2280,7 +2278,7 @@ type MixedContract = {
 pub narrowed_fallback(workflow: Workflow[MixedContract], command: Command): Promise[WorkflowResult[String]] ->
     workflow.run(command).
 `,
-      diagnostic: /no receiver method `run` \/ 2 for [^\n]*Workflow\[.*error\[type_mismatch\].*= found:\s+Bool \| Binary.*error\[type_mismatch\].*= found:\s+std\.js\.Unknown/s,
+      diagnostic: /no receiver method `run` \/ 2 for [^\n]*Workflow\[.*error\[type_mismatch\].*= found:\s+Binary \| Bool.*error\[type_mismatch\].*= found:\s+std\.js\.Unknown/s,
       errorCode: "type_error",
     },
     {
@@ -2301,8 +2299,8 @@ pub invalid(): Unit ->
       command: "check",
       source: `module probe.InvalidElementFactoryState.
 import terlan.angular.runtime.WebComponent.{define_angular_element}.
-import type terlan.angular.ng.AngularElementOptions.{AngularElementOptions}.
-import type terlan.angular.ng.AngularElementDefinition.{AngularElementDefinition}.
+import terlan.angular.ng.AngularElementOptions.{AngularElementOptions}.
+import terlan.angular.ng.AngularElementDefinition.{AngularElementDefinition}.
 pub invalid(options: AngularElementOptions[Int]): AngularElementDefinition ->
     define_angular_element("invalid-element", options).
 `,
@@ -2315,12 +2313,12 @@ pub invalid(options: AngularElementOptions[Int]): AngularElementDefinition ->
       source: `module probe.InvalidCurrencyStyle.
 
 import terlan.angular.ng.CurrencyFilterOptions.
-import type terlan.angular.ng.CurrencyFilterOptions.{CurrencyFilterOptions}.
+import terlan.angular.ng.CurrencyFilterOptions.{CurrencyFilterOptions}.
 
 pub invalid(options: CurrencyFilterOptions): String ->
     options.style().
 `,
-      diagnostic: /field access requires struct receiver[^\n]*CurrencyFilterOptions/,
+      diagnostic: /no receiver method `style` in scope or callable field on [^\n]*\.CurrencyFilterOptions/,
       errorCode: "type_error",
     },
     {
@@ -2330,9 +2328,9 @@ pub invalid(options: CurrencyFilterOptions): String ->
 
 import terlan.angular.ng.{InjectorService, StorageService}.
 
-import type probe.recipe.{ProbeStorageLike}.
-import type std.js.Object.{Object as JsObject}.
-import type terlan.angular.ng.InjectorService.{InjectorService}.
+import probe.recipe.{ProbeStorageLike}.
+import std.js.Object.{Object as JsObject}.
+import terlan.angular.ng.InjectorService.{InjectorService}.
 
 pub invalid(injector: InjectorService[JsObject], storage: ProbeStorageLike): Bool ->
     injector.get_storage().call(true, "invalid", storage).
@@ -2347,9 +2345,9 @@ pub invalid(injector: InjectorService[JsObject], storage: ProbeStorageLike): Boo
 
 import terlan.angular.ng.{InjectorService, StorageService}.
 
-import type probe.recipe.{ProbeNominalStringKeys, ProbeStorageLike}.
-import type std.js.Object.{Object as JsObject}.
-import type terlan.angular.ng.InjectorService.{InjectorService}.
+import probe.recipe.{ProbeNominalStringKeys, ProbeStorageLike}.
+import std.js.Object.{Object as JsObject}.
+import terlan.angular.ng.InjectorService.{InjectorService}.
 
 pub invalid(injector: InjectorService[JsObject], target: ProbeNominalStringKeys, backend: ProbeStorageLike): ProbeNominalStringKeys ->
     injector.get_storage().call(target, "nominal", backend).
@@ -2364,10 +2362,10 @@ pub invalid(injector: InjectorService[JsObject], target: ProbeNominalStringKeys,
 
 import terlan.angular.ng.{InjectorService, StorageService}.
 
-import type probe.recipe.{ProbePropertyKeys, ProbeStorageLike}.
-import type std.core.Option.{Option}.
-import type std.js.Object.{Object as JsObject}.
-import type terlan.angular.ng.InjectorService.{InjectorService}.
+import probe.recipe.{ProbePropertyKeys, ProbeStorageLike}.
+import std.core.Option.{Option}.
+import std.js.Object.{Object as JsObject}.
+import terlan.angular.ng.InjectorService.{InjectorService}.
 
 type Target = ProbePropertyKeys[Option[String]].
 
@@ -2383,7 +2381,7 @@ pub invalid(injector: InjectorService[JsObject], target: Target, backend: ProbeS
       source: `module probe.InvalidStoragePatch.
 
 import std.js.Record.
-import type std.js.Record.{Partial}.
+import std.js.Record.{Partial}.
 
 type Counter = { title: String, revision: Int }.
 type WrongPatch = { revision: String }.
@@ -2402,14 +2400,14 @@ pub invalid(value: String): Partial[Counter] ->
 import std.js.Array.{ToArray}.
 import std.js.Array.
 import terlan.angular.ng.Angular.
-import type std.js.Dom.HTMLElement.{HTMLElement}.
-import type std.js.Unknown.{Unknown}.
-import type terlan.angular.ng.Angular.{Angular}.
+import std.js.Dom.HTMLElement.{HTMLElement}.
+import std.js.Unknown.{Unknown}.
+import terlan.angular.ng.Angular.{Angular}.
 pub invalid(runtime: Angular, unknown: Unknown): HTMLElement ->
     runtime.view().tag("section", Array.as_readonly(([unknown]).to_array())).
 `,
-      diagnostic: /no receiver method `tag` \/ 2.*AngularView/,
-      errorCode: "type_error",
+      diagnostic: /expected:[^\n]*ProgrammaticViewChild[^\n]*\n\s*= found:\s+std\.js\.Unknown/,
+      errorCode: "type_mismatch",
     },
     {
       name: "WrongViewTagResult",
@@ -2418,9 +2416,9 @@ pub invalid(runtime: Angular, unknown: Unknown): HTMLElement ->
 
 import std.js.Array.
 import terlan.angular.ng.Angular.
-import type terlan.angular.interfaces.ProgrammaticViewChild.{ProgrammaticViewChild}.
-import type std.js.Dom.{HTMLButtonElement}.
-import type terlan.angular.ng.Angular.{Angular}.
+import terlan.angular.interfaces.ProgrammaticViewChild.{ProgrammaticViewChild}.
+import std.js.Dom.{HTMLButtonElement}.
+import terlan.angular.ng.Angular.{Angular}.
 pub wrong(runtime: Angular): HTMLButtonElement ->
     runtime.view().tag("div", Array.as_readonly(Array[ProgrammaticViewChild]())).
 `,
@@ -2434,9 +2432,9 @@ pub wrong(runtime: Angular): HTMLButtonElement ->
 
 import std.js.Array.
 import terlan.angular.ng.Angular.
-import type terlan.angular.interfaces.ProgrammaticViewChild.{ProgrammaticViewChild}.
-import type terlan.angular.ng.Angular.{Angular}.
-import type std.js.Dom.{SVGCircleElement}.
+import terlan.angular.interfaces.ProgrammaticViewChild.{ProgrammaticViewChild}.
+import terlan.angular.ng.Angular.{Angular}.
+import std.js.Dom.{SVGCircleElement}.
 pub wrong(runtime: Angular): SVGCircleElement ->
     runtime.view().tag_ns("http://www.w3.org/1998/Math/MathML", "circle", Array.as_readonly(Array[ProgrammaticViewChild]())).
 `,
@@ -2450,8 +2448,8 @@ pub wrong(runtime: Angular): SVGCircleElement ->
 
 import std.js.Array.
 import terlan.angular.Exports.{tag as exported_tag}.
-import type terlan.angular.interfaces.ProgrammaticViewChild.{ProgrammaticViewChild}.
-import type std.js.Dom.{HTMLButtonElement}.
+import terlan.angular.interfaces.ProgrammaticViewChild.{ProgrammaticViewChild}.
+import std.js.Dom.{HTMLButtonElement}.
 pub wrong(): HTMLButtonElement ->
     exported_tag("div", Array.as_readonly(Array[ProgrammaticViewChild]())).
 `,
@@ -2466,7 +2464,7 @@ pub wrong(): HTMLButtonElement ->
 import std.js.Array.{ToArray}.
 import std.js.Array.
 import terlan.angular.ng.NgModule.
-import type terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.NgModule.{NgModule}.
 pub invalid(app: NgModule): NgModule -> NgModule.model(app, "invalid", (["not a record"]).to_array()).
 `,
       diagnostic: /expected a string-keyed JavaScript record.*std\.js\.Array/,
@@ -2482,26 +2480,26 @@ import std.js.Array.
 import std.js.Callable.{from_nullary_function}.
 import terlan.angular.interfaces.AnnotatedFactory.
 import terlan.angular.ng.NgModule.
-import type terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.NgModule.{NgModule}.
 type State = {title: String, ready: Bool}.
 pub invalid(app: NgModule, value: Dynamic): NgModule ->
     let annotated = AnnotatedFactory.pack((["probeLabel"]).to_array(), from_nullary_function(() -> value));
     NgModule.model[State](app, "invalid", annotated).
 `,
-      diagnostic: /Dynamic cannot provide evidence of a string-keyed JavaScript record/,
-      errorCode: "type_error",
+      diagnostic: /expected: [^\n]*AnnotatedFactory\[[^\n]*#\{title: Binary, ready: Bool\}\]\]\n\s*= found:\s+[^\n]*AnnotatedFactory\[[^\n]*NeverArguments, Dynamic\]\]/,
+      errorCode: "type_mismatch",
     },
     {
       name: "InvalidFilterCallArguments",
       command: "check",
       source: `module probe.InvalidFilterCallArguments.
 import terlan.angular.ng.FilterFn.
-import type std.js.Unknown.{Unknown}.
-import type terlan.angular.ng.FilterFn.{FilterFn}.
+import std.js.Unknown.{Unknown}.
+import terlan.angular.ng.FilterFn.{FilterFn}.
 pub invalid(filter: FilterFn): Unknown -> filter.call("not an argument array").
 `,
-      diagnostic: /no receiver method `call` \/ 1 for std\.js\.Callable\.VariadicCallable.*candidates:/,
-      errorCode: "type_error",
+      diagnostic: /expected: std\.js\.Array\[T\d+\]\n\s*= found:\s+Binary/,
+      errorCode: "type_mismatch",
     },
     {
       name: "InvalidFilterCallResult",
@@ -2511,7 +2509,7 @@ pub invalid(filter: FilterFn): Unknown -> filter.call("not an argument array").
 import std.js.Array.{ToArray}.
 import std.js.Array.
 import terlan.angular.ng.FilterFn.
-import type terlan.angular.ng.FilterFn.{FilterFn}.
+import terlan.angular.ng.FilterFn.{FilterFn}.
 pub invalid(filter: FilterFn): String -> filter.call((["value"]).to_array()).
 `,
       diagnostic: /expected: Binary[^\n]*\n\s+= found:\s+std\.js\.Unknown/,
@@ -2522,7 +2520,7 @@ pub invalid(filter: FilterFn): String -> filter.call((["value"]).to_array()).
       command: "check",
       source: `module probe.InvalidFilterFactory.
 import terlan.angular.ng.NgModule.
-import type terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.NgModule.{NgModule}.
 pub invalid(app: NgModule): NgModule -> app.filter("invalid", () -> "a string is not a filter").
 `,
       diagnostic: /no receiver method `filter` \/ 2 .*candidates: .*\.NgModule/,
@@ -2533,7 +2531,7 @@ pub invalid(app: NgModule): NgModule -> app.filter("invalid", () -> "a string is
       command: "check",
       source: `module probe.InvalidCredentialPayload.
 import terlan.angular.ng.NativeCredentialResult.
-import type terlan.angular.ng.NativeCredentialResult.{NativeCredentialResult}.
+import terlan.angular.ng.NativeCredentialResult.{NativeCredentialResult}.
 pub invalid(credential: NativeCredentialResult): String -> credential.password().
 `,
       diagnostic: /no receiver method `password` \/ 0/,
@@ -2543,7 +2541,7 @@ pub invalid(credential: NativeCredentialResult): String -> credential.password()
       name: "InvalidNativeNavigationMethod",
       command: "check",
       source: `module probe.InvalidNativeNavigationMethod.
-import type terlan.angular.literals.NativeNavigationBridgeChangeMethod.{NativeNavigationBridgeChangeMethod}.
+import terlan.angular.literals.NativeNavigationBridgeChangeMethod.{NativeNavigationBridgeChangeMethod}.
 pub invalid(): NativeNavigationBridgeChangeMethod -> "unknown".
 `,
       diagnostic: /expected: terlan\.angular\.literals\.NativeNavigationBridgeChangeMethod/,
@@ -2554,7 +2552,7 @@ pub invalid(): NativeNavigationBridgeChangeMethod -> "unknown".
       command: "check",
       source: `module probe.InvalidCapabilityParameter.
 import terlan.angular.ng.NativeCapabilityMethodMap.
-import type terlan.angular.ng.NativeCapabilityMethodMap.{NativeCapabilityMethodMap}.
+import terlan.angular.ng.NativeCapabilityMethodMap.{NativeCapabilityMethodMap}.
 pub invalid(table: NativeCapabilityMethodMap): Bool ->
     let platform = table.platform();
     platform.status.parameters.
@@ -2566,7 +2564,7 @@ pub invalid(table: NativeCapabilityMethodMap): Bool ->
       name: "InvalidSharedNativeMethod",
       command: "check",
       source: `module probe.InvalidSharedNativeMethod.
-import type terlan.angular.ng.{NativeCapabilityResult}.
+import terlan.angular.ng.{NativeCapabilityResult}.
 type Invalid = NativeCapabilityResult[Atom["files"] | Atom["media"], Atom["upload"]].
 `,
       diagnostic: /unproven_implication: `NativeCapabilityResult` requires upload => std\.js\.StringKeys/,
@@ -2576,7 +2574,7 @@ type Invalid = NativeCapabilityResult[Atom["files"] | Atom["media"], Atom["uploa
       name: "InvalidNativeEvent",
       command: "check",
       source: `module probe.InvalidNativeEvent.
-import type terlan.angular.ng.{NativeCapabilityEventPayload}.
+import terlan.angular.ng.{NativeCapabilityEventPayload}.
 type Invalid = NativeCapabilityEventPayload[Atom["media"], Atom["progress"]].
 `,
       diagnostic: /unproven_implication: `NativeCapabilityEventPayload` requires progress => std\.js\.StringKeys/,
@@ -2586,7 +2584,7 @@ type Invalid = NativeCapabilityEventPayload[Atom["media"], Atom["progress"]].
       name: "InvalidRestSource",
       command: "check",
       source: `module probe.InvalidRestSource.
-import type terlan.angular.literals.RestResponseSource.{RestResponseSource}.
+import terlan.angular.literals.RestResponseSource.{RestResponseSource}.
 pub invalid(): RestResponseSource -> "local".
 `,
       diagnostic: /expected: terlan\.angular\.literals\.(RestResponseSource|CacheExecutionResultSource)/,
@@ -2599,9 +2597,9 @@ pub invalid(): RestResponseSource -> "local".
 import std.core.Option.{Some, None}.
 import probe.recipe.ProbeFullscreenProperties.
 import terlan.angular.callbacks.ReceiverFunction1.
-import type std.js.Dom.Document.{Document}.
-import type std.js.Dom.Event.{Event}.
-import type std.js.Unknown.{Unknown}.
+import std.js.Dom.Document.{Document}.
+import std.js.Dom.Event.{Event}.
+import std.js.Unknown.{Unknown}.
 pub invalid(callback: (Document, Event) -> Unknown): ProbeFullscreenProperties ->
     ProbeFullscreenProperties.construct(Some(ReceiverFunction1.from_function(callback)), None).
 `,
@@ -2612,8 +2610,8 @@ pub invalid(callback: (Document, Event) -> Unknown): ProbeFullscreenProperties -
       name: "InvalidDependencies",
       source: `module probe.InvalidDependencies.
 import probe.Runtime.
-import type terlan.angular.ng.Angular.{Angular}.
-import type terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.Angular.{Angular}.
+import terlan.angular.ng.NgModule.{NgModule}.
 pub invalid(runtime: Angular): NgModule -> Runtime.create_module(runtime, "invalid", [123]).
 `,
       diagnostic: /InvalidDependencies\.terl:5/,
@@ -2623,8 +2621,8 @@ pub invalid(runtime: Angular): NgModule -> Runtime.create_module(runtime, "inval
       name: "InvalidFactory",
       source: `module probe.InvalidFactory.
 import probe.Factory.
-import type probe.recipe.Recipe.{Recipe}.
-import type std.js.String.{JsString}.
+import probe.recipe.Recipe.{Recipe}.
+import std.js.String.{JsString}.
 pub invalid(factory: (JsString) -> Bool): Recipe -> Factory.recipe(factory).
 `,
       diagnostic: /InvalidFactory\.terl:5/,
@@ -2634,7 +2632,7 @@ pub invalid(factory: (JsString) -> Bool): Recipe -> Factory.recipe(factory).
       name: "InvalidInjectableValue",
       command: "check",
       source: `module probe.InvalidInjectableValue.
-import type terlan.angular.ng.{Injectable}.
+import terlan.angular.ng.{Injectable}.
 pub invalid(): Injectable[Bool] -> true.
 `,
       diagnostic: /unproven_implication: `Injectable` requires Bool => std\.js\.Callable\.FunctionOrConstructor/,
@@ -2648,7 +2646,7 @@ pub invalid(): Injectable[Bool] -> true.
 import std.js.Array.{ToArray}.
 import std.js.Array.
 import terlan.angular.ng.AnnotatedFactory.
-import type terlan.angular.ng.{Injectable}.
+import terlan.angular.ng.{Injectable}.
 pub invalid(): Injectable[(String) -> Bool] ->
     AnnotatedFactory.pack((["probeLabel"]).to_array(), (flag: Bool) -> flag).
 `,
@@ -2660,9 +2658,9 @@ pub invalid(): Injectable[(String) -> Bool] ->
       command: "check",
       source: `module probe.InvalidInjectableConstructorArgument.
 import terlan.angular.ng.Injectable.
-import type probe.recipe.{InjectableProbeConstructor, InjectableProbeService}.
-import type std.core.Option.{Option}.
-import type terlan.angular.ng.{Injectable}.
+import probe.recipe.{InjectableProbeConstructor, InjectableProbeService}.
+import std.core.Option.{Option}.
+import terlan.angular.ng.{Injectable}.
 type Constructor = InjectableProbeConstructor[InjectableProbeService].
 pub invalid(value: Injectable[Constructor]): Option[InjectableProbeService] ->
     Injectable.new[Constructor](value, {true,}).
@@ -2674,8 +2672,8 @@ pub invalid(value: Injectable[Constructor]): Option[InjectableProbeService] ->
       name: "InvalidConstructorFactory",
       source: `module probe.InvalidConstructorFactory.
 import probe.Factory.
-import type probe.recipe.ConstructorRecipe.{ConstructorRecipe}.
-import type probe.recipe.State.{State}.
+import probe.recipe.ConstructorRecipe.{ConstructorRecipe}.
+import probe.recipe.State.{State}.
 pub invalid(factory: (Bool) -> State): ConstructorRecipe -> Factory.constructor_recipe(factory).
 `,
       diagnostic: /InvalidConstructorFactory\.terl:5/,
@@ -2685,7 +2683,7 @@ pub invalid(factory: (Bool) -> State): ConstructorRecipe -> Factory.constructor_
       name: "InvalidService",
       source: `module probe.InvalidService.
 import terlan.angular.ng.NgModule.
-import type terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.NgModule.{NgModule}.
 pub invalid(app: NgModule): NgModule ->
   NgModule.service(app, "invalid", true).
 `,
@@ -2696,7 +2694,7 @@ pub invalid(app: NgModule): NgModule ->
       name: "MixedComponentOptions",
       source: `module probe.MixedComponentOptions.
 import terlan.angular.ng.NgModule.
-import type terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.NgModule.{NgModule}.
 pub invalid(app: NgModule): NgModule ->
   NgModule.component(app, "invalid", {template: "text", template_url: "/view"}).
 `,
@@ -2708,7 +2706,7 @@ pub invalid(app: NgModule): NgModule ->
       source: `module probe.InvalidRouteName.
 import std.core.Option.{None}.
 import ${stateDeclaration.module}.
-import type ${stateDeclaration.module}.{StateDeclaration}.
+import ${stateDeclaration.module}.{StateDeclaration}.
 pub invalid(): StateDeclaration -> StateDeclaration.construct(true, None, None, None, None, None, None, None, None, None).
 `,
       diagnostic: /InvalidRouteName\.terl:5/,
@@ -2719,7 +2717,7 @@ pub invalid(): StateDeclaration -> StateDeclaration.construct(true, None, None, 
       command: "check",
       source: `module probe.InvalidCachedTemplate.
 import std.js.{Map}.
-import type terlan.angular.ng.TemplateCacheService.{TemplateCacheService}.
+import terlan.angular.ng.TemplateCacheService.{TemplateCacheService}.
 pub invalid(cache: TemplateCacheService): Unit ->
     Map.set(cache, "/probe.html", true);
     Unit.
@@ -2732,7 +2730,7 @@ pub invalid(cache: TemplateCacheService): Unit ->
       command: "check",
       source: `module probe.InvalidCustomServiceType.
 import probe.recipe.ProbeInjector.
-import type probe.recipe.ProbeInjector.{ProbeInjector}.
+import probe.recipe.ProbeInjector.{ProbeInjector}.
 pub invalid(injector: ProbeInjector): Bool -> injector.get("probeState").
 `,
       diagnostic: /InvalidCustomServiceType\.terl:4/,
@@ -2742,7 +2740,7 @@ pub invalid(injector: ProbeInjector): Bool -> injector.get("probeState").
       name: "InvalidTerlanServiceType",
       command: "check",
       source: `module probe.InvalidTerlanServiceType.
-import type terlan.angular.ng.InjectorService.{InjectorService}.
+import terlan.angular.ng.InjectorService.{InjectorService}.
 pub struct LocalServices { local_state: String }.
 pub invalid(injector: InjectorService[LocalServices]): Bool -> injector.get("local_state").
 `,
@@ -2754,28 +2752,28 @@ pub invalid(injector: InjectorService[LocalServices]): Bool -> injector.get("loc
       command: "check",
       source: `module probe.UnknownLookupKey.
 import probe.recipe.ProbeFieldLookup.
-import type probe.recipe.ProbeFieldLookup.{ProbeFieldLookup}.
+import probe.recipe.ProbeFieldLookup.{ProbeFieldLookup}.
 pub invalid(lookup: ProbeFieldLookup): String -> lookup.read_field("missing").
 `,
-      diagnostic: /no receiver method `read_field` \/ 1 for probe\.recipe\.ProbeFieldLookup/,
+      diagnostic: /unproven record key: `read_field` cannot use missing as a key of #\{label: Binary, enabled: Bool\}/,
       errorCode: "type_error",
     },
     {
       name: "UnknownGenericLookupKey",
       command: "check",
       source: `module probe.UnknownGenericLookupKey.
-import type probe.recipe.ProbeGenericFieldLookup.{ProbeGenericFieldLookup}.
+import probe.recipe.ProbeGenericFieldLookup.{ProbeGenericFieldLookup}.
 pub struct LocalFields { label: String }.
 pub invalid(lookup: ProbeGenericFieldLookup[LocalFields]): String -> lookup.read_field("missing").
 `,
-      diagnostic: /field access requires struct receiver, found probe\.recipe\.ProbeGenericFieldLookup/,
+      diagnostic: /no receiver method `read_field` in scope or callable field on probe\.recipe\.ProbeGenericFieldLookup/,
       errorCode: "type_error",
     },
     {
       name: "ImpureGenericLookup",
       command: "check",
       source: `module probe.ImpureGenericLookup.
-import type probe.recipe.ProbeGenericFieldLookup.{ProbeGenericFieldLookup}.
+import probe.recipe.ProbeGenericFieldLookup.{ProbeGenericFieldLookup}.
 pub struct LocalFields { label: String }.
 @pure
 pub invalid(lookup: ProbeGenericFieldLookup[LocalFields]): String -> lookup.read_field("label").
@@ -2788,8 +2786,8 @@ pub invalid(lookup: ProbeGenericFieldLookup[LocalFields]): String -> lookup.read
       target: "js.browser",
       source: `module probe.InvalidTypedComponentController.
 import terlan.angular.ng.NgModule.
-import type std.js.Dom.HTMLElement.
-import type terlan.angular.ng.{ComponentDefinition, NgModule, Scope}.
+import std.js.Dom.{HTMLElement}.
+import terlan.angular.ng.{ComponentDefinition, NgModule, Scope}.
 type WrongController = {name: Int}.
 pub register(app: NgModule, definition: ComponentDefinition[WrongController, Scope, HTMLElement]): NgModule ->
     app.component("typedInvalid", definition).
@@ -2804,17 +2802,17 @@ pub register(app: NgModule, definition: ComponentDefinition[WrongController, Sco
 import probe.recipe.BadComponentBindings.
 import probe.recipe.RegisterInferredComponent.ComponentOptions.
 import std.core.Option.{None, Some}.
-import type probe.recipe.RecipeController.{RecipeController}.
-import type probe.recipe.RegisterInferredComponent.ComponentOptions.{ComponentOptions}.
-import type std.js.Dom.{HTMLElement}.
-import type std.js.Undefined.{Undefined}.
-import type terlan.angular.interfaces.ProgrammaticViewChild.{ProgrammaticViewChild}.
-import type terlan.angular.interfaces.ProgrammaticViewContext.{ProgrammaticViewContext}.
-import type terlan.angular.ng.Scope.{Scope}.
+import probe.recipe.RecipeController.{RecipeController}.
+import probe.recipe.RegisterInferredComponent.ComponentOptions.{ComponentOptions}.
+import std.js.Dom.{HTMLElement}.
+import std.js.Undefined.{Undefined}.
+import terlan.angular.interfaces.ProgrammaticViewChild.{ProgrammaticViewChild}.
+import terlan.angular.interfaces.ProgrammaticViewContext.{ProgrammaticViewContext}.
+import terlan.angular.ng.Scope.{Scope}.
 pub invalid(view: (ProgrammaticViewContext[RecipeController, Undefined, Scope, HTMLElement]) -> ProgrammaticViewChild, controller: () -> RecipeController): ComponentOptions ->
     ComponentOptions.from_view(None, None, None, view, controller, Some(BadComponentBindings.construct())).
 `,
-      diagnostic: /InvalidComponentBindingMap\.terl:12/,
+      diagnostic: /expected: none \| \(some, probe\.recipe\.ComponentBindings\)\n\s*= found:\s+\(some, probe\.recipe\.BadComponentBindings\)/,
       errorCode: "type_mismatch",
     },
     {
@@ -2822,9 +2820,9 @@ pub invalid(view: (ProgrammaticViewContext[RecipeController, Undefined, Scope, H
       command: "check",
       source: `module probe.InvalidScopeTargetKey.
 import terlan.angular.ng.{Scope, ScopeEvent}.
-import type std.js.Unknown.{Unknown}.
-import type terlan.angular.ng.Scope.{Scope}.
-import type terlan.angular.ng.ScopeEvent.{ScopeEvent}.
+import std.js.Unknown.{Unknown}.
+import terlan.angular.ng.Scope.{Scope}.
+import terlan.angular.ng.ScopeEvent.{ScopeEvent}.
 pub invalid(event: ScopeEvent, handler: Scope, proxy: Scope, key: Bool): Unknown ->
     Scope.get(handler, event.target_scope(), key, proxy).
 `,
@@ -2837,8 +2835,8 @@ pub invalid(event: ScopeEvent, handler: Scope, proxy: Scope, key: Bool): Unknown
       source: `module probe.InvalidConcreteBindingMode.
 import probe.recipe.ProbeConcreteBindings.
 import std.core.Option.{None, Some}.
-import type probe.recipe.ProbeConcreteBindings.{ProbeConcreteBindings}.
-import type terlan.angular.literals.ProbeConcreteBindingsOnDone.{ProbeConcreteBindingsOnDone}.
+import probe.recipe.ProbeConcreteBindings.{ProbeConcreteBindings}.
+import terlan.angular.literals.ProbeConcreteBindingsOnDone.{ProbeConcreteBindingsOnDone}.
 pub invalid(mode: ProbeConcreteBindingsOnDone): ProbeConcreteBindings ->
     ProbeConcreteBindings.construct(Some(mode), None, None).
 `,
@@ -2851,14 +2849,14 @@ pub invalid(mode: ProbeConcreteBindingsOnDone): ProbeConcreteBindings ->
       source: `module probe.InvalidViewHost.
 import std.core.Option.{map}.
 import terlan.angular.ng.ComponentDefinition.
-import type std.core.Option.{Option}.
-import type std.js.Dom.{HTMLElement, SVGCircleElement}.
-import type std.js.Undefined.{Undefined}.
-import type terlan.angular.interfaces.Controller.{Controller}.
-import type terlan.angular.interfaces.ProgrammaticViewChild.{ProgrammaticViewChild}.
-import type terlan.angular.interfaces.ProgrammaticViewContext.{ProgrammaticViewContext}.
-import type terlan.angular.ng.ComponentDefinition.{ComponentDefinition}.
-import type terlan.angular.ng.Scope.{Scope}.
+import std.core.Option.{Option}.
+import std.js.Dom.{HTMLElement, SVGCircleElement}.
+import std.js.Undefined.{Undefined}.
+import terlan.angular.interfaces.Controller.{Controller}.
+import terlan.angular.interfaces.ProgrammaticViewChild.{ProgrammaticViewChild}.
+import terlan.angular.interfaces.ProgrammaticViewContext.{ProgrammaticViewContext}.
+import terlan.angular.ng.ComponentDefinition.{ComponentDefinition}.
+import terlan.angular.ng.Scope.{Scope}.
 pub invalid(
     definition: ComponentDefinition[Controller, Scope, HTMLElement],
     context: ProgrammaticViewContext[Controller, Undefined, Scope, SVGCircleElement],
@@ -2874,12 +2872,12 @@ pub invalid(
       source: `module probe.InvalidComponentViewResult.
 import std.core.Option.{None}.
 import ${componentOptions.module}.
-import type ${componentOptions.module}.{ComponentOptions}.
-import type std.js.Dom.{HTMLElement}.
-import type std.js.Undefined.{Undefined}.
-import type terlan.angular.interfaces.ProgrammaticViewContext.{ProgrammaticViewContext}.
-import type terlan.angular.ng.Controller.{Controller}.
-import type terlan.angular.ng.Scope.{Scope}.
+import ${componentOptions.module}.{ComponentOptions}.
+import std.js.Dom.{HTMLElement}.
+import std.js.Undefined.{Undefined}.
+import terlan.angular.interfaces.ProgrammaticViewContext.{ProgrammaticViewContext}.
+import terlan.angular.ng.Controller.{Controller}.
+import terlan.angular.ng.Scope.{Scope}.
 pub invalid(): ComponentOptions ->
     ComponentOptions.from_view(None, None, None, None, None, ((context: ProgrammaticViewContext[Controller, Undefined, Scope, HTMLElement]) -> true)).
 `,
@@ -2891,7 +2889,7 @@ pub invalid(): ComponentOptions ->
       command: "check",
       source: `module probe.InvalidViewChildCallback.
 import terlan.angular.interfaces.ProgrammaticViewChild.
-import type terlan.angular.interfaces.ProgrammaticViewChild.{ProgrammaticViewChild}.
+import terlan.angular.interfaces.ProgrammaticViewChild.{ProgrammaticViewChild}.
 pub invalid(): ProgrammaticViewChild -> ProgrammaticViewChild.from_callback((() -> true)).
 `,
       diagnostic: /InvalidViewChildCallback\.terl:4/,
@@ -2901,8 +2899,8 @@ pub invalid(): ProgrammaticViewChild -> ProgrammaticViewChild.from_callback((() 
       name: "InvalidForestResolver",
       source: `module probe.InvalidForestResolver.
 import probe.recipe.ProbeForest.
-import type probe.recipe.ProbeForest.{ProbeForest}.
-import type std.js.Unknown.{Unknown}.
+import probe.recipe.ProbeForest.{ProbeForest}.
+import std.js.Unknown.{Unknown}.
 pub invalid(): ProbeForest -> ProbeForest.construct(wrong_score).
 wrong_score(label: Unknown): Bool -> true.
 `,
@@ -2913,10 +2911,10 @@ wrong_score(label: Unknown): Bool -> true.
       name: "InvalidForestRegistration",
       source: `module probe.InvalidForestRegistration.
 import terlan.angular.ng.NgModule.
-import type probe.recipe.RegisteredRoutes.{RegisteredRoutes}.
-import type terlan.angular.ng.NgModule.{NgModule}.
-import type terlan.angular.ng.RouterModule.{RouterModule}.
-import type ${stateDeclaration.module}.{StateDeclaration}.
+import probe.recipe.RegisteredRoutes.{RegisteredRoutes}.
+import terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.RouterModule.{RouterModule}.
+import ${stateDeclaration.module}.{StateDeclaration}.
 pub invalid(app: NgModule, route: StateDeclaration): RouterModule[RegisteredRoutes] -> NgModule.router(app, route).
 `,
       diagnostic: /expected:\s+probe\.recipe\.RegisteredRoutes\s*= found:\s+[^\n]*RoutesOf\[[^\n]*StateDeclaration/,
@@ -2926,10 +2924,10 @@ pub invalid(app: NgModule, route: StateDeclaration): RouterModule[RegisteredRout
       name: "InvalidProjectedRouteReceiver",
       source: `module probe.InvalidProjectedRouteReceiver.
 import terlan.angular.ng.RouterModule.
-import type probe.recipe.PredeclaredRoutes.{PredeclaredRoutes}.
-import type probe.recipe.ProjectedRoute.{ProjectedRoute}.
-import type probe.recipe.RegisteredRoutes.{RegisteredRoutes}.
-import type terlan.angular.ng.RouterModule.{RouterModule}.
+import probe.recipe.PredeclaredRoutes.{PredeclaredRoutes}.
+import probe.recipe.ProjectedRoute.{ProjectedRoute}.
+import probe.recipe.RegisteredRoutes.{RegisteredRoutes}.
+import terlan.angular.ng.RouterModule.{RouterModule}.
 pub invalid(app: RouterModule[RegisteredRoutes], route: ProjectedRoute): RouterModule[PredeclaredRoutes] -> RouterModule.router(app, route).
 `,
       diagnostic: /no checked TypeScript method application/,
@@ -2939,9 +2937,9 @@ pub invalid(app: RouterModule[RegisteredRoutes], route: ProjectedRoute): RouterM
       name: "InvalidProjectedRouteParameter",
       source: `module probe.InvalidProjectedRouteParameter.
 import terlan.angular.ng.RouterModule.
-import type probe.recipe.PredeclaredRoutes.{PredeclaredRoutes}.
-import type probe.recipe.WrongProjectedParam.{WrongProjectedParam}.
-import type terlan.angular.ng.RouterModule.{RouterModule}.
+import probe.recipe.PredeclaredRoutes.{PredeclaredRoutes}.
+import probe.recipe.WrongProjectedParam.{WrongProjectedParam}.
+import terlan.angular.ng.RouterModule.{RouterModule}.
 pub invalid(app: RouterModule[PredeclaredRoutes], route: WrongProjectedParam): RouterModule[PredeclaredRoutes] -> RouterModule.router(app, route).
 `,
       diagnostic: /no checked TypeScript method application/,
@@ -2951,8 +2949,8 @@ pub invalid(app: RouterModule[PredeclaredRoutes], route: WrongProjectedParam): R
       name: "IncompatibleOpenRouteParameter",
       source: `module probe.IncompatibleOpenRouteParameter.
 import terlan.angular.ng.RouterModule.
-import type terlan.angular.ng.RouterModule.{RouterModule}.
-import type terlan.angular.routing.RoutesOfDefault.{RoutesOfDefault}.
+import terlan.angular.ng.RouterModule.{RouterModule}.
+import terlan.angular.routing.RoutesOfDefault.{RoutesOfDefault}.
 type OpenRoute = {name: String, template: String}.
 type WrongRoute = {name: String, template: String, params: {id: Int}}.
 type Routes = RoutesOfDefault[OpenRoute].
@@ -2965,9 +2963,9 @@ pub invalid(app: RouterModule[Routes], declaration: WrongRoute): RouterModule[Ro
     {
       name: "InvalidLazyRoutePrefix",
       source: `module probe.InvalidLazyRoutePrefix.
-import type probe.recipe.PredeclaredRoutes.{PredeclaredRoutes}.
-import type terlan.angular.ng.RouterModule.{RouterModule}.
-import type ${stateDeclaration.module}.{StateDeclaration}.
+import probe.recipe.PredeclaredRoutes.{PredeclaredRoutes}.
+import terlan.angular.ng.RouterModule.{RouterModule}.
+import ${stateDeclaration.module}.{StateDeclaration}.
 pub invalid(app: RouterModule[PredeclaredRoutes], route: StateDeclaration): RouterModule[PredeclaredRoutes] ->
     app.lazy_state("unknown.**", (_target, _injector) -> route).
 `,
@@ -2978,9 +2976,9 @@ pub invalid(app: RouterModule[PredeclaredRoutes], route: StateDeclaration): Rout
       name: "InvalidTypedModuleRouteMap",
       source: `module probe.InvalidTypedModuleRouteMap.
 import std.core.Option.{None}.
-import type probe.recipe.InvalidRouteMap.{InvalidRouteMap}.
-import type terlan.angular.ng.Angular.{Angular}.
-import type terlan.angular.ng.RouterModule.{RouterModule}.
+import probe.recipe.InvalidRouteMap.{InvalidRouteMap}.
+import terlan.angular.ng.Angular.{Angular}.
+import terlan.angular.ng.RouterModule.{RouterModule}.
 pub invalid(runtime: Angular): RouterModule[InvalidRouteMap] ->
     runtime.create_module_overload_2[InvalidRouteMap]("invalid", None, None).
 `,
@@ -2991,7 +2989,7 @@ pub invalid(runtime: Angular): RouterModule[InvalidRouteMap] ->
       name: "InvalidOwnRoute",
       command: "check",
       source: `module probe.InvalidOwnRoute.
-import type terlan.angular.ng.{NgModule, RouterModule}.
+import terlan.angular.ng.{NgModule, RouterModule}.
 pub invalid(app: NgModule, route: {name: Bool, template: String}): RouterModule[{}] ->
     app.router(route).
 `,
@@ -3002,7 +3000,7 @@ pub invalid(app: NgModule, route: {name: Bool, template: String}): RouterModule[
       name: "InvalidOwnRouteName",
       command: "check",
       source: `module probe.InvalidOwnRouteName.
-import type terlan.angular.ng.{NgModule, RouterModule}.
+import terlan.angular.ng.{NgModule, RouterModule}.
 pub invalid(app: NgModule, route: {name: Atom["true"], template: String}): RouterModule[{}] ->
     app.router(route).
 `,
@@ -3013,7 +3011,7 @@ pub invalid(app: NgModule, route: {name: Atom["true"], template: String}): Route
       name: "InvalidRouteLiteral",
       command: "check",
       source: `module probe.InvalidRouteLiteral.
-import type std.js.String.{Literal}.
+import std.js.String.{Literal}.
 pub invalid(): {name: Literal[Atom["expected"]]} ->
     {name: "different"}.
 `,
@@ -3025,8 +3023,8 @@ pub invalid(): {name: Literal[Atom["expected"]]} ->
       command: "check",
       source: `module probe.InvalidNativeCapabilityPayload.
 import std.core.Option.{Some}.
-import type std.js.Promise.{Promise}.
-import type terlan.angular.ng.{NativeClipboardWriteResult, NativeNavigationChange, NativeService}.
+import std.js.Promise.{Promise}.
+import terlan.angular.ng.{NativeClipboardWriteResult, NativeNavigationChange, NativeService}.
 pub invalid(service: NativeService, payload: NativeNavigationChange): Promise[NativeClipboardWriteResult] ->
     service.call_clipboard_write_without_options(Some(payload)).
 `,
@@ -3038,9 +3036,9 @@ pub invalid(service: NativeService, payload: NativeNavigationChange): Promise[Na
       command: "check",
       source: `module probe.InvalidNativeCapabilityResult.
 import std.core.Option.{None, Some}.
-import type std.js.Promise.{Promise}.
-import type std.js.String.{Literal}.
-import type terlan.angular.ng.{
+import std.js.Promise.{Promise}.
+import std.js.String.{Literal}.
+import terlan.angular.ng.{
     NativeClipboardContent, NativeClipboardWriteParameters, NativeClipboardWriteResult, NativeService
 }.
 type Clipboard = Literal[Atom["clipboard"]].
@@ -3059,8 +3057,8 @@ pub invalid_selected(service: NativeService, target: Clipboard, method: Read): P
       name: "InvalidNativeCapabilityHandler",
       command: "check",
       source: `module probe.InvalidNativeCapabilityHandler.
-import type std.core.Option.{Option}.
-import type terlan.angular.ng.{NativeFileUploadProgress, NativeService}.
+import std.core.Option.{Option}.
+import terlan.angular.ng.{NativeFileUploadProgress, NativeService}.
 pub invalid(service: NativeService, collect: (Option[NativeFileUploadProgress]) -> Unit): () -> Unit ->
     service.on("navigation", "change", (event) -> collect(event.data())).
 `,
@@ -3071,9 +3069,9 @@ pub invalid(service: NativeService, collect: (Option[NativeFileUploadProgress]) 
       name: "InvalidNativeCapabilityUnionReply",
       command: "check",
       source: `module probe.InvalidNativeCapabilityUnionReply.
-import type std.js.Promise.{Promise}.
-import type std.js.String.{Literal}.
-import type terlan.angular.ng.{NativeService, NativeWindowStatus}.
+import std.js.Promise.{Promise}.
+import std.js.String.{Literal}.
+import terlan.angular.ng.{NativeService, NativeWindowStatus}.
 type Target = Literal[Atom["connectivity"]] | Literal[Atom["window"]].
 pub invalid(service: NativeService, target: Target): Promise[NativeWindowStatus] ->
     service.call(target, "status").
@@ -3086,7 +3084,7 @@ pub invalid(service: NativeService, target: Target): Promise[NativeWindowStatus]
       command: "check",
       source: `module probe.MissingInlineMachineState.
 import terlan.angular.ng.NgModule.
-import type terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.NgModule.{NgModule}.
 pub invalid(app: NgModule): NgModule ->
     app.machine_("invalid", {initial: "missing", states: {idle: {}}}).
 `,
@@ -3098,7 +3096,7 @@ pub invalid(app: NgModule): NgModule ->
       command: "check",
       source: `module probe.MissingInlineMachineFactoryState.
 import terlan.angular.ng.NgModule.
-import type terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.NgModule.{NgModule}.
 pub invalid(app: NgModule): NgModule ->
     app.machine__overload_3("invalid", () -> {initial: "missing", states: {idle: {}}}).
 `,
@@ -3110,7 +3108,7 @@ pub invalid(app: NgModule): NgModule ->
       command: "check",
       source: `module probe.MissingCallableMachineState.
 import terlan.angular.ng.MachineService.
-import type terlan.angular.ng.MachineService.{MachineService}.
+import terlan.angular.ng.MachineService.{MachineService}.
 pub invalid(machines: MachineService): Bool ->
     let _machine = machines.call({initial: "missing", states: {idle: {}}});
     true.
@@ -3123,7 +3121,7 @@ pub invalid(machines: MachineService): Bool ->
       command: "check",
       source: `module probe.InvalidInlineWorkflowInput.
 import terlan.angular.ng.{Workflow, WorkflowService}.
-import type terlan.angular.ng.WorkflowService.{WorkflowService}.
+import terlan.angular.ng.WorkflowService.{WorkflowService}.
 pub invalid(service: WorkflowService): Bool ->
     let workflow = service.call({
         id: "typedWorkflow",
@@ -3156,8 +3154,8 @@ pub invalid(): Bool ->
       command: "check",
       source: `module probe.InvalidInlineRestCacheStatus.
 import terlan.angular.ng.RestCacheStore.
-import type terlan.angular.ng.RestCacheStore.{RestCacheStore}.
-import type std.js.Promise.{Promise}.
+import terlan.angular.ng.RestCacheStore.{RestCacheStore}.
+import std.js.Promise.{Promise}.
 pub invalid(store: RestCacheStore): Promise[Unit] ->
     store.set("bad-status", {data: "body", status: "wrong"}).
 `,
@@ -3169,7 +3167,7 @@ pub invalid(store: RestCacheStore): Promise[Unit] ->
       command: "check",
       source: `module probe.InvalidInlineComponentBinding.
 import terlan.angular.ng.NgModule.
-import type terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.NgModule.{NgModule}.
 pub invalid(app: NgModule): NgModule ->
     app.component("invalid", {
         controller: () -> {label: "text"},
@@ -3186,8 +3184,8 @@ pub invalid(app: NgModule): NgModule ->
       source: `module probe.InvalidComponentQueryReceiver.
 import probe.recipe.RegisterInferredComponent.
 import terlan.angular.ng.NgModule.
-import type probe.recipe.RegisterBadComponent.ComponentOptions.{ComponentOptions as OtherOptions}.
-import type terlan.angular.ng.NgModule.{NgModule}.
+import probe.recipe.RegisterBadComponent.ComponentOptions.{ComponentOptions as OtherOptions}.
+import terlan.angular.ng.NgModule.{NgModule}.
 pub invalid(app: NgModule, options: OtherOptions): NgModule ->
     app.component("invalid", options).
 `,
@@ -3199,7 +3197,7 @@ pub invalid(app: NgModule, options: OtherOptions): NgModule ->
       command: "check",
       source: `module probe.InvalidDirectiveFactoryTemplate.
 import terlan.angular.ng.NgModule.
-import type terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.NgModule.{NgModule}.
 pub invalid(app: NgModule): NgModule ->
     app.directive("broken", () -> {template: 42}).
 `,
@@ -3210,9 +3208,9 @@ pub invalid(app: NgModule): NgModule ->
       name: "InvalidExplicitNativeSelector",
       command: "check",
       source: `module probe.InvalidExplicitNativeSelector.
-import type std.js.Promise.{Promise}.
-import type std.js.String.{Literal}.
-import type terlan.angular.ng.{NativeConnectivityStatus, NativeService}.
+import std.js.Promise.{Promise}.
+import std.js.String.{Literal}.
+import terlan.angular.ng.{NativeConnectivityStatus, NativeService}.
 type Connectivity = Literal[Atom["connectivity"]].
 type Status = Literal[Atom["status"]].
 type Read = Literal[Atom["read"]].
@@ -3228,9 +3226,9 @@ pub wrong_method(service: NativeService): Promise[NativeConnectivityStatus] ->
       name: "InvalidExplicitNativeReply",
       command: "check",
       source: `module probe.InvalidExplicitNativeReply.
-import type std.js.Promise.{Promise}.
-import type std.js.String.{Literal}.
-import type terlan.angular.ng.{NativeConnectivityStatus, NativeService}.
+import std.js.Promise.{Promise}.
+import std.js.String.{Literal}.
+import terlan.angular.ng.{NativeConnectivityStatus, NativeService}.
 type Target = Literal[Atom["connectivity"]] | Literal[Atom["window"]].
 type Status = Literal[Atom["status"]].
 pub invalid(service: NativeService): Promise[NativeConnectivityStatus] ->
@@ -3243,9 +3241,9 @@ pub invalid(service: NativeService): Promise[NativeConnectivityStatus] ->
       name: "InvalidExplicitNativeListener",
       command: "check",
       source: `module probe.InvalidExplicitNativeListener.
-import type std.core.Option.{Option}.
-import type std.js.String.{Literal}.
-import type terlan.angular.ng.{NativeNavigationChange, NativeService}.
+import std.core.Option.{Option}.
+import std.js.String.{Literal}.
+import terlan.angular.ng.{NativeNavigationChange, NativeService}.
 type Window = Literal[Atom["window"]].
 type Change = Literal[Atom["change"]].
 pub invalid(service: NativeService, collect: (Option[NativeNavigationChange]) -> Unit): () -> Unit ->
@@ -3259,9 +3257,9 @@ pub invalid(service: NativeService, collect: (Option[NativeNavigationChange]) ->
       command: "check",
       source: `module probe.InvalidNativeCapabilityUnionPayload.
 import std.core.Option.{Some}.
-import type std.js.Promise.{Promise}.
-import type std.js.String.{Literal}.
-import type terlan.angular.ng.{NativeNavigationRouteResult, NativeService, NativeWindowStatus}.
+import std.js.Promise.{Promise}.
+import std.js.String.{Literal}.
+import terlan.angular.ng.{NativeNavigationRouteResult, NativeService, NativeWindowStatus}.
 type Method = Literal[Atom["push"]] | Literal[Atom["replace"]].
 pub invalid(service: NativeService, method: Method, payload: NativeWindowStatus): Promise[NativeNavigationRouteResult] ->
     service.call("navigation", method, Some(payload)).
@@ -3273,9 +3271,9 @@ pub invalid(service: NativeService, method: Method, payload: NativeWindowStatus)
       name: "InvalidNativeCapabilityUnionHandler",
       command: "check",
       source: `module probe.InvalidNativeCapabilityUnionHandler.
-import type std.core.Option.{Option}.
-import type std.js.String.{Literal}.
-import type terlan.angular.ng.{NativeNavigationChange, NativeService}.
+import std.core.Option.{Option}.
+import std.js.String.{Literal}.
+import terlan.angular.ng.{NativeNavigationChange, NativeService}.
 type EventTarget = Literal[Atom["navigation"]] | Literal[Atom["window"]].
 pub invalid(service: NativeService, target: EventTarget, collect: (Option[NativeNavigationChange]) -> Unit): () -> Unit ->
     service.on(target, "change", (event) -> collect(event.data())).
@@ -3288,11 +3286,11 @@ pub invalid(service: NativeService, target: EventTarget, collect: (Option[Native
       command: "check",
       source: `module probe.InvalidTransitionParams.
 
-import type std.js.Number.{JsNumber}.
-import type std.js.Record.{Record}.
-import type std.js.Unknown.{Unknown}.
-import type std.js.String.{Literal}.
-import type terlan.angular.ng.Transition.{Transition}.
+import std.js.Number.{JsNumber}.
+import std.js.Record.{Record}.
+import std.js.Unknown.{Unknown}.
+import std.js.String.{Literal}.
+import terlan.angular.ng.Transition.{Transition}.
 
 type FromParams = {id: JsNumber}.
 type ToParams = {flag: Bool}.
@@ -3319,9 +3317,9 @@ pub invalid_mixed(transition: Transition[Routes, Names], key: FromKey | ToKey): 
       command: "check",
       source: `module probe.InvalidInjectorKey.
 
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{Literal}.
-import type terlan.angular.ng.{HttpService, InjectorService}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{Literal}.
+import terlan.angular.ng.{HttpService, InjectorService}.
 
 type Services = {probeLabel: String}.
 type CustomKey = Literal[Atom["probeLabel"]].
@@ -3337,8 +3335,8 @@ pub invalid(injector: InjectorService[Services], key: CustomKey): JsNumber ->
       name: "InvalidExistingRoute",
       command: "check",
       source: `module probe.InvalidExistingRoute.
-import type std.js.Number.{JsNumber}.
-import type terlan.angular.ng.RouterModule.{RouterModule}.
+import std.js.Number.{JsNumber}.
+import terlan.angular.ng.RouterModule.{RouterModule}.
 type Routes = {terlanOwnRoute: {params: {id: JsNumber}}}.
 pub invalid(app: RouterModule[Routes]): RouterModule[Routes] ->
     app.router({name: "extraRoute", template: ""}).
@@ -3350,10 +3348,10 @@ pub invalid(app: RouterModule[Routes]): RouterModule[Routes] ->
       name: "InvalidRouterResult",
       source: `module probe.InvalidRouterResult.
 import terlan.angular.ng.NgModule.
-import type probe.recipe.PredeclaredRoutes.{PredeclaredRoutes}.
-import type probe.recipe.ProbeForest.{ProbeForest}.
-import type terlan.angular.ng.NgModule.{NgModule}.
-import type terlan.angular.ng.RouterModule.{RouterModule}.
+import probe.recipe.PredeclaredRoutes.{PredeclaredRoutes}.
+import probe.recipe.ProbeForest.{ProbeForest}.
+import terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.RouterModule.{RouterModule}.
 pub invalid(app: NgModule, route: ProbeForest): RouterModule[PredeclaredRoutes] ->
     NgModule.router[ProbeForest, RouterModule[PredeclaredRoutes]](app, route).
 `,
@@ -3364,10 +3362,10 @@ pub invalid(app: NgModule, route: ProbeForest): RouterModule[PredeclaredRoutes] 
       name: "InvalidDynamicRouterDeclaration",
       source: `module probe.InvalidDynamicRouterDeclaration.
 import terlan.angular.ng.NgModule.
-import type probe.recipe.RegisteredRoutes.{RegisteredRoutes}.
-import type probe.recipe.ProbeForest.{ProbeForest}.
-import type terlan.angular.ng.NgModule.{NgModule}.
-import type terlan.angular.ng.RouterModule.{RouterModule}.
+import probe.recipe.RegisteredRoutes.{RegisteredRoutes}.
+import probe.recipe.ProbeForest.{ProbeForest}.
+import terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.RouterModule.{RouterModule}.
 pub invalid(app: NgModule, route: Dynamic): RouterModule[RegisteredRoutes] ->
     NgModule.router[ProbeForest, RouterModule[RegisteredRoutes]](app, route).
 `,
@@ -3379,7 +3377,7 @@ pub invalid(app: NgModule, route: Dynamic): RouterModule[RegisteredRoutes] ->
       source: `module probe.InvalidRouterConfig.
 import std.core.Option.{Some}.
 import ${configMap.module}.
-import type ${configMap.module}.{AngularConfigMap}.
+import ${configMap.module}.{AngularConfigMap}.
 pub invalid(config: AngularConfigMap): Unit -> AngularConfigMap.set_router(config, Some(true)).
 `,
       diagnostic: /InvalidRouterConfig\.terl:5/,
@@ -3389,10 +3387,10 @@ pub invalid(config: AngularConfigMap): Unit -> AngularConfigMap.set_router(confi
       name: "InvalidRouterParamTypes",
       source: `module probe.InvalidRouterParamTypes.
 import std.core.Option.{Some}.
-import type std.js.Record.{Record}.
-import type std.js.String.{JsString}.
+import std.js.Record.{Record}.
+import std.js.String.{JsString}.
 import ${publicRouterConfig.module}.
-import type ${publicRouterConfig.module}.{RouterConfig}.
+import ${publicRouterConfig.module}.{RouterConfig}.
 pub invalid(config: RouterConfig, values: Record[JsString]): Unit -> RouterConfig.set_param_types(config, Some(values)).
 `,
       diagnostic: /InvalidRouterParamTypes\.terl:7/,
@@ -3401,7 +3399,7 @@ pub invalid(config: RouterConfig, values: Record[JsString]): Unit -> RouterConfi
     {
       name: "UnknownProbeRoute",
       source: `module probe.UnknownProbeRoute.
-import type probe.recipe.UnknownProbeRoute.{UnknownProbeRoute}.
+import probe.recipe.UnknownProbeRoute.{UnknownProbeRoute}.
 pub invalid(): UnknownProbeRoute -> true.
 `,
       diagnostic: /UnknownProbeRoute\.terl:3/,
@@ -3410,7 +3408,7 @@ pub invalid(): UnknownProbeRoute -> true.
     {
       name: "InvalidRouteParameter",
       source: `module probe.InvalidRouteParameter.
-import type probe.recipe.ProbeRouteId.{ProbeRouteId}.
+import probe.recipe.ProbeRouteId.{ProbeRouteId}.
 pub invalid(): ProbeRouteId -> true.
 `,
       diagnostic: /InvalidRouteParameter\.terl:3/,
@@ -3419,7 +3417,7 @@ pub invalid(): ProbeRouteId -> true.
     {
       name: "UnbrandedRouteLabel",
       source: `module probe.UnbrandedRouteLabel.
-import type probe.recipe.ProbeRouteLabel.{ProbeRouteLabel}.
+import probe.recipe.ProbeRouteLabel.{ProbeRouteLabel}.
 pub invalid(): ProbeRouteLabel -> "active".
 `,
       diagnostic: /UnbrandedRouteLabel\.terl:3/,
@@ -3428,8 +3426,8 @@ pub invalid(): ProbeRouteLabel -> "active".
     {
       name: "MismatchedRouteBrand",
       source: `module probe.MismatchedRouteBrand.
-import type probe.recipe.OtherProbeLabel.{OtherProbeLabel}.
-import type probe.recipe.ProbeRouteLabel.{ProbeRouteLabel}.
+import probe.recipe.OtherProbeLabel.{OtherProbeLabel}.
+import probe.recipe.ProbeRouteLabel.{ProbeRouteLabel}.
 pub invalid(other: OtherProbeLabel): ProbeRouteLabel -> other.
 `,
       diagnostic: /MismatchedRouteBrand\.terl:4/,
@@ -3439,9 +3437,9 @@ pub invalid(other: OtherProbeLabel): ProbeRouteLabel -> other.
       name: "UnnarrowedChangeValue",
       source: `module probe.UnnarrowedChangeValue.
 import terlan.angular.interfaces.ChangesObject.
-import type std.js.String.{JsString}.
-import type std.js.Unknown.{Unknown}.
-import type terlan.angular.interfaces.ChangesObject.{ChangesObject}.
+import std.js.String.{JsString}.
+import std.js.Unknown.{Unknown}.
+import terlan.angular.interfaces.ChangesObject.{ChangesObject}.
 pub invalid(change: ChangesObject[Unknown]): JsString -> ChangesObject.current_value(change).
 `,
       diagnostic: /UnnarrowedChangeValue\.terl:6/,
@@ -3452,7 +3450,7 @@ pub invalid(change: ChangesObject[Unknown]): JsString -> ChangesObject.current_v
       source: `module probe.MissingTemplateUrl.
 import std.core.Option.{None}.
 import ${componentOptions.module}.
-import type ${componentOptions.module}.{ComponentOptions}.
+import ${componentOptions.module}.{ComponentOptions}.
 pub invalid(): ComponentOptions -> ComponentOptions.from_template_url(None, None, None, None, None, None, None).
 `,
       diagnostic: /MissingTemplateUrl\.terl:5/,
@@ -3464,7 +3462,7 @@ pub invalid(): ComponentOptions -> ComponentOptions.from_template_url(None, None
 import std.core.Option.{None, Some}.
 import std.js.Callable.{from_nullary_function}.
 import ${componentOptions.module}.
-import type ${componentOptions.module}.{ComponentOptions}.
+import ${componentOptions.module}.{ComponentOptions}.
 pub invalid(): ComponentOptions ->
   ComponentOptions.from_template(None, None, None, None, None, Some(from_nullary_function((() -> false))), None).
 `,
@@ -3475,7 +3473,7 @@ pub invalid(): ComponentOptions ->
       name: "InvalidControllerCallback",
       source: `module probe.InvalidControllerCallback.
 import terlan.angular.ng.NgModule.
-import type terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.NgModule.{NgModule}.
 bad_factory(value: Bool): Bool -> value.
 pub invalid(app: NgModule): NgModule ->
   NgModule.controller(app, "invalid", bad_factory).
@@ -3489,8 +3487,8 @@ pub invalid(app: NgModule): NgModule ->
       source: `module probe.InvalidControllerAnnotationToken.
 import std.core.Option.{None}.
 import terlan.angular.interfaces.Controller.
-import type terlan.angular.interfaces.Controller.{Controller}.
-import type terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.interfaces.Controller.{Controller}.
+import terlan.angular.ng.NgModule.{NgModule}.
 
 initialize(): Controller -> Controller.construct(None, None, None, None, None, None).
 pub invalid(app: NgModule): NgModule ->
@@ -3503,9 +3501,9 @@ pub invalid(app: NgModule): NgModule ->
       name: "InvalidModule",
       source: `module probe.InvalidModule.
 import terlan.angular.Runtime.
-import type std.js.Object.{Object as JsObject}.
-import type terlan.angular.ng.Angular.{Angular}.
-import type terlan.angular.ng.InjectorService.{InjectorService}.
+import std.js.Object.{Object as JsObject}.
+import terlan.angular.ng.Angular.{Angular}.
+import terlan.angular.ng.InjectorService.{InjectorService}.
 pub invalid(runtime: Angular): InjectorService[JsObject] -> Runtime.injector(runtime, [true]).
 `,
       diagnostic: /InvalidModule\.terl:6/,
@@ -3515,7 +3513,7 @@ pub invalid(runtime: Angular): InjectorService[JsObject] -> Runtime.injector(run
       name: "InvalidDirectiveFactory",
       source: `module probe.InvalidDirectiveFactory.
 import probe.recipe.RegisterProbeDirective.
-import type terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.NgModule.{NgModule}.
 wrong(): Bool -> true.
 pub invalid(app: NgModule): NgModule -> RegisterProbeDirective.invoke(app, "invalid", wrong).
 `,
@@ -3526,7 +3524,7 @@ pub invalid(app: NgModule): NgModule -> RegisterProbeDirective.invoke(app, "inva
       name: "InvalidProviderFactory",
       source: `module probe.InvalidProviderFactory.
 import terlan.angular.ng.NgModule.
-import type terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.NgModule.{NgModule}.
 pub invalid(app: NgModule): NgModule -> NgModule.provider(app, "invalid", {get: true}).
 `,
       diagnostic: /InvalidProviderFactory\.terl:4/,
@@ -3536,7 +3534,7 @@ pub invalid(app: NgModule): NgModule -> NgModule.provider(app, "invalid", {get: 
       name: "InvalidRouteMapValue",
       source: `module probe.InvalidRouteMapValue.
 import terlan.angular.ng.RouteMap.
-import type terlan.angular.ng.RouteMap.{RouteMap}.
+import terlan.angular.ng.RouteMap.{RouteMap}.
 pub invalid(routes: RouteMap): Unit -> RouteMap.set_string_index(routes, "wrong", true).
 `,
       diagnostic: /InvalidRouteMapValue\.terl:4/,
@@ -3547,9 +3545,9 @@ pub invalid(routes: RouteMap): Unit -> RouteMap.set_string_index(routes, "wrong"
       source: `module probe.InvalidValidatorCallback.
 import std.js.Unknown.
 import terlan.angular.ng.ModelValidators.
-import type std.js.String.{JsString}.
-import type std.js.Unknown.{Unknown}.
-import type terlan.angular.ng.ModelValidators.{ModelValidators}.
+import std.js.String.{JsString}.
+import std.js.Unknown.{Unknown}.
+import terlan.angular.ng.ModelValidators.{ModelValidators}.
 wrong(): Unknown -> Unknown.from_bool(true).
 pub invalid(validators: ModelValidators[JsString, JsString]): Unit ->
     ModelValidators.set_string_index(validators, "invalid", wrong).
@@ -3561,8 +3559,8 @@ pub invalid(validators: ModelValidators[JsString, JsString]): Unit ->
       name: "InvalidIndexKey",
       source: `module probe.InvalidIndexKey.
 import terlan.angular.ng.Scope.
-import type std.js.Unknown.{Unknown}.
-import type terlan.angular.ng.Scope.{Scope}.
+import std.js.Unknown.{Unknown}.
+import terlan.angular.ng.Scope.{Scope}.
 pub invalid(scope: Scope): Unknown -> Scope.get_symbol_index(scope, "not a symbol").
 `,
       diagnostic: /expected:\s+std\.js\.Symbol/,
@@ -3571,7 +3569,7 @@ pub invalid(scope: Scope): Unknown -> Scope.get_symbol_index(scope, "not a symbo
     {
       name: "InvalidHttpMethod",
       source: `module probe.InvalidHttpMethod.
-import type terlan.angular.ng.HttpMethod.{HttpMethod}.
+import terlan.angular.ng.HttpMethod.{HttpMethod}.
 pub invalid(): HttpMethod -> "TRACE".
 `,
       diagnostic: /InvalidHttpMethod\.terl:3/,
@@ -3584,8 +3582,8 @@ pub invalid(): HttpMethod -> "TRACE".
 
 import terlan.angular.ng.StateService.
 
-import type std.core.Option.{Option}.
-import type terlan.angular.ng.StateService.{StateService}.
+import std.core.Option.{Option}.
+import terlan.angular.ng.StateService.{StateService}.
 
 type Routes = {typedDetails: {params: {itemId: String}}}.
 
@@ -3600,8 +3598,8 @@ pub invalid(state: StateService[Routes]): Option[String] ->
       command: "check",
       source: `module probe.MissingOpenRouteParams.
 import terlan.angular.ng.StateService.
-import type std.core.Option.{Option}.
-import type terlan.angular.ng.{StateService}.
+import std.core.Option.{Option}.
+import terlan.angular.ng.{StateService}.
 type Routes = {typedDetails: {params: {itemId: String}}}.
 pub invalid(state: StateService[Routes]): Option[String] ->
     state.href("typedDetails").
@@ -3615,13 +3613,13 @@ pub invalid(state: StateService[Routes]): Option[String] ->
       source: `module probe.MissingOpenRouteParamsWithOptions.
 import std.core.Option.{None, Some}.
 import terlan.angular.ng.StateService.
-import type terlan.angular.ng.{StateService}.
-import type terlan.angular.declarations.types.router.state.interface.HrefOptions.{HrefOptions}.
+import terlan.angular.ng.{StateService}.
+import terlan.angular.declarations.types.router.state.interface.HrefOptions.{HrefOptions}.
 type Routes = {typedDetails: {params: {itemId: String}}}.
 pub invalid(state: StateService[Routes], options: HrefOptions): Option[String] ->
     state.href("typedDetails", None, Some(options)).
 `,
-      diagnostic: /unproven_implication: `href`[^\n]*CheckHref/,
+      diagnostic: /unproven_implication: `href` requires a JavaScript record with no required fields, found #\{itemId: Binary\}/,
       errorCode: "type_error",
     },
     {
@@ -3629,8 +3627,8 @@ pub invalid(state: StateService[Routes], options: HrefOptions): Option[String] -
       command: "check",
       source: `module probe.UnexpectedOpenRouteParams.
 import terlan.angular.ng.StateService.
-import type std.core.Option.{Option}.
-import type terlan.angular.ng.{StateService}.
+import std.core.Option.{Option}.
+import terlan.angular.ng.{StateService}.
 type Routes = {typedHome: {}}.
 pub invalid(state: StateService[Routes]): Option[String] ->
     state.href("typedHome", {unexpected: true}).
@@ -3645,8 +3643,8 @@ pub invalid(state: StateService[Routes]): Option[String] ->
 
 import terlan.angular.ng.StateService.
 
-import type std.core.Option.{Option}.
-import type terlan.angular.ng.StateService.{StateService}.
+import std.core.Option.{Option}.
+import terlan.angular.ng.StateService.{StateService}.
 
 type Routes = {typedDetails: {params: {itemId: String}}}.
 
@@ -3673,8 +3671,8 @@ pub invalid(params: ParamsOf[Routes, Atom["product"]]): String ->
       command: "check",
       source: `module probe.InvalidProjectedRouteWrite.
 import terlan.angular.ng.RoutesOfDefault.
-import type std.js.Number.{JsNumber}.
-import type std.js.Record.{Record}.
+import std.js.Number.{JsNumber}.
+import std.js.Record.{Record}.
 type Tree = {name: Atom["product"], url: Atom["/products/{id:int}"],
     children: {{name: Atom["reviews"], url: Atom["/reviews/{verified:bool}"]}}}.
 type Routes = RoutesOfDefault[Tree].
@@ -3691,7 +3689,7 @@ pub invalid(routes: Routes, key: RouteName, entry: Entry): Unit ->
       command: "check",
       source: `module probe.ReadonlyProjectedRouteParam.
 import terlan.angular.ng.ParamsOf.
-import type probe.recipe.{ProbeReadonlyParams}.
+import probe.recipe.{ProbeReadonlyParams}.
 type Routes = {edit: {params: ProbeReadonlyParams}}.
 pub invalid(params: ParamsOf[Routes, Atom["edit"]]): Unit ->
     ParamsOf.set_string_index[Routes, Atom["edit"], Atom["locked"]](params, "locked", "updated").
@@ -3704,7 +3702,7 @@ pub invalid(params: ParamsOf[Routes, Atom["edit"]]): Unit ->
       command: "check",
       source: `module probe.WidenedReadonlyProjectedRouteParam.
 import terlan.angular.ng.ParamsOf.
-import type probe.recipe.{ProbeReadonlyParams}.
+import probe.recipe.{ProbeReadonlyParams}.
 type Routes = {edit: {params: ProbeReadonlyParams}}.
 type WritableRoutes = {edit: {params: {locked: String, edit: String}}}.
 pub invalid(params: ParamsOf[Routes, Atom["edit"]]): Unit ->
@@ -3718,7 +3716,7 @@ pub invalid(params: ParamsOf[Routes, Atom["edit"]]): Unit ->
       command: "check",
       source: `module probe.ReadonlyProjectedRouteResolve.
 import terlan.angular.ng.ResolvesOf.
-import type probe.recipe.{ProbeReadonlyResolves}.
+import probe.recipe.{ProbeReadonlyResolves}.
 type Routes = {read: {resolves: ProbeReadonlyResolves}}.
 pub invalid(resolves: ResolvesOf[Routes, Atom["read"]], key: String): Unit ->
     ResolvesOf.set_string_index[Routes, Atom["read"], String](resolves, key, "updated").
@@ -3730,7 +3728,7 @@ pub invalid(resolves: ResolvesOf[Routes, Atom["read"]], key: String): Unit ->
       name: "UnknownTransitionRoute",
       command: "check",
       source: `module probe.UnknownTransitionRoute.
-import type terlan.angular.ng.{RouteContract, TransitionRouteContract}.
+import terlan.angular.ng.{RouteContract, TransitionRouteContract}.
 type Routes = {typedHome: RouteContract, typedDetails: RouteContract}.
 pub invalid(target: TransitionRouteContract[Routes]): Unit ->
     target.set_to("typo").
@@ -3742,7 +3740,7 @@ pub invalid(target: TransitionRouteContract[Routes]): Unit ->
       name: "ForeignTransitionRoute",
       command: "check",
       source: `module probe.ForeignTransitionRoute.
-import type terlan.angular.ng.{RouteContract, TransitionRouteContract}.
+import terlan.angular.ng.{RouteContract, TransitionRouteContract}.
 type Routes = {typedHome: RouteContract, typedDetails: RouteContract}.
 type OtherRoutes = {other: RouteContract}.
 pub invalid(target: TransitionRouteContract[Routes], source: TransitionRouteContract[OtherRoutes]): Unit ->
@@ -3757,11 +3755,11 @@ pub invalid(target: TransitionRouteContract[Routes], source: TransitionRouteCont
       source: `module probe.InvalidDefaultRouteReceiver.
 import std.core.Option.{None}.
 import terlan.angular.ng.StateServiceDefault.
-import type terlan.angular.ng.{StateService}.
+import terlan.angular.ng.{StateService}.
 pub invalid(state: StateService[{details: {params: {id: String}}}]): Option[String] ->
     state.href("details", None, None).
 `,
-      diagnostic: /unproven_implication: `href`[^\n]*CheckHref/,
+      diagnostic: /unproven_implication: `href` requires a JavaScript record with no required fields, found #\{id: Binary\}/,
       errorCode: "type_error",
     },
     {
@@ -3770,7 +3768,7 @@ pub invalid(state: StateService[{details: {params: {id: String}}}]): Option[Stri
       source: `module probe.InvalidRouteFallbackName.
 import std.core.Option.{None}.
 import terlan.angular.ng.StateService.
-import type terlan.angular.ng.{StateService}.
+import terlan.angular.ng.{StateService}.
 type Routes = {typedDetails: {params: {itemId: String}}}.
 pub invalid(state: StateService[Routes], name: String): Option[String] ->
     state.href(name, None, None).
@@ -3784,7 +3782,7 @@ pub invalid(state: StateService[Routes], name: String): Option[String] ->
       source: `module probe.InvalidAbstractRouteMapName.
 import std.core.Option.{None}.
 import terlan.angular.ng.StateService.
-import type terlan.angular.ng.{StateService}.
+import terlan.angular.ng.{StateService}.
 pub invalid[RouteMap](state: StateService[RouteMap], name: String): Option[String] ->
     state.href(name, None, None).
 `,
@@ -3797,7 +3795,7 @@ pub invalid[RouteMap](state: StateService[RouteMap], name: String): Option[Strin
       source: `module probe.MissingTypedRouteParams.
 import std.core.Option.{None}.
 import probe.recipe.ProbeTypedState.
-import type probe.recipe.{ProbeTypedState}.
+import probe.recipe.{ProbeTypedState}.
 pub invalid(state: ProbeTypedState): Option[String] ->
     state.href("typedDetails").
 `,
@@ -3808,7 +3806,7 @@ pub invalid(state: ProbeTypedState): Option[String] ->
       name: "UnknownProjectedParamsKey",
       command: "check",
       source: `module probe.UnknownProjectedParamsKey.
-import type terlan.angular.ng.{ParamsOf}.
+import terlan.angular.ng.{ParamsOf}.
 type Routes = {home: {}}.
 type Invalid = ParamsOf[Routes, Atom["home"] | Atom["unknown"]].
 `,
@@ -3819,7 +3817,7 @@ type Invalid = ParamsOf[Routes, Atom["home"] | Atom["unknown"]].
       name: "InvalidProjectedRouteTree",
       command: "check",
       source: `module probe.InvalidProjectedRouteTree.
-import type terlan.angular.ng.{RoutesOfDefault}.
+import terlan.angular.ng.{RoutesOfDefault}.
 type Invalid = RoutesOfDefault[{name: Bool}].
 `,
       diagnostic: /unproven_implication: `RoutesOfDefault` requires [^\n]*name: Bool[^\n]* => std\.js\.TypeScript\.Argument/,
@@ -3829,7 +3827,7 @@ type Invalid = RoutesOfDefault[{name: Bool}].
       name: "InvalidProjectedParamsMap",
       command: "check",
       source: `module probe.InvalidProjectedParamsMap.
-import type terlan.angular.ng.{ParamsOf}.
+import terlan.angular.ng.{ParamsOf}.
 type Invalid = ParamsOf[{home: {params: Bool}}, Atom["home"]].
 `,
       diagnostic: /unproven_implication: `ParamsOf` requires [^\n]*params: Bool[^\n]* => std\.js\.Record/,
@@ -3839,7 +3837,7 @@ type Invalid = ParamsOf[{home: {params: Bool}}, Atom["home"]].
       name: "WrongProjectedParamsPayload",
       command: "check",
       source: `module probe.WrongProjectedParamsPayload.
-import type terlan.angular.ng.{ParamsOf}.
+import terlan.angular.ng.{ParamsOf}.
 type Routes = {details: {params: {itemId: String}}}.
 pub invalid(): ParamsOf[Routes, Atom["details"]] ->
     {itemId: false}.
@@ -3852,7 +3850,7 @@ pub invalid(): ParamsOf[Routes, Atom["details"]] ->
       command: "check",
       source: `module probe.InvalidTypedRouteParam.
 import probe.recipe.ProbeTypedStateTypedDetailsParams.
-import type probe.recipe.{ProbeTypedStateTypedDetailsParams}.
+import probe.recipe.{ProbeTypedStateTypedDetailsParams}.
 pub invalid(): ProbeTypedStateTypedDetailsParams ->
     ProbeTypedStateTypedDetailsParams.construct(true).
 `,
@@ -3881,9 +3879,9 @@ pub invalid(service: ControllerService): Unit ->
 import std.js.Array.{ToArray}.
 import std.js.Array.
 import terlan.angular.tuples.RestTail.
-import type std.js.String.{JsString}.
-import type terlan.angular.interfaces.{Controller, ControllerConstructor}.
-import type terlan.angular.tuples.RestTail.{RestTail}.
+import std.js.String.{JsString}.
+import terlan.angular.interfaces.{Controller, ControllerConstructor}.
+import terlan.angular.tuples.RestTail.{RestTail}.
 pub invalid(): RestTail[JsString, ControllerConstructor[Controller]] ->
     RestTail.pack[JsString, ControllerConstructor[Controller]](
         (["probeLabel"]).to_array(), "not a controller",
@@ -3896,7 +3894,7 @@ pub invalid(): RestTail[JsString, ControllerConstructor[Controller]] ->
       name: "InvalidBooleanLiteral",
       command: "check",
       source: `module probe.InvalidBooleanLiteral.
-import type terlan.angular.literals.{BooleanTrue}.
+import terlan.angular.literals.{BooleanTrue}.
 pub invalid(): BooleanTrue -> false.
 `,
       diagnostic: /expected:.*BooleanTrue[^\n]*\n\s*= found:\s+Bool/,
@@ -3907,19 +3905,19 @@ pub invalid(): BooleanTrue -> false.
       command: "check",
       source: `module probe.InvalidReadonlyDictionaryWrite.
 import terlan.angular.records.ReadonlyDictionary.
-import type terlan.angular.records.{ReadonlyDictionary}.
+import terlan.angular.records.{ReadonlyDictionary}.
 pub invalid(values: ReadonlyDictionary[String]): Unit ->
     values.set_string_index("authorization", "changed").
 `,
-      diagnostic: /field access requires struct receiver, found terlan\.angular\.records\.ReadonlyDictionary/,
+      diagnostic: /no receiver method `set_string_index` in scope or callable field on terlan\.angular\.records\.ReadonlyDictionary/,
       errorCode: "type_error",
     },
     {
       name: "InvalidReadonlyWorkflowData",
       command: "check",
       source: `module probe.InvalidReadonlyWorkflowData.
-import type probe.recipe.{ProbeOptionalWorkflowDataContext, ProbeWorkflowExecuteContext}.
-import type std.core.Option.{Option}.
+import probe.recipe.{ProbeOptionalWorkflowDataContext, ProbeWorkflowExecuteContext}.
+import std.core.Option.{Option}.
 pub unknown_key(context: ProbeWorkflowExecuteContext): String ->
     context.data().get("misspelled").
 pub unknown_optional_key(context: ProbeOptionalWorkflowDataContext): Option[Bool] ->
@@ -3927,24 +3925,24 @@ pub unknown_optional_key(context: ProbeOptionalWorkflowDataContext): Option[Bool
 pub write(context: ProbeWorkflowExecuteContext): Unit ->
     context.data().put("label", "changed").
 `,
-      diagnostic: /no receiver method `get`[\s\S]*no receiver method `get_optional`[\s\S]*no receiver method `put`/,
+      diagnostic: /unproven record key: `get` cannot use misspelled as a key of #\{label: Binary\}[\s\S]*unproven record key: `get_optional` cannot use misspelled as a key[\s\S]*no receiver method `put` \/ 2 for std\.js\.ReadonlyRecord/,
       errorCode: "type_error",
     },
     {
       name: "InvalidAriaConfigKey",
       command: "check",
       source: `module probe.InvalidAriaConfigKey.
-import type terlan.angular.ng.{AriaService}.
+import terlan.angular.ng.{AriaService}.
 pub invalid(service: AriaService): Bool ->
     service.config("ariaHiddne").
 `,
-      diagnostic: /no receiver method `config` \/ 1/,
+      diagnostic: /unproven record key: `config` cannot use ariaHiddne as a key of [^\n]*\.AriaConfig/,
       errorCode: "type_error",
     },
     {
       name: "InvalidSwapMode",
       source: `module probe.InvalidSwapMode.
-import type terlan.angular.ng.{SwapMode}.
+import terlan.angular.ng.{SwapMode}.
 pub invalid(): SwapMode -> "unsupported-swap".
 `,
       diagnostic: /InvalidSwapMode\.terl:3/,
@@ -3957,10 +3955,10 @@ pub invalid(): SwapMode -> "unsupported-swap".
 import std.core.Option.{None, Some}.
 import std.js.Unknown.
 import terlan.angular.ng.LinkFn.
-import type std.js.Array.{Array}.
-import type std.js.Dom.{ChildNode, Element, Node}.
-import type terlan.angular.ng.LinkFn.{LinkFn}.
-import type terlan.angular.ng.Scope.{Scope}.
+import std.js.Array.{Array}.
+import std.js.Dom.{ChildNode, Element, Node}.
+import terlan.angular.ng.LinkFn.{LinkFn}.
+import terlan.angular.ng.Scope.{Scope}.
 pub invalid(link: LinkFn, scope: Scope): Array[Node] | ChildNode | Element | Node ->
     LinkFn.call(link, scope, Some((clone: Bool, linked_scope: Bool) -> Unknown.from_bool(true)), None).
 `,
@@ -3974,7 +3972,7 @@ pub invalid(link: LinkFn, scope: Scope): Array[Node] | ChildNode | Element | Nod
 
 import std.core.Option.{None}.
 import terlan.angular.ng.WorkerModelMessage.
-import type terlan.angular.ng.WorkerModelMessage.{WorkerModelMessage}.
+import terlan.angular.ng.WorkerModelMessage.{WorkerModelMessage}.
 
 pub invalid(): WorkerModelMessage[Bool] ->
     WorkerModelMessage.from_type_angular_ts_worker_model_snapshot("worker-state", true, None).
@@ -3989,8 +3987,8 @@ pub invalid(): WorkerModelMessage[Bool] ->
 import std.core.Option.{None, Some}.
 import std.js.Number.
 import terlan.angular.ng.WorkerConfig.
-import type std.js.Unknown.{Unknown}.
-import type terlan.angular.ng.WorkerConfig.{WorkerConfig}.
+import std.js.Unknown.{Unknown}.
+import terlan.angular.ng.WorkerConfig.{WorkerConfig}.
 pub invalid(): WorkerConfig[Unknown] ->
     WorkerConfig.from_restart_false[Unknown](None, None, None, None, Some(Number.from_float(5.0))).
 `,
@@ -4002,9 +4000,9 @@ pub invalid(): WorkerConfig[Unknown] ->
       target: "js.browser",
       source: `module probe.InvalidClickEvent.
 import probe.recipe.ProbeButtonProperties.
-import type probe.recipe.ProbeButtonProperties.{ProbeButtonProperties}.
-import type std.js.Dom.{KeyboardEvent}.
-import type std.js.Unknown.{Unknown}.
+import probe.recipe.ProbeButtonProperties.{ProbeButtonProperties}.
+import std.js.Dom.{KeyboardEvent}.
+import std.js.Unknown.{Unknown}.
 pub invalid(listener: (KeyboardEvent) -> Unknown): ProbeButtonProperties ->
     ProbeButtonProperties.with_onclick(listener).
 `,
@@ -4016,7 +4014,7 @@ pub invalid(listener: (KeyboardEvent) -> Unknown): ProbeButtonProperties ->
       target: "js.browser",
       source: `module probe.InvalidAttributeValue.
 import terlan.angular.ProgrammaticViewAttributes.
-import type terlan.angular.ProgrammaticViewAttributes.{ProgrammaticViewAttributes}.
+import terlan.angular.ProgrammaticViewAttributes.{ProgrammaticViewAttributes}.
 pub invalid(): ProgrammaticViewAttributes ->
     ProgrammaticViewAttributes.from_entries([{"data-state", (value: Bool) -> value}]).
 `,
@@ -4028,7 +4026,7 @@ pub invalid(): ProgrammaticViewAttributes ->
       target: "js.browser",
       source: `module probe.InvalidDomPropertyValue.
 import probe.recipe.ProbeConcreteButtonProperties.
-import type probe.recipe.ProbeConcreteButtonProperties.{ProbeConcreteButtonProperties}.
+import probe.recipe.ProbeConcreteButtonProperties.{ProbeConcreteButtonProperties}.
 pub invalid(): ProbeConcreteButtonProperties ->
     ProbeConcreteButtonProperties.with_disabled("disabled").
 `,
@@ -4041,7 +4039,7 @@ pub invalid(): ProbeConcreteButtonProperties ->
       source: `module probe.InvalidDomNumericLiteral.
 import terlan.angular.literals.Number2.
 import terlan.angular.ng.ProgrammaticViewProperties.
-import type terlan.angular.ng.ProgrammaticViewProperties.{ProgrammaticViewProperties}.
+import terlan.angular.ng.ProgrammaticViewProperties.{ProgrammaticViewProperties}.
 pub invalid(): ProgrammaticViewProperties ->
     ProgrammaticViewProperties.with_element_node(Number2.value()).
 `,
@@ -4053,8 +4051,8 @@ pub invalid(): ProgrammaticViewProperties ->
       target: "js.browser",
       source: `module probe.InvalidTemplateIndexValue.
 import terlan.angular.ng.ProgrammaticViewProperties.
-import type terlan.angular.ng.ProgrammaticViewProperties.{ProgrammaticViewProperties}.
-import type std.js.Dom.{HTMLElement}.
+import terlan.angular.ng.ProgrammaticViewProperties.{ProgrammaticViewProperties}.
+import std.js.Dom.{HTMLElement}.
 pub invalid(properties: ProgrammaticViewProperties, element: HTMLElement): Unit ->
     ProgrammaticViewProperties.set_data_index(properties, "state", element).
 `,
@@ -4069,9 +4067,9 @@ pub invalid(properties: ProgrammaticViewProperties, element: HTMLElement): Unit 
 import std.core.Option.{None}.
 import std.js.Array.
 import terlan.angular.ng.{Angular, ProgrammaticViewTag, ProgrammaticViewTags}.
-import type std.js.Dom.{SVGCircleElement}.
-import type terlan.angular.interfaces.ProgrammaticViewChild.{ProgrammaticViewChild}.
-import type terlan.angular.ng.Angular.{Angular}.
+import std.js.Dom.{SVGCircleElement}.
+import terlan.angular.interfaces.ProgrammaticViewChild.{ProgrammaticViewChild}.
+import terlan.angular.ng.Angular.{Angular}.
 pub invalid(runtime: Angular): SVGCircleElement ->
     runtime.tags().div_().call(None, Array.as_readonly(Array[ProgrammaticViewChild]())).
 `,
@@ -4084,7 +4082,7 @@ pub invalid(runtime: Angular): SVGCircleElement ->
       source: `module probe.InvalidWasmSource.
 import std.core.Option.{None}.
 import terlan.angular.ng.WasmLoadOptions.
-import type terlan.angular.ng.WasmLoadOptions.{WasmLoadOptions}.
+import terlan.angular.ng.WasmLoadOptions.{WasmLoadOptions}.
 pub invalid(): WasmLoadOptions ->
     WasmLoadOptions.construct(true, None, None, None).
 `,
@@ -4096,7 +4094,7 @@ pub invalid(): WasmLoadOptions ->
       target: "js.browser",
       source: `module probe.InvalidWasmImportValue.
 import std.js.Record.
-import type std.js.Dom.WebAssembly.{ImportValue, ModuleImports}.
+import std.js.Dom.WebAssembly.{ImportValue, ModuleImports}.
 pub invalid(): ModuleImports ->
     Record.from_entries[ImportValue]([{"bias", true}]).
 `,
@@ -4107,12 +4105,12 @@ pub invalid(): ModuleImports ->
       name: "InvalidLookupResult",
       source: `module probe.InvalidLookupResult.
 import terlan.angular.ng.InjectorService.
-import type std.js.Object.{Object as JsObject}.
-import type terlan.angular.ng.InjectorService.{InjectorService}.
+import std.js.Object.{Object as JsObject}.
+import terlan.angular.ng.InjectorService.{InjectorService}.
 pub invalid(injector: InjectorService[JsObject]): Bool ->
     InjectorService.get_sse(injector).
 `,
-      diagnostic: /found:\s+\([^\n]*\.SseConfig \| std\.js\.Undefined\) -> \S+\.SseConnection/,
+      diagnostic: /found:\s+\(Binary, std\.js\.Undefined \| \S+\.SseConfig\) -> \S+\.SseConnection/,
       errorCode: "type_mismatch",
     },
     {
@@ -4121,8 +4119,8 @@ pub invalid(injector: InjectorService[JsObject]): Bool ->
 
 import std.js.Array.
 import terlan.angular.interfaces.AnnotatedFactory.
-import type std.js.String.{JsString}.
-import type terlan.angular.interfaces.AnnotatedFactory.{AnnotatedFactory}.
+import std.js.String.{JsString}.
+import terlan.angular.interfaces.AnnotatedFactory.{AnnotatedFactory}.
 pub invalid(): AnnotatedFactory[Bool] -> AnnotatedFactory.pack(Array[JsString](), true).
 `,
       diagnostic: /expected checked JavaScript callable/,
@@ -4134,8 +4132,8 @@ pub invalid(): AnnotatedFactory[Bool] -> AnnotatedFactory.pack(Array[JsString]()
 
 import std.js.Array.
 import terlan.angular.interfaces.AnnotatedFactory.
-import type std.js.String.{JsString}.
-import type terlan.angular.interfaces.AnnotatedFactory.{AnnotatedFactory}.
+import std.js.String.{JsString}.
+import terlan.angular.interfaces.AnnotatedFactory.{AnnotatedFactory}.
 pub invalid(factory: Dynamic): AnnotatedFactory[() -> Bool] ->
     AnnotatedFactory.pack[() -> Bool](Array[JsString](), factory).
 `,
@@ -4289,7 +4287,7 @@ import {
   default_by_name, default_for_mixed_keys, default_slot_state, explicit_dictionary_workflow,
   explicit_optional_workflow, explicit_widened_workflow, explicit_workflow_from_key,
   incomplete_workflow, migrate_workflow, optional_workflow_slot, qualified_optional_workflow,
-  qualified_widened_workflow, selected_optional_workflow, structural_workflow,
+  qualified_widened_workflow, optional_workflow_from_key, structural_workflow,
   structural_workflow_with_callback, structural_workflow_with_command, structural_workflow_with_data,
 } from '/compiled/js/modules/probe/WorkflowSupervisorDefaults.js';
 import { as_number as retry_number, call_retries, call_with_error, call_with_undefined, connect as connect_transport, from_callback as callback_retry_delay, from_number as numeric_retry_delay, read_delay } from '/compiled/js/modules/probe/WebTransportRetry.js';
@@ -5354,7 +5352,7 @@ const optionalSupervisor = supervisorFactory({
 });
 const workflowFromOptionalSlot = optional_workflow_slot(optionalSupervisor);
 let selectedWorkflowKeyReads = 0;
-const selectedWorkflowFromSlot = selected_optional_workflow(optionalSupervisor, () => {
+const selectedWorkflowFromSlot = optional_workflow_from_key(optionalSupervisor, () => {
   selectedWorkflowKeyReads++;
   return 'entry';
 });
@@ -7405,7 +7403,7 @@ for (const [name, browserType] of Object.entries({
 }
 
 test("the compiler rejects invalid AngularTS binding calls", async (t) => {
-  for (const { name, command = "build", target = "js.shared", source, diagnostic, errorCode } of buildInvalidCases()) {
+  for (const { name, command = "build", target = "js.browser", source, diagnostic, errorCode } of buildInvalidCases()) {
     await t.test(name, () => {
       const invalid = path.join(consumer, `${name}.terl`);
       writeFileSync(invalid, source);

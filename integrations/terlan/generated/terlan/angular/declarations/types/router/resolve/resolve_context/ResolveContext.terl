@@ -1,8 +1,19 @@
+import std.core.{Option, Unit}.
+import std.js.String.{JsString}.
+import std.js.{Array, Promise}.
+import terlan.angular.declarations.types.router.path.path_node.{PathNode}.
+import terlan.angular.declarations.types.router.resolve.interface.{ResolvableLiteral, ResolvableToken}.
+import terlan.angular.declarations.types.router.resolve.resolvable.{Resolvable}.
+import terlan.angular.declarations.types.router.resolve.resolve_context.{ResolvedToken}.
+import terlan.angular.declarations.types.router.state.interface.{RouteMap}.
+import terlan.angular.declarations.types.router.state.state_object.{StateObject}.
+import terlan.angular.declarations.types.router.transition.transition.{Transition}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,17 +23,6 @@
  */
 module terlan.angular.declarations.types.router.resolve.resolve_context.ResolveContext.
 
-import type std.core.{Option, Unit}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Promise}.
-import type terlan.angular.declarations.types.router.path.path_node.{PathNode}.
-import type terlan.angular.declarations.types.router.resolve.interface.{ResolvableLiteral, ResolvableToken}.
-import type terlan.angular.declarations.types.router.resolve.resolvable.{Resolvable}.
-import type terlan.angular.declarations.types.router.resolve.resolve_context.{ResolvedToken}.
-import type terlan.angular.declarations.types.router.state.interface.{RouteMap}.
-import type terlan.angular.declarations.types.router.state.state_object.{StateObject}.
-import type terlan.angular.declarations.types.router.transition.transition.{Transition}.
-
 /**
  * Provides resolve lookup and execution helpers for a specific transition path.
  */
@@ -31,46 +31,47 @@ pub opaque type ResolveContext.
 /**
  * Returns the unique tokens available from all resolvables in this path.
  */
-pub (receiver: ResolveContext) get_tokens(): Array[ResolvableToken] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ResolveContext) get_tokens(): Array[ResolvableToken].
 
 /**
  * Returns the most local resolvable registered for the specified token.
  */
-pub (receiver: ResolveContext) get_resolvable(token: ResolvableToken): Option[Resolvable] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ResolveContext) get_resolvable(token: ResolvableToken): Option[Resolvable].
 
 /**
  * Adds or replaces resolvables for a specific state in this path.
  */
+@compiler.intrinsic
 pub (receiver: ResolveContext) add_resolvables(
     new_resolvables: Array[ResolvableLiteral | Resolvable],
     state: StateObject,
-): Unit ->
-    native.
+): Unit.
 
 /**
  * Resolves the path's resolvables.
  */
+@compiler.intrinsic
 pub (receiver: ResolveContext) resolve_path(
     eager_only: Option[Bool],
     trans: Transition[RouteMap, {from: JsString, to: JsString}],
-): Promise[Array[ResolvedToken]] ->
-    native.
+): Promise[Array[ResolvedToken]].
 
 /**
  * Finds the path node that owns the provided resolvable.
  */
-pub (receiver: ResolveContext) find_node(resolvable: Resolvable): Option[PathNode] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ResolveContext) find_node(resolvable: Resolvable): Option[PathNode].
 
 /**
  * Resolves the dependency tokens required by a resolvable from either
  * the current path or the injector fallback.
  */
-pub (receiver: ResolveContext) get_dependencies(resolvable: Resolvable): Array[Resolvable] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ResolveContext) get_dependencies(resolvable: Resolvable): Array[Resolvable].
 
+@compiler.intrinsic
 pub with_members[BindingTarget](
     binding_target: BindingTarget,
     get_tokens: () -> Array[ResolvableToken],
@@ -79,5 +80,4 @@ pub with_members[BindingTarget](
     resolve_path: (Option[Bool], Transition[RouteMap, {from: JsString, to: JsString}]) -> Promise[Array[ResolvedToken]],
     find_node: (Resolvable) -> Option[PathNode],
     get_dependencies: (Resolvable) -> Array[Resolvable],
-): BindingTarget ->
-    native.
+): BindingTarget.

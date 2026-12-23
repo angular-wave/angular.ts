@@ -1,8 +1,12 @@
+import std.js.Record.{ReadonlyField}.
+import std.js.{Undefined}.
+import terlan.angular.declarations.types.runtime.native_capability_contracts.{NativeNavigationRouteParameters, NativeNavigationRouteResult}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,29 +16,25 @@
  */
 module terlan.angular.records.NativeCapabilityMethodMapNavigation.
 
-import type std.js.Record.{ReadonlyField}.
-import type std.js.{Undefined}.
-import type terlan.angular.declarations.types.runtime.native_capability_contracts.{NativeNavigationRouteParameters, NativeNavigationRouteResult}.
-
 pub opaque type NativeCapabilityMethodMapNavigation.
 
-pub (receiver: NativeCapabilityMethodMapNavigation) status(): {parameters: ReadonlyField[Undefined], result: ReadonlyField[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeNavigationStatus]} ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityMethodMapNavigation) status(): {parameters: ReadonlyField[Undefined], result: ReadonlyField[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeNavigationStatus]}.
 
-pub (receiver: NativeCapabilityMethodMapNavigation) push(): {parameters: ReadonlyField[NativeNavigationRouteParameters], result: ReadonlyField[NativeNavigationRouteResult]} ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityMethodMapNavigation) push(): {parameters: ReadonlyField[NativeNavigationRouteParameters], result: ReadonlyField[NativeNavigationRouteResult]}.
 
-pub (receiver: NativeCapabilityMethodMapNavigation) replace(): {parameters: ReadonlyField[NativeNavigationRouteParameters], result: ReadonlyField[NativeNavigationRouteResult]} ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityMethodMapNavigation) replace(): {parameters: ReadonlyField[NativeNavigationRouteParameters], result: ReadonlyField[NativeNavigationRouteResult]}.
 
-pub (receiver: NativeCapabilityMethodMapNavigation) pop(): {parameters: ReadonlyField[Undefined], result: ReadonlyField[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeNavigationPopResult]} ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityMethodMapNavigation) pop(): {parameters: ReadonlyField[Undefined], result: ReadonlyField[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeNavigationPopResult]}.
 
-pub (receiver: NativeCapabilityMethodMapNavigation) modal(): {parameters: ReadonlyField[NativeNavigationRouteParameters], result: ReadonlyField[NativeNavigationRouteResult]} ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityMethodMapNavigation) modal(): {parameters: ReadonlyField[NativeNavigationRouteParameters], result: ReadonlyField[NativeNavigationRouteResult]}.
 
-pub (receiver: NativeCapabilityMethodMapNavigation) deep_link(): {parameters: ReadonlyField[NativeNavigationRouteParameters], result: ReadonlyField[NativeNavigationRouteResult]} ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityMethodMapNavigation) deep_link(): {parameters: ReadonlyField[NativeNavigationRouteParameters], result: ReadonlyField[NativeNavigationRouteResult]}.
 
-pub (receiver: NativeCapabilityMethodMapNavigation) external(): {parameters: ReadonlyField[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeIntentParameters], result: ReadonlyField[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeOpenResult]} ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityMethodMapNavigation) external(): {parameters: ReadonlyField[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeIntentParameters], result: ReadonlyField[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeOpenResult]}.

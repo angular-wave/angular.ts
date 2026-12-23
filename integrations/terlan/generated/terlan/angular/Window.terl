@@ -1,8 +1,10 @@
+import terlan.angular.declarations.types.angular.{Angular}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,15 +14,13 @@
  */
 module terlan.angular.Window.
 
-import type terlan.angular.declarations.types.angular.{Angular}.
-
 pub opaque type Window.
 
-pub (receiver: Window) angular(): Angular ->
-    native.
+@compiler.intrinsic
+pub (receiver: Window) angular(): Angular.
 
-pub construct(angular: Angular): Window ->
-    native.
+@compiler.intrinsic
+pub construct(angular: Angular): Window.
 
-pub (receiver: Window) set_angular(value: Angular): std.core.Unit.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: Window) set_angular(value: Angular): std.core.Unit.Unit.

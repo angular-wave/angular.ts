@@ -11,37 +11,37 @@ import std.js.Dom.{RequestCredentials, ServiceWorkerUpdateViaCache, WorkerType}.
 import terlan.angular.ng.{DirectiveFactoryFn, DirectivePrePost, InjectorService, LinkFn, NgModule, ParseService, RouterModule, Scope, ServiceWorkerConfig, WorkerConfig}.
 import terlan.angular.ng.{WasmLoadOptions, WasmResource}.
 
-import type probe.recipe.ProbeDirectiveChoice.{ProbeDirectiveChoice}.
-import type probe.recipe.ProbeDirectiveLink.{ProbeDirectiveLink}.
-import type probe.recipe.ProbeDirectiveObject.{ProbeDirectiveObject}.
-import type probe.recipe.ProbeWasmAbiExports.{ProbeWasmAbiExports}.
-import type std.js.{ArrayBuffer}.
-import type std.js.Array.{Array}.
-import type std.js.Callable.{NeverArguments, VariadicFunction}.
-import type std.js.Dom.{ChildNode, DocumentFragment, Element, HTMLElement, MessageEvent, Node, NodeList}.
-import type std.js.Dom.WebAssembly.{Exports, Imports, ImportValue, Instance, Module, ModuleImports}.
-import type std.js.Null.{Null}.
-import type std.js.Object.{Object as JsObject}.
-import type std.js.Promise.{Promise}.
-import type std.js.String.{JsString}.
-import type std.js.Undefined.{Undefined}.
-import type std.js.Unknown.{Unknown}.
-import type terlan.angular.ng.Directive.{Directive}.
-import type terlan.angular.ng.DirectiveFactoryFn.{DirectiveFactoryFn}.
-import type terlan.angular.ng.DirectiveLinkFn.{DirectiveLinkFn}.
-import type terlan.angular.ng.DirectivePrePost.{DirectivePrePost}.
-import type terlan.angular.ng.InjectorService.{InjectorService}.
-import type terlan.angular.ng.Model.{Model}.
-import type terlan.angular.ng.NgModule.{NgModule}.
-import type terlan.angular.ng.RouterModule.{RouterModule}.
-import type terlan.angular.ng.Scope.{Scope}.
-import type terlan.angular.ng.WasmBinding.{WasmBinding}.
-import type terlan.angular.ng.WasmResource.{WasmResource}.
-import type terlan.angular.ng.WasmService.{WasmService}.
-import type terlan.angular.ng.WasmSource.{WasmSource}.
-import type terlan.angular.ng.WorkerConfig.{WorkerConfig}.
-import type terlan.angular.ng.WorkerHandle.{WorkerHandle}.
-import type terlan.angular.ng.WorkerService.{WorkerService}.
+import probe.recipe.ProbeDirectiveChoice.{ProbeDirectiveChoice}.
+import probe.recipe.ProbeDirectiveLink.{ProbeDirectiveLink}.
+import probe.recipe.ProbeDirectiveObject.{ProbeDirectiveObject}.
+import probe.recipe.ProbeWasmAbiExports.{ProbeWasmAbiExports}.
+import std.js.{ArrayBuffer}.
+import std.js.Array.{Array}.
+import std.js.Callable.{NeverArguments, VariadicFunction}.
+import std.js.Dom.{ChildNode, DocumentFragment, Element, HTMLElement, MessageEvent, Node, NodeList}.
+import std.js.Dom.WebAssembly.{Exports, Imports, ImportValue, Instance, Module, ModuleImports}.
+import std.js.Null.{Null}.
+import std.js.Object.{Object as JsObject}.
+import std.js.Promise.{Promise}.
+import std.js.String.{JsString}.
+import std.js.Undefined.{Undefined}.
+import std.js.Unknown.{Unknown}.
+import terlan.angular.ng.Directive.{Directive}.
+import terlan.angular.ng.DirectiveFactoryFn.{DirectiveFactoryFn}.
+import terlan.angular.ng.DirectiveLinkFn.{DirectiveLinkFn}.
+import terlan.angular.ng.DirectivePrePost.{DirectivePrePost}.
+import terlan.angular.ng.InjectorService.{InjectorService}.
+import terlan.angular.ng.Model.{Model}.
+import terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.RouterModule.{RouterModule}.
+import terlan.angular.ng.Scope.{Scope}.
+import terlan.angular.ng.WasmBinding.{WasmBinding}.
+import terlan.angular.ng.WasmResource.{WasmResource}.
+import terlan.angular.ng.WasmService.{WasmService}.
+import terlan.angular.ng.WasmSource.{WasmSource}.
+import terlan.angular.ng.WorkerConfig.{WorkerConfig}.
+import terlan.angular.ng.WorkerHandle.{WorkerHandle}.
+import terlan.angular.ng.WorkerService.{WorkerService}.
 
 pub register_probe_directives(app: NgModule): NgModule ->
     app.directive("terlanLinkProbe", () -> note_probe_link);

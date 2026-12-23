@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -18,17 +18,17 @@ pub type ServiceWorkerMessageEvent[TData] =
 /**
  * Message payload from the native service worker event.
  */
-pub (receiver: ServiceWorkerMessageEvent[TData]) data(): TData ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerMessageEvent[TData]) data(): TData.
 
 /**
  * Native event for callers that need browser-specific fields.
  */
-pub (receiver: ServiceWorkerMessageEvent[TData]) event(): std.js.Dom.MessageEvent[TData] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerMessageEvent[TData]) event(): std.js.Dom.MessageEvent[TData].
 
 /**
  * Native source that sent the message, when supplied by the browser.
  */
-pub (receiver: ServiceWorkerMessageEvent[TData]) source(): std.core.Option[std.js.Dom.MessageEventSource | std.js.Dom.ServiceWorker] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerMessageEvent[TData]) source(): std.core.Option[std.js.Dom.MessageEventSource | std.js.Dom.ServiceWorker].

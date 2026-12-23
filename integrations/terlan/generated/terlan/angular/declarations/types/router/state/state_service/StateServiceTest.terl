@@ -1,8 +1,18 @@
+import std.core.{Option, Unit}.
+import std.js.Record.{FieldType, NoRequiredFields, RawValue, RecordPropertyType, StringKey, StringKeyed}.
+import std.js.String.{JsString}.
+import std.js.{Promise}.
+import terlan.angular.declarations.types.router.params.interface.{RawParams}.
+import terlan.angular.declarations.types.router.state.interface.{HrefOptions, StateDeclaration, StateOrName, TransitionPromise}.
+import terlan.angular.declarations.types.router.state.state_service.StateService.
+import terlan.angular.declarations.types.router.state.target_state.{TargetState}.
+import terlan.angular.declarations.types.router.transition.interface.{TransitionOptions}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -12,44 +22,34 @@
  */
 module terlan.angular.declarations.types.router.state.state_service.StateServiceTest.
 
-import type std.core.{Option, Unit}.
-import type std.js.Record.{FieldType, NoRequiredFields, RawValue, RecordPropertyType, StringKey, StringKeyed}.
-import type std.js.String.{JsString}.
-import type std.js.{Promise}.
-import type terlan.angular.declarations.types.router.params.interface.{RawParams}.
-import type terlan.angular.declarations.types.router.state.interface.{HrefOptions, StateDeclaration, StateOrName, TransitionPromise}.
-import type terlan.angular.declarations.types.router.state.state_service.StateService.
-import type terlan.angular.declarations.types.router.state.target_state.{TargetState}.
-import type terlan.angular.declarations.types.router.transition.interface.{TransitionOptions}.
-
 pub params_typechecks[TRouteMap](receiver: StateService[TRouteMap]): RawParams ->
     receiver.params().
 
 pub current_typechecks[TRouteMap](receiver: StateService[TRouteMap]): Option[StateDeclaration] ->
     receiver.current().
 
-pub go_typechecks[TRouteMap, TRouteName, TEntry, TValue](
+pub go_typechecks[TRouteMap: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TRouteName, TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue]](
     receiver: StateService[TRouteMap],
     to: TRouteName,
     params: TValue,
     options: Option[TransitionOptions],
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue]]: TransitionPromise ->
+): TransitionPromise ->
     receiver.go(to, params, options).
 
-pub prefetch_typechecks[TRouteMap, TRouteName, TEntry, TValue](
+pub prefetch_typechecks[TRouteMap: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TRouteName, TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue]](
     receiver: StateService[TRouteMap],
     state_or_name: TRouteName,
     params: TValue,
     options: Option[TransitionOptions],
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue]]: Promise[Unit] ->
+): Promise[Unit] ->
     receiver.prefetch(state_or_name, params, options).
 
-pub href_typechecks[TRouteMap, TRouteName, TEntry, TValue](
+pub href_typechecks[TRouteMap: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TRouteName, TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue]](
     receiver: StateService[TRouteMap],
     state_or_name: TRouteName,
     params: TValue,
     options: Option[HrefOptions],
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue]]: Option[JsString] ->
+): Option[JsString] ->
     receiver.href(state_or_name, params, options).
 
 pub target__typechecks[TRouteMap](
@@ -104,67 +104,67 @@ pub href_overload_2_typechecks[TRouteMap, TArgument => std.js.TypeScript.Argumen
 ): Option[JsString] ->
     receiver.href_overload_2(state_or_name, params, options).
 
-pub go_overload_3_typechecks[TRouteMap, TRouteName, TEntry, TValue](
+pub go_overload_3_typechecks[TRouteMap: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TRouteName, TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](
     receiver: StateService[TRouteMap],
     to: TRouteName,
     params: Option[TValue],
     options: Option[TransitionOptions],
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue], NoRequiredFields[TValue]]: TransitionPromise ->
+): TransitionPromise ->
     receiver.go_overload_3(to, params, options).
 
-pub prefetch_overload_3_typechecks[TRouteMap, TRouteName, TEntry, TValue](
+pub prefetch_overload_3_typechecks[TRouteMap: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TRouteName, TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](
     receiver: StateService[TRouteMap],
     state_or_name: TRouteName,
     params: Option[TValue],
     options: Option[TransitionOptions],
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue], NoRequiredFields[TValue]]: Promise[Unit] ->
+): Promise[Unit] ->
     receiver.prefetch_overload_3(state_or_name, params, options).
 
-pub href_overload_3_typechecks[TRouteMap, TRouteName, TEntry, TValue](
+pub href_overload_3_typechecks[TRouteMap: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TRouteName, TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](
     receiver: StateService[TRouteMap],
     state_or_name: TRouteName,
     params: Option[TValue],
     options: Option[HrefOptions],
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue], NoRequiredFields[TValue]]: Option[JsString] ->
+): Option[JsString] ->
     receiver.href_overload_3(state_or_name, params, options).
 
-pub go_without_options_typechecks[TRouteMap, TRouteName, TEntry, TValue](
+pub go_without_options_typechecks[TRouteMap: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TRouteName, TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue]](
     receiver: StateService[TRouteMap],
     to: TRouteName,
     params: TValue,
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue]]: TransitionPromise ->
+): TransitionPromise ->
     receiver.go_without_options(to, params).
 
-pub go_without_params_and_options_typechecks[TRouteMap, TRouteName, TEntry, TValue](
+pub go_without_params_and_options_typechecks[TRouteMap: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TRouteName, TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](
     receiver: StateService[TRouteMap],
     to: TRouteName,
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue], NoRequiredFields[TValue]]: TransitionPromise ->
+): TransitionPromise ->
     receiver.go_without_params_and_options(to).
 
-pub prefetch_without_options_typechecks[TRouteMap, TRouteName, TEntry, TValue](
+pub prefetch_without_options_typechecks[TRouteMap: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TRouteName, TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue]](
     receiver: StateService[TRouteMap],
     state_or_name: TRouteName,
     params: TValue,
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue]]: Promise[Unit] ->
+): Promise[Unit] ->
     receiver.prefetch_without_options(state_or_name, params).
 
-pub prefetch_without_params_and_options_typechecks[TRouteMap, TRouteName, TEntry, TValue](
+pub prefetch_without_params_and_options_typechecks[TRouteMap: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TRouteName, TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](
     receiver: StateService[TRouteMap],
     state_or_name: TRouteName,
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue], NoRequiredFields[TValue]]: Promise[Unit] ->
+): Promise[Unit] ->
     receiver.prefetch_without_params_and_options(state_or_name).
 
-pub href_without_options_typechecks[TRouteMap, TRouteName, TEntry, TValue](
+pub href_without_options_typechecks[TRouteMap: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TRouteName, TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue]](
     receiver: StateService[TRouteMap],
     state_or_name: TRouteName,
     params: TValue,
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue]]: Option[JsString] ->
+): Option[JsString] ->
     receiver.href_without_options(state_or_name, params).
 
-pub href_without_params_and_options_typechecks[TRouteMap, TRouteName, TEntry, TValue](
+pub href_without_params_and_options_typechecks[TRouteMap: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TRouteName, TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](
     receiver: StateService[TRouteMap],
     state_or_name: TRouteName,
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue], NoRequiredFields[TValue]]: Option[JsString] ->
+): Option[JsString] ->
     receiver.href_without_params_and_options(state_or_name).
 
 pub target__without_options_typechecks[TRouteMap](
@@ -238,23 +238,23 @@ pub href_overload_2_without_params_and_options_typechecks[TRouteMap, TArgument =
 ): Option[JsString] ->
     receiver.href_overload_2_without_params_and_options(state_or_name).
 
-pub go_overload_3_without_options_typechecks[TRouteMap, TRouteName, TEntry, TValue](
+pub go_overload_3_without_options_typechecks[TRouteMap: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TRouteName, TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](
     receiver: StateService[TRouteMap],
     to: TRouteName,
     params: Option[TValue],
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue], NoRequiredFields[TValue]]: TransitionPromise ->
+): TransitionPromise ->
     receiver.go_overload_3_without_options(to, params).
 
-pub prefetch_overload_3_without_options_typechecks[TRouteMap, TRouteName, TEntry, TValue](
+pub prefetch_overload_3_without_options_typechecks[TRouteMap: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TRouteName, TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](
     receiver: StateService[TRouteMap],
     state_or_name: TRouteName,
     params: Option[TValue],
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue], NoRequiredFields[TValue]]: Promise[Unit] ->
+): Promise[Unit] ->
     receiver.prefetch_overload_3_without_options(state_or_name, params).
 
-pub href_overload_3_without_options_typechecks[TRouteMap, TRouteName, TEntry, TValue](
+pub href_overload_3_without_options_typechecks[TRouteMap: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TRouteName, TEntry: RecordPropertyType[TEntry, Atom["params"], TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](
     receiver: StateService[TRouteMap],
     state_or_name: TRouteName,
     params: Option[TValue],
-)[StringKeyed[TValue], FieldType[TRouteMap, TRouteName, TEntry], RecordPropertyType[TEntry, Atom["params"], TValue], StringKey[TRouteMap, TRouteName], RawValue[TValue], NoRequiredFields[TValue]]: Option[JsString] ->
+): Option[JsString] ->
     receiver.href_overload_3_without_options(state_or_name, params).

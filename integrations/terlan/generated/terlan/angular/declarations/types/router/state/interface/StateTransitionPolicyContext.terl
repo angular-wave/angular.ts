@@ -1,8 +1,13 @@
+import std.core.Unit.{Unit}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.router.state.interface.{StateDeclaration}.
+import terlan.angular.literals.{StateTransitionPolicyContextOperation}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,36 +17,31 @@
  */
 module terlan.angular.declarations.types.router.state.interface.StateTransitionPolicyContext.
 
-import type std.core.Unit.{Unit}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.router.state.interface.{StateDeclaration}.
-import type terlan.angular.literals.{StateTransitionPolicyContextOperation}.
-
 pub opaque type StateTransitionPolicyContext.
 
-pub (receiver: StateTransitionPolicyContext) operation(): StateTransitionPolicyContextOperation ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateTransitionPolicyContext) operation(): StateTransitionPolicyContextOperation.
 
-pub (receiver: StateTransitionPolicyContext) transition(): terlan.angular.declarations.types.router.transition.transition.Transition[terlan.angular.declarations.types.router.state.interface.RouteMap, {from: JsString, to: JsString}] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateTransitionPolicyContext) transition(): terlan.angular.declarations.types.router.transition.transition.Transition[terlan.angular.declarations.types.router.state.interface.RouteMap, {from: JsString, to: JsString}].
 
-pub (receiver: StateTransitionPolicyContext) from_(): StateDeclaration ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateTransitionPolicyContext) from_(): StateDeclaration.
 
-pub (receiver: StateTransitionPolicyContext) to(): StateDeclaration ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateTransitionPolicyContext) to(): StateDeclaration.
 
-pub (receiver: StateTransitionPolicyContext) state(): StateDeclaration ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateTransitionPolicyContext) state(): StateDeclaration.
 
-pub (receiver: StateTransitionPolicyContext) set_operation(value: StateTransitionPolicyContextOperation): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateTransitionPolicyContext) set_operation(value: StateTransitionPolicyContextOperation): Unit.
 
-pub (receiver: StateTransitionPolicyContext) set_from_(value: StateDeclaration): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateTransitionPolicyContext) set_from_(value: StateDeclaration): Unit.
 
-pub (receiver: StateTransitionPolicyContext) set_to(value: StateDeclaration): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateTransitionPolicyContext) set_to(value: StateDeclaration): Unit.
 
-pub (receiver: StateTransitionPolicyContext) set_state(value: StateDeclaration): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateTransitionPolicyContext) set_state(value: StateDeclaration): Unit.

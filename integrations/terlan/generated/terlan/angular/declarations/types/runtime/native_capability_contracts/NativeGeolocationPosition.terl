@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,38 +15,36 @@
  */
 module terlan.angular.declarations.types.runtime.native_capability_contracts.NativeGeolocationPosition.
 
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
-
 /**
  * Serializable current device location.
  */
 pub opaque type NativeGeolocationPosition.
 
-pub (receiver: NativeGeolocationPosition) latitude(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeGeolocationPosition) latitude(): JsNumber.
 
-pub (receiver: NativeGeolocationPosition) longitude(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeGeolocationPosition) longitude(): JsNumber.
 
-pub (receiver: NativeGeolocationPosition) accuracy(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeGeolocationPosition) accuracy(): JsNumber.
 
-pub (receiver: NativeGeolocationPosition) altitude(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeGeolocationPosition) altitude(): Option[JsNumber].
 
-pub (receiver: NativeGeolocationPosition) altitude_accuracy(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeGeolocationPosition) altitude_accuracy(): Option[JsNumber].
 
-pub (receiver: NativeGeolocationPosition) heading(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeGeolocationPosition) heading(): Option[JsNumber].
 
-pub (receiver: NativeGeolocationPosition) speed(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeGeolocationPosition) speed(): Option[JsNumber].
 
-pub (receiver: NativeGeolocationPosition) timestamp(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeGeolocationPosition) timestamp(): JsNumber.
 
+@compiler.intrinsic
 pub construct(
     latitude: JsNumber,
     longitude: JsNumber,
@@ -53,5 +54,4 @@ pub construct(
     heading: Option[JsNumber],
     speed: Option[JsNumber],
     timestamp: JsNumber,
-): NativeGeolocationPosition ->
-    native.
+): NativeGeolocationPosition.

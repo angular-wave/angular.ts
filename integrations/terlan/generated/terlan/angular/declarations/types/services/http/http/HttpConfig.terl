@@ -1,8 +1,15 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{Array}.
+import terlan.angular.declarations.types.services.http.http.{HttpDefaults, HttpInterceptorFactory}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,13 +19,6 @@
  */
 module terlan.angular.declarations.types.services.http.http.HttpConfig.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{Array}.
-import type terlan.angular.declarations.types.services.http.http.{HttpDefaults, HttpInterceptorFactory}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
-
 /**
  * Declarative configuration accepted by `NgModule.config({ $http: ... })`.
  */
@@ -27,34 +27,34 @@ pub opaque type HttpConfig.
 /**
  * Default values merged into the live `$http.defaults` object.
  */
-pub (receiver: HttpConfig) defaults(): Option[HttpDefaults] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpConfig) defaults(): Option[HttpDefaults].
 
 /**
  * Interceptor factories applied to requests and responses.
  */
-pub (receiver: HttpConfig) interceptors(): Option[Array[JsString | HttpInterceptorFactory | AnnotatedFactory[HttpInterceptorFactory]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpConfig) interceptors(): Option[Array[JsString | HttpInterceptorFactory | AnnotatedFactory[HttpInterceptorFactory]]].
 
 /**
  * Additional origins trusted to receive the configured XSRF token. The current
  * origin is always trusted. Does not enable CORS or change Fetch credentials.
  */
-pub (receiver: HttpConfig) xsrf_trusted_origins(): Option[Array[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpConfig) xsrf_trusted_origins(): Option[Array[JsString]].
 
-pub construct(): HttpConfig ->
-    native.
+@compiler.intrinsic
+pub construct(): HttpConfig.
 
+@compiler.intrinsic
 pub construct_2(
     defaults: Option[HttpDefaults],
     interceptors: Option[Array[JsString | HttpInterceptorFactory | AnnotatedFactory[HttpInterceptorFactory]]],
     xsrf_trusted_origins: Option[Array[JsString]],
-): HttpConfig ->
-    native.
+): HttpConfig.
 
-pub (receiver: HttpConfig) set_defaults(value: Option[HttpDefaults]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpConfig) set_defaults(value: Option[HttpDefaults]): Unit.
 
-pub (receiver: HttpConfig) set_xsrf_trusted_origins(value: Option[Array[JsString]]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpConfig) set_xsrf_trusted_origins(value: Option[Array[JsString]]): Unit.

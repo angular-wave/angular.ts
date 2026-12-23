@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.Dom.{Document, Element}.
+import std.js.{Object}.
+import terlan.angular.ng.{InjectorService, Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,25 +17,20 @@
  */
 module terlan.angular.declarations.types.core.app_context.app_context.AppRootCreateOptions.
 
-import type std.core.{Option}.
-import type std.js.Dom.{Document, Element}.
-import type std.js.{Object}.
-import type terlan.angular.ng.{InjectorService, Scope}.
-
 pub opaque type AppRootCreateOptions.
 
-pub (receiver: AppRootCreateOptions) root_scope(): Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppRootCreateOptions) root_scope(): Scope.
 
-pub (receiver: AppRootCreateOptions) injector(): Option[InjectorService[Object]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppRootCreateOptions) injector(): Option[InjectorService[Object]].
 
-pub (receiver: AppRootCreateOptions) root_element(): Option[Document | Element] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppRootCreateOptions) root_element(): Option[Document | Element].
 
+@compiler.intrinsic
 pub construct(
     root_scope: Scope,
     injector: Option[InjectorService[Object]],
     root_element: Option[Document | Element],
-): AppRootCreateOptions ->
-    native.
+): AppRootCreateOptions.

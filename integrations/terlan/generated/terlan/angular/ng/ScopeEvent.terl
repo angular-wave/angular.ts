@@ -1,8 +1,11 @@
+import std.core.{Unit}.
+import terlan.angular.ng.ScopeEvent.{ScopeTarget}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,28 +15,25 @@
  */
 module terlan.angular.ng.ScopeEvent.
 
-import type std.core.{Unit}.
-import type terlan.angular.ng.ScopeEvent.{ScopeTarget}.
-
 pub type ScopeEvent = terlan.angular.declarations.types.core.scope.scope.ScopeEvent.
 
-pub (receiver: ScopeEvent) target_scope(): ScopeTarget ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeEvent) target_scope(): ScopeTarget.
 
-pub (receiver: ScopeEvent) current_scope(): std.core.Option[ScopeTarget] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeEvent) current_scope(): std.core.Option[ScopeTarget].
 
-pub (receiver: ScopeEvent) name(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeEvent) name(): std.js.String.JsString.
 
-pub (receiver: ScopeEvent) stop_propagation(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeEvent) stop_propagation(): Unit.
 
-pub (receiver: ScopeEvent) prevent_default(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeEvent) prevent_default(): Unit.
 
-pub (receiver: ScopeEvent) stopped(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeEvent) stopped(): Bool.
 
-pub (receiver: ScopeEvent) default_prevented(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeEvent) default_prevented(): Bool.

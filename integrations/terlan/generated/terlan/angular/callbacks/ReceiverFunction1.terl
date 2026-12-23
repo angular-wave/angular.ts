@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,10 +17,10 @@ module terlan.angular.callbacks.ReceiverFunction1.
  */
 pub opaque type ReceiverFunction1[Receiver, Argument1, Result].
 
+@compiler.intrinsic
 pub from_function[Receiver, Argument1, Result](
     callback: (Receiver, Argument1) -> Result,
-): ReceiverFunction1[Receiver, Argument1, Result] ->
-    native.
+): ReceiverFunction1[Receiver, Argument1, Result].
 
-pub (receiver: ReceiverFunction1[Receiver, Argument1, Result]) call_with_receiver(this_value: Receiver, argument_1: Argument1): Result ->
-    native.
+@compiler.intrinsic
+pub (receiver: ReceiverFunction1[Receiver, Argument1, Result]) call_with_receiver(this_value: Receiver, argument_1: Argument1): Result.

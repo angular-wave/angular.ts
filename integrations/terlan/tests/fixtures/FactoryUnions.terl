@@ -7,11 +7,11 @@ import std.js.Array.
 import terlan.angular.interfaces.AnnotatedFactory.
 import terlan.angular.ng.{DirectiveFactory, FilterFactory, FilterFn, InjectorService, NgModule}.
 
-import type std.core.{Option}.
-import type std.js.{Unknown}.
-import type std.js.Callable.{AnyArguments, VariadicFunction}.
-import type std.js.Object.{Object as JsObject}.
-import type terlan.angular.ng.{AnnotatedDirectiveFactory, DirectiveFactory, FilterFactory, FilterFn, InjectorService, NgModule}.
+import std.core.{Option}.
+import std.js.{Unknown}.
+import std.js.Callable.{AnyArguments, VariadicFunction}.
+import std.js.Object.{Object as JsObject}.
+import terlan.angular.ng.{AnnotatedDirectiveFactory, DirectiveFactory, FilterFactory, FilterFn, InjectorService, NgModule}.
 
 pub annotated_filter(token: String, implementation: (String) -> FilterFn): FilterFactory ->
     AnnotatedFactory.pack(([token]).to_array(), implementation).

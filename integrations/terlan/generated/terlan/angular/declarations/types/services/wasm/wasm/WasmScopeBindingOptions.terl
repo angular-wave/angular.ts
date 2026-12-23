@@ -1,8 +1,13 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{ReadonlyArray}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,11 +17,6 @@
  */
 module terlan.angular.declarations.types.services.wasm.wasm.WasmScopeBindingOptions.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{ReadonlyArray}.
-
 /**
  * Options for binding an AngularTS scope to Wasm lifecycle callbacks.
  */
@@ -25,23 +25,23 @@ pub opaque type WasmScopeBindingOptions.
 /**
  * Scope paths included in `ng_scope_on_transaction` callbacks.
  */
-pub (receiver: WasmScopeBindingOptions) watch(): Option[ReadonlyArray[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeBindingOptions) watch(): Option[ReadonlyArray[JsString]].
 
 /**
  * Emit the current value for each watched path. Defaults to `true`.
  */
-pub (receiver: WasmScopeBindingOptions) initial(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeBindingOptions) initial(): Option[Bool].
 
+@compiler.intrinsic
 pub construct(
     watch: Option[ReadonlyArray[JsString]],
     initial: Option[Bool],
-): WasmScopeBindingOptions ->
-    native.
+): WasmScopeBindingOptions.
 
-pub (receiver: WasmScopeBindingOptions) set_watch(value: Option[ReadonlyArray[JsString]]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeBindingOptions) set_watch(value: Option[ReadonlyArray[JsString]]): Unit.
 
-pub (receiver: WasmScopeBindingOptions) set_initial(value: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeBindingOptions) set_initial(value: Option[Bool]): Unit.

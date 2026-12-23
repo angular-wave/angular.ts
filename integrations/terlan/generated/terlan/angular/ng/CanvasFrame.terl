@@ -1,8 +1,12 @@
+import std.core.Unit.{Unit}.
+import std.js.Number.{JsNumber}.
+import terlan.angular.declarations.types.directive.canvas.canvas.{CanvasSize}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,29 +16,25 @@
  */
 module terlan.angular.ng.CanvasFrame.
 
-import type std.core.Unit.{Unit}.
-import type std.js.Number.{JsNumber}.
-import type terlan.angular.declarations.types.directive.canvas.canvas.{CanvasSize}.
-
 pub type CanvasFrame = terlan.angular.declarations.types.directive.canvas.canvas.CanvasFrame.
 
-pub (receiver: CanvasFrame) time(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasFrame) time(): JsNumber.
 
-pub (receiver: CanvasFrame) delta(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasFrame) delta(): JsNumber.
 
-pub (receiver: CanvasFrame) size(): CanvasSize ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasFrame) size(): CanvasSize.
 
-pub construct(time: JsNumber, delta: JsNumber, size: CanvasSize): CanvasFrame ->
-    native.
+@compiler.intrinsic
+pub construct(time: JsNumber, delta: JsNumber, size: CanvasSize): CanvasFrame.
 
-pub (receiver: CanvasFrame) set_time(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasFrame) set_time(value: JsNumber): Unit.
 
-pub (receiver: CanvasFrame) set_delta(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasFrame) set_delta(value: JsNumber): Unit.
 
-pub (receiver: CanvasFrame) set_size(value: CanvasSize): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasFrame) set_size(value: CanvasSize): Unit.

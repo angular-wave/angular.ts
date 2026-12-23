@@ -1,8 +1,14 @@
+import std.core.{Option, Unit}.
+import std.js.Dom.{ShadowRootInit}.
+import std.js.String.{JsString}.
+import std.js.{Null, Undefined}.
+import terlan.angular.declarations.types.services.web_component.web_component.{WebComponentContext, WebComponentInputs}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,63 +18,58 @@
  */
 module terlan.angular.declarations.types.services.web_component.web_component.AppComponentOptions.
 
-import type std.core.{Option, Unit}.
-import type std.js.Dom.{ShadowRootInit}.
-import type std.js.String.{JsString}.
-import type std.js.{Null, Undefined}.
-import type terlan.angular.declarations.types.services.web_component.web_component.{WebComponentContext, WebComponentInputs}.
-
 pub opaque type AppComponentOptions[T].
 
 /**
  * Template compiled into the host or shadow root.
  */
-pub (receiver: AppComponentOptions[T]) template_(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppComponentOptions[T]) template_(): Option[JsString].
 
 /**
  * Enables shadow DOM, or passes ShadowRootInit options.
  */
-pub (receiver: AppComponentOptions[T]) shadow(): Option[Bool | ShadowRootInit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppComponentOptions[T]) shadow(): Option[Bool | ShadowRootInit].
 
 /**
  * Initial scope state, or a factory returning it.
  */
-pub (receiver: AppComponentOptions[T]) scope(): Option[(() -> T) | T] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppComponentOptions[T]) scope(): Option[(() -> T) | T].
 
 /**
  * Declared DOM attributes/properties that sync into the scope.
  */
-pub (receiver: AppComponentOptions[T]) inputs(): Option[WebComponentInputs] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppComponentOptions[T]) inputs(): Option[WebComponentInputs].
 
 /**
  * Use an isolate child scope instead of inheriting parent properties.
  */
-pub (receiver: AppComponentOptions[T]) isolate(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppComponentOptions[T]) isolate(): Option[Bool].
 
 /**
  * Called after the scope exists and the template has been linked.
  */
-pub (receiver: AppComponentOptions[T]) connected(): Option[(WebComponentContext[T]) -> ((() -> Unit) | Undefined)] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppComponentOptions[T]) connected(): Option[(WebComponentContext[T]) -> ((() -> Unit) | Undefined)].
 
 /**
  * Called before the scope is destroyed.
  */
-pub (receiver: AppComponentOptions[T]) disconnected(): Option[(WebComponentContext[T]) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppComponentOptions[T]) disconnected(): Option[(WebComponentContext[T]) -> Unit].
 
 /**
  * Called after an observed input attribute changes.
  */
-pub (receiver: AppComponentOptions[T]) attribute_changed(): Option[(JsString, Null | JsString, Null | JsString, WebComponentContext[T]) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppComponentOptions[T]) attribute_changed(): Option[(JsString, Null | JsString, Null | JsString, WebComponentContext[T]) -> Unit].
 
-pub construct[T](
+@compiler.intrinsic
+pub construct[T: std.js.Record.ObjectLike[T]](
     template_: Option[JsString],
     shadow: Option[Bool | ShadowRootInit],
     scope: Option[(() -> T) | T],
@@ -77,5 +78,4 @@ pub construct[T](
     connected: Option[(WebComponentContext[T]) -> ((() -> Unit) | Undefined)],
     disconnected: Option[(WebComponentContext[T]) -> Unit],
     attribute_changed: Option[(JsString, Null | JsString, Null | JsString, WebComponentContext[T]) -> Unit],
-)[std.js.Record.ObjectLike[T]]: AppComponentOptions[T] ->
-    native.
+): AppComponentOptions[T].

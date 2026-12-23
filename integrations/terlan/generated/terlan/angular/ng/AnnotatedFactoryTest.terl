@@ -1,8 +1,10 @@
+import terlan.angular.ng.AnnotatedFactory.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -12,10 +14,8 @@
  */
 module terlan.angular.ng.AnnotatedFactoryTest.
 
-import type terlan.angular.ng.AnnotatedFactory.
-
-pub pack_typechecks[T](
+pub pack_typechecks[T: std.js.Callable.Callable[T]](
     item_0: std.js.Array[std.js.String.JsString],
     item_1: T,
-)[std.js.Callable.Callable[T]]: terlan.angular.interfaces.AnnotatedFactory[T] ->
+): terlan.angular.interfaces.AnnotatedFactory[T] ->
     terlan.angular.ng.AnnotatedFactory.pack(item_0, item_1).

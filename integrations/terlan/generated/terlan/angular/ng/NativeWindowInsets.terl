@@ -1,8 +1,10 @@
+import std.js.Number.{JsNumber}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,18 +14,16 @@
  */
 module terlan.angular.ng.NativeWindowInsets.
 
-import type std.js.Number.{JsNumber}.
-
 pub type NativeWindowInsets = terlan.angular.declarations.types.runtime.native_capability_contracts.NativeWindowInsets.
 
-pub (receiver: NativeWindowInsets) left(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeWindowInsets) left(): JsNumber.
 
-pub (receiver: NativeWindowInsets) top(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeWindowInsets) top(): JsNumber.
 
-pub (receiver: NativeWindowInsets) right(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeWindowInsets) right(): JsNumber.
 
-pub (receiver: NativeWindowInsets) bottom(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeWindowInsets) bottom(): JsNumber.

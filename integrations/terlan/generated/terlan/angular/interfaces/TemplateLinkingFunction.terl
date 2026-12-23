@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.Dom.{Node}.
+import std.js.{Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,21 +16,17 @@
  */
 module terlan.angular.interfaces.TemplateLinkingFunction.
 
-import type std.core.{Option}.
-import type std.js.Dom.{Node}.
-import type std.js.{Unknown}.
-
 pub type TemplateLinkingFunction = terlan.angular.declarations.types.core.compile.compile.LinkFn.
 
+@compiler.intrinsic
 pub (receiver: TemplateLinkingFunction) call(
     scope: terlan.angular.declarations.types.core.scope.scope.Scope,
     clone_attach_fn: Option[terlan.angular.declarations.types.core.compile.compile.CloneAttachFn],
     options: Option[terlan.angular.declarations.types.core.compile.compile.TemplateLinkingFunctionOptions],
-): std.js.Array[Node] | std.js.Dom.ChildNode | std.js.Dom.Element | Node ->
-    native.
+): std.js.Array[Node] | std.js.Dom.ChildNode | std.js.Dom.Element | Node.
 
-pub (receiver: TemplateLinkingFunction) pre(): Option[Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: TemplateLinkingFunction) pre(): Option[Unknown].
 
-pub (receiver: TemplateLinkingFunction) post(): Option[Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: TemplateLinkingFunction) post(): Option[Unknown].

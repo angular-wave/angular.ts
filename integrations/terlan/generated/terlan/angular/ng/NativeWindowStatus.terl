@@ -1,8 +1,13 @@
+import std.js.Number.{JsNumber}.
+import std.js.{ReadonlyArray}.
+import terlan.angular.declarations.types.runtime.native_capability_contracts.{NativeWindowDisplayFeature, NativeWindowInsets}.
+import terlan.angular.literals.{NativeWindowStatusHeightClass, NativeWindowStatusOrientation, NativeWindowStatusWidthClass}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,34 +17,30 @@
  */
 module terlan.angular.ng.NativeWindowStatus.
 
-import type std.js.Number.{JsNumber}.
-import type std.js.{ReadonlyArray}.
-import type terlan.angular.declarations.types.runtime.native_capability_contracts.{NativeWindowDisplayFeature, NativeWindowInsets}.
-import type terlan.angular.literals.{NativeWindowStatusHeightClass, NativeWindowStatusOrientation, NativeWindowStatusWidthClass}.
-
 pub type NativeWindowStatus = terlan.angular.declarations.types.runtime.native_capability_contracts.NativeWindowStatus.
 
-pub (receiver: NativeWindowStatus) width(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeWindowStatus) width(): JsNumber.
 
-pub (receiver: NativeWindowStatus) height(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeWindowStatus) height(): JsNumber.
 
-pub (receiver: NativeWindowStatus) width_class(): NativeWindowStatusWidthClass ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeWindowStatus) width_class(): NativeWindowStatusWidthClass.
 
-pub (receiver: NativeWindowStatus) height_class(): NativeWindowStatusHeightClass ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeWindowStatus) height_class(): NativeWindowStatusHeightClass.
 
-pub (receiver: NativeWindowStatus) orientation(): NativeWindowStatusOrientation ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeWindowStatus) orientation(): NativeWindowStatusOrientation.
 
-pub (receiver: NativeWindowStatus) safe_area(): NativeWindowInsets ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeWindowStatus) safe_area(): NativeWindowInsets.
 
-pub (receiver: NativeWindowStatus) display_features(): ReadonlyArray[NativeWindowDisplayFeature] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeWindowStatus) display_features(): ReadonlyArray[NativeWindowDisplayFeature].
 
+@compiler.intrinsic
 pub construct(
     width: JsNumber,
     height: JsNumber,
@@ -48,5 +49,4 @@ pub construct(
     orientation: NativeWindowStatusOrientation,
     safe_area: NativeWindowInsets,
     display_features: ReadonlyArray[NativeWindowDisplayFeature],
-): NativeWindowStatus ->
-    native.
+): NativeWindowStatus.

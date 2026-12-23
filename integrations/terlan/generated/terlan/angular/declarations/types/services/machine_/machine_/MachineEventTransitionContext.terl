@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,20 +17,20 @@ module terlan.angular.declarations.types.services.machine_.machine_.MachineEvent
  */
 pub opaque type MachineEventTransitionContext[TData, TEvents, TPayload, TState].
 
-pub (receiver: MachineEventTransitionContext[TData, TEvents, TPayload, TState]) type_(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineEventTransitionContext[TData, TEvents, TPayload, TState]) type_(): std.js.String.JsString.
 
-pub (receiver: MachineEventTransitionContext[TData, TEvents, TPayload, TState]) from_(): TState ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineEventTransitionContext[TData, TEvents, TPayload, TState]) from_(): TState.
 
-pub (receiver: MachineEventTransitionContext[TData, TEvents, TPayload, TState]) to(): TState ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineEventTransitionContext[TData, TEvents, TPayload, TState]) to(): TState.
 
-pub (receiver: MachineEventTransitionContext[TData, TEvents, TPayload, TState]) payload(): TPayload ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineEventTransitionContext[TData, TEvents, TPayload, TState]) payload(): TPayload.
 
-pub (receiver: MachineEventTransitionContext[TData, TEvents, TPayload, TState]) data(): TData ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineEventTransitionContext[TData, TEvents, TPayload, TState]) data(): TData.
 
-pub (receiver: MachineEventTransitionContext[TData, TEvents, TPayload, TState]) machine_(): terlan.angular.declarations.types.services.machine_.machine_.MachineInstance[TData, TEvents, TState] ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineEventTransitionContext[TData, TEvents, TPayload, TState]) machine_(): terlan.angular.declarations.types.services.machine_.machine_.MachineInstance[TData, TEvents, TState].

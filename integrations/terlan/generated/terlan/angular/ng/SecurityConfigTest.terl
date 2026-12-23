@@ -1,8 +1,16 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{Promise, ReadonlyArray}.
+import terlan.angular.declarations.types.services.security.security.{NavigationPolicyContext, SecurityCredentialsConfig}.
+import terlan.angular.literals.{SecurityConfigFallback}.
+import terlan.angular.ng.SecurityConfig.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,14 +19,6 @@
  * @source-interface SecurityConfig
  */
 module terlan.angular.ng.SecurityConfigTest.
-
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{Promise, ReadonlyArray}.
-import type terlan.angular.declarations.types.services.security.security.{NavigationPolicyContext, SecurityCredentialsConfig}.
-import type terlan.angular.literals.{SecurityConfigFallback}.
-import type terlan.angular.ng.SecurityConfig.
 
 pub fallback_typechecks(receiver: SecurityConfig): Option[SecurityConfigFallback] ->
     receiver.fallback().

@@ -5,12 +5,12 @@ import std.js.Dom.RequestCredentials.
 import terlan.angular.literals.{RequestPolicyContextOperation, RequestPolicyContextTransport}.
 import terlan.angular.ng.SecurityPolicy.RequestPolicyContext.
 
-import type std.core.Option.{Option}.
-import type std.js.{Promise, Undefined, Unknown}.
-import type std.js.Number.{JsNumber}.
-import type std.js.Object.{Object as JsObject}.
-import type terlan.angular.ng.InjectorService.{InjectorService}.
-import type terlan.angular.ng.SecurityPolicy.{NavigationPolicyContext, RequestPolicyContext, SecurityPolicyContext, SecurityPolicyDecision}.
+import std.core.Option.{Option}.
+import std.js.{Promise, Undefined, Unknown}.
+import std.js.Number.{JsNumber}.
+import std.js.Object.{Object as JsObject}.
+import terlan.angular.ng.InjectorService.{InjectorService}.
+import terlan.angular.ng.SecurityPolicy.{NavigationPolicyContext, RequestPolicyContext, SecurityPolicyContext, SecurityPolicyDecision}.
 
 pub request_with_credentials(url: String): RequestPolicyContext ->
     RequestPolicyContext.construct(

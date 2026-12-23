@@ -1,8 +1,10 @@
+import terlan.angular.ng.{AngularElementDefinition, NgModule}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface AngularElementDefinition
  */
 module terlan.angular.ng.AngularElementDefinitionTest.
-
-import type terlan.angular.ng.{AngularElementDefinition, NgModule}.
 
 pub angular_typechecks(receiver: AngularElementDefinition): terlan.angular.ng.Angular ->
     receiver.angular().

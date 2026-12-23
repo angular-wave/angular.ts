@@ -5,9 +5,9 @@ import std.core.Option.{None, Some}.
 import terlan.angular.ng.{InjectorService, StateDeclaration, Transition, TransitionsService}.
 import std.js.Undefined.
 import terlan.angular.records.RedirectToResult.
-import type probe.recipe.{ProbeHookCriteria, ProbeHookTransition, ProbeRedirect}.
-import type std.js.Object.{Object as JsObject}.
-import type terlan.angular.ng.{InjectorService, StateDeclaration, TransitionsService}.
+import probe.recipe.{ProbeHookCriteria, ProbeHookTransition, ProbeRedirect}.
+import std.js.Object.{Object as JsObject}.
+import terlan.angular.ng.{InjectorService, StateDeclaration, TransitionsService}.
 
 pub transition_service(injector: InjectorService[JsObject]): TransitionsService ->
     injector.get_transitions().

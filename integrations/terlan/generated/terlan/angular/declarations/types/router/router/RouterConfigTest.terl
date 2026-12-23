@@ -1,8 +1,17 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{Record, Undefined}.
+import terlan.angular.declarations.types.router.params.interface.{PartialParamTypeDefinition}.
+import terlan.angular.declarations.types.router.router.{RouterConfig, RouterFocusConfig, RouterPrefetchConfig, RouterRelayConfig, RouterScrollConfig}.
+import terlan.angular.declarations.types.router.state.interface.{RedirectToResult, StateErrorBoundaryPolicy, StateRetentionPolicyDeclaration, StateRetryPolicy, StateTransitionFallbackTarget, StateTransitionLoadingPolicy}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,15 +20,6 @@
  * @source-interface RouterConfig
  */
 module terlan.angular.declarations.types.router.router.RouterConfigTest.
-
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{Record, Undefined}.
-import type terlan.angular.declarations.types.router.params.interface.{PartialParamTypeDefinition}.
-import type terlan.angular.declarations.types.router.router.{RouterConfig, RouterFocusConfig, RouterPrefetchConfig, RouterRelayConfig, RouterScrollConfig}.
-import type terlan.angular.declarations.types.router.state.interface.{RedirectToResult, StateErrorBoundaryPolicy, StateRetentionPolicyDeclaration, StateRetryPolicy, StateTransitionFallbackTarget, StateTransitionLoadingPolicy}.
 
 pub strict_typechecks(receiver: RouterConfig): Option[Bool] ->
     receiver.strict().

@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.Record.{RawValue, StringKeyed}.
+import std.js.String.{JsString}.
+import terlan.angular.ng.WorkerModelMessage.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface WorkerModelMessage
  */
 module terlan.angular.ng.WorkerModelMessageTest.
-
-import type std.core.{Option}.
-import type std.js.Record.{RawValue, StringKeyed}.
-import type std.js.String.{JsString}.
-import type terlan.angular.ng.WorkerModelMessage.
 
 pub type__typechecks[T](
     receiver: WorkerModelMessage[T],
@@ -35,27 +35,27 @@ pub as_type_angular_ts_worker_model_snapshot_typechecks[T](
 ): Option[terlan.angular.ng.WorkerModelMessage.TypeAngularTsWorkerModelSnapshot[T]] ->
     receiver.as_type_angular_ts_worker_model_snapshot().
 
-pub from_type_angular_ts_worker_model_subscribe_typechecks[T](
+pub from_type_angular_ts_worker_model_subscribe_typechecks[T: StringKeyed[T] + RawValue[T]](
     channel: JsString,
-)[StringKeyed[T], RawValue[T]]: WorkerModelMessage[T] ->
+): WorkerModelMessage[T] ->
     terlan.angular.ng.WorkerModelMessage.from_type_angular_ts_worker_model_subscribe[T](channel).
 
-pub from_type_angular_ts_worker_model_update_typechecks[T](
+pub from_type_angular_ts_worker_model_update_typechecks[T: StringKeyed[T] + RawValue[T]](
     channel: JsString,
     snapshot: T,
     change: terlan.angular.declarations.types.core.app_context.app_context.ModelChange,
-)[StringKeyed[T], RawValue[T]]: WorkerModelMessage[T] ->
+): WorkerModelMessage[T] ->
     terlan.angular.ng.WorkerModelMessage.from_type_angular_ts_worker_model_update[T](
         channel,
         snapshot,
         change,
     ).
 
-pub from_type_angular_ts_worker_model_snapshot_typechecks[T](
+pub from_type_angular_ts_worker_model_snapshot_typechecks[T: StringKeyed[T] + RawValue[T]](
     channel: JsString,
     snapshot: T,
     options: Option[terlan.angular.declarations.types.core.app_context.app_context.ModelRestoreOptions],
-)[StringKeyed[T], RawValue[T]]: WorkerModelMessage[T] ->
+): WorkerModelMessage[T] ->
     terlan.angular.ng.WorkerModelMessage.from_type_angular_ts_worker_model_snapshot[T](
         channel,
         snapshot,

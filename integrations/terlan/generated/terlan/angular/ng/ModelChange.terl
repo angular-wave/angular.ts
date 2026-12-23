@@ -1,8 +1,10 @@
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,15 +14,13 @@
  */
 module terlan.angular.ng.ModelChange.
 
-import type std.js.String.{JsString}.
-
 pub type ModelChange = terlan.angular.declarations.types.core.app_context.app_context.ModelChange.
 
-pub (receiver: ModelChange) origin(): std.core.Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ModelChange) origin(): std.core.Option[JsString].
 
-pub (receiver: ModelChange) keys(): std.js.Array[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ModelChange) keys(): std.js.Array[JsString].
 
-pub (receiver: ModelChange) snapshot_version(): std.js.Number.JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: ModelChange) snapshot_version(): std.js.Number.JsNumber.

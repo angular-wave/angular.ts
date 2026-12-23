@@ -2,8 +2,8 @@ module probe.InlineComponentOptions.
 
 import terlan.angular.ng.{NgModule, RouterModule}.
 
-import type terlan.angular.ng.NgModule.{NgModule}.
-import type terlan.angular.ng.RouterModule.{RouterModule}.
+import terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.RouterModule.{RouterModule}.
 
 pub register(app: NgModule): NgModule ->
     app.component("terlanInlineComponent", {

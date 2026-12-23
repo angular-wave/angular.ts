@@ -1,8 +1,14 @@
+import std.core.{Option, Unit}.
+import std.js.Dom.{Element, HTMLElement}.
+import std.js.{Array, Record, Undefined}.
+import terlan.angular.interfaces.{AnnotatedDirectiveFactory, Controller, Directive}.
+import terlan.angular.ng.{Scope, TranscludeFn}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,27 +18,21 @@
  */
 module terlan.angular.interfaces.DirectiveFactory.
 
-import type std.core.{Option, Unit}.
-import type std.js.Dom.{Element, HTMLElement}.
-import type std.js.{Array, Record, Undefined}.
-import type terlan.angular.interfaces.{AnnotatedDirectiveFactory, Controller, Directive, TController}.
-import type terlan.angular.ng.{Scope, TranscludeFn}.
-
 /**
  * Plain or dependency-annotated factory, optionally typed by its controller.
  */
 pub type DirectiveFactory[TController] =
-      std.js.Callable.VariadicFunction[std.js.Callable.NeverArguments, ((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[TController], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Directive[TController, Array[Controller] | Record[Controller] | Undefined | Controller, Scope, Element]]
+      std.js.Callable.VariadicFunction[std.js.Callable.NeverArguments, ((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, terlan.angular.interfaces.TController[TController], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Directive[TController, Array[Controller] | Record[Controller] | Undefined | Controller, Scope, Element]]
     | AnnotatedDirectiveFactory[TController].
 
 /**
  * Invokes the value when it is the callable member of the union.
  */
-pub (receiver: DirectiveFactory[TController]) call(): Option[((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[TController], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Directive[TController, Array[Controller] | Record[Controller] | Undefined | Controller, Scope, Element]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactory[TController]) call(): Option[((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, terlan.angular.interfaces.TController[TController], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Directive[TController, Array[Controller] | Record[Controller] | Undefined | Controller, Scope, Element]].
 
 /**
  * Returns the original JavaScript array when the value is the array member of the union.
  */
-pub (receiver: DirectiveFactory[TController]) as_array(): Option[AnnotatedDirectiveFactory[TController]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactory[TController]) as_array(): Option[AnnotatedDirectiveFactory[TController]].

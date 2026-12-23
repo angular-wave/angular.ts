@@ -5,17 +5,17 @@ import std.js.Unknown.
 import terlan.angular.literals.RestResponseSource.
 import terlan.angular.ng.{HttpMethod, HttpResponseStatus, RestBackend, RestCacheStore, RestRequest, RestResponse}.
 
-import type std.core.Option.{Option}.
-import type std.js.Null.{Null}.
-import type std.js.Number.{JsNumber}.
-import type std.js.Object.{Object as JsObject}.
-import type std.js.Promise.{Promise}.
-import type std.js.Unknown.{Unknown}.
-import type terlan.angular.ng.InjectorService.{InjectorService}.
-import type terlan.angular.ng.RestBackend.{RestBackend}.
-import type terlan.angular.ng.RestCacheStore.{RestCacheStore}.
-import type terlan.angular.ng.RestResponse.{RestResponse}.
-import type terlan.angular.ng.RestService.{RestService}.
+import std.core.Option.{Option}.
+import std.js.Null.{Null}.
+import std.js.Number.{JsNumber}.
+import std.js.Object.{Object as JsObject}.
+import std.js.Promise.{Promise}.
+import std.js.Unknown.{Unknown}.
+import terlan.angular.ng.InjectorService.{InjectorService}.
+import terlan.angular.ng.RestBackend.{RestBackend}.
+import terlan.angular.ng.RestCacheStore.{RestCacheStore}.
+import terlan.angular.ng.RestResponse.{RestResponse}.
+import terlan.angular.ng.RestService.{RestService}.
 
 type Task = {title: String, done: Bool}.
 

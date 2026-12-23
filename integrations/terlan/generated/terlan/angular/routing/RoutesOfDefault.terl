@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -21,18 +21,18 @@ pub type RoutesOfDefault[TTree => std.js.TypeScript.Argument[Atom["terlan.angula
 /**
  * Reads the original JavaScript value for a key in the projected record.
  */
-pub get_string_index[TTree => std.js.TypeScript.Argument[Atom["terlan.angular.routing.RoutesOf"], Atom["TTree"], {TTree}], Key](
+@compiler.intrinsic
+pub get_string_index[TTree => std.js.TypeScript.Argument[Atom["terlan.angular.routing.RoutesOf"], Atom["TTree"], {TTree}]: std.js.Record.StringKey[terlan.angular.routing.RoutesOfDefault[TTree], Key], Key](
     receiver: terlan.angular.routing.RoutesOfDefault[TTree],
     key: Key,
-)[std.js.Record.StringKey[terlan.angular.routing.RoutesOfDefault[TTree], Key]]: std.js.Record.ReadIndex[terlan.angular.routing.RoutesOfDefault[TTree], Key] ->
-    native.
+): std.js.Record.ReadIndex[terlan.angular.routing.RoutesOfDefault[TTree], Key].
 
 /**
  * Writes a value compatible with every field selected by the key.
  */
-pub set_string_index[TTree => std.js.TypeScript.Argument[Atom["terlan.angular.routing.RoutesOf"], Atom["TTree"], {TTree}], Key](
+@compiler.intrinsic
+pub set_string_index[TTree => std.js.TypeScript.Argument[Atom["terlan.angular.routing.RoutesOf"], Atom["TTree"], {TTree}]: std.js.Record.WritableKey[terlan.angular.routing.RoutesOfDefault[TTree], Key], Key](
     receiver: terlan.angular.routing.RoutesOfDefault[TTree],
     key: Key,
     value: std.js.Record.WriteIndex[terlan.angular.routing.RoutesOfDefault[TTree], Key],
-)[std.js.Record.WritableKey[terlan.angular.routing.RoutesOfDefault[TTree], Key]]: std.core.Unit ->
-    native.
+): std.core.Unit.

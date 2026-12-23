@@ -3,12 +3,12 @@ module probe.Capability.
 import terlan.angular.ng.{NativeCapabilityEventMap, NativeCapabilityMethodMap}.
 import terlan.angular.records.{EmptyRecord, NativeCapabilityMethodMapNotifications}.
 
-import type std.js.Undefined.{Undefined}.
-import type terlan.angular.ng.NativeCapabilityEventMap.{NativeCapabilityEventMap}.
-import type terlan.angular.ng.NativeCapabilityMethodMap.{NativeCapabilityMethodMap}.
-import type terlan.angular.ng.NativeOpenResult.{NativeOpenResult}.
-import type terlan.angular.ng.NativePlatformStatus.{NativePlatformStatus}.
-import type terlan.angular.records.EmptyRecord.{EmptyRecord}.
+import std.js.Undefined.{Undefined}.
+import terlan.angular.ng.NativeCapabilityEventMap.{NativeCapabilityEventMap}.
+import terlan.angular.ng.NativeCapabilityMethodMap.{NativeCapabilityMethodMap}.
+import terlan.angular.ng.NativeOpenResult.{NativeOpenResult}.
+import terlan.angular.ng.NativePlatformStatus.{NativePlatformStatus}.
+import terlan.angular.records.EmptyRecord.{EmptyRecord}.
 
 pub platform_status_parameters(methods: NativeCapabilityMethodMap): Undefined ->
     let platform = methods.platform();

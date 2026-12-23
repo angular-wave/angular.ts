@@ -1,6 +1,6 @@
 {
   "generator": "terlc",
-  "generator_version": "0.0.10",
+  "generator_version": "0.0.11",
   "input_manifest": "typescript-inputs.json",
   "schema": "terlan.std.js.skipped-declarations.v1",
   "skipped": [

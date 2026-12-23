@@ -1,8 +1,12 @@
+import std.core.{Unit}.
+import std.js.Number.{JsNumber}.
+import terlan.angular.declarations.types.services.wasm.wasm.WasmAbiExports.{Memory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,10 +16,6 @@
  */
 module terlan.angular.declarations.types.services.wasm.wasm.WasmAbiExports.
 
-import type std.core.{Unit}.
-import type std.js.Number.{JsNumber}.
-import type terlan.angular.declarations.types.services.wasm.wasm.WasmAbiExports.{Memory}.
-
 /**
  * WebAssembly exports required by the language-neutral AngularTS ABI.
  */
@@ -24,48 +24,48 @@ pub opaque type WasmAbiExports.
 /**
  * Linear memory used for ABI string and JSON payload exchange.
  */
-pub (receiver: WasmAbiExports) memory(): Memory ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmAbiExports) memory(): Memory.
 
 /**
  * Returns the AngularTS reactive ABI version implemented by this guest.
  */
-pub (receiver: WasmAbiExports) ng_abi_version(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmAbiExports) ng_abi_version(): JsNumber.
 
 /**
  * Allocates `size` bytes in guest memory and returns the pointer.
  */
-pub (receiver: WasmAbiExports) ng_abi_alloc(size: JsNumber): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmAbiExports) ng_abi_alloc(size: JsNumber): JsNumber.
 
 /**
  * Releases a pointer previously returned by `ng_abi_alloc`.
  */
-pub (receiver: WasmAbiExports) ng_abi_free(ptr: JsNumber, size: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmAbiExports) ng_abi_free(ptr: JsNumber, size: JsNumber): Unit.
 
 /**
  * Optional callback invoked after a scope handle is bound.
  */
-pub (receiver: WasmAbiExports) ng_scope_on_bind(scope_handle: JsNumber, name_ptr: JsNumber, name_len: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmAbiExports) ng_scope_on_bind(scope_handle: JsNumber, name_ptr: JsNumber, name_len: JsNumber): Unit.
 
 /**
  * Optional callback invoked before a scope handle is unbound.
  */
-pub (receiver: WasmAbiExports) ng_scope_on_unbind(scope_handle: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmAbiExports) ng_scope_on_unbind(scope_handle: JsNumber): Unit.
 
 /**
  * Optional callback invoked with one watched scope transaction.
  */
+@compiler.intrinsic
 pub (receiver: WasmAbiExports) ng_scope_on_transaction(
     scope_handle: JsNumber,
     transaction_ptr: JsNumber,
     transaction_len: JsNumber,
-): Unit ->
-    native.
+): Unit.
 
-pub (receiver: WasmAbiExports) set_memory(value: Memory): std.core.Unit.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmAbiExports) set_memory(value: Memory): std.core.Unit.Unit.

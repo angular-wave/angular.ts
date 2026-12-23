@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import terlan.angular.declarations.types.services.http.http.{HttpHeaderType}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,9 +15,6 @@
  */
 module terlan.angular.declarations.types.services.http.http.HttpRequestConfigHeaders.
 
-import type std.core.{Option}.
-import type terlan.angular.declarations.types.services.http.http.{HttpHeaderType}.
-
 /**
  * Header defaults grouped by request method.
  */
@@ -23,41 +23,41 @@ pub opaque type HttpRequestConfigHeaders.
 /**
  * Headers applied to every request unless overridden.
  */
-pub (receiver: HttpRequestConfigHeaders) common(): Option[HttpHeaderType] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpRequestConfigHeaders) common(): Option[HttpHeaderType].
 
 /**
  * Headers applied to `GET` requests unless overridden.
  */
-pub (receiver: HttpRequestConfigHeaders) get(): Option[HttpHeaderType] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpRequestConfigHeaders) get(): Option[HttpHeaderType].
 
 /**
  * Headers applied to `POST` requests unless overridden.
  */
-pub (receiver: HttpRequestConfigHeaders) post(): Option[HttpHeaderType] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpRequestConfigHeaders) post(): Option[HttpHeaderType].
 
 /**
  * Headers applied to `PUT` requests unless overridden.
  */
-pub (receiver: HttpRequestConfigHeaders) put(): Option[HttpHeaderType] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpRequestConfigHeaders) put(): Option[HttpHeaderType].
 
 /**
  * Headers applied to `PATCH` requests unless overridden.
  */
-pub (receiver: HttpRequestConfigHeaders) patch(): Option[HttpHeaderType] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpRequestConfigHeaders) patch(): Option[HttpHeaderType].
 
-pub construct(): HttpRequestConfigHeaders ->
-    native.
+@compiler.intrinsic
+pub construct(): HttpRequestConfigHeaders.
 
+@compiler.intrinsic
 pub construct_2(
     common: Option[HttpHeaderType],
     get: Option[HttpHeaderType],
     post: Option[HttpHeaderType],
     put: Option[HttpHeaderType],
     patch: Option[HttpHeaderType],
-): HttpRequestConfigHeaders ->
-    native.
+): HttpRequestConfigHeaders.

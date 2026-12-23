@@ -1,8 +1,19 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable, VariadicConstructor, VariadicFunction}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.core.di.ng_module.ng_module.{NgModule}.
+import terlan.angular.declarations.types.services.sse.sse.{SseConfig}.
+import terlan.angular.declarations.types.services.wasm.wasm.{WasmLoadOptions}.
+import terlan.angular.declarations.types.services.websocket.websocket.{WebSocketConfig}.
+import terlan.angular.declarations.types.services.webtransport.webtransport.{WebTransportConfig}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+import terlan.angular.ng.RouterModuleDefault.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,17 +22,6 @@
  * @source-interface RouterModuleDefault
  */
 module terlan.angular.ng.RouterModuleDefaultTest.
-
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable, VariadicConstructor, VariadicFunction}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.core.di.ng_module.ng_module.{NgModule}.
-import type terlan.angular.declarations.types.services.sse.sse.{SseConfig}.
-import type terlan.angular.declarations.types.services.wasm.wasm.{WasmLoadOptions}.
-import type terlan.angular.declarations.types.services.websocket.websocket.{WebSocketConfig}.
-import type terlan.angular.declarations.types.services.webtransport.webtransport.{WebTransportConfig}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
-import type terlan.angular.ng.RouterModuleDefault.
 
 pub run_typechecks(
     receiver: RouterModuleDefault,

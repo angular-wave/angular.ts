@@ -1,8 +1,13 @@
+import std.js.Number.{JsNumber}.
+import std.js.{ReadonlyArray}.
+import terlan.angular.declarations.types.runtime.native_capability_contracts.{NativeWindowDisplayFeature, NativeWindowInsets, NativeWindowStatus}.
+import terlan.angular.literals.{NativeWindowStatusHeightClass, NativeWindowStatusOrientation, NativeWindowStatusWidthClass}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface NativeWindowStatus
  */
 module terlan.angular.declarations.types.runtime.native_capability_contracts.NativeWindowStatusTest.
-
-import type std.js.Number.{JsNumber}.
-import type std.js.{ReadonlyArray}.
-import type terlan.angular.declarations.types.runtime.native_capability_contracts.{NativeWindowDisplayFeature, NativeWindowInsets, NativeWindowStatus}.
-import type terlan.angular.literals.{NativeWindowStatusHeightClass, NativeWindowStatusOrientation, NativeWindowStatusWidthClass}.
 
 pub width_typechecks(receiver: NativeWindowStatus): JsNumber ->
     receiver.width().

@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -14,8 +14,8 @@ module terlan.angular.ng.AnnotatedFactory.
 
 pub type AnnotatedFactory[+ T] = terlan.angular.interfaces.AnnotatedFactory[T].
 
-pub pack[T](
+@compiler.intrinsic
+pub pack[T: std.js.Callable.Callable[T]](
     item_0: std.js.Array[std.js.String.JsString],
     item_1: T,
-)[std.js.Callable.Callable[T]]: terlan.angular.interfaces.AnnotatedFactory[T] ->
-    native.
+): terlan.angular.interfaces.AnnotatedFactory[T].

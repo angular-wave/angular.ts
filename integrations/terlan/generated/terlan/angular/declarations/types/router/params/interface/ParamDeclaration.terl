@@ -1,8 +1,15 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+import terlan.angular.declarations.types.router.params.param_type.{ParamType}.
+import terlan.angular.literals.{ParamDeclarationArray}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,13 +18,6 @@
  * @source-interface ParamDeclaration
  */
 module terlan.angular.declarations.types.router.params.interface.ParamDeclaration.
-
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-import type terlan.angular.declarations.types.router.params.param_type.{ParamType}.
-import type terlan.angular.literals.{ParamDeclarationArray}.
 
 /**
  * Configuration for a single Parameter
@@ -107,8 +107,8 @@ pub opaque type ParamDeclaration.
  *
  * Default: `undefined`
  */
-pub (receiver: ParamDeclaration) value(): Option[Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamDeclaration) value(): Option[Unknown].
 
 /**
  * The parameter's type
@@ -128,8 +128,8 @@ pub (receiver: ParamDeclaration) value(): Option[Unknown] ->
  * - Query parameters (`?queryParam`): `query`
  * - Non-url parameters (`param: { foo: null }`): `any`
  */
-pub (receiver: ParamDeclaration) type_(): Option[JsString | ParamType] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamDeclaration) type_(): Option[JsString | ParamType].
 
 /**
  * The parameter's `array` mode
@@ -165,8 +165,8 @@ pub (receiver: ParamDeclaration) type_(): Option[JsString | ParamType] ->
  * @default `auto` for query parameters, such as `url: '/foo?queryParam'`
  * @default `true` for query parameters if the parameter name ends in `[]`, such as `url: '/foo?implicitArrayParam[]'`
  */
-pub (receiver: ParamDeclaration) array(): Option[Bool | ParamDeclarationArray] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamDeclaration) array(): Option[Bool | ParamDeclarationArray].
 
 /**
  * Squash mode: omit default parameter values in URL
@@ -221,8 +221,8 @@ pub (receiver: ParamDeclaration) array(): Option[Bool | ParamDeclarationArray] -
  *
  * Default: If squash is not set, it uses the configured default squash value. (See [[defaultSquash]]())
  */
-pub (receiver: ParamDeclaration) squash(): Option[Bool | JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamDeclaration) squash(): Option[Bool | JsString].
 
 /**
  * Dynamic flag
@@ -240,8 +240,8 @@ pub (receiver: ParamDeclaration) squash(): Option[Bool | JsString] ->
  *
  * Default: `false`
  */
-pub (receiver: ParamDeclaration) dynamic(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamDeclaration) dynamic(): Option[Bool].
 
 /**
  * Disables url-encoding of parameter values
@@ -277,8 +277,8 @@ pub (receiver: ParamDeclaration) dynamic(): Option[Bool] ->
  *
  * Default: `false`
  */
-pub (receiver: ParamDeclaration) raw(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamDeclaration) raw(): Option[Bool].
 
 /**
  * Enables/disables inheriting of this parameter's value
@@ -312,9 +312,10 @@ pub (receiver: ParamDeclaration) raw(): Option[Bool] ->
  *
  * Default: `true`
  */
-pub (receiver: ParamDeclaration) inherit(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamDeclaration) inherit(): Option[Bool].
 
+@compiler.intrinsic
 pub construct(
     type_: Option[JsString],
     array: Option[Bool],
@@ -322,9 +323,9 @@ pub construct(
     dynamic: Option[Bool],
     raw: Option[Bool],
     inherit: Option[Bool],
-): ParamDeclaration ->
-    native.
+): ParamDeclaration.
 
+@compiler.intrinsic
 pub construct_2(
     value: Option[Unknown],
     type_: Option[JsString | ParamType],
@@ -333,23 +334,22 @@ pub construct_2(
     dynamic: Option[Bool],
     raw: Option[Bool],
     inherit: Option[Bool],
-): ParamDeclaration ->
-    native.
+): ParamDeclaration.
 
-pub (receiver: ParamDeclaration) set_type_(value: Option[JsString | ParamType]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamDeclaration) set_type_(value: Option[JsString | ParamType]): Unit.
 
-pub (receiver: ParamDeclaration) set_array(value: Option[Bool | ParamDeclarationArray]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamDeclaration) set_array(value: Option[Bool | ParamDeclarationArray]): Unit.
 
-pub (receiver: ParamDeclaration) set_squash(value: Option[Bool | JsString]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamDeclaration) set_squash(value: Option[Bool | JsString]): Unit.
 
-pub (receiver: ParamDeclaration) set_dynamic(value: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamDeclaration) set_dynamic(value: Option[Bool]): Unit.
 
-pub (receiver: ParamDeclaration) set_raw(value: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamDeclaration) set_raw(value: Option[Bool]): Unit.
 
-pub (receiver: ParamDeclaration) set_inherit(value: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamDeclaration) set_inherit(value: Option[Bool]): Unit.

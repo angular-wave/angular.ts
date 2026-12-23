@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,22 +15,19 @@
  */
 module terlan.angular.declarations.types.router.state.interface.StateNavigationPolicyDeclaration.PublicFalse.
 
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-
 /**
  * Checked view of the `public` case `false`.
  */
 pub opaque type PublicFalse.
 
-pub (receiver: PublicFalse) authenticated(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: PublicFalse) authenticated(): Option[Bool].
 
-pub (receiver: PublicFalse) permissions(): Option[std.js.Array[JsString] | JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: PublicFalse) permissions(): Option[std.js.Array[JsString] | JsString].
 
-pub (receiver: PublicFalse) redirect_to(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: PublicFalse) redirect_to(): Option[JsString].
 
-pub (receiver: PublicFalse) reason(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: PublicFalse) reason(): Option[JsString].

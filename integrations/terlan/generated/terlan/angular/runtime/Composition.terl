@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -15,7 +15,7 @@ module terlan.angular.runtime.Composition.
 /**
  * Creates a tree-shakable AngularTS runtime from the requested composition.
  */
+@compiler.intrinsic
 pub create_angular(
     options: std.core.Option[terlan.angular.declarations.types.runtime.index.AngularComposition],
-): terlan.angular.declarations.types.angular_runtime.AngularRuntime ->
-    native.
+): terlan.angular.declarations.types.angular_runtime.AngularRuntime.

@@ -1,8 +1,10 @@
+import std.js.{Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,12 +14,10 @@
  */
 module terlan.angular.ng.EntryFilterItem.
 
-import type std.js.{Unknown}.
-
 pub type EntryFilterItem = terlan.angular.declarations.types.filters.collection.EntryFilterItem.
 
-pub (receiver: EntryFilterItem) key(): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: EntryFilterItem) key(): Unknown.
 
-pub (receiver: EntryFilterItem) value(): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: EntryFilterItem) value(): Unknown.

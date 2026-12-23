@@ -1,8 +1,10 @@
+import terlan.angular.ng.WasmBinding.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface WasmBinding
  */
 module terlan.angular.ng.WasmBindingTest.
-
-import type terlan.angular.ng.WasmBinding.
 
 pub name_typechecks[TTarget](receiver: WasmBinding[TTarget]): std.js.String.JsString ->
     receiver.name().

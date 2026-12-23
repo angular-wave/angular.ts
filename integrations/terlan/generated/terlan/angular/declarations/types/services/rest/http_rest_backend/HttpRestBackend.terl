@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -25,7 +25,7 @@ pub opaque type HttpRestBackend.
  *
  * Request-specific options override backend defaults.
  */
+@compiler.intrinsic
 pub (receiver: HttpRestBackend) request[T](
     request: terlan.angular.declarations.types.services.rest.rest.RestRequest,
-): std.js.Promise[terlan.angular.declarations.types.services.http.http.HttpResponse[T]] ->
-    native.
+): std.js.Promise[terlan.angular.declarations.types.services.http.http.HttpResponse[T]].

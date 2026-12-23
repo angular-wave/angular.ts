@@ -1,8 +1,10 @@
+import std.core.{Option, Unit}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface FormController
  */
 module terlan.angular.declarations.types.directive.form.form.FormController.
-
-import type std.core.{Option, Unit}.
 
 /**
  * @property dirty True if user has already interacted with the form.
@@ -40,26 +40,26 @@ import type std.core.{Option, Unit}.
  */
 pub opaque type FormController.
 
-pub (receiver: FormController) control_name(): terlan.angular.declarations.types.directive.form.form.ControlName ->
-    native.
+@compiler.intrinsic
+pub (receiver: FormController) control_name(): terlan.angular.declarations.types.directive.form.form.ControlName.
 
-pub (receiver: FormController) dirty(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: FormController) dirty(): Bool.
 
-pub (receiver: FormController) pristine(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: FormController) pristine(): Bool.
 
-pub (receiver: FormController) valid(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: FormController) valid(): Option[Bool].
 
-pub (receiver: FormController) invalid(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: FormController) invalid(): Option[Bool].
 
-pub (receiver: FormController) submitted(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: FormController) submitted(): Bool.
 
-pub (receiver: FormController) target_(): terlan.angular.declarations.types.directive.form.form.FormControlTarget ->
-    native.
+@compiler.intrinsic
+pub (receiver: FormController) target_(): terlan.angular.declarations.types.directive.form.form.FormControlTarget.
 
 /**
  * Rollback all form controls pending updates to the `modelValue`.
@@ -68,8 +68,8 @@ pub (receiver: FormController) target_(): terlan.angular.declarations.types.dire
  * event defined in `ng-model-options`. This method is typically needed by the reset button of
  * a form that uses `ng-model-options` to pend updates.
  */
-pub (receiver: FormController) rollback_view_value(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: FormController) rollback_view_value(): Unit.
 
 /**
  * Commit all form controls pending updates to the `modelValue`.
@@ -78,8 +78,8 @@ pub (receiver: FormController) rollback_view_value(): Unit ->
  * event defined in `ng-model-options`. This method is rarely needed as `NgModelController`
  * usually handles calling this in response to input events.
  */
-pub (receiver: FormController) commit_view_value(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: FormController) commit_view_value(): Unit.
 
 /**
  * Sets the form to a dirty state.
@@ -87,8 +87,8 @@ pub (receiver: FormController) commit_view_value(): Unit ->
  * This method can be called to add the 'ng-dirty' class and set the form to a dirty
  * state (ng-dirty class). This method will also propagate to parent forms.
  */
-pub (receiver: FormController) set_dirty(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: FormController) set_dirty(): Unit.
 
 /**
  * Sets the form to its pristine state.
@@ -102,8 +102,8 @@ pub (receiver: FormController) set_dirty(): Unit ->
  * Setting a form back to a pristine state is often useful when we want to 'reuse' a form after
  * saving or resetting it.
  */
-pub (receiver: FormController) set_pristine(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: FormController) set_pristine(): Unit.
 
 /**
  * Sets the form to its untouched state.
@@ -114,15 +114,15 @@ pub (receiver: FormController) set_pristine(): Unit ->
  * Setting a form controls back to their untouched state is often useful when setting the form
  * back to its pristine state.
  */
-pub (receiver: FormController) set_untouched(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: FormController) set_untouched(): Unit.
 
 /**
  * Sets the form to its `submitted` state. This will also set `submitted` on all child and
  * parent forms of the form.
  */
-pub (receiver: FormController) set_submitted(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: FormController) set_submitted(): Unit.
 
 /**
  * Change the validity state of the form, and notify the parent form (if any).
@@ -144,14 +144,14 @@ pub (receiver: FormController) set_submitted(): Unit ->
  * @param controller - The controller whose validity state is
  *        triggering the change.
  */
+@compiler.intrinsic
 pub (receiver: FormController) set_validity(
     validation_error_key: std.js.String.JsString,
     state: terlan.angular.declarations.types.directive.form.form.PublicValidationState,
-): Unit ->
-    native.
+): Unit.
 
-pub (receiver: FormController) set_native_validity(state: Option[Option[Bool]]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: FormController) set_native_validity(state: Option[Option[Bool]]): Unit.
 
-pub (receiver: FormController) set_native_validity_without_state(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: FormController) set_native_validity_without_state(): Unit.

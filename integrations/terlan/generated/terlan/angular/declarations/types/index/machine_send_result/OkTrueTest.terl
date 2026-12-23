@@ -1,8 +1,10 @@
+import terlan.angular.declarations.types.index.MachineSendResult.OkTrue.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface MachineSendResult
  */
 module terlan.angular.declarations.types.index.MachineSendResult.OkTrueTest.
-
-import type terlan.angular.declarations.types.index.MachineSendResult.OkTrue.
 
 pub status_typechecks[TState](
     receiver: OkTrue[TState],

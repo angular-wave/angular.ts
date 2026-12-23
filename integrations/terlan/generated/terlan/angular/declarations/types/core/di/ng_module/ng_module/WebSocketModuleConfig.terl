@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import terlan.angular.declarations.types.services.websocket.websocket.{WebSocketConfig}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,19 +15,16 @@
  */
 module terlan.angular.declarations.types.core.di.ng_module.ng_module.WebSocketModuleConfig.
 
-import type std.core.{Option}.
-import type terlan.angular.declarations.types.services.websocket.websocket.{WebSocketConfig}.
-
 pub opaque type WebSocketModuleConfig.
 
-pub (receiver: WebSocketModuleConfig) defaults(): Option[WebSocketConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebSocketModuleConfig) defaults(): Option[WebSocketConfig].
 
-pub construct(): WebSocketModuleConfig ->
-    native.
+@compiler.intrinsic
+pub construct(): WebSocketModuleConfig.
 
-pub construct_2(defaults: Option[WebSocketConfig]): WebSocketModuleConfig ->
-    native.
+@compiler.intrinsic
+pub construct_2(defaults: Option[WebSocketConfig]): WebSocketModuleConfig.
 
-pub (receiver: WebSocketModuleConfig) set_defaults(value: Option[WebSocketConfig]): std.core.Unit.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebSocketModuleConfig) set_defaults(value: Option[WebSocketConfig]): std.core.Unit.Unit.

@@ -1,8 +1,14 @@
+import std.core.{Unit}.
+import std.js.String.{JsString}.
+import std.js.{Promise}.
+import terlan.angular.declarations.types.services.rest.rest.{RestResponse}.
+import terlan.angular.ng.RestCacheStore.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,12 +17,6 @@
  * @source-interface RestCacheStore
  */
 module terlan.angular.ng.RestCacheStoreTest.
-
-import type std.core.{Unit}.
-import type std.js.String.{JsString}.
-import type std.js.{Promise}.
-import type terlan.angular.declarations.types.services.rest.rest.{RestResponse}.
-import type terlan.angular.ng.RestCacheStore.
 
 pub get_typechecks[T](
     receiver: RestCacheStore,

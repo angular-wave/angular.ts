@@ -1,8 +1,15 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+import terlan.angular.declarations.types.services.http.http.{HttpMethod}.
+import terlan.angular.literals.{RestCachePolicyContextOperation}.
+import terlan.angular.records.{ReadonlyDictionary}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,51 +19,45 @@
  */
 module terlan.angular.ng.RestCachePolicyContext.
 
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-import type terlan.angular.declarations.types.services.http.http.{HttpMethod}.
-import type terlan.angular.literals.{RestCachePolicyContextOperation}.
-import type terlan.angular.records.{ReadonlyDictionary}.
-
 pub type RestCachePolicyContext = terlan.angular.declarations.types.services.rest.rest.RestCachePolicyContext.
 
-pub (receiver: RestCachePolicyContext) method(): HttpMethod ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestCachePolicyContext) method(): HttpMethod.
 
-pub (receiver: RestCachePolicyContext) url(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestCachePolicyContext) url(): JsString.
 
-pub (receiver: RestCachePolicyContext) collection_url(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestCachePolicyContext) collection_url(): Option[JsString].
 
-pub (receiver: RestCachePolicyContext) id(): Option[Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestCachePolicyContext) id(): Option[Unknown].
 
-pub (receiver: RestCachePolicyContext) params(): Option[ReadonlyDictionary[Unknown]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestCachePolicyContext) params(): Option[ReadonlyDictionary[Unknown]].
 
-pub (receiver: RestCachePolicyContext) options(): Option[ReadonlyDictionary[Unknown]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestCachePolicyContext) options(): Option[ReadonlyDictionary[Unknown]].
 
-pub (receiver: RestCachePolicyContext) cache_key(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestCachePolicyContext) cache_key(): JsString.
 
-pub (receiver: RestCachePolicyContext) operation(): RestCachePolicyContextOperation ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestCachePolicyContext) operation(): RestCachePolicyContextOperation.
 
-pub (receiver: RestCachePolicyContext) meta(): Option[ReadonlyDictionary[Unknown]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestCachePolicyContext) meta(): Option[ReadonlyDictionary[Unknown]].
 
+@compiler.intrinsic
 pub construct(
     method: HttpMethod,
     url: JsString,
     collection_url: Option[JsString],
     cache_key: JsString,
     operation: RestCachePolicyContextOperation,
-): RestCachePolicyContext ->
-    native.
+): RestCachePolicyContext.
 
+@compiler.intrinsic
 pub construct_2(
     method: HttpMethod,
     url: JsString,
@@ -67,5 +68,4 @@ pub construct_2(
     cache_key: JsString,
     operation: RestCachePolicyContextOperation,
     meta: Option[ReadonlyDictionary[Unknown]],
-): RestCachePolicyContext ->
-    native.
+): RestCachePolicyContext.

@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -20,17 +20,17 @@ pub opaque type WasmResourceStatus.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: WasmResourceStatus) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmResourceStatus) as_string(): std.js.String.JsString.
 
-pub disposed(): WasmResourceStatus ->
-    native.
+@compiler.intrinsic
+pub disposed(): WasmResourceStatus.
 
-pub error(): WasmResourceStatus ->
-    native.
+@compiler.intrinsic
+pub error(): WasmResourceStatus.
 
-pub loading(): WasmResourceStatus ->
-    native.
+@compiler.intrinsic
+pub loading(): WasmResourceStatus.
 
-pub ready(): WasmResourceStatus ->
-    native.
+@compiler.intrinsic
+pub ready(): WasmResourceStatus.

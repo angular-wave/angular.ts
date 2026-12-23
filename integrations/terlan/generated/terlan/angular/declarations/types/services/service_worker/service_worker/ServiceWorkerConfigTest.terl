@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.Dom.{ServiceWorkerUpdateViaCache, WorkerType}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.services.service_worker.service_worker.ServiceWorkerConfig.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface ServiceWorkerConfig
  */
 module terlan.angular.declarations.types.services.service_worker.service_worker.ServiceWorkerConfigTest.
-
-import type std.core.{Option}.
-import type std.js.Dom.{ServiceWorkerUpdateViaCache, WorkerType}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.services.service_worker.service_worker.ServiceWorkerConfig.
 
 pub auto_register_typechecks(receiver: ServiceWorkerConfig): Option[Bool] ->
     receiver.auto_register().

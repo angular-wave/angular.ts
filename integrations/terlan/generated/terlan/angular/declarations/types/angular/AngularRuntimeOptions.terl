@@ -1,8 +1,10 @@
+import std.core.{Option}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,20 +14,18 @@
  */
 module terlan.angular.declarations.types.angular.AngularRuntimeOptions.
 
-import type std.core.{Option}.
-
 pub type AngularRuntimeOptions = terlan.angular.declarations.types.angular_runtime.AngularRuntimeOptions.
 
 /**
  * Treat this instance as a sub-application.
  */
-pub (receiver: AngularRuntimeOptions) subapp(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularRuntimeOptions) subapp(): Option[Bool].
 
 /**
  * Register the configured built-in `ng` module during construction.
  *
  * Custom builds should pass `false` and register their own `ng` module.
  */
-pub (receiver: AngularRuntimeOptions) register_builtins(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularRuntimeOptions) register_builtins(): Option[Bool].

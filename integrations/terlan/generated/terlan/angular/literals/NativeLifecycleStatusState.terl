@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,20 +17,20 @@ pub opaque type NativeLifecycleStatusState.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: NativeLifecycleStatusState) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeLifecycleStatusState) as_string(): std.js.String.JsString.
 
-pub created(): NativeLifecycleStatusState ->
-    native.
+@compiler.intrinsic
+pub created(): NativeLifecycleStatusState.
 
-pub destroyed(): NativeLifecycleStatusState ->
-    native.
+@compiler.intrinsic
+pub destroyed(): NativeLifecycleStatusState.
 
-pub initialized(): NativeLifecycleStatusState ->
-    native.
+@compiler.intrinsic
+pub initialized(): NativeLifecycleStatusState.
 
-pub resumed(): NativeLifecycleStatusState ->
-    native.
+@compiler.intrinsic
+pub resumed(): NativeLifecycleStatusState.
 
-pub started(): NativeLifecycleStatusState ->
-    native.
+@compiler.intrinsic
+pub started(): NativeLifecycleStatusState.

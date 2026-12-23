@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,35 +15,32 @@
  */
 module terlan.angular.declarations.types.index.NativeNavigationChange.
 
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-
 pub type NativeNavigationChange =
       terlan.angular.declarations.types.runtime.native_capability_contracts.NativeNavigationChange.
 
-pub (receiver: NativeNavigationChange) method(): terlan.angular.literals.NativeNavigationBridgeChangeMethod ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationChange) method(): terlan.angular.literals.NativeNavigationBridgeChangeMethod.
 
-pub (receiver: NativeNavigationChange) phase(): terlan.angular.literals.NativeNavigationBridgeChangePhase ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationChange) phase(): terlan.angular.literals.NativeNavigationBridgeChangePhase.
 
-pub (receiver: NativeNavigationChange) source(): terlan.angular.literals.NativeNavigationBridgeChangeSource | terlan.angular.literals.NativeNavigationPlatformChangeSource ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationChange) source(): terlan.angular.literals.NativeNavigationBridgeChangeSource | terlan.angular.literals.NativeNavigationPlatformChangeSource.
 
-pub (receiver: NativeNavigationChange) from_(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationChange) from_(): Option[JsString].
 
-pub (receiver: NativeNavigationChange) url(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationChange) url(): Option[JsString].
 
 /**
  * Returns the original record when it belongs to `NativeNavigationBridgeChange`.
  */
-pub (receiver: NativeNavigationChange) as_native_navigation_bridge_change(): Option[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeNavigationBridgeChange] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationChange) as_native_navigation_bridge_change(): Option[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeNavigationBridgeChange].
 
 /**
  * Returns the original record when it belongs to `NativeNavigationPlatformChange`.
  */
-pub (receiver: NativeNavigationChange) as_native_navigation_platform_change(): Option[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeNavigationPlatformChange] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationChange) as_native_navigation_platform_change(): Option[terlan.angular.declarations.types.runtime.native_capability_contracts.NativeNavigationPlatformChange].

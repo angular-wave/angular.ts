@@ -1,8 +1,11 @@
+import std.core.Unit.{Unit}.
+import terlan.angular.ng.HtmlCanvasRuntimeSupport.{Modes}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,60 +15,58 @@
  */
 module terlan.angular.ng.HtmlCanvasRuntimeSupport.
 
-import type std.core.Unit.{Unit}.
-import type terlan.angular.ng.HtmlCanvasRuntimeSupport.{Modes}.
-
 pub type HtmlCanvasRuntimeSupport =
       terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasRuntimeSupport.
 
 /**
  * Native layout-subtree support or an implied drawing primitive.
  */
-pub (receiver: HtmlCanvasRuntimeSupport) layout_subtree(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRuntimeSupport) layout_subtree(): Bool.
 
 /**
  * Native canvas `paint` event support.
  */
-pub (receiver: HtmlCanvasRuntimeSupport) paint_event(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRuntimeSupport) paint_event(): Bool.
 
 /**
  * Native canvas `requestPaint()` support.
  */
-pub (receiver: HtmlCanvasRuntimeSupport) request_paint(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRuntimeSupport) request_paint(): Bool.
 
 /**
  * Native 2D `drawElementImage(...)` support.
  */
-pub (receiver: HtmlCanvasRuntimeSupport) draw_element_image(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRuntimeSupport) draw_element_image(): Bool.
 
 /**
  * Native WebGL `texElementImage2D(...)` support.
  */
-pub (receiver: HtmlCanvasRuntimeSupport) tex_element_image2_d(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRuntimeSupport) tex_element_image2_d(): Bool.
 
 /**
  * Native WebGPU `copyElementImageToTexture(...)` support.
  */
-pub (receiver: HtmlCanvasRuntimeSupport) copy_element_image_to_texture(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRuntimeSupport) copy_element_image_to_texture(): Bool.
 
 /**
  * Supported rendering modes for the current runtime.
  */
-pub (receiver: HtmlCanvasRuntimeSupport) modes(): Modes ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRuntimeSupport) modes(): Modes.
 
 /**
  * Whether any native HTML-in-Canvas rendering mode is available.
  */
-pub (receiver: HtmlCanvasRuntimeSupport) supported(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRuntimeSupport) supported(): Bool.
 
+@compiler.intrinsic
 pub construct(
     layout_subtree: Bool,
     paint_event: Bool,
@@ -75,29 +76,28 @@ pub construct(
     copy_element_image_to_texture: Bool,
     modes: terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasRuntimeSupport.Modes,
     supported: Bool,
-): HtmlCanvasRuntimeSupport ->
-    native.
+): HtmlCanvasRuntimeSupport.
 
-pub (receiver: HtmlCanvasRuntimeSupport) set_layout_subtree(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRuntimeSupport) set_layout_subtree(value: Bool): Unit.
 
-pub (receiver: HtmlCanvasRuntimeSupport) set_paint_event(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRuntimeSupport) set_paint_event(value: Bool): Unit.
 
-pub (receiver: HtmlCanvasRuntimeSupport) set_request_paint(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRuntimeSupport) set_request_paint(value: Bool): Unit.
 
-pub (receiver: HtmlCanvasRuntimeSupport) set_draw_element_image(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRuntimeSupport) set_draw_element_image(value: Bool): Unit.
 
-pub (receiver: HtmlCanvasRuntimeSupport) set_tex_element_image2_d(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRuntimeSupport) set_tex_element_image2_d(value: Bool): Unit.
 
-pub (receiver: HtmlCanvasRuntimeSupport) set_copy_element_image_to_texture(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRuntimeSupport) set_copy_element_image_to_texture(value: Bool): Unit.
 
-pub (receiver: HtmlCanvasRuntimeSupport) set_modes(value: Modes): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRuntimeSupport) set_modes(value: Modes): Unit.
 
-pub (receiver: HtmlCanvasRuntimeSupport) set_supported(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRuntimeSupport) set_supported(value: Bool): Unit.

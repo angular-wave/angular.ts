@@ -1,8 +1,14 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.Callable.{NeverArguments, VariadicFunction}.
+import terlan.angular.declarations.types.services.log.log.{LogBeaconConfig, LogConfig, LogService}.
+import terlan.angular.literals.{BooleanFalse}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,12 +17,6 @@
  * @source-interface LogConfig
  */
 module terlan.angular.declarations.types.services.log.log.LogConfigTest.
-
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.Callable.{NeverArguments, VariadicFunction}.
-import type terlan.angular.declarations.types.services.log.log.{LogBeaconConfig, LogConfig, LogService}.
-import type terlan.angular.literals.{BooleanFalse}.
 
 pub beacon_typechecks(receiver: LogConfig): Option[LogBeaconConfig | BooleanFalse] ->
     receiver.beacon().

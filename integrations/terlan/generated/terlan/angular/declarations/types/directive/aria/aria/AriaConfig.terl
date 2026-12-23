@@ -1,8 +1,11 @@
+import std.core.Unit.{Unit}.
+import terlan.angular.literals.{AriaConfigAriaCurrentToken}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,53 +15,51 @@
  */
 module terlan.angular.declarations.types.directive.aria.aria.AriaConfig.
 
-import type std.core.Unit.{Unit}.
-import type terlan.angular.literals.{AriaConfigAriaCurrentToken}.
-
 pub opaque type AriaConfig.
 
-pub (receiver: AriaConfig) aria_hidden(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) aria_hidden(): Bool.
 
-pub (receiver: AriaConfig) aria_checked(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) aria_checked(): Bool.
 
-pub (receiver: AriaConfig) aria_readonly(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) aria_readonly(): Bool.
 
-pub (receiver: AriaConfig) aria_disabled(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) aria_disabled(): Bool.
 
-pub (receiver: AriaConfig) aria_required(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) aria_required(): Bool.
 
-pub (receiver: AriaConfig) aria_invalid(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) aria_invalid(): Bool.
 
-pub (receiver: AriaConfig) aria_value(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) aria_value(): Bool.
 
-pub (receiver: AriaConfig) aria_current(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) aria_current(): Bool.
 
-pub (receiver: AriaConfig) aria_current_token(): AriaConfigAriaCurrentToken ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) aria_current_token(): AriaConfigAriaCurrentToken.
 
-pub (receiver: AriaConfig) tabindex(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) tabindex(): Bool.
 
-pub (receiver: AriaConfig) bind_keydown(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) bind_keydown(): Bool.
 
-pub (receiver: AriaConfig) bind_role_for_click(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) bind_role_for_click(): Bool.
 
-pub (receiver: AriaConfig) bind_role_for_state(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) bind_role_for_state(): Bool.
 
-pub (receiver: AriaConfig) diagnostics(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) diagnostics(): Bool.
 
+@compiler.intrinsic
 pub construct(
     aria_hidden: Bool,
     aria_checked: Bool,
@@ -74,44 +75,43 @@ pub construct(
     bind_role_for_click: Bool,
     bind_role_for_state: Bool,
     diagnostics: Bool,
-): AriaConfig ->
-    native.
+): AriaConfig.
 
-pub (receiver: AriaConfig) set_aria_hidden(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) set_aria_hidden(value: Bool): Unit.
 
-pub (receiver: AriaConfig) set_aria_checked(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) set_aria_checked(value: Bool): Unit.
 
-pub (receiver: AriaConfig) set_aria_readonly(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) set_aria_readonly(value: Bool): Unit.
 
-pub (receiver: AriaConfig) set_aria_disabled(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) set_aria_disabled(value: Bool): Unit.
 
-pub (receiver: AriaConfig) set_aria_required(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) set_aria_required(value: Bool): Unit.
 
-pub (receiver: AriaConfig) set_aria_invalid(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) set_aria_invalid(value: Bool): Unit.
 
-pub (receiver: AriaConfig) set_aria_value(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) set_aria_value(value: Bool): Unit.
 
-pub (receiver: AriaConfig) set_aria_current(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) set_aria_current(value: Bool): Unit.
 
-pub (receiver: AriaConfig) set_tabindex(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) set_tabindex(value: Bool): Unit.
 
-pub (receiver: AriaConfig) set_bind_keydown(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) set_bind_keydown(value: Bool): Unit.
 
-pub (receiver: AriaConfig) set_bind_role_for_click(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) set_bind_role_for_click(value: Bool): Unit.
 
-pub (receiver: AriaConfig) set_bind_role_for_state(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) set_bind_role_for_state(value: Bool): Unit.
 
-pub (receiver: AriaConfig) set_diagnostics(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaConfig) set_diagnostics(value: Bool): Unit.

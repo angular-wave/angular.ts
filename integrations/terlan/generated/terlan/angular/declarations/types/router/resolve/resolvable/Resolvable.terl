@@ -1,8 +1,16 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{Promise}.
+import terlan.angular.declarations.types.router.resolve.interface.{ResolvableData, ResolvableToken}.
+import terlan.angular.declarations.types.router.resolve.resolve_context.{ResolveContext}.
+import terlan.angular.declarations.types.router.state.interface.{RouteMap}.
+import terlan.angular.declarations.types.router.transition.transition.{Transition}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,14 +19,6 @@
  * @source-interface Resolvable
  */
 module terlan.angular.declarations.types.router.resolve.resolvable.Resolvable.
-
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{Promise}.
-import type terlan.angular.declarations.types.router.resolve.interface.{ResolvableData, ResolvableToken}.
-import type terlan.angular.declarations.types.router.resolve.resolve_context.{ResolveContext}.
-import type terlan.angular.declarations.types.router.state.interface.{RouteMap}.
-import type terlan.angular.declarations.types.router.transition.transition.{Transition}.
 
 /**
  * # The Resolve subsystem
@@ -34,67 +34,67 @@ import type terlan.angular.declarations.types.router.transition.transition.{Tran
  */
 pub opaque type Resolvable.
 
-pub (receiver: Resolvable) token(): ResolvableToken ->
-    native.
+@compiler.intrinsic
+pub (receiver: Resolvable) token(): ResolvableToken.
 
-pub (receiver: Resolvable) resolve_fn(): Option[std.js.Callable.VariadicCallable[std.js.Callable.UnknownArguments]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Resolvable) resolve_fn(): Option[std.js.Callable.VariadicCallable[std.js.Callable.UnknownArguments]].
 
-pub (receiver: Resolvable) deps(): std.js.Array[ResolvableToken] | JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: Resolvable) deps(): std.js.Array[ResolvableToken] | JsString.
 
-pub (receiver: Resolvable) eager(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: Resolvable) eager(): Bool.
 
-pub (receiver: Resolvable) data(): ResolvableData ->
-    native.
+@compiler.intrinsic
+pub (receiver: Resolvable) data(): ResolvableData.
 
-pub (receiver: Resolvable) resolved(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: Resolvable) resolved(): Bool.
 
-pub (receiver: Resolvable) promise(): Option[Promise[ResolvableData]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Resolvable) promise(): Option[Promise[ResolvableData]].
 
 /**
  * Resolves this token by first resolving its dependencies, then invoking
  * the resolve function and caching the resulting value.
  */
+@compiler.intrinsic
 pub (receiver: Resolvable) resolve(
     resolve_context: ResolveContext,
     trans: Option[Transition[RouteMap, {from: JsString, to: JsString}]],
-): Promise[ResolvableData] ->
-    native.
+): Promise[ResolvableData].
 
 /**
  * Returns the cached promise, resolving the token first if necessary.
  */
+@compiler.intrinsic
 pub (receiver: Resolvable) get(
     resolve_context: ResolveContext,
     trans: Option[Transition[RouteMap, {from: JsString, to: JsString}]],
-): Promise[ResolvableData] ->
-    native.
+): Promise[ResolvableData].
 
 /**
  * Returns a readable description of the resolvable and its dependencies.
  */
-pub (receiver: Resolvable) to_string(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: Resolvable) to_string(): JsString.
 
 /**
  * Creates a shallow copy of this resolvable.
  */
-pub (receiver: Resolvable) clone(): terlan.angular.declarations.types.router.resolve.resolvable.Resolvable ->
-    native.
+@compiler.intrinsic
+pub (receiver: Resolvable) clone(): terlan.angular.declarations.types.router.resolve.resolvable.Resolvable.
 
 /**
  * Resolves this token by first resolving its dependencies, then invoking
  * the resolve function and caching the resulting value.
  */
-pub (receiver: Resolvable) resolve_without_trans(resolve_context: ResolveContext): Promise[ResolvableData] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Resolvable) resolve_without_trans(resolve_context: ResolveContext): Promise[ResolvableData].
 
 /**
  * Returns the cached promise, resolving the token first if necessary.
  */
-pub (receiver: Resolvable) get_without_trans(resolve_context: ResolveContext): Promise[ResolvableData] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Resolvable) get_without_trans(resolve_context: ResolveContext): Promise[ResolvableData].

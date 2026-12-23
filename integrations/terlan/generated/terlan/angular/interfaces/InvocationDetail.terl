@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{PromiseLike, Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,26 +16,22 @@
  */
 module terlan.angular.interfaces.InvocationDetail.
 
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{PromiseLike, Unknown}.
-
 pub opaque type InvocationDetail.
 
-pub (receiver: InvocationDetail) expr(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: InvocationDetail) expr(): JsString.
 
-pub (receiver: InvocationDetail) reply(): Option[{resolve: (Unknown) -> Unknown, reject: (Unknown) -> PromiseLike[Never]}] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InvocationDetail) reply(): Option[{resolve: (Unknown) -> Unknown, reject: (Unknown) -> PromiseLike[Never]}].
 
-pub construct(expr: JsString): InvocationDetail ->
-    native.
+@compiler.intrinsic
+pub construct(expr: JsString): InvocationDetail.
 
+@compiler.intrinsic
 pub construct_2(
     expr: JsString,
     reply: Option[{resolve: (Unknown) -> Unknown, reject: (Unknown) -> PromiseLike[Never]}],
-): InvocationDetail ->
-    native.
+): InvocationDetail.
 
-pub (receiver: InvocationDetail) set_expr(value: JsString): std.core.Unit.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: InvocationDetail) set_expr(value: JsString): std.core.Unit.Unit.

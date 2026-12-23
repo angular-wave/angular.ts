@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -20,8 +20,8 @@ pub type Injectable[T => std.js.Callable.FunctionOrConstructor] =
 /**
  * Constructs a JavaScript class with arguments accepted by the declared constructor signatures.
  */
+@compiler.intrinsic
 pub new[T => std.js.Callable.FunctionOrConstructor](
     receiver: terlan.angular.interfaces.Injectable[T],
     arguments: std.js.Callable.ConstructorArguments[T],
-): std.core.Option[std.js.Callable.ConstructorResult[T]] ->
-    native.
+): std.core.Option[std.js.Callable.ConstructorResult[T]].

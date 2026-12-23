@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,8 +17,8 @@ module terlan.angular.declarations.types.services.worker.worker.WorkerModelMessa
  */
 pub opaque type TypeAngularTsWorkerModelUpdate[T].
 
-pub (receiver: TypeAngularTsWorkerModelUpdate[T]) snapshot(): T ->
-    native.
+@compiler.intrinsic
+pub (receiver: TypeAngularTsWorkerModelUpdate[T]) snapshot(): T.
 
-pub (receiver: TypeAngularTsWorkerModelUpdate[T]) change(): terlan.angular.declarations.types.core.app_context.app_context.ModelChange ->
-    native.
+@compiler.intrinsic
+pub (receiver: TypeAngularTsWorkerModelUpdate[T]) change(): terlan.angular.declarations.types.core.app_context.app_context.ModelChange.

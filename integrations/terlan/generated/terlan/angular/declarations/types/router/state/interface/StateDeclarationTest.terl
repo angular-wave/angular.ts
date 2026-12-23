@@ -1,8 +1,17 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, UndefinedOr, UnknownArguments, VariadicCallable, VariadicFunction}.
+import std.js.String.{JsString}.
+import std.js.{Record}.
+import terlan.angular.declarations.types.router.state.interface.{RedirectToResult, RouteMap, StateDeclaration}.
+import terlan.angular.declarations.types.router.transition.interface.{HookResult}.
+import terlan.angular.declarations.types.router.transition.transition.{Transition}.
+import terlan.angular.interfaces.{AnnotatedFactory, Controller}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -12,22 +21,15 @@
  */
 module terlan.angular.declarations.types.router.state.interface.StateDeclarationTest.
 
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, UndefinedOr, UnknownArguments, VariadicCallable, VariadicFunction}.
-import type std.js.String.{JsString}.
-import type std.js.{Record}.
-import type terlan.angular.declarations.types.router.state.interface.{RedirectToResult, RouteMap, StateDeclaration}.
-import type terlan.angular.declarations.types.router.transition.interface.{HookResult}.
-import type terlan.angular.declarations.types.router.transition.transition.{Transition}.
-import type terlan.angular.interfaces.{AnnotatedFactory, Controller}.
-
 pub name_typechecks(receiver: StateDeclaration): JsString ->
     receiver.name().
 
 pub abstract_typechecks(receiver: StateDeclaration): Option[Bool] ->
     receiver.abstract().
 
-pub parent_typechecks(receiver: StateDeclaration): Option[JsString | StateDeclaration] ->
+pub parent_typechecks(
+    receiver: StateDeclaration,
+): Option[JsString | terlan.angular.declarations.types.router.state.interface.StateDeclaration] ->
     receiver.parent().
 
 pub views_typechecks(
@@ -63,17 +65,17 @@ pub redirect_to_typechecks(
 
 pub on_enter_typechecks(
     receiver: StateDeclaration,
-): Option[((Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult) | VariadicCallable[UnknownArguments] | AnnotatedFactory[VariadicCallable[UnknownArguments]]] ->
+): Option[((Transition[RouteMap, {from: JsString, to: JsString}], terlan.angular.declarations.types.router.state.interface.StateDeclaration) -> HookResult) | VariadicCallable[UnknownArguments] | AnnotatedFactory[VariadicCallable[UnknownArguments]]] ->
     receiver.on_enter().
 
 pub on_retain_typechecks(
     receiver: StateDeclaration,
-): Option[((Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult) | VariadicCallable[UnknownArguments] | AnnotatedFactory[VariadicCallable[UnknownArguments]]] ->
+): Option[((Transition[RouteMap, {from: JsString, to: JsString}], terlan.angular.declarations.types.router.state.interface.StateDeclaration) -> HookResult) | VariadicCallable[UnknownArguments] | AnnotatedFactory[VariadicCallable[UnknownArguments]]] ->
     receiver.on_retain().
 
 pub on_exit_typechecks(
     receiver: StateDeclaration,
-): Option[((Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult) | VariadicCallable[UnknownArguments] | AnnotatedFactory[VariadicCallable[UnknownArguments]]] ->
+): Option[((Transition[RouteMap, {from: JsString, to: JsString}], terlan.angular.declarations.types.router.state.interface.StateDeclaration) -> HookResult) | VariadicCallable[UnknownArguments] | AnnotatedFactory[VariadicCallable[UnknownArguments]]] ->
     receiver.on_exit().
 
 pub dynamic_typechecks(receiver: StateDeclaration): Option[Bool] ->

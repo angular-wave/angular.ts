@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -19,5 +19,5 @@ pub type ErrorFormattingConfig = terlan.angular.declarations.types.shared.interf
  * Setting to a non-positive or non-numeric value removes the max depth limit.
  * Default: 5.
  */
-pub (receiver: ErrorFormattingConfig) object_max_depth(): std.core.Option[std.js.Number.JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ErrorFormattingConfig) object_max_depth(): std.core.Option[std.js.Number.JsNumber].

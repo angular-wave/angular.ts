@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -15,5 +15,5 @@ module terlan.angular.NativeClipboardContent.
 pub type NativeClipboardContent =
       terlan.angular.declarations.types.runtime.native_capability_contracts.NativeClipboardContent.
 
-pub (receiver: NativeClipboardContent) text(): std.core.Option[std.js.String.JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeClipboardContent) text(): std.core.Option[std.js.String.JsString].

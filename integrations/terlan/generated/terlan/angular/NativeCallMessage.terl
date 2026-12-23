@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,33 +16,29 @@
  */
 module terlan.angular.NativeCallMessage.
 
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-
 pub type NativeCallMessage[TParams] =
       terlan.angular.declarations.types.services.native_.native_.NativeCallMessage[TParams].
 
-pub (receiver: NativeCallMessage[TParams]) protocol(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCallMessage[TParams]) protocol(): JsNumber.
 
-pub (receiver: NativeCallMessage[TParams]) id(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCallMessage[TParams]) id(): JsString.
 
-pub (receiver: NativeCallMessage[TParams]) target_(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCallMessage[TParams]) target_(): JsString.
 
-pub (receiver: NativeCallMessage[TParams]) method(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCallMessage[TParams]) method(): JsString.
 
-pub (receiver: NativeCallMessage[TParams]) params(): Option[TParams] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCallMessage[TParams]) params(): Option[TParams].
 
-pub (receiver: NativeCallMessage[TParams]) session(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCallMessage[TParams]) session(): Option[JsString].
 
-pub (receiver: NativeCallMessage[TParams]) scope_id(): Option[JsNumber | JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCallMessage[TParams]) scope_id(): Option[JsNumber | JsString].
 
-pub (receiver: NativeCallMessage[TParams]) element_id(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCallMessage[TParams]) element_id(): Option[JsString].

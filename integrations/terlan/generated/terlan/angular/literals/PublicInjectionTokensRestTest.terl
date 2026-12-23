@@ -1,8 +1,10 @@
+import terlan.angular.literals.PublicInjectionTokensRest.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface PublicInjectionTokensRest
  */
 module terlan.angular.literals.PublicInjectionTokensRestTest.
-
-import type terlan.angular.literals.PublicInjectionTokensRest.
 
 pub as_string_typechecks(receiver: PublicInjectionTokensRest): std.js.String.JsString ->
     receiver.as_string().

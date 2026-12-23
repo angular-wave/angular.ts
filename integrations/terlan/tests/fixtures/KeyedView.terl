@@ -6,9 +6,9 @@ import std.js.{Array, Iterable}.
 import terlan.angular.interfaces.ProgrammaticViewChild.
 import terlan.angular.ng.Angular.
 
-import type std.js.Array.{Array}.
-import type std.js.Dom.{HTMLElement}.
-import type terlan.angular.ng.Angular.{Angular}.
+import std.js.Array.{Array}.
+import std.js.Dom.{HTMLElement}.
+import terlan.angular.ng.Angular.{Angular}.
 
 type Item = { id: String, label: String }.
 

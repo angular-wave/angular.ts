@@ -1,8 +1,11 @@
+import terlan.angular.declarations.types.router.resolve.interface.{ResolvableData, ResolvableToken}.
+import terlan.angular.declarations.types.router.resolve.resolve_context.ResolvedToken.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface ResolvedToken
  */
 module terlan.angular.declarations.types.router.resolve.resolve_context.ResolvedTokenTest.
-
-import type terlan.angular.declarations.types.router.resolve.interface.{ResolvableData, ResolvableToken}.
-import type terlan.angular.declarations.types.router.resolve.resolve_context.ResolvedToken.
 
 pub token_typechecks(receiver: ResolvedToken): ResolvableToken ->
     receiver.token().

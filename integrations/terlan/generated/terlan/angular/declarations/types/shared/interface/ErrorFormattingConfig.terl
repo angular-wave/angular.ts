@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface ErrorFormattingConfig
  */
 module terlan.angular.declarations.types.shared.interface.ErrorFormattingConfig.
-
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
 
 /**
  * Controls how values embedded in framework error messages are formatted.
@@ -25,11 +25,11 @@ pub opaque type ErrorFormattingConfig.
  * Setting to a non-positive or non-numeric value removes the max depth limit.
  * Default: 5.
  */
-pub (receiver: ErrorFormattingConfig) object_max_depth(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ErrorFormattingConfig) object_max_depth(): Option[JsNumber].
 
-pub construct(object_max_depth: Option[JsNumber]): ErrorFormattingConfig ->
-    native.
+@compiler.intrinsic
+pub construct(object_max_depth: Option[JsNumber]): ErrorFormattingConfig.
 
-pub (receiver: ErrorFormattingConfig) set_object_max_depth(value: Option[JsNumber]): std.core.Unit.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ErrorFormattingConfig) set_object_max_depth(value: Option[JsNumber]): std.core.Unit.Unit.

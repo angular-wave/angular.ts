@@ -1,8 +1,13 @@
+import std.core.{Unit}.
+import std.js.Number.{JsNumber}.
+import terlan.angular.declarations.types.services.wasm.wasm.WasmAbiExports.
+import terlan.angular.declarations.types.services.wasm.wasm.WasmAbiExports.{Memory, set_memory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface WasmAbiExports
  */
 module terlan.angular.declarations.types.services.wasm.wasm.WasmAbiExportsTest.
-
-import type std.core.{Unit}.
-import type std.js.Number.{JsNumber}.
-import type terlan.angular.declarations.types.services.wasm.wasm.WasmAbiExports.
-import type terlan.angular.declarations.types.services.wasm.wasm.WasmAbiExports.{Memory}.
 
 pub memory_typechecks(receiver: WasmAbiExports): Memory ->
     receiver.memory().
@@ -49,4 +49,4 @@ pub ng_scope_on_transaction_typechecks(
     receiver.ng_scope_on_transaction(scope_handle, transaction_ptr, transaction_len).
 
 pub set_memory_typechecks(receiver: WasmAbiExports, value: Memory): std.core.Unit.Unit ->
-    terlan.angular.declarations.types.services.wasm.wasm.WasmAbiExports.set_memory(receiver, value).
+    set_memory(receiver, value).

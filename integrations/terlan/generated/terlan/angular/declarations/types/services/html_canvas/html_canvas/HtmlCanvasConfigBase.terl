@@ -1,8 +1,12 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import terlan.angular.declarations.types.services.html_canvas.html_canvas.{HtmlCanvasMode, HtmlCanvasScheduler}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,54 +16,50 @@
  */
 module terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasConfigBase.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type terlan.angular.declarations.types.services.html_canvas.html_canvas.{HtmlCanvasMode, HtmlCanvasScheduler}.
-
 pub opaque type HtmlCanvasConfigBase.
 
 /**
  * Throw when HTML-in-Canvas is enabled on a runtime that does not support the
  * native browser feature. AngularTS does not provide a fallback renderer.
  */
-pub (receiver: HtmlCanvasConfigBase) throw_on_unsupported(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasConfigBase) throw_on_unsupported(): Option[Bool].
 
 /**
  * Default invalidation scheduler for canvas-backed HTML layers.
  */
-pub (receiver: HtmlCanvasConfigBase) default_scheduler(): Option[HtmlCanvasScheduler] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasConfigBase) default_scheduler(): Option[HtmlCanvasScheduler].
 
 /**
  * Default canvas rendering target for directives that do not specify one.
  */
-pub (receiver: HtmlCanvasConfigBase) default_mode(): Option[HtmlCanvasMode] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasConfigBase) default_mode(): Option[HtmlCanvasMode].
 
 /**
  * Require an explicit browser/engine feature flag before activation.
  * This stays strict by default while the browser API is experimental.
  */
-pub (receiver: HtmlCanvasConfigBase) require_flag(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasConfigBase) require_flag(): Option[Bool].
 
+@compiler.intrinsic
 pub construct(
     throw_on_unsupported: Option[Bool],
     default_scheduler: Option[HtmlCanvasScheduler],
     default_mode: Option[HtmlCanvasMode],
     require_flag: Option[Bool],
-): HtmlCanvasConfigBase ->
-    native.
+): HtmlCanvasConfigBase.
 
-pub (receiver: HtmlCanvasConfigBase) set_throw_on_unsupported(value: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasConfigBase) set_throw_on_unsupported(value: Option[Bool]): Unit.
 
-pub (receiver: HtmlCanvasConfigBase) set_default_scheduler(value: Option[HtmlCanvasScheduler]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasConfigBase) set_default_scheduler(value: Option[HtmlCanvasScheduler]): Unit.
 
-pub (receiver: HtmlCanvasConfigBase) set_default_mode(value: Option[HtmlCanvasMode]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasConfigBase) set_default_mode(value: Option[HtmlCanvasMode]): Unit.
 
-pub (receiver: HtmlCanvasConfigBase) set_require_flag(value: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasConfigBase) set_require_flag(value: Option[Bool]): Unit.

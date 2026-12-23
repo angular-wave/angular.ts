@@ -1,8 +1,11 @@
+import std.js.String.{JsString}.
+import terlan.angular.ng.TemplateRequestService.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface TemplateRequestService
  */
 module terlan.angular.ng.TemplateRequestServiceTest.
-
-import type std.js.String.{JsString}.
-import type terlan.angular.ng.TemplateRequestService.
 
 pub call_typechecks(
     receiver: TemplateRequestService,

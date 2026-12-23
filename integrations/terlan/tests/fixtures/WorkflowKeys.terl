@@ -1,10 +1,10 @@
 module probe.WorkflowKeys.
 
 import terlan.angular.ng.Workflow.
-import type std.js.{Promise, Undefined}.
-import type std.js.String.{Literal}.
-import type std.js.Unknown.{Unknown}.
-import type terlan.angular.ng.{Workflow, WorkflowResult}.
+import std.js.{Promise, Undefined}.
+import std.js.String.{Literal}.
+import std.js.Unknown.{Unknown}.
+import terlan.angular.ng.{Workflow, WorkflowResult}.
 
 type Contract = {
     data: {label: String},

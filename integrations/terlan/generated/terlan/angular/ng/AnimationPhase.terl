@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,26 +17,26 @@ pub type AnimationPhase = terlan.angular.declarations.types.animations.animate.A
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: AnimationPhase) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationPhase) as_string(): std.js.String.JsString.
 
-pub add_class(): AnimationPhase ->
-    native.
+@compiler.intrinsic
+pub add_class(): AnimationPhase.
 
-pub animate(): AnimationPhase ->
-    native.
+@compiler.intrinsic
+pub animate(): AnimationPhase.
 
-pub enter(): AnimationPhase ->
-    native.
+@compiler.intrinsic
+pub enter(): AnimationPhase.
 
-pub leave(): AnimationPhase ->
-    native.
+@compiler.intrinsic
+pub leave(): AnimationPhase.
 
-pub move(): AnimationPhase ->
-    native.
+@compiler.intrinsic
+pub move(): AnimationPhase.
 
-pub remove_class(): AnimationPhase ->
-    native.
+@compiler.intrinsic
+pub remove_class(): AnimationPhase.
 
-pub set_class(): AnimationPhase ->
-    native.
+@compiler.intrinsic
+pub set_class(): AnimationPhase.

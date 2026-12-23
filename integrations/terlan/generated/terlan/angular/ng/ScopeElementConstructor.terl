@@ -1,8 +1,10 @@
+import std.core.{Option}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,40 +14,38 @@
  */
 module terlan.angular.ng.ScopeElementConstructor.
 
-import type std.core.{Option}.
-
 pub type ScopeElementConstructor[T] =
       terlan.angular.declarations.types.services.web_component.web_component.ScopeElementConstructor[T].
 
-pub (receiver: ScopeElementConstructor[T]) new(): terlan.angular.declarations.types.services.web_component.web_component.ScopeElement[T] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeElementConstructor[T]) new(): terlan.angular.declarations.types.services.web_component.web_component.ScopeElement[T].
 
 /**
  * Template compiled into the host or shadow root.
  */
-pub (receiver: ScopeElementConstructor[T]) template_(): Option[std.js.String.JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeElementConstructor[T]) template_(): Option[std.js.String.JsString].
 
 /**
  * Enables shadow DOM, or passes ShadowRootInit options.
  */
-pub (receiver: ScopeElementConstructor[T]) shadow(): Option[Bool | std.js.Dom.ShadowRootInit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeElementConstructor[T]) shadow(): Option[Bool | std.js.Dom.ShadowRootInit].
 
 /**
  * Initial scope state, or a factory returning it.
  */
-pub (receiver: ScopeElementConstructor[T]) scope(): Option[(() -> T) | T] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeElementConstructor[T]) scope(): Option[(() -> T) | T].
 
 /**
  * Declared DOM attributes/properties that sync into the scope.
  */
-pub (receiver: ScopeElementConstructor[T]) inputs(): Option[terlan.angular.declarations.types.services.web_component.web_component.WebComponentInputs] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeElementConstructor[T]) inputs(): Option[terlan.angular.declarations.types.services.web_component.web_component.WebComponentInputs].
 
 /**
  * Use an isolate child scope instead of inheriting parent properties.
  */
-pub (receiver: ScopeElementConstructor[T]) isolate(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeElementConstructor[T]) isolate(): Option[Bool].

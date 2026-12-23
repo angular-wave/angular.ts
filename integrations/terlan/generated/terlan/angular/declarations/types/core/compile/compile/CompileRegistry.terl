@@ -1,8 +1,11 @@
+import std.js.String.{JsString}.
+import std.js.{Null, Undefined}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,35 +15,32 @@
  */
 module terlan.angular.declarations.types.core.compile.compile.CompileRegistry.
 
-import type std.js.String.{JsString}.
-import type std.js.{Null, Undefined}.
-
 pub opaque type CompileRegistry.
 
-pub (receiver: CompileRegistry) directive(): terlan.angular.declarations.types.core.compile.compile.RegisterDirectiveFn ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompileRegistry) directive(): terlan.angular.declarations.types.core.compile.compile.RegisterDirectiveFn.
 
-pub (receiver: CompileRegistry) component(): terlan.angular.declarations.types.core.compile.compile.RegisterComponentFn ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompileRegistry) component(): terlan.angular.declarations.types.core.compile.compile.RegisterComponentFn.
 
-pub (receiver: CompileRegistry) is_strict_component_bindings_enabled(): (() -> Bool) ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompileRegistry) is_strict_component_bindings_enabled(): (() -> Bool).
 
-pub (receiver: CompileRegistry) set_strict_component_bindings_enabled(): ((Bool) -> terlan.angular.declarations.types.core.compile.compile.CompileRegistry) ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompileRegistry) set_strict_component_bindings_enabled(): ((Bool) -> terlan.angular.declarations.types.core.compile.compile.CompileRegistry).
 
-pub (receiver: CompileRegistry) add_property_security_context(): ((JsString, JsString, JsString) -> terlan.angular.declarations.types.core.compile.compile.CompileRegistry) ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompileRegistry) add_property_security_context(): ((JsString, JsString, JsString) -> terlan.angular.declarations.types.core.compile.compile.CompileRegistry).
 
-pub (receiver: CompileRegistry) create_service(): ((terlan.angular.ng.InjectorService[std.js.Object], terlan.angular.ng.InterpolateService, terlan.angular.ng.ExceptionHandlerService, terlan.angular.ng.ParseService, terlan.angular.ng.ControllerService, terlan.angular.declarations.types.core.app_context.app_context.AppRootRecord) -> ((std.js.Dom.ChildNode | std.js.Dom.Element | std.js.Dom.Node | std.js.Dom.NodeList | Null | JsString, Null | Undefined | terlan.angular.declarations.types.core.compile.compile.ChildTranscludeOrLinkFn, std.js.Number.JsNumber | Undefined, JsString | Undefined, Null | Undefined | terlan.angular.declarations.types.core.compile.compile.PreviousCompileContext) -> terlan.angular.declarations.types.core.compile.compile.LinkFn)) ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompileRegistry) create_service(): ((terlan.angular.ng.InjectorService[std.js.Object], terlan.angular.ng.InterpolateService, terlan.angular.ng.ExceptionHandlerService, terlan.angular.ng.ParseService, terlan.angular.ng.ControllerService, terlan.angular.declarations.types.core.app_context.app_context.AppRootRecord) -> ((std.js.Dom.ChildNode | std.js.Dom.Element | std.js.Dom.Node | std.js.Dom.NodeList | Null | JsString, Null | Undefined | terlan.angular.declarations.types.core.compile.compile.ChildTranscludeOrLinkFn, std.js.Number.JsNumber | Undefined, JsString | Undefined, Null | Undefined | terlan.angular.declarations.types.core.compile.compile.PreviousCompileContext) -> terlan.angular.declarations.types.core.compile.compile.LinkFn)).
 
 /**
  * Applies compiler configuration.
  * @throws {TypeError} If `htmlPolicy` is not a function.
  */
-pub (receiver: CompileRegistry) configure(): ((terlan.angular.declarations.types.core.compile.compile.CompileConfig) -> terlan.angular.declarations.types.core.compile.compile.CompileRegistry) ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompileRegistry) configure(): ((terlan.angular.declarations.types.core.compile.compile.CompileConfig) -> terlan.angular.declarations.types.core.compile.compile.CompileRegistry).
 
-pub (receiver: CompileRegistry) destroy(): (() -> std.core.Unit) ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompileRegistry) destroy(): (() -> std.core.Unit).

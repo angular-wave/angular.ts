@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, UndefinedOr, VariadicFunction}.
+import std.js.{Array}.
+import terlan.angular.interfaces.{Controller}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface InjectableController
  */
 module terlan.angular.declarations.types.core.controller.controller.InjectableController.
-
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, UndefinedOr, VariadicFunction}.
-import type std.js.{Array}.
-import type terlan.angular.interfaces.{Controller}.
 
 pub type InjectableController =
       std.js.Callable.VariadicConstructorOf[AnyArguments, Controller]
@@ -26,11 +26,11 @@ pub type InjectableController =
 /**
  * Calls a function that cannot be used as a JavaScript constructor.
  */
-pub (receiver: InjectableController) call[RestValue](arguments: Array[RestValue]): Option[UndefinedOr[Controller]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InjectableController) call[RestValue](arguments: Array[RestValue]): Option[UndefinedOr[Controller]].
 
 /**
  * Constructs the instance when the value is a JavaScript class.
  */
-pub (receiver: InjectableController) new[RestValue](arguments: Array[RestValue]): Option[Controller] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InjectableController) new[RestValue](arguments: Array[RestValue]): Option[Controller].

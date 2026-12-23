@@ -1,8 +1,14 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, NeverArguments, UndefinedOr, VariadicFunction}.
+import std.js.String.{JsString}.
+import std.js.{Record}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,41 +18,35 @@
  */
 module terlan.angular.interfaces.ComponentDefinition.
 
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, NeverArguments, UndefinedOr, VariadicFunction}.
-import type std.js.String.{JsString}.
-import type std.js.{Record}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
-
 /**
  * Component registration accepted by `NgModule.component()`. Programmatic and
  * template-based rendering strategies are mutually exclusive.
  */
 pub opaque type ComponentDefinition[TController, TScope, TElement].
 
-pub (receiver: ComponentDefinition[TController, TScope, TElement]) controller(): Option[std.js.Callable.VariadicConstructorOf[AnyArguments, TController] | VariadicFunction[AnyArguments, UndefinedOr[TController]] | JsString | AnnotatedFactory[VariadicFunction[AnyArguments, TController] | VariadicFunction[AnyArguments, UndefinedOr[TController]]] | terlan.angular.tuples.RestTail[JsString, terlan.angular.interfaces.ControllerConstructor[TController]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefinition[TController, TScope, TElement]) controller(): Option[std.js.Callable.VariadicConstructorOf[AnyArguments, TController] | VariadicFunction[AnyArguments, UndefinedOr[TController]] | JsString | AnnotatedFactory[VariadicFunction[AnyArguments, TController] | VariadicFunction[AnyArguments, UndefinedOr[TController]]] | terlan.angular.tuples.RestTail[JsString, terlan.angular.interfaces.ControllerConstructor[TController]]].
 
-pub (receiver: ComponentDefinition[TController, TScope, TElement]) controller_as(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefinition[TController, TScope, TElement]) controller_as(): Option[JsString].
 
-pub (receiver: ComponentDefinition[TController, TScope, TElement]) bindings(): Option[terlan.angular.interfaces.ControllerBindings[TController]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefinition[TController, TScope, TElement]) bindings(): Option[terlan.angular.interfaces.ControllerBindings[TController]].
 
-pub (receiver: ComponentDefinition[TController, TScope, TElement]) transclude(): Option[Bool | Record[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefinition[TController, TScope, TElement]) transclude(): Option[Bool | Record[JsString]].
 
-pub (receiver: ComponentDefinition[TController, TScope, TElement]) require(): Option[Record[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefinition[TController, TScope, TElement]) require(): Option[Record[JsString]].
 
-pub (receiver: ComponentDefinition[TController, TScope, TElement]) view(): Option[(terlan.angular.interfaces.ProgrammaticViewContext[TController, std.js.Undefined, TScope, TElement]) -> terlan.angular.interfaces.ProgrammaticViewChild] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefinition[TController, TScope, TElement]) view(): Option[(terlan.angular.interfaces.ProgrammaticViewContext[TController, std.js.Undefined, TScope, TElement]) -> terlan.angular.interfaces.ProgrammaticViewChild].
 
-pub (receiver: ComponentDefinition[TController, TScope, TElement]) template_(): Option[VariadicFunction[NeverArguments, JsString] | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, JsString]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefinition[TController, TScope, TElement]) template_(): Option[VariadicFunction[NeverArguments, JsString] | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, JsString]]].
 
-pub (receiver: ComponentDefinition[TController, TScope, TElement]) template_url(): Option[VariadicFunction[NeverArguments, JsString] | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, JsString]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefinition[TController, TScope, TElement]) template_url(): Option[VariadicFunction[NeverArguments, JsString] | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, JsString]]].
 
-pub (receiver: ComponentDefinition[TController, TScope, TElement]) replace(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ComponentDefinition[TController, TScope, TElement]) replace(): Option[Bool].

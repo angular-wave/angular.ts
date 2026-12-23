@@ -1,8 +1,11 @@
+import std.core.{Option, Unit}.
+import terlan.angular.ng.CanvasRenderer.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface CanvasRenderer
  */
 module terlan.angular.ng.CanvasRendererTest.
-
-import type std.core.{Option, Unit}.
-import type terlan.angular.ng.CanvasRenderer.
 
 pub nonscope_typechecks(receiver: CanvasRenderer): Option[terlan.angular.literals.BooleanTrue] ->
     receiver.nonscope().

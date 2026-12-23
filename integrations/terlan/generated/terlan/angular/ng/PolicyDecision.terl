@@ -1,8 +1,10 @@
+import std.core.{Option}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,15 +14,13 @@
  */
 module terlan.angular.ng.PolicyDecision.
 
-import type std.core.{Option}.
-
 pub type PolicyDecision[TType] = terlan.angular.declarations.types.core.policy.policy.PolicyDecision[TType].
 
-pub (receiver: PolicyDecision[TType]) type_(): TType ->
-    native.
+@compiler.intrinsic
+pub (receiver: PolicyDecision[TType]) type_(): TType.
 
-pub (receiver: PolicyDecision[TType]) reason(): Option[std.js.String.JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: PolicyDecision[TType]) reason(): Option[std.js.String.JsString].
 
-pub (receiver: PolicyDecision[TType]) meta(): Option[terlan.angular.records.ReadonlyDictionary[std.js.Unknown]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: PolicyDecision[TType]) meta(): Option[terlan.angular.records.ReadonlyDictionary[std.js.Unknown]].

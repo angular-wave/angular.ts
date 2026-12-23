@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -20,17 +20,17 @@ pub opaque type RestRevalidateEvent[T].
 /**
  * Cache key that was refreshed.
  */
-pub (receiver: RestRevalidateEvent[T]) key(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestRevalidateEvent[T]) key(): std.js.String.JsString.
 
 /**
  * Original request.
  */
-pub (receiver: RestRevalidateEvent[T]) request(): terlan.angular.declarations.types.services.rest.rest.RestRequest ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestRevalidateEvent[T]) request(): terlan.angular.declarations.types.services.rest.rest.RestRequest.
 
 /**
  * Fresh network response.
  */
-pub (receiver: RestRevalidateEvent[T]) response(): terlan.angular.declarations.types.services.rest.rest.RestResponse[T] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestRevalidateEvent[T]) response(): terlan.angular.declarations.types.services.rest.rest.RestResponse[T].

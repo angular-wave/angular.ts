@@ -1,8 +1,10 @@
+import std.core.{Option}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,8 +14,6 @@
  */
 module terlan.angular.declarations.types.services.wasm.wasm.WasmScopeWatchOptions.
 
-import type std.core.{Option}.
-
 /**
  * Options for registering one scope watch.
  */
@@ -22,11 +22,11 @@ pub opaque type WasmScopeWatchOptions.
 /**
  * Emit the current value immediately. Defaults to `false`.
  */
-pub (receiver: WasmScopeWatchOptions) initial(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeWatchOptions) initial(): Option[Bool].
 
-pub construct(initial: Option[Bool]): WasmScopeWatchOptions ->
-    native.
+@compiler.intrinsic
+pub construct(initial: Option[Bool]): WasmScopeWatchOptions.
 
-pub (receiver: WasmScopeWatchOptions) set_initial(value: Option[Bool]): std.core.Unit.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeWatchOptions) set_initial(value: Option[Bool]): std.core.Unit.Unit.

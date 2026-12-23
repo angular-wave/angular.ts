@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,35 +17,35 @@ pub type HttpResponse[T] = terlan.angular.declarations.types.services.http.http.
 /**
  * Parsed response body.
  */
-pub (receiver: HttpResponse[T]) data(): T ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpResponse[T]) data(): T.
 
 /**
  * Numeric HTTP status code, or a non-positive value when no HTTP response exists.
  */
-pub (receiver: HttpResponse[T]) status(): std.js.Number.JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpResponse[T]) status(): std.js.Number.JsNumber.
 
 /**
  * Lazy response header reader.
  */
-pub (receiver: HttpResponse[T]) headers(): terlan.angular.declarations.types.services.http.http.HttpHeadersGetter ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpResponse[T]) headers(): terlan.angular.declarations.types.services.http.http.HttpHeadersGetter.
 
 /**
  * Request configuration that produced this response.
  */
-pub (receiver: HttpResponse[T]) config(): terlan.angular.declarations.types.services.http.http.HttpRequestConfig ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpResponse[T]) config(): terlan.angular.declarations.types.services.http.http.HttpRequestConfig.
 
 /**
  * Native status text such as `OK` or `Not Found`.
  */
-pub (receiver: HttpResponse[T]) status_text(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpResponse[T]) status_text(): std.js.String.JsString.
 
 /**
  * Transport completion status. Useful for distinguishing timeout, abort, and network errors.
  */
-pub (receiver: HttpResponse[T]) transport_status(): terlan.angular.declarations.types.services.http.http.HttpResponseStatus ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpResponse[T]) transport_status(): terlan.angular.declarations.types.services.http.http.HttpResponseStatus.

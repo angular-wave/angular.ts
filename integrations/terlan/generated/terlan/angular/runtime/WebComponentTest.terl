@@ -1,8 +1,13 @@
+import std.js.Record.{ObjectLike}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.runtime.web_component.{AngularElementDefinition, AngularElementOptions}.
+import terlan.angular.runtime.WebComponent.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -12,22 +17,16 @@
  */
 module terlan.angular.runtime.WebComponentTest.
 
-import terlan.angular.runtime.WebComponent.
-
-import type std.js.Record.{ObjectLike}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.runtime.web_component.{AngularElementDefinition, AngularElementOptions}.
-
-pub create_angular_element_typechecks[T](
+pub create_angular_element_typechecks[T: ObjectLike[T]](
     name: JsString,
     options: AngularElementOptions[T],
-)[ObjectLike[T]]: AngularElementDefinition ->
+): AngularElementDefinition ->
     terlan.angular.runtime.WebComponent.create_angular_element(name, options).
 
-pub define_angular_element_typechecks[T](
+pub define_angular_element_typechecks[T: ObjectLike[T]](
     name: JsString,
     options: AngularElementOptions[T],
-)[ObjectLike[T]]: AngularElementDefinition ->
+): AngularElementDefinition ->
     terlan.angular.runtime.WebComponent.define_angular_element(name, options).
 
 pub web_component_module_typechecks(): terlan.angular.declarations.types.angular_runtime.RuntimeModule ->

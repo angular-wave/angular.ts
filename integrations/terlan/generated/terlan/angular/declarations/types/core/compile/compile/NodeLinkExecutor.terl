@@ -1,8 +1,10 @@
+import std.js.{Null}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface NodeLinkExecutor
  */
 module terlan.angular.declarations.types.core.compile.compile.NodeLinkExecutor.
-
-import type std.js.{Null}.
 
 /**
  * A function used to link a specific node.

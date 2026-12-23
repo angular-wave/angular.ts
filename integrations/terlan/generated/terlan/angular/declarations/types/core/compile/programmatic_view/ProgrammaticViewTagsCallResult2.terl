@@ -1,8 +1,11 @@
+import std.js.Dom.{MathMLElement}.
+import terlan.angular.declarations.types.core.compile.programmatic_view.{ProgrammaticViewTag}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,97 +15,94 @@
  */
 module terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTagsCallResult2.
 
-import type std.js.Dom.{MathMLElement}.
-import type terlan.angular.declarations.types.core.compile.programmatic_view.{ProgrammaticViewTag}.
-
 pub opaque type ProgrammaticViewTagsCallResult2.
 
-pub (receiver: ProgrammaticViewTagsCallResult2) annotation_(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) annotation_(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) annotation_xml(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) annotation_xml(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) maction(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) maction(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) math(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) math(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) merror(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) merror(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) mfrac(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) mfrac(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) mi(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) mi(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) mmultiscripts(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) mmultiscripts(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) mn(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) mn(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) mo(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) mo(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) mover(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) mover(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) mpadded(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) mpadded(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) mphantom(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) mphantom(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) mprescripts(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) mprescripts(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) mroot(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) mroot(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) mrow(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) mrow(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) ms(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) ms(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) mspace(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) mspace(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) msqrt(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) msqrt(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) mstyle(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) mstyle(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) msub(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) msub(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) msubsup(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) msubsup(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) msup(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) msup(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) mtable(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) mtable(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) mtd(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) mtd(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) mtext(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) mtext(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) mtr(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) mtr(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) munder(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) munder(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) munderover(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) munderover(): ProgrammaticViewTag[MathMLElement].
 
-pub (receiver: ProgrammaticViewTagsCallResult2) semantics(): ProgrammaticViewTag[MathMLElement] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewTagsCallResult2) semantics(): ProgrammaticViewTag[MathMLElement].

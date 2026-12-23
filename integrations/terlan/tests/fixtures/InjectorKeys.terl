@@ -4,14 +4,14 @@ import std.js.Intersection.
 import terlan.angular.ng.InjectorService.
 import terlan.angular.ng.InjectorService.{get as imported_get}.
 
-import type probe.recipe.{ProbeOptionalServices, ProbeServiceLeft, ProbeServiceRight}.
-import type probe.recipe.{ProbeBuiltinFlag, ProbeBuiltinTag, ProbeFlaggedBuiltin, ProbeNullableBuiltin, ProbeOptionalBuiltin, ProbeUndefinedBuiltin}.
-import type std.js.Intersection.{Intersection}.
-import type std.js.ReadonlyRecord.{ReadonlyRecord}.
-import type std.js.Record.{Record}.
-import type std.js.String.{Literal}.
-import type std.js.Undefined.{Undefined}.
-import type terlan.angular.ng.{HttpService, InjectorService, NgModule, StorageType}.
+import probe.recipe.{ProbeOptionalServices, ProbeServiceLeft, ProbeServiceRight}.
+import probe.recipe.{ProbeBuiltinFlag, ProbeBuiltinTag, ProbeFlaggedBuiltin, ProbeNullableBuiltin, ProbeOptionalBuiltin, ProbeUndefinedBuiltin}.
+import std.js.Intersection.{Intersection}.
+import std.js.ReadonlyRecord.{ReadonlyRecord}.
+import std.js.Record.{Record}.
+import std.js.String.{Literal}.
+import std.js.Undefined.{Undefined}.
+import terlan.angular.ng.{HttpService, InjectorService, NgModule, StorageType}.
 
 type Services = {probeLabel: String}.
 type CustomKey = Literal[Atom["probeLabel"]].

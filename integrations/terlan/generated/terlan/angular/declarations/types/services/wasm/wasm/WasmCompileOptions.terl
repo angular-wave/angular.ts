@@ -1,8 +1,13 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{ReadonlyArray}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,11 +17,6 @@
  */
 module terlan.angular.declarations.types.services.wasm.wasm.WasmCompileOptions.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{ReadonlyArray}.
-
 /**
  * Standard WebAssembly compilation options forwarded without translation.
  */
@@ -25,23 +25,23 @@ pub opaque type WasmCompileOptions.
 /**
  * Native WebAssembly builtin modules enabled while compiling.
  */
-pub (receiver: WasmCompileOptions) builtins(): Option[ReadonlyArray[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmCompileOptions) builtins(): Option[ReadonlyArray[JsString]].
 
 /**
  * Native module name used for imported global string constants.
  */
-pub (receiver: WasmCompileOptions) imported_string_constants(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmCompileOptions) imported_string_constants(): Option[JsString].
 
+@compiler.intrinsic
 pub construct(
     builtins: Option[ReadonlyArray[JsString]],
     imported_string_constants: Option[JsString],
-): WasmCompileOptions ->
-    native.
+): WasmCompileOptions.
 
-pub (receiver: WasmCompileOptions) set_builtins(value: Option[ReadonlyArray[JsString]]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmCompileOptions) set_builtins(value: Option[ReadonlyArray[JsString]]): Unit.
 
-pub (receiver: WasmCompileOptions) set_imported_string_constants(value: Option[JsString]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmCompileOptions) set_imported_string_constants(value: Option[JsString]): Unit.

@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,68 +17,68 @@ pub opaque type AngularConfigKey.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: AngularConfigKey) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigKey) as_string(): std.js.String.JsString.
 
-pub anchor_scroll(): AngularConfigKey ->
-    native.
+@compiler.intrinsic
+pub anchor_scroll(): AngularConfigKey.
 
-pub aria(): AngularConfigKey ->
-    native.
+@compiler.intrinsic
+pub aria(): AngularConfigKey.
 
-pub compile(): AngularConfigKey ->
-    native.
+@compiler.intrinsic
+pub compile(): AngularConfigKey.
 
-pub cookie(): AngularConfigKey ->
-    native.
+@compiler.intrinsic
+pub cookie(): AngularConfigKey.
 
-pub event_bus(): AngularConfigKey ->
-    native.
+@compiler.intrinsic
+pub event_bus(): AngularConfigKey.
 
-pub exception_handler(): AngularConfigKey ->
-    native.
+@compiler.intrinsic
+pub exception_handler(): AngularConfigKey.
 
-pub html_canvas(): AngularConfigKey ->
-    native.
+@compiler.intrinsic
+pub html_canvas(): AngularConfigKey.
 
-pub http(): AngularConfigKey ->
-    native.
+@compiler.intrinsic
+pub http(): AngularConfigKey.
 
-pub interpolate(): AngularConfigKey ->
-    native.
+@compiler.intrinsic
+pub interpolate(): AngularConfigKey.
 
-pub location(): AngularConfigKey ->
-    native.
+@compiler.intrinsic
+pub location(): AngularConfigKey.
 
-pub log(): AngularConfigKey ->
-    native.
+@compiler.intrinsic
+pub log(): AngularConfigKey.
 
-pub native_(): AngularConfigKey ->
-    native.
+@compiler.intrinsic
+pub native_(): AngularConfigKey.
 
-pub rest(): AngularConfigKey ->
-    native.
+@compiler.intrinsic
+pub rest(): AngularConfigKey.
 
-pub router(): AngularConfigKey ->
-    native.
+@compiler.intrinsic
+pub router(): AngularConfigKey.
 
-pub security(): AngularConfigKey ->
-    native.
+@compiler.intrinsic
+pub security(): AngularConfigKey.
 
-pub sse(): AngularConfigKey ->
-    native.
+@compiler.intrinsic
+pub sse(): AngularConfigKey.
 
-pub template_cache(): AngularConfigKey ->
-    native.
+@compiler.intrinsic
+pub template_cache(): AngularConfigKey.
 
-pub template_request(): AngularConfigKey ->
-    native.
+@compiler.intrinsic
+pub template_request(): AngularConfigKey.
 
-pub web_component(): AngularConfigKey ->
-    native.
+@compiler.intrinsic
+pub web_component(): AngularConfigKey.
 
-pub web_transport(): AngularConfigKey ->
-    native.
+@compiler.intrinsic
+pub web_transport(): AngularConfigKey.
 
-pub websocket(): AngularConfigKey ->
-    native.
+@compiler.intrinsic
+pub websocket(): AngularConfigKey.

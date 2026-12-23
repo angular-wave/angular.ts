@@ -1,8 +1,13 @@
+import std.js.{Array, Object, Promise, Undefined}.
+import terlan.angular.declarations.types.router.state.interface.{StateDeclaration}.
+import terlan.angular.declarations.types.router.state.target_state.{TargetState}.
+import terlan.angular.ng.{InjectorService}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,16 +17,11 @@
  */
 module terlan.angular.declarations.types.router.state.interface.LazyStateLoader.
 
-import type std.js.{Array, Object, Promise, Undefined}.
-import type terlan.angular.declarations.types.router.state.interface.{StateDeclaration}.
-import type terlan.angular.declarations.types.router.state.target_state.{TargetState}.
-import type terlan.angular.ng.{InjectorService}.
-
 pub type LazyStateLoader =
       (TargetState, Undefined | InjectorService[Object]) -> (Array[StateDeclaration] | Promise[Array[StateDeclaration] | Undefined | StateDeclaration] | Undefined | StateDeclaration).
 
+@compiler.intrinsic
 pub (receiver: LazyStateLoader) call(
     target_: TargetState,
     injector: std.core.Option[InjectorService[Object]],
-): Array[StateDeclaration] | Promise[Array[StateDeclaration] | Undefined | StateDeclaration] | Undefined | StateDeclaration ->
-    native.
+): Array[StateDeclaration] | Promise[Array[StateDeclaration] | Undefined | StateDeclaration] | Undefined | StateDeclaration.

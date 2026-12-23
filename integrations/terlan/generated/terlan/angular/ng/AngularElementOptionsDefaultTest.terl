@@ -1,8 +1,19 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable, VariadicFunction}.
+import std.js.String.{JsString}.
+import std.js.{Array, ReadonlyArray, Record, Unknown}.
+import terlan.angular.declarations.types.angular_runtime.{RuntimeModule}.
+import terlan.angular.declarations.types.runtime.custom_ng.{DirectiveRegistrations, ProviderRegistration}.
+import terlan.angular.declarations.types.runtime.web_component.{AngularElementModuleOptions}.
+import terlan.angular.declarations.types.services.web_component.web_component.{AppComponentOptions}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+import terlan.angular.ng.AngularElementOptionsDefault.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,17 +22,6 @@
  * @source-interface AngularElementOptionsDefault
  */
 module terlan.angular.ng.AngularElementOptionsDefaultTest.
-
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable, VariadicFunction}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, ReadonlyArray, Record, Unknown}.
-import type terlan.angular.declarations.types.angular_runtime.{RuntimeModule}.
-import type terlan.angular.declarations.types.runtime.custom_ng.{DirectiveRegistrations, ProviderRegistration}.
-import type terlan.angular.declarations.types.runtime.web_component.{AngularElementModuleOptions}.
-import type terlan.angular.declarations.types.services.web_component.web_component.{AppComponentOptions}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
-import type terlan.angular.ng.AngularElementOptionsDefault.
 
 pub element_module_typechecks(
     receiver: AngularElementOptionsDefault,
@@ -72,7 +72,7 @@ pub construct_typechecks(
     services: Option[Array[Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]] | Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]],
     filters: Option[Array[Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]] | Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]],
     directives: Option[DirectiveRegistrations],
-)[std.js.Record.ObjectLike[Record[Unknown]]]: AngularElementOptionsDefault ->
+): AngularElementOptionsDefault ->
     terlan.angular.ng.AngularElementOptionsDefault.construct(
         element_module,
         component,

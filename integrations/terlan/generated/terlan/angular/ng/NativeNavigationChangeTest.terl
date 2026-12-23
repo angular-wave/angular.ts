@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import terlan.angular.ng.NativeNavigationChange.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface NativeNavigationChange
  */
 module terlan.angular.ng.NativeNavigationChangeTest.
-
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type terlan.angular.ng.NativeNavigationChange.
 
 pub method_typechecks(
     receiver: NativeNavigationChange,

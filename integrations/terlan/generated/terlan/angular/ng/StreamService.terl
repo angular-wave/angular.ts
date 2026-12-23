@@ -1,8 +1,14 @@
+import std.core.{Option, Unit}.
+import std.js.Dom.{ReadableStream}.
+import std.js.String.{JsString}.
+import std.js.{Array, ArrayBuffer, Promise, Uint8Array}.
+import terlan.angular.ng.StreamService.{JsonLineStreamReadOptions, TextStreamReadOptions}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,97 +18,91 @@
  */
 module terlan.angular.ng.StreamService.
 
-import type std.core.{Option, Unit}.
-import type std.js.Dom.{ReadableStream}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, ArrayBuffer, Promise, Uint8Array}.
-import type terlan.angular.ng.StreamService.{JsonLineStreamReadOptions, TextStreamReadOptions}.
-
 pub type StreamService = terlan.angular.declarations.types.services.stream.readable_stream.StreamService.
 
 /**
  * Returns true when a value is a native readable byte stream.
  */
-pub (receiver: StreamService) is_readable_stream(value: std.js.Unknown): Option[ReadableStream[Uint8Array[ArrayBuffer]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StreamService) is_readable_stream(value: std.js.Unknown): Option[ReadableStream[Uint8Array[ArrayBuffer]]].
 
 /**
  * Decodes a byte stream and calls `onChunk` without retaining decoded text.
  */
+@compiler.intrinsic
 pub (receiver: StreamService) consume_text(
     stream: ReadableStream[Uint8Array[ArrayBuffer]],
     options: Option[TextStreamReadOptions],
-): Promise[Unit] ->
-    native.
+): Promise[Unit].
 
 /**
  * Decodes a byte stream into text chunks.
  */
+@compiler.intrinsic
 pub (receiver: StreamService) read_text(
     stream: ReadableStream[Uint8Array[ArrayBuffer]],
     options: Option[TextStreamReadOptions],
-): Promise[JsString] ->
-    native.
+): Promise[JsString].
 
 /**
  * Decodes a byte stream and emits complete lines.
  */
+@compiler.intrinsic
 pub (receiver: StreamService) read_lines(
     stream: ReadableStream[Uint8Array[ArrayBuffer]],
     options: Option[terlan.angular.ng.StreamService.LineStreamReadOptions],
-): Promise[Array[JsString]] ->
-    native.
+): Promise[Array[JsString]].
 
 /**
  * Decodes newline-delimited JSON without retaining parsed values.
  */
+@compiler.intrinsic
 pub (receiver: StreamService) consume_json_lines[T](
     stream: ReadableStream[Uint8Array[ArrayBuffer]],
     options: Option[JsonLineStreamReadOptions[T]],
-): Promise[Unit] ->
-    native.
+): Promise[Unit].
 
 /**
  * Decodes newline-delimited JSON and returns all parsed values.
  */
+@compiler.intrinsic
 pub (receiver: StreamService) read_json_lines[T](
     stream: ReadableStream[Uint8Array[ArrayBuffer]],
     options: Option[JsonLineStreamReadOptions[T]],
-): Promise[Array[T]] ->
-    native.
+): Promise[Array[T]].
 
 /**
  * Decodes a byte stream and calls `onChunk` without retaining decoded text.
  */
-pub (receiver: StreamService) consume_text_without_options(stream: ReadableStream[Uint8Array[ArrayBuffer]]): Promise[Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StreamService) consume_text_without_options(stream: ReadableStream[Uint8Array[ArrayBuffer]]): Promise[Unit].
 
 /**
  * Decodes a byte stream into text chunks.
  */
-pub (receiver: StreamService) read_text_without_options(stream: ReadableStream[Uint8Array[ArrayBuffer]]): Promise[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StreamService) read_text_without_options(stream: ReadableStream[Uint8Array[ArrayBuffer]]): Promise[JsString].
 
 /**
  * Decodes a byte stream and emits complete lines.
  */
+@compiler.intrinsic
 pub (receiver: StreamService) read_lines_without_options(
     stream: ReadableStream[Uint8Array[ArrayBuffer]],
-): Promise[Array[JsString]] ->
-    native.
+): Promise[Array[JsString]].
 
 /**
  * Decodes newline-delimited JSON without retaining parsed values.
  */
+@compiler.intrinsic
 pub (receiver: StreamService) consume_json_lines_without_options[T](
     stream: ReadableStream[Uint8Array[ArrayBuffer]],
-): Promise[Unit] ->
-    native.
+): Promise[Unit].
 
 /**
  * Decodes newline-delimited JSON and returns all parsed values.
  */
+@compiler.intrinsic
 pub (receiver: StreamService) read_json_lines_without_options[T](
     stream: ReadableStream[Uint8Array[ArrayBuffer]],
-): Promise[Array[T]] ->
-    native.
+): Promise[Array[T]].

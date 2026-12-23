@@ -1,8 +1,12 @@
+import std.js.String.{JsString}.
+import std.js.{Array, Unknown}.
+import terlan.angular.ng.{DirectiveFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,14 +16,10 @@
  */
 module terlan.angular.declarations.types.core.compile.compile.DirectiveFactoryRegistry.
 
-import type std.js.String.{JsString}.
-import type std.js.{Array, Unknown}.
-import type terlan.angular.ng.{DirectiveFactory}.
-
 pub type DirectiveFactoryRegistry = std.js.Record[Array[DirectiveFactory[Unknown]]].
 
-pub (receiver: DirectiveFactoryRegistry) get_string_index(key: JsString): Array[DirectiveFactory[Unknown]] | std.js.Undefined ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactoryRegistry) get_string_index(key: JsString): Array[DirectiveFactory[Unknown]] | std.js.Undefined.
 
-pub (receiver: DirectiveFactoryRegistry) set_string_index(key: JsString, value: Array[DirectiveFactory[Unknown]]): std.core.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactoryRegistry) set_string_index(key: JsString, value: Array[DirectiveFactory[Unknown]]): std.core.Unit.

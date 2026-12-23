@@ -1,8 +1,10 @@
+import terlan.angular.declarations.types.router.state.interface.StateRetentionMode.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface StateRetentionMode
  */
 module terlan.angular.declarations.types.router.state.interface.StateRetentionModeTest.
-
-import type terlan.angular.declarations.types.router.state.interface.StateRetentionMode.
 
 pub as_string_typechecks(receiver: StateRetentionMode): std.js.String.JsString ->
     receiver.as_string().

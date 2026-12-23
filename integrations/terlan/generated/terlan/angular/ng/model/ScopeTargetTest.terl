@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.{Unknown}.
+import terlan.angular.declarations.types.core.scope.scope.{NonScope}.
+import terlan.angular.ng.Model.ScopeTarget.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface ScopeTarget
  */
 module terlan.angular.ng.Model.ScopeTargetTest.
-
-import type std.core.{Option}.
-import type std.js.{Unknown}.
-import type terlan.angular.declarations.types.core.scope.scope.{NonScope}.
-import type terlan.angular.ng.Model.ScopeTarget.
 
 pub get_number_index_typechecks(receiver: ScopeTarget, key: std.js.Number.JsNumber): Unknown ->
     receiver.get_number_index(key).

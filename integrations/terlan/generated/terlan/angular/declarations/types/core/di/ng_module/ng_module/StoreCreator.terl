@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.Callable.{NeverArguments}.
+import std.js.{Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,10 +16,6 @@
  */
 module terlan.angular.declarations.types.core.di.ng_module.ng_module.StoreCreator.
 
-import type std.core.{Option}.
-import type std.js.Callable.{NeverArguments}.
-import type std.js.{Unknown}.
-
 pub type StoreCreator =
       std.js.Callable.VariadicCallable[NeverArguments]
     | std.js.Callable.VariadicConstructor[NeverArguments].
@@ -23,11 +23,11 @@ pub type StoreCreator =
 /**
  * Calls a function that cannot be used as a JavaScript constructor.
  */
-pub (receiver: StoreCreator) call(): Option[Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StoreCreator) call(): Option[Unknown].
 
 /**
  * Constructs the instance when the value is a JavaScript class.
  */
-pub (receiver: StoreCreator) new(): Option[Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StoreCreator) new(): Option[Unknown].

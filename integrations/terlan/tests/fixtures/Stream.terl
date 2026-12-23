@@ -3,10 +3,10 @@ module probe.Stream.
 import probe.recipe.{ProbeLineStreamOptions, ProbeTextStreamOptions}.
 import std.core.Option.{None, Some}.
 import terlan.angular.ng.StreamService.
-import type probe.recipe.{ProbeJsonLinesOptions, ProbeStreamValue}.
-import type std.js.{Array, ArrayBuffer, Promise, Uint8Array, Unknown}.
-import type std.js.Dom.{ReadableStream}.
-import type terlan.angular.ng.{StreamService}.
+import probe.recipe.{ProbeJsonLinesOptions, ProbeStreamValue}.
+import std.js.{Array, ArrayBuffer, Promise, Uint8Array, Unknown}.
+import std.js.Dom.{ReadableStream}.
+import terlan.angular.ng.{StreamService}.
 
 type ByteStream = ReadableStream[Uint8Array[ArrayBuffer]].
 

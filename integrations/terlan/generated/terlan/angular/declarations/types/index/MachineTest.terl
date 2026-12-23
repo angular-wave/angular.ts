@@ -1,8 +1,12 @@
+import std.js.Record.{FieldType, Omittable, RawValue, StringKey}.
+import terlan.angular.declarations.types.index.Machine.
+import terlan.angular.declarations.types.services.machine_.machine_.{MachineSendResult}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -12,38 +16,34 @@
  */
 module terlan.angular.declarations.types.index.MachineTest.
 
-import type std.js.Record.{FieldType, Omittable, RawValue, StringKey}.
-import type terlan.angular.declarations.types.index.Machine.
-import type terlan.angular.declarations.types.services.machine_.machine_.{MachineSendResult}.
-
-pub state_typechecks[TFieldValue, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}](
+pub state_typechecks[TFieldValue, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}: FieldType[TContract, Atom["state"], TFieldValue]](
     receiver: Machine[TContract],
-)[FieldType[TContract, Atom["state"], TFieldValue]]: TFieldValue ->
+): TFieldValue ->
     receiver.state().
 
-pub data_typechecks[TFieldValue, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}](
+pub data_typechecks[TFieldValue, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}: FieldType[TContract, Atom["data"], TFieldValue]](
     receiver: Machine[TContract],
-)[FieldType[TContract, Atom["data"], TFieldValue]]: TFieldValue ->
+): TFieldValue ->
     receiver.data().
 
-pub send_typechecks[TType, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}, TFieldValue, TFieldValue_, TPayload](
+pub send_typechecks[TType, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}: FieldType[TContract, Atom["events"], TFieldValue] + FieldType[TContract, Atom["state"], TFieldValue_], TFieldValue: FieldType[TFieldValue, TType, TPayload] + StringKey[TFieldValue, TType], TFieldValue_, TPayload: RawValue[TPayload]](
     receiver: Machine[TContract],
     type_: TType,
     payload: TPayload,
-)[FieldType[TContract, Atom["events"], TFieldValue], FieldType[TContract, Atom["state"], TFieldValue_], FieldType[TFieldValue, TType, TPayload], StringKey[TFieldValue, TType], RawValue[TPayload]]: MachineSendResult[TFieldValue_] ->
+): MachineSendResult[TFieldValue_] ->
     receiver.send(type_, payload).
 
-pub can_typechecks[TType, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}, TFieldValue, TPayload](
+pub can_typechecks[TType, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}: FieldType[TContract, Atom["events"], TFieldValue], TFieldValue: FieldType[TFieldValue, TType, TPayload] + StringKey[TFieldValue, TType], TPayload: RawValue[TPayload]](
     receiver: Machine[TContract],
     type_: TType,
     payload: TPayload,
-)[FieldType[TContract, Atom["events"], TFieldValue], FieldType[TFieldValue, TType, TPayload], StringKey[TFieldValue, TType], RawValue[TPayload]]: Bool ->
+): Bool ->
     receiver.can(type_, payload).
 
-pub matches_typechecks[TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}, TFieldValue](
+pub matches_typechecks[TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}: FieldType[TContract, Atom["state"], TFieldValue], TFieldValue](
     receiver: Machine[TContract],
     state: TFieldValue,
-)[FieldType[TContract, Atom["state"], TFieldValue]]: Bool ->
+): Bool ->
     receiver.matches(state).
 
 pub snapshot_typechecks[TContract](
@@ -57,14 +57,14 @@ pub restore_typechecks[TContract](
 ): std.core.Unit ->
     receiver.restore(snapshot).
 
-pub send_without_payload_typechecks[TType, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}, TFieldValue, TFieldValue_, TPayload](
+pub send_without_payload_typechecks[TType, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}: FieldType[TContract, Atom["events"], TFieldValue] + FieldType[TContract, Atom["state"], TFieldValue_], TFieldValue: FieldType[TFieldValue, TType, TPayload] + StringKey[TFieldValue, TType], TFieldValue_, TPayload: Omittable[TPayload]](
     receiver: Machine[TContract],
     type_: TType,
-)[FieldType[TContract, Atom["events"], TFieldValue], FieldType[TContract, Atom["state"], TFieldValue_], FieldType[TFieldValue, TType, TPayload], StringKey[TFieldValue, TType], Omittable[TPayload]]: MachineSendResult[TFieldValue_] ->
+): MachineSendResult[TFieldValue_] ->
     receiver.send_without_payload(type_).
 
-pub can_without_payload_typechecks[TType, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}, TFieldValue, TPayload](
+pub can_without_payload_typechecks[TType, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}: FieldType[TContract, Atom["events"], TFieldValue], TFieldValue: FieldType[TFieldValue, TType, TPayload] + StringKey[TFieldValue, TType], TPayload: Omittable[TPayload]](
     receiver: Machine[TContract],
     type_: TType,
-)[FieldType[TContract, Atom["events"], TFieldValue], FieldType[TFieldValue, TType, TPayload], StringKey[TFieldValue, TType], Omittable[TPayload]]: Bool ->
+): Bool ->
     receiver.can_without_payload(type_).

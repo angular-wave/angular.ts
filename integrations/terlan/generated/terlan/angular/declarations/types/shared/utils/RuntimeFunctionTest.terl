@@ -1,8 +1,10 @@
+import terlan.angular.declarations.types.shared.utils.RuntimeFunction.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface RuntimeFunction
  */
 module terlan.angular.declarations.types.shared.utils.RuntimeFunctionTest.
-
-import type terlan.angular.declarations.types.shared.utils.RuntimeFunction.
 
 pub call_typechecks(receiver: RuntimeFunction, args: std.js.Array[Never]): std.js.Unknown ->
     receiver.call(args).

@@ -1,8 +1,15 @@
+import std.core.{Option, Unit}.
+import std.js.Dom.{ChildNode, Element, ParentNode}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{Promise, Record}.
+import terlan.angular.declarations.types.animations.animate.{AnimationHandle, AnimationOptions}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,135 +19,128 @@
  */
 module terlan.angular.declarations.types.animations.animate.AnimateService.
 
-import type std.core.{Option, Unit}.
-import type std.js.Dom.{ChildNode, Element, ParentNode}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{Promise, Record}.
-import type terlan.angular.declarations.types.animations.animate.{AnimationHandle, AnimationOptions}.
-
 pub opaque type AnimateService.
 
-pub (receiver: AnimateService) cancel(handle: Option[AnimationHandle]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimateService) cancel(handle: Option[AnimationHandle]): Unit.
 
+@compiler.intrinsic
 pub (receiver: AnimateService) define(
     name: JsString,
     preset: terlan.angular.declarations.types.animations.animate.AnimationPreset,
-): Unit ->
-    native.
+): Unit.
 
+@compiler.intrinsic
 pub (receiver: AnimateService) enter(
     element: Element,
     parent: Option[Option[ParentNode]],
     after_: Option[Option[ChildNode]],
     options: Option[AnimationOptions],
-): AnimationHandle ->
-    native.
+): AnimationHandle.
 
+@compiler.intrinsic
 pub (receiver: AnimateService) move(
     element: Element,
     parent: Option[ParentNode],
     after_: Option[Option[ChildNode]],
     options: Option[AnimationOptions],
-): AnimationHandle ->
-    native.
+): AnimationHandle.
 
-pub (receiver: AnimateService) leave(element: Element, options: Option[AnimationOptions]): AnimationHandle ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimateService) leave(element: Element, options: Option[AnimationOptions]): AnimationHandle.
 
+@compiler.intrinsic
 pub (receiver: AnimateService) add_class(
     element: Element,
     class_name: JsString,
     options: Option[AnimationOptions],
-): AnimationHandle ->
-    native.
+): AnimationHandle.
 
+@compiler.intrinsic
 pub (receiver: AnimateService) remove_class(
     element: Element,
     class_name: JsString,
     options: Option[AnimationOptions],
-): AnimationHandle ->
-    native.
+): AnimationHandle.
 
+@compiler.intrinsic
 pub (receiver: AnimateService) set_class(
     element: Element,
     add: JsString,
     remove: JsString,
     options: Option[AnimationOptions],
-): AnimationHandle ->
-    native.
+): AnimationHandle.
 
+@compiler.intrinsic
 pub (receiver: AnimateService) animate(
     element: Element,
     from_: Record[JsNumber | JsString],
     to: Option[Record[JsNumber | JsString]],
     class_name: Option[JsString],
     options: Option[AnimationOptions],
-): AnimationHandle ->
-    native.
+): AnimationHandle.
 
-pub (receiver: AnimateService) transition(update: () -> (Unit | Promise[Unit])): Promise[Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimateService) transition(update: () -> (Unit | Promise[Unit])): Promise[Unit].
 
-pub (receiver: AnimateService) cancel_without_handle(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimateService) cancel_without_handle(): Unit.
 
+@compiler.intrinsic
 pub (receiver: AnimateService) enter_without_options(
     element: Element,
     parent: Option[Option[ParentNode]],
     after_: Option[Option[ChildNode]],
-): AnimationHandle ->
-    native.
+): AnimationHandle.
 
+@compiler.intrinsic
 pub (receiver: AnimateService) enter_without_after__and_options(
     element: Element,
     parent: Option[Option[ParentNode]],
-): AnimationHandle ->
-    native.
+): AnimationHandle.
 
-pub (receiver: AnimateService) enter_without_parent_and_after__and_options(element: Element): AnimationHandle ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimateService) enter_without_parent_and_after__and_options(element: Element): AnimationHandle.
 
+@compiler.intrinsic
 pub (receiver: AnimateService) move_without_options(
     element: Element,
     parent: Option[ParentNode],
     after_: Option[Option[ChildNode]],
-): AnimationHandle ->
-    native.
+): AnimationHandle.
 
-pub (receiver: AnimateService) move_without_after__and_options(element: Element, parent: Option[ParentNode]): AnimationHandle ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimateService) move_without_after__and_options(element: Element, parent: Option[ParentNode]): AnimationHandle.
 
-pub (receiver: AnimateService) leave_without_options(element: Element): AnimationHandle ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimateService) leave_without_options(element: Element): AnimationHandle.
 
-pub (receiver: AnimateService) add_class_without_options(element: Element, class_name: JsString): AnimationHandle ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimateService) add_class_without_options(element: Element, class_name: JsString): AnimationHandle.
 
-pub (receiver: AnimateService) remove_class_without_options(element: Element, class_name: JsString): AnimationHandle ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimateService) remove_class_without_options(element: Element, class_name: JsString): AnimationHandle.
 
-pub (receiver: AnimateService) set_class_without_options(element: Element, add: JsString, remove: JsString): AnimationHandle ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimateService) set_class_without_options(element: Element, add: JsString, remove: JsString): AnimationHandle.
 
+@compiler.intrinsic
 pub (receiver: AnimateService) animate_without_options(
     element: Element,
     from_: Record[JsNumber | JsString],
     to: Option[Record[JsNumber | JsString]],
     class_name: Option[JsString],
-): AnimationHandle ->
-    native.
+): AnimationHandle.
 
+@compiler.intrinsic
 pub (receiver: AnimateService) animate_without_class_name_and_options(
     element: Element,
     from_: Record[JsNumber | JsString],
     to: Option[Record[JsNumber | JsString]],
-): AnimationHandle ->
-    native.
+): AnimationHandle.
 
+@compiler.intrinsic
 pub (receiver: AnimateService) animate_without_to_and_class_name_and_options(
     element: Element,
     from_: Record[JsNumber | JsString],
-): AnimationHandle ->
-    native.
+): AnimationHandle.

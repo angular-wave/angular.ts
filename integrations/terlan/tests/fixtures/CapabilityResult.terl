@@ -9,15 +9,15 @@ import terlan.angular.ng.NativeNavigationBridgeChange.PhaseCancelled.
 import terlan.angular.ng.NativeNavigationPopResult.RoutedFalse.
 import terlan.angular.records.{NativeCapabilityMethodMapCredentials, NativeCapabilityMethodMapNavigation}.
 
-import type std.core.Option.{Option}.
-import type terlan.angular.ng.NativeCapabilityEventMap.{NativeCapabilityEventMap}.
-import type terlan.angular.ng.NativeCapabilityMethodMap.{NativeCapabilityMethodMap}.
-import type terlan.angular.ng.NativeCredentialResult.{NativeCredentialResult}.
-import type terlan.angular.ng.NativeCredentialResult.TypePassword.{TypePassword}.
-import type terlan.angular.ng.NativeNavigationBridgeChange.{NativeNavigationBridgeChange}.
-import type terlan.angular.ng.NativeNavigationChange.{NativeNavigationChange}.
-import type terlan.angular.ng.NativeNavigationPlatformChange.{NativeNavigationPlatformChange}.
-import type terlan.angular.ng.NativeNavigationPopResult.{NativeNavigationPopResult}.
+import std.core.Option.{Option}.
+import terlan.angular.ng.NativeCapabilityEventMap.{NativeCapabilityEventMap}.
+import terlan.angular.ng.NativeCapabilityMethodMap.{NativeCapabilityMethodMap}.
+import terlan.angular.ng.NativeCredentialResult.{NativeCredentialResult}.
+import terlan.angular.ng.NativeCredentialResult.TypePassword.{TypePassword}.
+import terlan.angular.ng.NativeNavigationBridgeChange.{NativeNavigationBridgeChange}.
+import terlan.angular.ng.NativeNavigationChange.{NativeNavigationChange}.
+import terlan.angular.ng.NativeNavigationPlatformChange.{NativeNavigationPlatformChange}.
+import terlan.angular.ng.NativeNavigationPopResult.{NativeNavigationPopResult}.
 
 pub completed_bridge(): NativeNavigationBridgeChange ->
     NativeNavigationBridgeChange.from_phase_completed(

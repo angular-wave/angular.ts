@@ -1,8 +1,14 @@
+import std.core.{Option, Unit}.
+import std.js.Dom.{HTMLElement}.
+import std.js.{Undefined, Unknown}.
+import terlan.angular.interfaces.{TController}.
+import terlan.angular.ng.{Scope, TranscludeFn}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,35 +18,29 @@
  */
 module terlan.angular.ng.DirectivePrePost.
 
-import type std.core.{Option, Unit}.
-import type std.js.Dom.{HTMLElement}.
-import type std.js.{Undefined, Unknown}.
-import type terlan.angular.interfaces.{TController}.
-import type terlan.angular.ng.{Scope, TranscludeFn}.
-
 pub type DirectivePrePost = terlan.angular.interfaces.DirectivePrePost.
 
-pub (receiver: DirectivePrePost) pre(): Option[((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit)] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectivePrePost) pre(): Option[((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit)].
 
-pub (receiver: DirectivePrePost) post(): Option[((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit)] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectivePrePost) post(): Option[((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit)].
 
-pub construct(): DirectivePrePost ->
-    native.
+@compiler.intrinsic
+pub construct(): DirectivePrePost.
 
+@compiler.intrinsic
 pub construct_2(
     pre: Option[((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit)],
     post: Option[((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit)],
-): DirectivePrePost ->
-    native.
+): DirectivePrePost.
 
+@compiler.intrinsic
 pub (receiver: DirectivePrePost) set_pre(
     value: Option[((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit)],
-): std.core.Unit.Unit ->
-    native.
+): std.core.Unit.Unit.
 
+@compiler.intrinsic
 pub (receiver: DirectivePrePost) set_post(
     value: Option[((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit)],
-): std.core.Unit.Unit ->
-    native.
+): std.core.Unit.Unit.

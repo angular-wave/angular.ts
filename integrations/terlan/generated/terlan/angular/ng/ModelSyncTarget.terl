@@ -1,8 +1,11 @@
+import std.core.{Option, Unit}.
+import std.js.{Promise, Undefined}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,24 +15,21 @@
  */
 module terlan.angular.ng.ModelSyncTarget.
 
-import type std.core.{Option, Unit}.
-import type std.js.{Promise, Undefined}.
-
 pub type ModelSyncTarget[T] = terlan.angular.declarations.types.core.app_context.app_context.ModelSyncTarget[T].
 
-pub (receiver: ModelSyncTarget[T]) restore(): Option[T | Promise[T | std.js.Null | Undefined]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ModelSyncTarget[T]) restore(): Option[T | Promise[T | std.js.Null | Undefined]].
 
+@compiler.intrinsic
 pub (receiver: ModelSyncTarget[T]) write(
     snapshot: T,
     change: terlan.angular.declarations.types.core.app_context.app_context.ModelChange,
-): Unit | Promise[Unit] ->
-    native.
+): Unit | Promise[Unit].
 
+@compiler.intrinsic
 pub (receiver: ModelSyncTarget[T]) receive(
     apply: (T, Undefined | terlan.angular.declarations.types.core.app_context.app_context.ModelRestoreOptions) -> Unit,
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
-pub (receiver: ModelSyncTarget[T]) dispose(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ModelSyncTarget[T]) dispose(): Unit.

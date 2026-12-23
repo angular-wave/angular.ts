@@ -1,8 +1,11 @@
+import terlan.angular.declarations.types.runtime.native_capability_contracts.{NativeWindowBounds}.
+import terlan.angular.literals.{NativeWindowDisplayFeatureOrientation, NativeWindowDisplayFeatureState, NativeWindowDisplayFeatureType}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,32 +15,29 @@
  */
 module terlan.angular.NativeWindowDisplayFeature.
 
-import type terlan.angular.declarations.types.runtime.native_capability_contracts.{NativeWindowBounds}.
-import type terlan.angular.literals.{NativeWindowDisplayFeatureOrientation, NativeWindowDisplayFeatureState, NativeWindowDisplayFeatureType}.
-
 pub type NativeWindowDisplayFeature =
       terlan.angular.declarations.types.runtime.native_capability_contracts.NativeWindowDisplayFeature.
 
-pub (receiver: NativeWindowDisplayFeature) type_(): NativeWindowDisplayFeatureType ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeWindowDisplayFeature) type_(): NativeWindowDisplayFeatureType.
 
-pub (receiver: NativeWindowDisplayFeature) state(): NativeWindowDisplayFeatureState ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeWindowDisplayFeature) state(): NativeWindowDisplayFeatureState.
 
-pub (receiver: NativeWindowDisplayFeature) orientation(): NativeWindowDisplayFeatureOrientation ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeWindowDisplayFeature) orientation(): NativeWindowDisplayFeatureOrientation.
 
-pub (receiver: NativeWindowDisplayFeature) separating(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeWindowDisplayFeature) separating(): Bool.
 
-pub (receiver: NativeWindowDisplayFeature) bounds(): NativeWindowBounds ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeWindowDisplayFeature) bounds(): NativeWindowBounds.
 
+@compiler.intrinsic
 pub construct(
     type_: NativeWindowDisplayFeatureType,
     state: NativeWindowDisplayFeatureState,
     orientation: NativeWindowDisplayFeatureOrientation,
     separating: Bool,
     bounds: NativeWindowBounds,
-): NativeWindowDisplayFeature ->
-    native.
+): NativeWindowDisplayFeature.

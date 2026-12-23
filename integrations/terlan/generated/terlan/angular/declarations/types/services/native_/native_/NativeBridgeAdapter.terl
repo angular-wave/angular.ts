@@ -1,8 +1,11 @@
+import std.core.{Unit}.
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,16 +15,13 @@
  */
 module terlan.angular.declarations.types.services.native_.native_.NativeBridgeAdapter.
 
-import type std.core.{Unit}.
-import type std.js.String.{JsString}.
-
 /**
  * Host object exposed by Android, iOS, or a test adapter.
  */
 pub opaque type NativeBridgeAdapter.
 
-pub (receiver: NativeBridgeAdapter) post_message(message: JsString): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeBridgeAdapter) post_message(message: JsString): Unit.
 
-pub (receiver: NativeBridgeAdapter) receive(message: JsString): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeBridgeAdapter) receive(message: JsString): Unit.

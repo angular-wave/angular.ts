@@ -1,8 +1,10 @@
+import std.js.TypeScript.{Evaluate}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,21 +14,19 @@
  */
 module terlan.angular.ng.MachineService.
 
-import type std.js.TypeScript.{Evaluate}.
-
 pub type MachineService = terlan.angular.declarations.types.services.machine_.machine_.MachineService.
 
+@compiler.intrinsic
 pub (receiver: MachineService) call[TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}](
     config: terlan.angular.declarations.types.services.machine_.machine_.MachineConfig[TContract],
-): terlan.angular.declarations.types.services.machine_.machine_.Machine[TContract] ->
-    native.
+): terlan.angular.declarations.types.services.machine_.machine_.Machine[TContract].
 
+@compiler.intrinsic
 pub (receiver: MachineService) call_overload_2[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.declarations.types.services.machine_.machine_.MachineService.CheckCallSignature1"], Atom["TArgument"], {TArgument}]](
     config: TArgument,
-): Evaluate[Atom["terlan.angular.declarations.types.services.machine_.machine_.MachineService.CheckCallSignature1"], {TArgument}] ->
-    native.
+): Evaluate[Atom["terlan.angular.declarations.types.services.machine_.machine_.MachineService.CheckCallSignature1"], {TArgument}].
 
+@compiler.intrinsic
 pub (receiver: MachineService) call_overload_3[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.declarations.types.services.machine_.machine_.MachineService.CheckCallSignature2"], Atom["TArgument"], {TArgument}]](
     config: TArgument,
-): Evaluate[Atom["terlan.angular.declarations.types.services.machine_.machine_.MachineService.CheckCallSignature2"], {TArgument}] ->
-    native.
+): Evaluate[Atom["terlan.angular.declarations.types.services.machine_.machine_.MachineService.CheckCallSignature2"], {TArgument}].

@@ -1,8 +1,11 @@
+import std.core.Unit.{Unit}.
+import std.js.Number.{JsNumber}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,31 +15,28 @@
  */
 module terlan.angular.declarations.types.services.location.location.DefaultPorts.
 
-import type std.core.Unit.{Unit}.
-import type std.js.Number.{JsNumber}.
-
 /**
  * Represents default port numbers for various protocols.
  */
 pub opaque type DefaultPorts.
 
-pub (receiver: DefaultPorts) http(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: DefaultPorts) http(): JsNumber.
 
-pub (receiver: DefaultPorts) https(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: DefaultPorts) https(): JsNumber.
 
-pub (receiver: DefaultPorts) ftp(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: DefaultPorts) ftp(): JsNumber.
 
-pub construct(http: JsNumber, https: JsNumber, ftp: JsNumber): DefaultPorts ->
-    native.
+@compiler.intrinsic
+pub construct(http: JsNumber, https: JsNumber, ftp: JsNumber): DefaultPorts.
 
-pub (receiver: DefaultPorts) set_http(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: DefaultPorts) set_http(value: JsNumber): Unit.
 
-pub (receiver: DefaultPorts) set_https(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: DefaultPorts) set_https(value: JsNumber): Unit.
 
-pub (receiver: DefaultPorts) set_ftp(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: DefaultPorts) set_ftp(value: JsNumber): Unit.

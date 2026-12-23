@@ -1,8 +1,19 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable}.
+import std.js.Dom.{Element, HTMLDocument, HTMLElement, Node}.
+import std.js.String.{JsString}.
+import std.js.{Array, Object}.
+import terlan.angular.declarations.types.angular_runtime.AngularRuntime.
+import terlan.angular.declarations.types.core.di.ng_module.ng_module.{NgModule, RouterModule}.
+import terlan.angular.declarations.types.shared.interface.{ErrorFormattingConfig}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+import terlan.angular.ng.{InjectorService, Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,17 +22,6 @@
  * @source-interface AngularRuntime
  */
 module terlan.angular.declarations.types.angular_runtime.AngularRuntimeTest.
-
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable}.
-import type std.js.Dom.{Element, HTMLDocument, HTMLElement, Node}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Object}.
-import type terlan.angular.declarations.types.angular_runtime.AngularRuntime.
-import type terlan.angular.declarations.types.core.di.ng_module.ng_module.{NgModule, RouterModule}.
-import type terlan.angular.declarations.types.shared.interface.{ErrorFormattingConfig}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
-import type terlan.angular.ng.{InjectorService, Scope}.
 
 pub subapps_typechecks(
     receiver: AngularRuntime,
@@ -119,10 +119,10 @@ pub get_module_overload_2_typechecks[TRouteMap => terlan.angular.declarations.ty
         name,
     ).
 
-pub get_model_typechecks[T](
+pub get_model_typechecks[T: std.js.Record.StringKeyed[T]](
     receiver: AngularRuntime,
     name: JsString,
-)[std.js.Record.StringKeyed[T]]: terlan.angular.declarations.types.core.app_context.app_context.Model[T] ->
+): terlan.angular.declarations.types.core.app_context.app_context.Model[T] ->
     terlan.angular.declarations.types.angular_runtime.AngularRuntime.get_model[T](receiver, name).
 
 pub dispatch_event_typechecks(receiver: AngularRuntime, event: std.js.Dom.Event): Bool ->

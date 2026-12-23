@@ -1,8 +1,10 @@
+import terlan.angular.declarations.types.services.workflow.workflow.WorkflowSuccessContext.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface WorkflowSuccessContext
  */
 module terlan.angular.declarations.types.services.workflow.workflow.WorkflowSuccessContextTest.
-
-import type terlan.angular.declarations.types.services.workflow.workflow.WorkflowSuccessContext.
 
 pub output_typechecks[TContract, TInput, TOutput](
     receiver: WorkflowSuccessContext[TContract, TInput, TOutput],
@@ -29,7 +29,7 @@ pub input_typechecks[TContract, TInput, TOutput](
 ): TInput ->
     receiver.input().
 
-pub data_typechecks[TInput, TOutput, TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}](
+pub data_typechecks[TInput, TOutput, TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: std.js.Record.FieldType[TContract, Atom["data"], TFieldValue]](
     receiver: WorkflowSuccessContext[TContract, TInput, TOutput],
-)[std.js.Record.FieldType[TContract, Atom["data"], TFieldValue]]: TFieldValue ->
+): TFieldValue ->
     receiver.data().

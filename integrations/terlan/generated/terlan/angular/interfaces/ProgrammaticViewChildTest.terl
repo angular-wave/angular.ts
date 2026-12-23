@@ -1,8 +1,10 @@
+import terlan.angular.interfaces.ProgrammaticViewChild.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -12,9 +14,9 @@
  */
 module terlan.angular.interfaces.ProgrammaticViewChildTest.
 
-import type terlan.angular.interfaces.ProgrammaticViewChild.
-
-pub call_typechecks(receiver: ProgrammaticViewChild): std.core.Option[ProgrammaticViewChild] ->
+pub call_typechecks(
+    receiver: ProgrammaticViewChild,
+): std.core.Option[terlan.angular.interfaces.ProgrammaticViewChild] ->
     receiver.call().
 
 pub from_programmatic_view_primitive_typechecks(
@@ -31,10 +33,12 @@ pub from_null_typechecks(): ProgrammaticViewChild ->
 pub from_undefined_typechecks(): ProgrammaticViewChild ->
     terlan.angular.interfaces.ProgrammaticViewChild.from_undefined().
 
-pub from_callback_typechecks(value: () -> ProgrammaticViewChild): ProgrammaticViewChild ->
+pub from_callback_typechecks(
+    value: () -> terlan.angular.interfaces.ProgrammaticViewChild,
+): ProgrammaticViewChild ->
     terlan.angular.interfaces.ProgrammaticViewChild.from_callback(value).
 
 pub from_readonly_array_typechecks(
-    value: std.js.ReadonlyArray[ProgrammaticViewChild],
+    value: std.js.ReadonlyArray[terlan.angular.interfaces.ProgrammaticViewChild],
 ): ProgrammaticViewChild ->
     terlan.angular.interfaces.ProgrammaticViewChild.from_readonly_array(value).

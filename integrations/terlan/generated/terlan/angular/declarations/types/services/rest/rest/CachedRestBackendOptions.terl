@@ -1,8 +1,12 @@
+import std.core.{Option, Unit}.
+import std.js.{Unknown}.
+import terlan.angular.declarations.types.services.rest.rest.{RestBackend, RestCacheStore, RestCacheStrategy, RestRevalidateEvent}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,10 +16,6 @@
  */
 module terlan.angular.declarations.types.services.rest.rest.CachedRestBackendOptions.
 
-import type std.core.{Option, Unit}.
-import type std.js.{Unknown}.
-import type terlan.angular.declarations.types.services.rest.rest.{RestBackend, RestCacheStore, RestCacheStrategy, RestRevalidateEvent}.
-
 /**
  * Configuration for {@link CachedRestBackend}.
  */
@@ -24,43 +24,43 @@ pub opaque type CachedRestBackendOptions.
 /**
  * Backend used for authoritative network responses and writes.
  */
-pub (receiver: CachedRestBackendOptions) network(): RestBackend ->
-    native.
+@compiler.intrinsic
+pub (receiver: CachedRestBackendOptions) network(): RestBackend.
 
 /**
  * Async cache store, such as IndexedDB, Cache API, or memory.
  */
-pub (receiver: CachedRestBackendOptions) cache(): RestCacheStore ->
-    native.
+@compiler.intrinsic
+pub (receiver: CachedRestBackendOptions) cache(): RestCacheStore.
 
 /**
  * Default read strategy used for cacheable GET requests.
  */
-pub (receiver: CachedRestBackendOptions) strategy(): Option[RestCacheStrategy] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CachedRestBackendOptions) strategy(): Option[RestCacheStrategy].
 
 /**
  * Runtime policy used to choose the read strategy for each cacheable request.
  */
-pub (receiver: CachedRestBackendOptions) policy(): Option[terlan.angular.declarations.types.services.rest.rest.RestCachePolicy] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CachedRestBackendOptions) policy(): Option[terlan.angular.declarations.types.services.rest.rest.RestCachePolicy].
 
 /**
  * Notified after a stale-while-revalidate refresh succeeds.
  */
-pub (receiver: CachedRestBackendOptions) on_revalidate(): Option[(RestRevalidateEvent[Unknown]) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CachedRestBackendOptions) on_revalidate(): Option[(RestRevalidateEvent[Unknown]) -> Unit].
 
+@compiler.intrinsic
 pub construct(
     network: RestBackend,
     cache: RestCacheStore,
     strategy: Option[RestCacheStrategy],
     on_revalidate: Option[(RestRevalidateEvent[Unknown]) -> Unit],
-): CachedRestBackendOptions ->
-    native.
+): CachedRestBackendOptions.
 
-pub (receiver: CachedRestBackendOptions) set_network(value: RestBackend): std.core.Unit.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CachedRestBackendOptions) set_network(value: RestBackend): std.core.Unit.Unit.
 
-pub (receiver: CachedRestBackendOptions) set_cache(value: RestCacheStore): std.core.Unit.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CachedRestBackendOptions) set_cache(value: RestCacheStore): std.core.Unit.Unit.

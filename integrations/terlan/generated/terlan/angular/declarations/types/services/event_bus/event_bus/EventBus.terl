@@ -1,8 +1,13 @@
+import std.core.{Unit}.
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+import terlan.angular.declarations.types.services.event_bus.event_bus.{EventBusListener}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface EventBus
  */
 module terlan.angular.declarations.types.services.event_bus.event_bus.EventBus.
-
-import type std.core.{Unit}.
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-import type terlan.angular.declarations.types.services.event_bus.event_bus.{EventBusListener}.
 
 /**
  * Application-wide asynchronous publish/subscribe utility.
@@ -32,8 +32,8 @@ pub opaque type EventBus.
  *
  * All topics and listeners are removed, and the instance can be reused.
  */
-pub (receiver: EventBus) reset(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: EventBus) reset(): Unit.
 
 /**
  * Replace the runtime delivery policy used by future publications.
@@ -41,23 +41,23 @@ pub (receiver: EventBus) reset(): Unit ->
  * The default policy delivers every active listener. Configured policies can
  * drop deliveries for specific topics, scopes, or application metadata.
  */
+@compiler.intrinsic
 pub (receiver: EventBus) set_delivery_policy(
     policy: std.core.Option[terlan.angular.declarations.types.services.event_bus.event_bus.EventDeliveryPolicy],
-): Unit ->
-    native.
+): Unit.
 
 /**
  * Checks if instance has been disposed.
  * @returns True if disposed.
  */
-pub (receiver: EventBus) is_disposed(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: EventBus) is_disposed(): Bool.
 
 /**
  * Dispose the instance, removing all topics and listeners.
  */
-pub (receiver: EventBus) dispose(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: EventBus) dispose(): Unit.
 
 /**
  * Subscribe a function to a topic.
@@ -72,15 +72,15 @@ pub (receiver: EventBus) dispose(): Unit ->
  * @param fn - The callback function to invoke when published.
  * @returns A function that unsubscribes this listener.
  */
-pub (receiver: EventBus) subscribe(topic: JsString, fn: EventBusListener[Unknown]): (() -> Bool) ->
-    native.
+@compiler.intrinsic
+pub (receiver: EventBus) subscribe(topic: JsString, fn: EventBusListener[Unknown]): (() -> Bool).
 
+@compiler.intrinsic
 pub (receiver: EventBus) subscribe_overload_2[TContext](
     topic: JsString,
     fn: EventBusListener[TContext],
     context: TContext,
-): (() -> Bool) ->
-    native.
+): (() -> Bool).
 
 /**
  * Subscribe a function to a topic only once.
@@ -94,15 +94,15 @@ pub (receiver: EventBus) subscribe_overload_2[TContext](
  * @param fn - The callback function.
  * @returns A function that unsubscribes this listener.
  */
-pub (receiver: EventBus) subscribe_once(topic: JsString, fn: EventBusListener[Unknown]): (() -> Bool) ->
-    native.
+@compiler.intrinsic
+pub (receiver: EventBus) subscribe_once(topic: JsString, fn: EventBusListener[Unknown]): (() -> Bool).
 
+@compiler.intrinsic
 pub (receiver: EventBus) subscribe_once_overload_2[TContext](
     topic: JsString,
     fn: EventBusListener[TContext],
     context: TContext,
-): (() -> Bool) ->
-    native.
+): (() -> Bool).
 
 /**
  * Unsubscribe a specific function from a topic.
@@ -111,15 +111,15 @@ pub (receiver: EventBus) subscribe_once_overload_2[TContext](
  * @param fn - The listener function.
  * @returns True if the listener was found and removed.
  */
-pub (receiver: EventBus) unsubscribe(topic: JsString, fn: EventBusListener[Unknown]): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: EventBus) unsubscribe(topic: JsString, fn: EventBusListener[Unknown]): Bool.
 
+@compiler.intrinsic
 pub (receiver: EventBus) unsubscribe_overload_2[TContext](
     topic: JsString,
     fn: EventBusListener[TContext],
     context: TContext,
-): Bool ->
-    native.
+): Bool.
 
 /**
  * Get the number of subscribers for a topic.
@@ -131,8 +131,8 @@ pub (receiver: EventBus) unsubscribe_overload_2[TContext](
  * @param topic - Topic name to inspect.
  * @returns The number of currently registered listeners.
  */
-pub (receiver: EventBus) get_count(topic: JsString): std.js.Number.JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: EventBus) get_count(topic: JsString): std.js.Number.JsNumber.
 
 /**
  * Publish a value to a topic asynchronously.
@@ -146,8 +146,8 @@ pub (receiver: EventBus) get_count(topic: JsString): std.js.Number.JsNumber ->
  * @param args - Arguments to pass to listeners.
  * @returns True if any listeners exist for this topic.
  */
-pub (receiver: EventBus) publish(topic: JsString, args: std.js.Array[Unknown]): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: EventBus) publish(topic: JsString, args: std.js.Array[Unknown]): Bool.
 
 /**
  * Replace the runtime delivery policy used by future publications.
@@ -155,5 +155,5 @@ pub (receiver: EventBus) publish(topic: JsString, args: std.js.Array[Unknown]): 
  * The default policy delivers every active listener. Configured policies can
  * drop deliveries for specific topics, scopes, or application metadata.
  */
-pub (receiver: EventBus) set_delivery_policy_without_policy(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: EventBus) set_delivery_policy_without_policy(): Unit.

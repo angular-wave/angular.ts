@@ -1,8 +1,10 @@
+import terlan.angular.literals.BooleanTrue.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface boolean.literal
  */
 module terlan.angular.literals.BooleanTrueTest.
-
-import type terlan.angular.literals.BooleanTrue.
 
 pub as_bool_typechecks(receiver: BooleanTrue): Bool ->
     receiver.as_bool().

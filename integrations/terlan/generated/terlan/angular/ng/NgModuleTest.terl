@@ -1,8 +1,26 @@
+import std.core.{Option, Unit}.
+import std.js.Callable.{AnyArguments, NeverArguments, UndefinedOr, VariadicCallable, VariadicConstructor, VariadicFunction}.
+import std.js.Dom.{Element, HTMLElement, URL}.
+import std.js.Record.{ObjectLike, StringKeyed}.
+import std.js.String.{JsString}.
+import std.js.{Array, Object, Record, Undefined, Unknown}.
+import terlan.angular.declarations.types.core.di.ng_module.ng_module.{NamedWorkflowConfig, NamedWorkflowSupervisorConfig, StoreCreator}.
+import terlan.angular.declarations.types.services.machine_.machine_.{MachineConfig}.
+import terlan.angular.declarations.types.services.rest.rest.{EntityClass, RestOptions}.
+import terlan.angular.declarations.types.services.sse.sse.{SseConfig}.
+import terlan.angular.declarations.types.services.wasm.wasm.{WasmLoadOptions}.
+import terlan.angular.declarations.types.services.websocket.websocket.{WebSocketConfig}.
+import terlan.angular.declarations.types.services.webtransport.webtransport.{WebTransportConfig}.
+import terlan.angular.declarations.types.services.worker.worker.{WorkerConfig}.
+import terlan.angular.declarations.types.services.workflow.workflow.{WorkflowConfig}.
+import terlan.angular.interfaces.{AnnotatedFactory, Controller, Directive}.
+import terlan.angular.ng.{NgModule, Scope, StorageType, TranscludeFn}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,24 +29,6 @@
  * @source-interface NgModule
  */
 module terlan.angular.ng.NgModuleTest.
-
-import type std.core.{Option, Unit}.
-import type std.js.Callable.{AnyArguments, NeverArguments, UndefinedOr, VariadicCallable, VariadicConstructor, VariadicFunction}.
-import type std.js.Dom.{Element, HTMLElement, URL}.
-import type std.js.Record.{ObjectLike, StringKeyed}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Object, Record, Undefined, Unknown}.
-import type terlan.angular.declarations.types.core.di.ng_module.ng_module.{NamedWorkflowConfig, NamedWorkflowSupervisorConfig, StoreCreator}.
-import type terlan.angular.declarations.types.services.machine_.machine_.{MachineConfig}.
-import type terlan.angular.declarations.types.services.rest.rest.{EntityClass, RestOptions}.
-import type terlan.angular.declarations.types.services.sse.sse.{SseConfig}.
-import type terlan.angular.declarations.types.services.wasm.wasm.{WasmLoadOptions}.
-import type terlan.angular.declarations.types.services.websocket.websocket.{WebSocketConfig}.
-import type terlan.angular.declarations.types.services.webtransport.webtransport.{WebTransportConfig}.
-import type terlan.angular.declarations.types.services.worker.worker.{WorkerConfig}.
-import type terlan.angular.declarations.types.services.workflow.workflow.{WorkflowConfig}.
-import type terlan.angular.interfaces.{AnnotatedFactory, Controller, Directive, TController}.
-import type terlan.angular.ng.{NgModule, Scope, StorageType, TranscludeFn}.
 
 pub name_typechecks(receiver: NgModule): JsString ->
     receiver.name().
@@ -104,7 +104,7 @@ pub decorator_typechecks(
 pub directive_typechecks(
     receiver: NgModule,
     name: JsString,
-    directive_factory: Array[VariadicFunction[NeverArguments, ((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Directive[Unknown, Array[Controller] | Record[Controller] | Undefined | Controller, Scope, Element]] | JsString] | VariadicFunction[NeverArguments, ((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Directive[Unknown, Array[Controller] | Record[Controller] | Undefined | Controller, Scope, Element]],
+    directive_factory: Array[VariadicFunction[NeverArguments, ((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, terlan.angular.interfaces.TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Directive[Unknown, Array[Controller] | Record[Controller] | Undefined | Controller, Scope, Element]] | JsString] | VariadicFunction[NeverArguments, ((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, terlan.angular.interfaces.TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Directive[Unknown, Array[Controller] | Record[Controller] | Undefined | Controller, Scope, Element]],
 ): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
     receiver.directive(name, directive_factory).
 
@@ -129,11 +129,11 @@ pub controller_typechecks(
 ): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
     receiver.controller(name, ctl_fn).
 
-pub model_typechecks[T](
+pub model_typechecks[T: StringKeyed[T]](
     receiver: NgModule,
     name: JsString,
     initial: terlan.angular.declarations.types.core.di.ng_module.ng_module.ModelInitializer[T],
-)[StringKeyed[T]]: terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
     receiver.model(name, initial).
 
 pub machine__typechecks[TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}](
@@ -157,17 +157,17 @@ pub workflow_overload_2_typechecks[TContract => {data: std.js.Object, commands: 
 ): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
     receiver.workflow_overload_2(name, config).
 
-pub workflow_supervisor_typechecks[TWorkflows](
+pub workflow_supervisor_typechecks[TWorkflows: StringKeyed[TWorkflows]](
     receiver: NgModule,
     name: JsString,
     config: (() -> NamedWorkflowSupervisorConfig[TWorkflows]) | NamedWorkflowSupervisorConfig[TWorkflows] | AnnotatedFactory[() -> NamedWorkflowSupervisorConfig[TWorkflows]],
-)[StringKeyed[TWorkflows]]: terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
     receiver.workflow_supervisor(name, config).
 
-pub router_typechecks[TDeclaration, BindingOutput](
+pub router_typechecks[TDeclaration: std.js.Callable.TypeScriptMethod[Atom["terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.router"], NgModule, TDeclaration, BindingOutput], BindingOutput](
     receiver: NgModule,
     declaration: TDeclaration,
-)[std.js.Callable.TypeScriptMethod[Atom["terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.router"], NgModule, TDeclaration, BindingOutput]]: BindingOutput ->
+): BindingOutput ->
     receiver.router(declaration).
 
 pub lazy_state_typechecks(
@@ -241,18 +241,18 @@ pub web_transport_typechecks(
 ): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
     receiver.web_transport(name, url, config).
 
-pub app_component_typechecks[T](
+pub app_component_typechecks[T: ObjectLike[T]](
     receiver: NgModule,
     name: JsString,
     options: terlan.angular.declarations.types.services.web_component.web_component.AppComponentOptions[T],
-)[ObjectLike[T]]: terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
     receiver.app_component(name, options).
 
-pub web_component_typechecks[T](
+pub web_component_typechecks[T: ObjectLike[T]](
     receiver: NgModule,
     name: JsString,
     element_class: terlan.angular.declarations.types.services.web_component.web_component.ScopeElementConstructor[T],
-)[ObjectLike[T]]: terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
     receiver.web_component(name, element_class).
 
 pub component_overload_3_typechecks[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.CheckComponent"], Atom["TArgument"], {TArgument}]](

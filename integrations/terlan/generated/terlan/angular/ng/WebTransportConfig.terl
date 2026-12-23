@@ -1,8 +1,15 @@
+import std.core.{Option, Unit}.
+import std.js.Dom.{WebTransportCongestionControl}.
+import std.js.Number.{JsNumber}.
+import std.js.{Unknown}.
+import terlan.angular.declarations.types.directive.realtime.protocol.{RealtimeProtocolMessage}.
+import terlan.angular.declarations.types.services.webtransport.webtransport.{WebTransportDatagramEvent}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,87 +19,81 @@
  */
 module terlan.angular.ng.WebTransportConfig.
 
-import type std.core.{Option, Unit}.
-import type std.js.Dom.{WebTransportCongestionControl}.
-import type std.js.Number.{JsNumber}.
-import type std.js.{Unknown}.
-import type terlan.angular.declarations.types.directive.realtime.protocol.{RealtimeProtocolMessage}.
-import type terlan.angular.declarations.types.services.webtransport.webtransport.{WebTransportDatagramEvent}.
-
 pub type WebTransportConfig = terlan.angular.declarations.types.services.webtransport.webtransport.WebTransportConfig.
 
 /**
  * Called whenever the current native transport resolves `ready`.
  */
-pub (receiver: WebTransportConfig) on_open(): Option[() -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportConfig) on_open(): Option[() -> Unit].
 
 /**
  * Called when the managed connection closes without another reconnect.
  */
-pub (receiver: WebTransportConfig) on_close(): Option[() -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportConfig) on_close(): Option[() -> Unit].
 
 /**
  * Called when opening, reading, writing, or closing fails.
  */
-pub (receiver: WebTransportConfig) on_error(): Option[(Unknown) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportConfig) on_error(): Option[(Unknown) -> Unit].
 
 /**
  * Called with each incoming datagram.
  */
-pub (receiver: WebTransportConfig) on_datagram(): Option[(WebTransportDatagramEvent[Unknown]) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportConfig) on_datagram(): Option[(WebTransportDatagramEvent[Unknown]) -> Unit].
 
 /**
  * Called when a decoded datagram uses the realtime protocol shape.
  */
-pub (receiver: WebTransportConfig) on_protocol_message(): Option[(RealtimeProtocolMessage, WebTransportDatagramEvent[RealtimeProtocolMessage]) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportConfig) on_protocol_message(): Option[(RealtimeProtocolMessage, WebTransportDatagramEvent[RealtimeProtocolMessage]) -> Unit].
 
 /**
  * Converts incoming datagram bytes into the value passed as `event.message`.
  */
-pub (receiver: WebTransportConfig) transform_datagram(): Option[(std.js.Uint8Array[std.js.ArrayBuffer]) -> Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportConfig) transform_datagram(): Option[(std.js.Uint8Array[std.js.ArrayBuffer]) -> Unknown].
 
 /**
  * Reopen the native WebTransport session when it closes unexpectedly.
  */
-pub (receiver: WebTransportConfig) reconnect(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportConfig) reconnect(): Option[Bool].
 
 /**
  * Delay before each reconnect attempt. Defaults to 1000ms.
  */
-pub (receiver: WebTransportConfig) retry_delay(): Option[terlan.angular.declarations.types.services.webtransport.webtransport.WebTransportRetryDelay] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportConfig) retry_delay(): Option[terlan.angular.declarations.types.services.webtransport.webtransport.WebTransportRetryDelay].
 
 /**
  * Maximum reconnect attempts before `closed` settles. Defaults to no limit.
  */
-pub (receiver: WebTransportConfig) max_retries(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportConfig) max_retries(): Option[JsNumber].
 
 /**
  * Called after a replacement session is ready so callers can renegotiate state.
  */
-pub (receiver: WebTransportConfig) on_reconnect(): Option[(terlan.angular.declarations.types.services.webtransport.webtransport.WebTransportReconnectEvent) -> (Unit | std.js.Promise[Unit])] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportConfig) on_reconnect(): Option[(terlan.angular.declarations.types.services.webtransport.webtransport.WebTransportReconnectEvent) -> (Unit | std.js.Promise[Unit])].
 
-pub (receiver: WebTransportConfig) allow_pooling(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportConfig) allow_pooling(): Option[Bool].
 
-pub (receiver: WebTransportConfig) congestion_control(): Option[WebTransportCongestionControl] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportConfig) congestion_control(): Option[WebTransportCongestionControl].
 
-pub (receiver: WebTransportConfig) require_unreliable(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportConfig) require_unreliable(): Option[Bool].
 
-pub (receiver: WebTransportConfig) server_certificate_hashes(): Option[std.js.Array[std.js.Dom.WebTransportHash]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportConfig) server_certificate_hashes(): Option[std.js.Array[std.js.Dom.WebTransportHash]].
 
+@compiler.intrinsic
 pub construct(
     on_open: Option[() -> Unit],
     on_close: Option[() -> Unit],
@@ -101,5 +102,4 @@ pub construct(
     allow_pooling: Option[Bool],
     congestion_control: Option[WebTransportCongestionControl],
     require_unreliable: Option[Bool],
-): WebTransportConfig ->
-    native.
+): WebTransportConfig.

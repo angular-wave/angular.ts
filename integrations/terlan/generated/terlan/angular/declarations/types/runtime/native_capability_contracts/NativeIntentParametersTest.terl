@@ -1,8 +1,11 @@
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.runtime.native_capability_contracts.NativeIntentParameters.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface NativeIntentParameters
  */
 module terlan.angular.declarations.types.runtime.native_capability_contracts.NativeIntentParametersTest.
-
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.runtime.native_capability_contracts.NativeIntentParameters.
 
 pub url_typechecks(receiver: NativeIntentParameters): JsString ->
     receiver.url().

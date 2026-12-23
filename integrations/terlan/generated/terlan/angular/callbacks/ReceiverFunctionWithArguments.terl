@@ -1,8 +1,10 @@
+import std.js.{Array}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,17 +14,15 @@
  */
 module terlan.angular.callbacks.ReceiverFunctionWithArguments.
 
-import type std.js.{Array}.
-
 /**
  * JavaScript function with a declared receiver.
  */
 pub opaque type ReceiverFunctionWithArguments[Receiver, Argument1, Result].
 
+@compiler.intrinsic
 pub from_function[Receiver, Argument1, Result](
     callback: (Receiver, Array[Argument1]) -> Result,
-): ReceiverFunctionWithArguments[Receiver, Argument1, Result] ->
-    native.
+): ReceiverFunctionWithArguments[Receiver, Argument1, Result].
 
-pub (receiver: ReceiverFunctionWithArguments[Receiver, Argument1, Result]) call_with_receiver(this_value: Receiver, arguments: Array[Argument1]): Result ->
-    native.
+@compiler.intrinsic
+pub (receiver: ReceiverFunctionWithArguments[Receiver, Argument1, Result]) call_with_receiver(this_value: Receiver, arguments: Array[Argument1]): Result.

@@ -2,12 +2,11 @@
   "schema": "terlan.std.js.input-manifest.v1",
   "generator": {
     "name": "terlc",
-    "version": "0.0.10",
+    "version": "0.0.11",
     "profile": "typescript-declarations",
     "oxc_parser": true
   },
   "target_profile": "js.browser",
-  "emit_interfaces": false,
   "source_package": {
     "name": "@angular-wave/angular.ts",
     "version": "0.37.0",

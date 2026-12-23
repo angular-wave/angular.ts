@@ -1,8 +1,11 @@
+import std.js.Record.{FieldType}.
+import std.js.{ReadonlyArray}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,26 +15,23 @@
  */
 module terlan.angular.WorkflowSnapshot.
 
-import type std.js.Record.{FieldType}.
-import type std.js.{ReadonlyArray}.
-
 pub type WorkflowSnapshot[TContract] =
       terlan.angular.declarations.types.services.workflow.workflow.WorkflowSnapshot[TContract].
 
-pub (receiver: WorkflowSnapshot[TContract]) version(): terlan.angular.literals.Number1 ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSnapshot[TContract]) version(): terlan.angular.literals.Number1.
 
-pub (receiver: WorkflowSnapshot[TContract]) id(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSnapshot[TContract]) id(): std.js.String.JsString.
 
-pub (receiver: WorkflowSnapshot[TContract]) state[TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}]()[FieldType[TContract, Atom["state"], TFieldValue]]: TFieldValue ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSnapshot[TContract]) state[TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["state"], TFieldValue]](): TFieldValue.
 
-pub (receiver: WorkflowSnapshot[TContract]) data[TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}]()[FieldType[TContract, Atom["data"], TFieldValue]]: TFieldValue ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSnapshot[TContract]) data[TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["data"], TFieldValue]](): TFieldValue.
 
-pub (receiver: WorkflowSnapshot[TContract]) diagnostics(): ReadonlyArray[terlan.angular.declarations.types.services.workflow.workflow.WorkflowDiagnostic] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSnapshot[TContract]) diagnostics(): ReadonlyArray[terlan.angular.declarations.types.services.workflow.workflow.WorkflowDiagnostic].
 
-pub (receiver: WorkflowSnapshot[TContract]) history(): ReadonlyArray[terlan.angular.declarations.types.services.workflow.workflow.WorkflowHistoryEntry] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSnapshot[TContract]) history(): ReadonlyArray[terlan.angular.declarations.types.services.workflow.workflow.WorkflowHistoryEntry].

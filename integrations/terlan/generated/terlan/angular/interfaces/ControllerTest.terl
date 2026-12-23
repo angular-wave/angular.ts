@@ -1,8 +1,13 @@
+import std.core.{Option, Unit}.
+import std.js.String.{JsString}.
+import std.js.{Record, Unknown}.
+import terlan.angular.interfaces.{ChangesObject, Controller}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface Controller
  */
 module terlan.angular.interfaces.ControllerTest.
-
-import type std.core.{Option, Unit}.
-import type std.js.String.{JsString}.
-import type std.js.{Record, Unknown}.
-import type terlan.angular.interfaces.{ChangesObject, Controller}.
 
 pub name_typechecks(receiver: Controller): Option[JsString] ->
     receiver.name().

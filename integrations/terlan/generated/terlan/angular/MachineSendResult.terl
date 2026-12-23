@@ -1,8 +1,10 @@
+import std.core.{Option}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,34 +14,32 @@
  */
 module terlan.angular.MachineSendResult.
 
-import type std.core.{Option}.
-
 pub type MachineSendResult[TState] =
       terlan.angular.declarations.types.services.machine_.machine_.MachineSendResult[TState].
 
-pub (receiver: MachineSendResult[TState]) type_(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineSendResult[TState]) type_(): std.js.String.JsString.
 
-pub (receiver: MachineSendResult[TState]) from_(): TState ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineSendResult[TState]) from_(): TState.
 
-pub (receiver: MachineSendResult[TState]) to(): TState ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineSendResult[TState]) to(): TState.
 
-pub (receiver: MachineSendResult[TState]) ok(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineSendResult[TState]) ok(): Bool.
 
-pub (receiver: MachineSendResult[TState]) status(): terlan.angular.literals.MachineSendResultStatus_3 ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineSendResult[TState]) status(): terlan.angular.literals.MachineSendResultStatus_3.
 
 /**
  * Returns the original record when it matches the `true` case.
  */
-pub (receiver: MachineSendResult[TState]) as_ok_true(): Option[terlan.angular.MachineSendResult.OkTrue[TState]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineSendResult[TState]) as_ok_true(): Option[terlan.angular.MachineSendResult.OkTrue[TState]].
 
 /**
  * Returns the original record when it matches the `false` case.
  */
-pub (receiver: MachineSendResult[TState]) as_ok_false(): Option[terlan.angular.MachineSendResult.OkFalse[TState]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineSendResult[TState]) as_ok_false(): Option[terlan.angular.MachineSendResult.OkFalse[TState]].

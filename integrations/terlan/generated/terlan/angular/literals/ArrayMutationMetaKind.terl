@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,14 +17,14 @@ pub opaque type ArrayMutationMetaKind.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: ArrayMutationMetaKind) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: ArrayMutationMetaKind) as_string(): std.js.String.JsString.
 
-pub reorder(): ArrayMutationMetaKind ->
-    native.
+@compiler.intrinsic
+pub reorder(): ArrayMutationMetaKind.
 
-pub splice(): ArrayMutationMetaKind ->
-    native.
+@compiler.intrinsic
+pub splice(): ArrayMutationMetaKind.
 
-pub swap(): ArrayMutationMetaKind ->
-    native.
+@compiler.intrinsic
+pub swap(): ArrayMutationMetaKind.

@@ -1,8 +1,10 @@
+import std.core.{Option, Unit}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,18 +14,16 @@
  */
 module terlan.angular.records.WorkflowLifecycleTarget.
 
-import type std.core.{Option, Unit}.
-
 pub opaque type WorkflowLifecycleTarget[TState => std.js.String.JsString, TContext].
 
-pub (receiver: WorkflowLifecycleTarget[TState, TContext]) to(): TState ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowLifecycleTarget[TState, TContext]) to(): TState.
 
-pub (receiver: WorkflowLifecycleTarget[TState, TContext]) update(): Option[(TContext) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowLifecycleTarget[TState, TContext]) update(): Option[(TContext) -> Unit].
 
+@compiler.intrinsic
 pub construct[TState => std.js.String.JsString, TContext](
     to: TState,
     update: Option[(TContext) -> Unit],
-): WorkflowLifecycleTarget[TState, TContext] ->
-    native.
+): WorkflowLifecycleTarget[TState, TContext].

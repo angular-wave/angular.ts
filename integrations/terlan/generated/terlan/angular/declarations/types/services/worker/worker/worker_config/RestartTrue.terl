@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,16 +15,13 @@
  */
 module terlan.angular.declarations.types.services.worker.worker.WorkerConfig.RestartTrue.
 
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
-
 /**
  * Checked view of the `restart` case `true`.
  */
 pub opaque type RestartTrue[TReceive].
 
-pub (receiver: RestartTrue[TReceive]) restart_delay(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestartTrue[TReceive]) restart_delay(): Option[JsNumber].
 
-pub (receiver: RestartTrue[TReceive]) max_restarts(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestartTrue[TReceive]) max_restarts(): Option[JsNumber].

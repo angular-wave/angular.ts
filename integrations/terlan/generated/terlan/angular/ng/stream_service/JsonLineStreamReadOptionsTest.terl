@@ -1,8 +1,12 @@
+import std.core.{Option, Unit}.
+import std.js.String.{JsString}.
+import terlan.angular.ng.StreamService.JsonLineStreamReadOptions.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface JsonLineStreamReadOptions
  */
 module terlan.angular.ng.StreamService.JsonLineStreamReadOptionsTest.
-
-import type std.core.{Option, Unit}.
-import type std.js.String.{JsString}.
-import type terlan.angular.ng.StreamService.JsonLineStreamReadOptions.
 
 pub on_value_typechecks[T](receiver: JsonLineStreamReadOptions[T]): Option[(T, JsString) -> Unit] ->
     receiver.on_value().

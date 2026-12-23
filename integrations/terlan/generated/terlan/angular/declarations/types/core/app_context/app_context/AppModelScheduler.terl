@@ -1,8 +1,10 @@
+import std.core.{Unit}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,21 +14,19 @@
  */
 module terlan.angular.declarations.types.core.app_context.app_context.AppModelScheduler.
 
-import type std.core.{Unit}.
-
 pub opaque type AppModelScheduler.
 
-pub (receiver: AppModelScheduler) destroyed(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppModelScheduler) destroyed(): Bool.
 
-pub (receiver: AppModelScheduler) pending(): std.js.Number.JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppModelScheduler) pending(): std.js.Number.JsNumber.
 
-pub (receiver: AppModelScheduler) schedule(operation: () -> Unit): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppModelScheduler) schedule(operation: () -> Unit): Unit.
 
-pub (receiver: AppModelScheduler) flush(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppModelScheduler) flush(): Unit.
 
-pub (receiver: AppModelScheduler) destroy(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppModelScheduler) destroy(): Unit.

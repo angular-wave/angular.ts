@@ -1,8 +1,14 @@
+import std.core.{Unit}.
+import std.js.String.{JsString}.
+import std.js.TypeScript.{Evaluate}.
+import std.js.{Array}.
+import terlan.angular.declarations.types.router.state.interface.{StateDeclaration}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,26 +18,20 @@
  */
 module terlan.angular.ng.Transition.
 
-import type std.core.{Unit}.
-import type std.js.String.{JsString}.
-import type std.js.TypeScript.{Evaluate}.
-import type std.js.{Array}.
-import type terlan.angular.declarations.types.router.state.interface.{StateDeclaration}.
-
 pub type Transition[TRouteMap, TRoutes] =
       terlan.angular.declarations.types.router.transition.transition.Transition[TRouteMap, TRoutes].
 
-pub (receiver: Transition[TRouteMap, TRoutes]) promise(): std.js.Promise[StateDeclaration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Transition[TRouteMap, TRoutes]) promise(): std.js.Promise[StateDeclaration].
 
-pub (receiver: Transition[TRouteMap, TRoutes]) id(): std.js.Number.JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: Transition[TRouteMap, TRoutes]) id(): std.js.Number.JsNumber.
 
-pub (receiver: Transition[TRouteMap, TRoutes]) success(): std.core.Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Transition[TRouteMap, TRoutes]) success(): std.core.Option[Bool].
 
-pub (receiver: Transition[TRouteMap, TRoutes]) apply_view_configs(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: Transition[TRouteMap, TRoutes]) apply_view_configs(): Unit.
 
 /**
  * Returns the "from state"
@@ -40,8 +40,8 @@ pub (receiver: Transition[TRouteMap, TRoutes]) apply_view_configs(): Unit ->
  *
  * @returns {StateDeclaration} The state declaration object for the Transition's ("from state").
  */
-pub (receiver: Transition[TRouteMap, TRoutes]) from_(): StateDeclaration ->
-    native.
+@compiler.intrinsic
+pub (receiver: Transition[TRouteMap, TRoutes]) from_(): StateDeclaration.
 
 /**
  * Returns the "to state"
@@ -50,44 +50,44 @@ pub (receiver: Transition[TRouteMap, TRoutes]) from_(): StateDeclaration ->
  *
  * @returns {StateDeclaration} The state declaration object for the Transition's target state ("to state").
  */
-pub (receiver: Transition[TRouteMap, TRoutes]) to(): StateDeclaration ->
-    native.
+@compiler.intrinsic
+pub (receiver: Transition[TRouteMap, TRoutes]) to(): StateDeclaration.
 
 /**
  * @param {string} pathname
  * @returns {RawParams}
  */
-pub (receiver: Transition[TRouteMap, TRoutes]) params_without_pathname(): Evaluate[Atom["terlan.angular.declarations.types.router.transition.transition.Transition.params[\"to\"]"], {TRouteMap, TRoutes}] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Transition[TRouteMap, TRoutes]) params_without_pathname(): Evaluate[Atom["terlan.angular.declarations.types.router.transition.transition.Transition.params[\"to\"]"], {TRouteMap, TRoutes}].
 
 /**
  * @param {string} pathname
  * @returns {RawParams}
  */
-pub (receiver: Transition[TRouteMap, TRoutes]) params_to(): Evaluate[Atom["terlan.angular.declarations.types.router.transition.transition.Transition.params[\"to\"]"], {TRouteMap, TRoutes}] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Transition[TRouteMap, TRoutes]) params_to(): Evaluate[Atom["terlan.angular.declarations.types.router.transition.transition.Transition.params[\"to\"]"], {TRouteMap, TRoutes}].
 
-pub (receiver: Transition[TRouteMap, TRoutes]) params_from(): Evaluate[Atom["terlan.angular.declarations.types.router.transition.transition.Transition.params[\"from\"]"], {TRouteMap, TRoutes}] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Transition[TRouteMap, TRoutes]) params_from(): Evaluate[Atom["terlan.angular.declarations.types.router.transition.transition.Transition.params[\"from\"]"], {TRouteMap, TRoutes}].
 
-pub (receiver: Transition[TRouteMap, TRoutes]) params(pathname: JsString): terlan.angular.declarations.types.router.params.interface.RawParams ->
-    native.
+@compiler.intrinsic
+pub (receiver: Transition[TRouteMap, TRoutes]) params(pathname: JsString): terlan.angular.declarations.types.router.params.interface.RawParams.
 
 /**
  * Gets the states being entered.
  *
  * @returns an array of states that will be entered during this transition.
  */
-pub (receiver: Transition[TRouteMap, TRoutes]) entering(): Array[StateDeclaration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Transition[TRouteMap, TRoutes]) entering(): Array[StateDeclaration].
 
 /**
  * Gets the states being exited.
  *
  * @returns {StateDeclaration[]} an array of states that will be exited during this transition.
  */
-pub (receiver: Transition[TRouteMap, TRoutes]) exiting(): Array[StateDeclaration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Transition[TRouteMap, TRoutes]) exiting(): Array[StateDeclaration].
 
 /**
  * Creates a new transition that is a redirection of the current one.
@@ -99,10 +99,10 @@ pub (receiver: Transition[TRouteMap, TRoutes]) exiting(): Array[StateDeclaration
  *
  * @returns {Transition} Returns a new [[Transition]] instance.
  */
+@compiler.intrinsic
 pub (receiver: Transition[TRouteMap, TRoutes]) redirect(
     target_state: terlan.angular.declarations.types.router.state.target_state.TargetState,
-): terlan.angular.declarations.types.router.transition.transition.Transition[terlan.angular.declarations.types.router.state.interface.RouteMap, {from: JsString, to: JsString}] ->
-    native.
+): terlan.angular.declarations.types.router.transition.transition.Transition[terlan.angular.declarations.types.router.state.interface.RouteMap, {from: JsString, to: JsString}].
 
 /**
  * Returns true if the transition is dynamic.
@@ -111,22 +111,22 @@ pub (receiver: Transition[TRouteMap, TRoutes]) redirect(
  *
  * @returns {boolean} true if the Transition is dynamic
  */
-pub (receiver: Transition[TRouteMap, TRoutes]) dynamic(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: Transition[TRouteMap, TRoutes]) dynamic(): Bool.
 
 /**
  * Checks if this transition is currently active/running.
  */
-pub (receiver: Transition[TRouteMap, TRoutes]) is_active(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: Transition[TRouteMap, TRoutes]) is_active(): Bool.
 
 /**
  * Checks if the Transition is valid
  *
  * @returns true if the Transition is valid
  */
-pub (receiver: Transition[TRouteMap, TRoutes]) valid(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: Transition[TRouteMap, TRoutes]) valid(): Bool.
 
 /**
  * Aborts this transition
@@ -134,13 +134,13 @@ pub (receiver: Transition[TRouteMap, TRoutes]) valid(): Bool ->
  * Imperative API to abort a Transition.
  * This only applies to Transitions that are not yet complete.
  */
-pub (receiver: Transition[TRouteMap, TRoutes]) abort(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: Transition[TRouteMap, TRoutes]) abort(): Unit.
 
 /**
  * A string representation of the Transition
  *
  * @returns A string representation of the Transition
  */
-pub (receiver: Transition[TRouteMap, TRoutes]) to_string(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: Transition[TRouteMap, TRoutes]) to_string(): JsString.

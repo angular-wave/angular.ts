@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import terlan.angular.records.{ReadonlyDictionary}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,39 +16,36 @@
  */
 module terlan.angular.declarations.types.runtime.native_capability_contracts.NativeFileUploadParameters.
 
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type terlan.angular.records.{ReadonlyDictionary}.
-
 /**
  * Multipart upload sent by the native shell.
  */
 pub opaque type NativeFileUploadParameters.
 
-pub (receiver: NativeFileUploadParameters) uri(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeFileUploadParameters) uri(): JsString.
 
-pub (receiver: NativeFileUploadParameters) url(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeFileUploadParameters) url(): JsString.
 
-pub (receiver: NativeFileUploadParameters) upload_id(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeFileUploadParameters) upload_id(): Option[JsString].
 
-pub (receiver: NativeFileUploadParameters) field(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeFileUploadParameters) field(): Option[JsString].
 
-pub (receiver: NativeFileUploadParameters) name(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeFileUploadParameters) name(): Option[JsString].
 
-pub (receiver: NativeFileUploadParameters) type_(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeFileUploadParameters) type_(): Option[JsString].
 
-pub (receiver: NativeFileUploadParameters) fields(): Option[ReadonlyDictionary[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeFileUploadParameters) fields(): Option[ReadonlyDictionary[JsString]].
 
-pub (receiver: NativeFileUploadParameters) headers(): Option[ReadonlyDictionary[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeFileUploadParameters) headers(): Option[ReadonlyDictionary[JsString]].
 
+@compiler.intrinsic
 pub construct(
     uri: JsString,
     url: JsString,
@@ -52,9 +53,9 @@ pub construct(
     field: Option[JsString],
     name: Option[JsString],
     type_: Option[JsString],
-): NativeFileUploadParameters ->
-    native.
+): NativeFileUploadParameters.
 
+@compiler.intrinsic
 pub construct_2(
     uri: JsString,
     url: JsString,
@@ -64,5 +65,4 @@ pub construct_2(
     type_: Option[JsString],
     fields: Option[ReadonlyDictionary[JsString]],
     headers: Option[ReadonlyDictionary[JsString]],
-): NativeFileUploadParameters ->
-    native.
+): NativeFileUploadParameters.

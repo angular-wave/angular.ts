@@ -3,11 +3,10 @@ module probe.Tokens.
 import terlan.angular.literals.{PublicInjectionTokensScope, PublicInjectionTokensState}.
 import terlan.angular.ng.{Angular, InjectorService}.
 import terlan.angular.ng.AngularService.{tokens as service_tokens}.
-import type std.js.{Array}.
-import type std.js.Object.{Object as JsObject}.
-import type std.js.String.{JsString}.
-import type terlan.angular.interfaces.{PublicInjectionTokens}.
-import type terlan.angular.ng.{Angular, InjectorService}.
+import std.js.{Array}.
+import std.js.Object.{Object as JsObject}.
+import std.js.String.{JsString}.
+import terlan.angular.interfaces.{PublicInjectionTokens}.
 
 pub runtime_tokens(runtime: Angular): PublicInjectionTokens ->
     runtime.tokens().

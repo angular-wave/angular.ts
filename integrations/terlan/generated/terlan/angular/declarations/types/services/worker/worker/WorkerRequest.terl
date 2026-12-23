@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,11 +17,11 @@ module terlan.angular.declarations.types.services.worker.worker.WorkerRequest.
  */
 pub opaque type WorkerRequest[TPayload].
 
-pub (receiver: WorkerRequest[TPayload]) type_(): terlan.angular.literals.WorkerRequestType ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerRequest[TPayload]) type_(): terlan.angular.literals.WorkerRequestType.
 
-pub (receiver: WorkerRequest[TPayload]) id(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerRequest[TPayload]) id(): std.js.String.JsString.
 
-pub (receiver: WorkerRequest[TPayload]) payload(): TPayload ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerRequest[TPayload]) payload(): TPayload.

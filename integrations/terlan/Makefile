@@ -15,7 +15,7 @@ bindings-check:
 	$(NODE) tool/bindings.mjs --compiler "$(TERLC)" --runtime-root "$(RUNTIME_ROOT)" --out "$(BINDINGS)" --check
 
 build: build-browser
-	TERLAN_JS_BINDING_MANIFESTS="$(BINDING_MANIFEST)" $(TERLC) build src --target js.shared --out-dir "$(BUILD_DIR)/compiled" --declarations
+	TERLAN_JS_BINDING_MANIFESTS="$(BINDING_MANIFEST)" $(TERLC) build src --target js.browser --out-dir "$(BUILD_DIR)/compiled" --declarations
 
 build-browser:
 	TERLAN_JS_BINDING_MANIFESTS="$(BINDING_MANIFEST)" $(TERLC) build browser --target js.browser --out-dir "$(BUILD_DIR)/browser" --declarations

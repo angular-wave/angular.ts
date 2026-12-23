@@ -1,8 +1,14 @@
+import std.js.Dom.{Element, HTMLElement, HTMLHeadingElement, HTMLModElement, HTMLQuoteElement, HTMLTableCellElement, HTMLTableColElement, HTMLTableSectionElement, MathMLElement}.
+import std.js.String.{JsString}.
+import std.js.{ReadonlyArray, Unknown}.
+import terlan.angular.declarations.types.core.compile.programmatic_view.{ProgrammaticViewProperties, PropertyGroup}.
+import terlan.angular.interfaces.{ProgrammaticViewChild}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,1064 +18,1058 @@
  */
 module terlan.angular.declarations.types.angular.AngularView.
 
-import type std.js.Dom.{Element, HTMLElement, HTMLHeadingElement, HTMLModElement, HTMLQuoteElement, HTMLTableCellElement, HTMLTableColElement, HTMLTableSectionElement, MathMLElement}.
-import type std.js.String.{JsString}.
-import type std.js.{ReadonlyArray, Unknown}.
-import type terlan.angular.declarations.types.core.compile.programmatic_view.{ProgrammaticViewProperties, PropertyGroup}.
-import type terlan.angular.interfaces.{ProgrammaticViewChild}.
-
 /**
  * Explicit programmatic-view binding and element helpers.
  */
 pub opaque type AngularView.
 
+@compiler.intrinsic
 pub (receiver: AngularView) attrs(
     values: terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewAttributes,
-): PropertyGroup ->
-    native.
+): PropertyGroup.
 
+@compiler.intrinsic
 pub (receiver: AngularView) each[T](
     read: () -> (std.js.Iterable[T, Unknown, Unknown] | std.js.Null | std.js.Undefined),
     key: (T) -> (std.js.Number.JsNumber | JsString | std.js.Symbol),
     render: (terlan.angular.interfaces.ProgrammaticViewReader[T]) -> ProgrammaticViewChild,
-): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticKeyedView ->
-    native.
+): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticKeyedView.
 
+@compiler.intrinsic
 pub (receiver: AngularView) props(
     values: terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewLiteralProperties,
-): PropertyGroup ->
-    native.
+): PropertyGroup.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag(
     name: JsString,
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
-pub (receiver: AngularView) tags(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTags ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularView) tags(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTags.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_a(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLAnchorElement ->
-    native.
+): std.js.Dom.HTMLAnchorElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_abbr(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_address(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_area(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLAreaElement ->
-    native.
+): std.js.Dom.HTMLAreaElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_article(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_aside(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_audio(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLAudioElement ->
-    native.
+): std.js.Dom.HTMLAudioElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_b(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_base(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLBaseElement ->
-    native.
+): std.js.Dom.HTMLBaseElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_bdi(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_bdo(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_blockquote(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLQuoteElement ->
-    native.
+): HTMLQuoteElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_body(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLBodyElement ->
-    native.
+): std.js.Dom.HTMLBodyElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_br(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLBRElement ->
-    native.
+): std.js.Dom.HTMLBRElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_button(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLButtonElement ->
-    native.
+): std.js.Dom.HTMLButtonElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_canvas(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLCanvasElement ->
-    native.
+): std.js.Dom.HTMLCanvasElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_caption(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLTableCaptionElement ->
-    native.
+): std.js.Dom.HTMLTableCaptionElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_cite(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_code(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_col(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLTableColElement ->
-    native.
+): HTMLTableColElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_colgroup(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLTableColElement ->
-    native.
+): HTMLTableColElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_data(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLDataElement ->
-    native.
+): std.js.Dom.HTMLDataElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_datalist(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLDataListElement ->
-    native.
+): std.js.Dom.HTMLDataListElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_dd(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_del(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLModElement ->
-    native.
+): HTMLModElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_details(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLDetailsElement ->
-    native.
+): std.js.Dom.HTMLDetailsElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_dfn(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_dialog(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLDialogElement ->
-    native.
+): std.js.Dom.HTMLDialogElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_div(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLDivElement ->
-    native.
+): std.js.Dom.HTMLDivElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_dl(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLDListElement ->
-    native.
+): std.js.Dom.HTMLDListElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_dt(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_em(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_embed(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLEmbedElement ->
-    native.
+): std.js.Dom.HTMLEmbedElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_fieldset(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLFieldSetElement ->
-    native.
+): std.js.Dom.HTMLFieldSetElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_figcaption(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_figure(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_footer(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_form(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLFormElement ->
-    native.
+): std.js.Dom.HTMLFormElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_h1(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLHeadingElement ->
-    native.
+): HTMLHeadingElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_h2(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLHeadingElement ->
-    native.
+): HTMLHeadingElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_h3(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLHeadingElement ->
-    native.
+): HTMLHeadingElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_h4(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLHeadingElement ->
-    native.
+): HTMLHeadingElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_h5(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLHeadingElement ->
-    native.
+): HTMLHeadingElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_h6(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLHeadingElement ->
-    native.
+): HTMLHeadingElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_head(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLHeadElement ->
-    native.
+): std.js.Dom.HTMLHeadElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_header(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_hgroup(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_hr(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLHRElement ->
-    native.
+): std.js.Dom.HTMLHRElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_html(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLHtmlElement ->
-    native.
+): std.js.Dom.HTMLHtmlElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_i(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_iframe(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLIFrameElement ->
-    native.
+): std.js.Dom.HTMLIFrameElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_img(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLImageElement ->
-    native.
+): std.js.Dom.HTMLImageElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_input(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLInputElement ->
-    native.
+): std.js.Dom.HTMLInputElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ins(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLModElement ->
-    native.
+): HTMLModElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_kbd(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_label(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLLabelElement ->
-    native.
+): std.js.Dom.HTMLLabelElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_legend(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLLegendElement ->
-    native.
+): std.js.Dom.HTMLLegendElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_li(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLLIElement ->
-    native.
+): std.js.Dom.HTMLLIElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_link(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLLinkElement ->
-    native.
+): std.js.Dom.HTMLLinkElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_main(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_map(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLMapElement ->
-    native.
+): std.js.Dom.HTMLMapElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_mark(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_menu(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLMenuElement ->
-    native.
+): std.js.Dom.HTMLMenuElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_meta(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLMetaElement ->
-    native.
+): std.js.Dom.HTMLMetaElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_meter(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLMeterElement ->
-    native.
+): std.js.Dom.HTMLMeterElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_nav(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_noscript(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_object(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLObjectElement ->
-    native.
+): std.js.Dom.HTMLObjectElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ol(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLOListElement ->
-    native.
+): std.js.Dom.HTMLOListElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_optgroup(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLOptGroupElement ->
-    native.
+): std.js.Dom.HTMLOptGroupElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_option(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLOptionElement ->
-    native.
+): std.js.Dom.HTMLOptionElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_output(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLOutputElement ->
-    native.
+): std.js.Dom.HTMLOutputElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_p(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLParagraphElement ->
-    native.
+): std.js.Dom.HTMLParagraphElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_picture(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLPictureElement ->
-    native.
+): std.js.Dom.HTMLPictureElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_pre(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLPreElement ->
-    native.
+): std.js.Dom.HTMLPreElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_progress(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLProgressElement ->
-    native.
+): std.js.Dom.HTMLProgressElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_q(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLQuoteElement ->
-    native.
+): HTMLQuoteElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_rp(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_rt(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ruby(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_s(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_samp(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_script(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLScriptElement ->
-    native.
+): std.js.Dom.HTMLScriptElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_search(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_section(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_select(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLSelectElement ->
-    native.
+): std.js.Dom.HTMLSelectElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_slot(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLSlotElement ->
-    native.
+): std.js.Dom.HTMLSlotElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_small(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_source(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLSourceElement ->
-    native.
+): std.js.Dom.HTMLSourceElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_span(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLSpanElement ->
-    native.
+): std.js.Dom.HTMLSpanElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_strong(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_style(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLStyleElement ->
-    native.
+): std.js.Dom.HTMLStyleElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_sub(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_summary(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_sup(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_table(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLTableElement ->
-    native.
+): std.js.Dom.HTMLTableElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_tbody(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLTableSectionElement ->
-    native.
+): HTMLTableSectionElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_td(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLTableCellElement ->
-    native.
+): HTMLTableCellElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_template(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLTemplateElement ->
-    native.
+): std.js.Dom.HTMLTemplateElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_textarea(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLTextAreaElement ->
-    native.
+): std.js.Dom.HTMLTextAreaElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_tfoot(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLTableSectionElement ->
-    native.
+): HTMLTableSectionElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_th(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLTableCellElement ->
-    native.
+): HTMLTableCellElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_thead(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLTableSectionElement ->
-    native.
+): HTMLTableSectionElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_time(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLTimeElement ->
-    native.
+): std.js.Dom.HTMLTimeElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_title(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLTitleElement ->
-    native.
+): std.js.Dom.HTMLTitleElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_tr(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLTableRowElement ->
-    native.
+): std.js.Dom.HTMLTableRowElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_track(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLTrackElement ->
-    native.
+): std.js.Dom.HTMLTrackElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_u(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ul(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLUListElement ->
-    native.
+): std.js.Dom.HTMLUListElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_var(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_video(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.HTMLVideoElement ->
-    native.
+): std.js.Dom.HTMLVideoElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_wbr(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): HTMLElement ->
-    native.
+): HTMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_a(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGAElement ->
-    native.
+): std.js.Dom.SVGAElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_animate(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGAnimateElement ->
-    native.
+): std.js.Dom.SVGAnimateElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_animate_motion(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGAnimateMotionElement ->
-    native.
+): std.js.Dom.SVGAnimateMotionElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_animate_transform(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGAnimateTransformElement ->
-    native.
+): std.js.Dom.SVGAnimateTransformElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_circle(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGCircleElement ->
-    native.
+): std.js.Dom.SVGCircleElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_clip_path(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGClipPathElement ->
-    native.
+): std.js.Dom.SVGClipPathElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_defs(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGDefsElement ->
-    native.
+): std.js.Dom.SVGDefsElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_desc(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGDescElement ->
-    native.
+): std.js.Dom.SVGDescElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_ellipse(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGEllipseElement ->
-    native.
+): std.js.Dom.SVGEllipseElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_blend(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFEBlendElement ->
-    native.
+): std.js.Dom.SVGFEBlendElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_color_matrix(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFEColorMatrixElement ->
-    native.
+): std.js.Dom.SVGFEColorMatrixElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_component_transfer(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFEComponentTransferElement ->
-    native.
+): std.js.Dom.SVGFEComponentTransferElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_composite(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFECompositeElement ->
-    native.
+): std.js.Dom.SVGFECompositeElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_convolve_matrix(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFEConvolveMatrixElement ->
-    native.
+): std.js.Dom.SVGFEConvolveMatrixElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_diffuse_lighting(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFEDiffuseLightingElement ->
-    native.
+): std.js.Dom.SVGFEDiffuseLightingElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_displacement_map(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFEDisplacementMapElement ->
-    native.
+): std.js.Dom.SVGFEDisplacementMapElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_distant_light(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFEDistantLightElement ->
-    native.
+): std.js.Dom.SVGFEDistantLightElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_drop_shadow(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFEDropShadowElement ->
-    native.
+): std.js.Dom.SVGFEDropShadowElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_flood(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFEFloodElement ->
-    native.
+): std.js.Dom.SVGFEFloodElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_func_a(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFEFuncAElement ->
-    native.
+): std.js.Dom.SVGFEFuncAElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_func_b(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFEFuncBElement ->
-    native.
+): std.js.Dom.SVGFEFuncBElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_func_g(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFEFuncGElement ->
-    native.
+): std.js.Dom.SVGFEFuncGElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_func_r(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFEFuncRElement ->
-    native.
+): std.js.Dom.SVGFEFuncRElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_gaussian_blur(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFEGaussianBlurElement ->
-    native.
+): std.js.Dom.SVGFEGaussianBlurElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_image(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFEImageElement ->
-    native.
+): std.js.Dom.SVGFEImageElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_merge(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFEMergeElement ->
-    native.
+): std.js.Dom.SVGFEMergeElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_merge_node(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFEMergeNodeElement ->
-    native.
+): std.js.Dom.SVGFEMergeNodeElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_morphology(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFEMorphologyElement ->
-    native.
+): std.js.Dom.SVGFEMorphologyElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_offset(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFEOffsetElement ->
-    native.
+): std.js.Dom.SVGFEOffsetElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_point_light(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFEPointLightElement ->
-    native.
+): std.js.Dom.SVGFEPointLightElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_specular_lighting(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFESpecularLightingElement ->
-    native.
+): std.js.Dom.SVGFESpecularLightingElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_spot_light(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFESpotLightElement ->
-    native.
+): std.js.Dom.SVGFESpotLightElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_tile(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFETileElement ->
-    native.
+): std.js.Dom.SVGFETileElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_fe_turbulence(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFETurbulenceElement ->
-    native.
+): std.js.Dom.SVGFETurbulenceElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_filter(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGFilterElement ->
-    native.
+): std.js.Dom.SVGFilterElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_foreign_object(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGForeignObjectElement ->
-    native.
+): std.js.Dom.SVGForeignObjectElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_g(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGGElement ->
-    native.
+): std.js.Dom.SVGGElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_image(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGImageElement ->
-    native.
+): std.js.Dom.SVGImageElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_line(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGLineElement ->
-    native.
+): std.js.Dom.SVGLineElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_linear_gradient(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGLinearGradientElement ->
-    native.
+): std.js.Dom.SVGLinearGradientElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_marker(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGMarkerElement ->
-    native.
+): std.js.Dom.SVGMarkerElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_mask(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGMaskElement ->
-    native.
+): std.js.Dom.SVGMaskElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_metadata(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGMetadataElement ->
-    native.
+): std.js.Dom.SVGMetadataElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_mpath(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGMPathElement ->
-    native.
+): std.js.Dom.SVGMPathElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_path(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGPathElement ->
-    native.
+): std.js.Dom.SVGPathElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_pattern(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGPatternElement ->
-    native.
+): std.js.Dom.SVGPatternElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_polygon(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGPolygonElement ->
-    native.
+): std.js.Dom.SVGPolygonElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_polyline(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGPolylineElement ->
-    native.
+): std.js.Dom.SVGPolylineElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_radial_gradient(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGRadialGradientElement ->
-    native.
+): std.js.Dom.SVGRadialGradientElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_rect(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGRectElement ->
-    native.
+): std.js.Dom.SVGRectElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_script(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGScriptElement ->
-    native.
+): std.js.Dom.SVGScriptElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_set(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGSetElement ->
-    native.
+): std.js.Dom.SVGSetElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_stop(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGStopElement ->
-    native.
+): std.js.Dom.SVGStopElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_style(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGStyleElement ->
-    native.
+): std.js.Dom.SVGStyleElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_svg(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGSVGElement ->
-    native.
+): std.js.Dom.SVGSVGElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_switch(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGSwitchElement ->
-    native.
+): std.js.Dom.SVGSwitchElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_symbol(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGSymbolElement ->
-    native.
+): std.js.Dom.SVGSymbolElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_text(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGTextElement ->
-    native.
+): std.js.Dom.SVGTextElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_text_path(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGTextPathElement ->
-    native.
+): std.js.Dom.SVGTextPathElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_title(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGTitleElement ->
-    native.
+): std.js.Dom.SVGTitleElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_tspan(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGTSpanElement ->
-    native.
+): std.js.Dom.SVGTSpanElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_use(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGUseElement ->
-    native.
+): std.js.Dom.SVGUseElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_svg_view(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): std.js.Dom.SVGViewElement ->
-    native.
+): std.js.Dom.SVGViewElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_annotation(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_annotation_xml(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_maction(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_math(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_merror(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_mfrac(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_mi(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_mmultiscripts(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_mn(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_mo(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_mover(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_mpadded(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_mphantom(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_mprescripts(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_mroot(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_mrow(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_ms(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_mspace(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_msqrt(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_mstyle(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_msub(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_msubsup(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_msup(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_mtable(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_mtd(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_mtext(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_mtr(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_munder(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_munderover(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.
 
+@compiler.intrinsic
 pub (receiver: AngularView) tag_ns_math_ml_semantics(
     args: ReadonlyArray[ProgrammaticViewProperties[Element] | PropertyGroup | ProgrammaticViewChild],
-): MathMLElement ->
-    native.
+): MathMLElement.

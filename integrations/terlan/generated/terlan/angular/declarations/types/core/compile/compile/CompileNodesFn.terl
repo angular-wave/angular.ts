@@ -1,8 +1,10 @@
+import std.core.{Option}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,15 +14,13 @@
  */
 module terlan.angular.declarations.types.core.compile.compile.CompileNodesFn.
 
-import type std.core.{Option}.
-
 pub type CompileNodesFn = terlan.angular.declarations.types.core.compile.compile.CompileTemplateFn.
 
+@compiler.intrinsic
 pub (receiver: CompileNodesFn) call(
     node_list: Option[terlan.angular.declarations.types.core.compile.compile.TemplatePlanNodeList],
     transclude_fn: Option[terlan.angular.declarations.types.core.compile.compile.ChildTranscludeOrLinkFn],
     max_priority: Option[std.js.Number.JsNumber],
     ignore_directive: Option[std.js.String.JsString],
     previous_compile_context: Option[Option[terlan.angular.declarations.types.core.compile.compile.PreviousCompileContext]],
-): Option[terlan.angular.declarations.types.core.compile.compile.TemplateLinkExecutor] ->
-    native.
+): Option[terlan.angular.declarations.types.core.compile.compile.TemplateLinkExecutor].

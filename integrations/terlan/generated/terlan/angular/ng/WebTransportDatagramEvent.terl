@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -18,11 +18,11 @@ pub type WebTransportDatagramEvent[T] =
 /**
  * Raw bytes received from the browser WebTransport datagram stream.
  */
-pub (receiver: WebTransportDatagramEvent[T]) data(): std.js.Uint8Array[std.js.ArrayBuffer] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportDatagramEvent[T]) data(): std.js.Uint8Array[std.js.ArrayBuffer].
 
 /**
  * Value after `transformDatagram`, or the raw bytes when no transform is configured.
  */
-pub (receiver: WebTransportDatagramEvent[T]) message(): T ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportDatagramEvent[T]) message(): T.

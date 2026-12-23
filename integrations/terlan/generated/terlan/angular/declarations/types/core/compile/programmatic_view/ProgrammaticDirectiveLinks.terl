@@ -1,8 +1,13 @@
+import std.core.{Option, Unit}.
+import std.js.Dom.{HTMLElement}.
+import std.js.{Unknown}.
+import terlan.angular.ng.{Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,30 +17,25 @@
  */
 module terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticDirectiveLinks.
 
-import type std.core.{Option, Unit}.
-import type std.js.Dom.{HTMLElement}.
-import type std.js.{Unknown}.
-import type terlan.angular.ng.{Scope}.
-
 pub opaque type ProgrammaticDirectiveLinks.
 
+@compiler.intrinsic
 pub (receiver: ProgrammaticDirectiveLinks) pre(
     scope: Scope,
     element: HTMLElement,
     required_controllers: Option[Unknown],
     transclude: Option[terlan.angular.ng.TranscludeFn],
-): Unit ->
-    native.
+): Unit.
 
-pub (receiver: ProgrammaticDirectiveLinks) post(scope: Scope, element: HTMLElement): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticDirectiveLinks) post(scope: Scope, element: HTMLElement): Unit.
 
+@compiler.intrinsic
 pub (receiver: ProgrammaticDirectiveLinks) pre_without_transclude(
     scope: Scope,
     element: HTMLElement,
     required_controllers: Option[Unknown],
-): Unit ->
-    native.
+): Unit.
 
-pub (receiver: ProgrammaticDirectiveLinks) pre_without_required_controllers_and_transclude(scope: Scope, element: HTMLElement): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticDirectiveLinks) pre_without_required_controllers_and_transclude(scope: Scope, element: HTMLElement): Unit.

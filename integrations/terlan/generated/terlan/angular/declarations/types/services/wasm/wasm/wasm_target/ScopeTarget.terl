@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.{Unknown}.
+import terlan.angular.declarations.types.core.scope.scope.{NonScope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,26 +16,22 @@
  */
 module terlan.angular.declarations.types.services.wasm.wasm.WasmTarget.ScopeTarget.
 
-import type std.core.{Option}.
-import type std.js.{Unknown}.
-import type terlan.angular.declarations.types.core.scope.scope.{NonScope}.
-
 pub type ScopeTarget = terlan.angular.declarations.types.core.scope.scope.ScopeTarget.
 
-pub (receiver: ScopeTarget) get_number_index(key: std.js.Number.JsNumber): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeTarget) get_number_index(key: std.js.Number.JsNumber): Unknown.
 
-pub (receiver: ScopeTarget) get_string_index(key: std.js.String.JsString): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeTarget) get_string_index(key: std.js.String.JsString): Unknown.
 
-pub (receiver: ScopeTarget) get_symbol_index(key: std.js.Symbol): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeTarget) get_symbol_index(key: std.js.Symbol): Unknown.
 
-pub (receiver: ScopeTarget) nonscope(): Option[NonScope] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeTarget) nonscope(): Option[NonScope].
 
-pub (receiver: ScopeTarget) constructor_(): Option[{nonscope: Option[NonScope]}] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeTarget) constructor_(): Option[{nonscope: Option[NonScope]}].
 
-pub empty(): ScopeTarget ->
-    native.
+@compiler.intrinsic
+pub empty(): ScopeTarget.

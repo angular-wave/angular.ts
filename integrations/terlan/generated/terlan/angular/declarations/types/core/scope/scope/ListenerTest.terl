@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.{Array}.
+import terlan.angular.declarations.types.core.scope.scope.{ForeignWatchDescriptor, Listener}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface Listener
  */
 module terlan.angular.declarations.types.core.scope.scope.ListenerTest.
-
-import type std.core.{Option}.
-import type std.js.{Array}.
-import type terlan.angular.declarations.types.core.scope.scope.{ForeignWatchDescriptor, Listener}.
 
 pub foreign_watch_descriptors_typechecks(receiver: Listener): Option[Array[ForeignWatchDescriptor]] ->
     receiver.foreign_watch_descriptors().

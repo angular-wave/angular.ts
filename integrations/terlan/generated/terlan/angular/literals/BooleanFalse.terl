@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -20,8 +20,8 @@ pub opaque type BooleanFalse.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: BooleanFalse) as_bool(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: BooleanFalse) as_bool(): Bool.
 
-pub value(): BooleanFalse ->
-    native.
+@compiler.intrinsic
+pub value(): BooleanFalse.

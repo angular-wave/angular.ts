@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,22 +15,19 @@
  */
 module terlan.angular.declarations.types.runtime.native_capability_contracts.NativeBiometricStatus.
 
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-
 /**
  * Availability and enrollment state for native biometric authentication.
  */
 pub opaque type NativeBiometricStatus.
 
-pub (receiver: NativeBiometricStatus) available(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeBiometricStatus) available(): Bool.
 
-pub (receiver: NativeBiometricStatus) enrolled(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeBiometricStatus) enrolled(): Bool.
 
-pub (receiver: NativeBiometricStatus) permission(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeBiometricStatus) permission(): Option[JsString].
 
-pub construct(available: Bool, enrolled: Bool, permission: Option[JsString]): NativeBiometricStatus ->
-    native.
+@compiler.intrinsic
+pub construct(available: Bool, enrolled: Bool, permission: Option[JsString]): NativeBiometricStatus.

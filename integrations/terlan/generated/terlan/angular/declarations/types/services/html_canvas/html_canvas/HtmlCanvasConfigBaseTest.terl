@@ -1,8 +1,12 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import terlan.angular.declarations.types.services.html_canvas.html_canvas.{HtmlCanvasConfigBase, HtmlCanvasMode, HtmlCanvasScheduler}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface HtmlCanvasConfigBase
  */
 module terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasConfigBaseTest.
-
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type terlan.angular.declarations.types.services.html_canvas.html_canvas.{HtmlCanvasConfigBase, HtmlCanvasMode, HtmlCanvasScheduler}.
 
 pub throw_on_unsupported_typechecks(receiver: HtmlCanvasConfigBase): Option[Bool] ->
     receiver.throw_on_unsupported().

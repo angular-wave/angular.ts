@@ -1,8 +1,19 @@
+import std.core.{Option, Unit}.
+import std.js.Callable.{AnyArguments, UndefinedOr, VariadicConstructorOf, VariadicFunction}.
+import std.js.Dom.{Element, HTMLElement}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{Array, Intersection, Record, Undefined, Unknown}.
+import terlan.angular.declarations.types.core.compile.compile.{ChildTranscludeOrLinkFn}.
+import terlan.angular.interfaces.{AnnotatedFactory, Controller, ControllerBindings, ControllerConstructor, DirectivePrePost, DirectiveRestrict, ProgrammaticViewChild, ProgrammaticViewContext, TController}.
+import terlan.angular.ng.{Scope, TranscludeFn}.
+import terlan.angular.tuples.{RestTail}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,73 +23,63 @@
  */
 module terlan.angular.records.DirectiveFactoryResult.
 
-import type std.core.{Option, Unit}.
-import type std.js.Callable.{AnyArguments, UndefinedOr, VariadicConstructorOf, VariadicFunction}.
-import type std.js.Dom.{Element, HTMLElement}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Intersection, Record, Undefined, Unknown}.
-import type terlan.angular.declarations.types.core.compile.compile.{ChildTranscludeOrLinkFn}.
-import type terlan.angular.interfaces.{AnnotatedFactory, Controller, ControllerBindings, ControllerConstructor, DirectivePrePost, DirectiveRestrict, ProgrammaticViewChild, ProgrammaticViewContext, TController}.
-import type terlan.angular.ng.{Scope, TranscludeFn}.
-import type terlan.angular.tuples.{RestTail}.
-
 pub opaque type DirectiveFactoryResult.
 
-pub (receiver: DirectiveFactoryResult) name(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactoryResult) name(): Option[JsString].
 
-pub (receiver: DirectiveFactoryResult) restrict(): Option[DirectiveRestrict] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactoryResult) restrict(): Option[DirectiveRestrict].
 
-pub (receiver: DirectiveFactoryResult) compile(): Option[(HTMLElement, Undefined | ChildTranscludeOrLinkFn) -> (((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Undefined | DirectivePrePost)] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactoryResult) compile(): Option[(HTMLElement, Undefined | ChildTranscludeOrLinkFn) -> (((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Undefined | DirectivePrePost)].
 
-pub (receiver: DirectiveFactoryResult) view(): Option[(ProgrammaticViewContext[Unknown, Array[Controller] | Record[Controller] | Undefined | Controller, Scope, Element]) -> ProgrammaticViewChild] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactoryResult) view(): Option[(ProgrammaticViewContext[Unknown, Array[Controller] | Record[Controller] | Undefined | Controller, Scope, Element]) -> ProgrammaticViewChild].
 
-pub (receiver: DirectiveFactoryResult) controller(): Option[VariadicConstructorOf[AnyArguments, Intersection[Unknown, Controller]] | VariadicFunction[AnyArguments, UndefinedOr[Intersection[Unknown, Controller]]] | JsString | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[Intersection[Unknown, Controller]]] | VariadicFunction[AnyArguments, Intersection[Unknown, Controller]]] | RestTail[JsString, ControllerConstructor[Intersection[Unknown, Controller]]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactoryResult) controller(): Option[VariadicConstructorOf[AnyArguments, Intersection[Unknown, Controller]] | VariadicFunction[AnyArguments, UndefinedOr[Intersection[Unknown, Controller]]] | JsString | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[Intersection[Unknown, Controller]]] | VariadicFunction[AnyArguments, Intersection[Unknown, Controller]]] | RestTail[JsString, ControllerConstructor[Intersection[Unknown, Controller]]]].
 
-pub (receiver: DirectiveFactoryResult) controller_as(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactoryResult) controller_as(): Option[JsString].
 
-pub (receiver: DirectiveFactoryResult) bind_to_controller(): Option[Bool | ControllerBindings[Unknown]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactoryResult) bind_to_controller(): Option[Bool | ControllerBindings[Unknown]].
 
-pub (receiver: DirectiveFactoryResult) link(): Option[((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | DirectivePrePost] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactoryResult) link(): Option[((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | DirectivePrePost].
 
-pub (receiver: DirectiveFactoryResult) priority(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactoryResult) priority(): Option[JsNumber].
 
-pub (receiver: DirectiveFactoryResult) terminal(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactoryResult) terminal(): Option[Bool].
 
-pub (receiver: DirectiveFactoryResult) replace(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactoryResult) replace(): Option[Bool].
 
-pub (receiver: DirectiveFactoryResult) require(): Option[Array[JsString] | Record[JsString] | JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactoryResult) require(): Option[Array[JsString] | Record[JsString] | JsString].
 
-pub (receiver: DirectiveFactoryResult) scope(): Option[Bool | Record[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactoryResult) scope(): Option[Bool | Record[JsString]].
 
-pub (receiver: DirectiveFactoryResult) template_(): Option[((HTMLElement) -> JsString) | JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactoryResult) template_(): Option[((HTMLElement) -> JsString) | JsString].
 
-pub (receiver: DirectiveFactoryResult) template_namespace(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactoryResult) template_namespace(): Option[JsString].
 
-pub (receiver: DirectiveFactoryResult) template_url(): Option[((HTMLElement) -> JsString) | JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactoryResult) template_url(): Option[((HTMLElement) -> JsString) | JsString].
 
-pub (receiver: DirectiveFactoryResult) transclude(): Option[Bool | Record[JsString] | JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactoryResult) transclude(): Option[Bool | Record[JsString] | JsString].
 
-pub (receiver: DirectiveFactoryResult) count(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactoryResult) count(): Option[JsNumber].
 
+@compiler.intrinsic
 pub construct(
     name: Option[JsString],
     restrict: Option[DirectiveRestrict],
@@ -98,5 +99,4 @@ pub construct(
     template_url: Option[((HTMLElement) -> JsString) | JsString],
     transclude: Option[Bool | Record[JsString] | JsString],
     count: Option[JsNumber],
-): DirectiveFactoryResult ->
-    native.
+): DirectiveFactoryResult.

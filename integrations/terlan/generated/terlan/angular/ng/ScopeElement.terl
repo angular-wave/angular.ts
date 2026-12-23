@@ -1,8 +1,12 @@
+import std.core.{Option, Unit}.
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,83 +16,79 @@
  */
 module terlan.angular.ng.ScopeElement.
 
-import type std.core.{Option, Unit}.
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-
 pub type ScopeElement[T] = terlan.angular.declarations.types.services.web_component.web_component.ScopeElement[T].
 
 /**
  * Scope owned by this custom element instance.
  */
-pub (receiver: ScopeElement[T]) scope(): std.js.Intersection[terlan.angular.ng.Scope, T] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeElement[T]) scope(): std.js.Intersection[terlan.angular.ng.Scope, T].
 
 /**
  * Injector used by the AngularTS app that registered this element.
  */
-pub (receiver: ScopeElement[T]) injector(): terlan.angular.ng.InjectorService[std.js.Object] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeElement[T]) injector(): terlan.angular.ng.InjectorService[std.js.Object].
 
 /**
  * Render root used for compiled template content.
  */
-pub (receiver: ScopeElement[T]) root(): std.js.Dom.HTMLElement | std.js.Dom.ShadowRoot ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeElement[T]) root(): std.js.Dom.HTMLElement | std.js.Dom.ShadowRoot.
 
-pub (receiver: ScopeElement[T]) connected_callback(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeElement[T]) connected_callback(): Unit.
 
-pub (receiver: ScopeElement[T]) disconnected_callback(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeElement[T]) disconnected_callback(): Unit.
 
+@compiler.intrinsic
 pub (receiver: ScopeElement[T]) attribute_changed_callback(
     attribute: JsString,
     old_value: Option[JsString],
     new_value: Option[JsString],
-): Unit ->
-    native.
+): Unit.
 
 /**
  * Called after the AngularTS scope and template are connected.
  */
-pub (receiver: ScopeElement[T]) connected(): Option[() -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeElement[T]) connected(): Option[() -> Unit].
 
 /**
  * Called before the AngularTS scope is destroyed.
  */
-pub (receiver: ScopeElement[T]) disconnected(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeElement[T]) disconnected(): Unit.
 
 /**
  * Called after an observed input attribute changes.
  */
+@compiler.intrinsic
 pub (receiver: ScopeElement[T]) attribute_changed(
     name: JsString,
     old_value: Option[JsString],
     new_value: Option[JsString],
-): Unit ->
-    native.
+): Unit.
 
 /**
  * Dispatch a composed bubbling DOM event from this custom element.
  */
+@compiler.intrinsic
 pub (receiver: ScopeElement[T]) dispatch(
     type_: JsString,
     detail: Option[Unknown],
     init: Option[std.js.Dom.CustomEventInit],
-): Bool ->
-    native.
+): Bool.
 
 /**
  * Dispatch a composed bubbling DOM event from this custom element.
  */
-pub (receiver: ScopeElement[T]) dispatch_without_init(type_: JsString, detail: Option[Unknown]): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeElement[T]) dispatch_without_init(type_: JsString, detail: Option[Unknown]): Bool.
 
 /**
  * Dispatch a composed bubbling DOM event from this custom element.
  */
-pub (receiver: ScopeElement[T]) dispatch_without_detail_and_init(type_: JsString): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeElement[T]) dispatch_without_detail_and_init(type_: JsString): Bool.

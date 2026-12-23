@@ -1,8 +1,13 @@
+import std.core.Unit.{Unit}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.services.http.http.{HttpHeadersGetter, HttpRequestConfig, HttpResponseStatus}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,11 +17,6 @@
  */
 module terlan.angular.declarations.types.services.http.http.HttpResponse.
 
-import type std.core.Unit.{Unit}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.services.http.http.{HttpHeadersGetter, HttpRequestConfig, HttpResponseStatus}.
-
 /**
  * Response object returned by `$http` requests.
  */
@@ -25,53 +25,53 @@ pub opaque type HttpResponse[T].
 /**
  * Parsed response body.
  */
-pub (receiver: HttpResponse[T]) data(): T ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpResponse[T]) data(): T.
 
 /**
  * Numeric HTTP status code, or a non-positive value when no HTTP response exists.
  */
-pub (receiver: HttpResponse[T]) status(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpResponse[T]) status(): JsNumber.
 
 /**
  * Lazy response header reader.
  */
-pub (receiver: HttpResponse[T]) headers(): HttpHeadersGetter ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpResponse[T]) headers(): HttpHeadersGetter.
 
 /**
  * Request configuration that produced this response.
  */
-pub (receiver: HttpResponse[T]) config(): HttpRequestConfig ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpResponse[T]) config(): HttpRequestConfig.
 
 /**
  * Native status text such as `OK` or `Not Found`.
  */
-pub (receiver: HttpResponse[T]) status_text(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpResponse[T]) status_text(): JsString.
 
 /**
  * Transport completion status. Useful for distinguishing timeout, abort, and network errors.
  */
-pub (receiver: HttpResponse[T]) transport_status(): HttpResponseStatus ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpResponse[T]) transport_status(): HttpResponseStatus.
 
-pub (receiver: HttpResponse[T]) set_data(value: T): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpResponse[T]) set_data(value: T): Unit.
 
-pub (receiver: HttpResponse[T]) set_status(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpResponse[T]) set_status(value: JsNumber): Unit.
 
-pub (receiver: HttpResponse[T]) set_headers(value: HttpHeadersGetter): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpResponse[T]) set_headers(value: HttpHeadersGetter): Unit.
 
-pub (receiver: HttpResponse[T]) set_config(value: HttpRequestConfig): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpResponse[T]) set_config(value: HttpRequestConfig): Unit.
 
-pub (receiver: HttpResponse[T]) set_status_text(value: JsString): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpResponse[T]) set_status_text(value: JsString): Unit.
 
-pub (receiver: HttpResponse[T]) set_transport_status(value: HttpResponseStatus): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpResponse[T]) set_transport_status(value: HttpResponseStatus): Unit.

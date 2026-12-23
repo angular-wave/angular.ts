@@ -1,8 +1,16 @@
+import std.core.{Option}.
+import std.js.Dom.{CustomElementConstructor, HTMLElement}.
+import std.js.Record.{ObjectLike}.
+import std.js.String.{JsString}.
+import std.js.{Intersection}.
+import terlan.angular.declarations.types.services.web_component.web_component.WebComponentService.
+import terlan.angular.ng.{Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -12,45 +20,37 @@
  */
 module terlan.angular.declarations.types.services.web_component.web_component.WebComponentServiceTest.
 
-import type std.core.{Option}.
-import type std.js.Dom.{CustomElementConstructor, HTMLElement}.
-import type std.js.Record.{ObjectLike}.
-import type std.js.String.{JsString}.
-import type std.js.{Intersection}.
-import type terlan.angular.declarations.types.services.web_component.web_component.WebComponentService.
-import type terlan.angular.ng.{Scope}.
-
-pub define_app_component_typechecks[T](
+pub define_app_component_typechecks[T: ObjectLike[T]](
     receiver: WebComponentService,
     name: JsString,
     options: terlan.angular.declarations.types.services.web_component.web_component.AppComponentOptions[T],
-)[ObjectLike[T]]: CustomElementConstructor ->
+): CustomElementConstructor ->
     receiver.define_app_component(name, options).
 
-pub define_element_typechecks[T](
+pub define_element_typechecks[T: ObjectLike[T]](
     receiver: WebComponentService,
     name: JsString,
     element_class: terlan.angular.declarations.types.services.web_component.web_component.ScopeElementConstructor[T],
-)[ObjectLike[T]]: CustomElementConstructor ->
+): CustomElementConstructor ->
     receiver.define_element(name, element_class).
 
-pub create_element_scope_typechecks[T](
+pub create_element_scope_typechecks[T: ObjectLike[T]](
     receiver: WebComponentService,
     host: HTMLElement,
     initial_state: Option[T],
     options: Option[terlan.angular.declarations.types.services.web_component.web_component.ElementScopeOptions],
-)[ObjectLike[T]]: Intersection[Scope, T] ->
+): Intersection[Scope, T] ->
     receiver.create_element_scope(host, initial_state, options).
 
-pub create_element_scope_without_options_typechecks[T](
+pub create_element_scope_without_options_typechecks[T: ObjectLike[T]](
     receiver: WebComponentService,
     host: HTMLElement,
     initial_state: Option[T],
-)[ObjectLike[T]]: Intersection[Scope, T] ->
+): Intersection[Scope, T] ->
     receiver.create_element_scope_without_options(host, initial_state).
 
-pub create_element_scope_without_initial_state_and_options_typechecks[T](
+pub create_element_scope_without_initial_state_and_options_typechecks[T: ObjectLike[T]](
     receiver: WebComponentService,
     host: HTMLElement,
-)[ObjectLike[T]]: Intersection[Scope, T] ->
+): Intersection[Scope, T] ->
     receiver.create_element_scope_without_initial_state_and_options(host).

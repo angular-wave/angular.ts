@@ -1,8 +1,11 @@
+import std.core.{Unit}.
+import terlan.angular.declarations.types.services.sse.sse.SseConnection.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface SseConnection
  */
 module terlan.angular.declarations.types.services.sse.sse.SseConnectionTest.
-
-import type std.core.{Unit}.
-import type terlan.angular.declarations.types.services.sse.sse.SseConnection.
 
 pub close_typechecks(receiver: SseConnection): Unit ->
     receiver.close().

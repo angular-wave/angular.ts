@@ -7,11 +7,11 @@ import std.js.Array.
 import terlan.angular.ng.AnnotatedFactory.
 import terlan.angular.ng.Injectable.
 
-import type probe.recipe.{InjectableProbeConstructor, InjectableProbeService}.
-import type std.core.Option.{Option}.
-import type std.js.Callable.{AnyArguments, VariadicFunction}.
-import type terlan.angular.interfaces.{InjectableClass}.
-import type terlan.angular.ng.{Injectable}.
+import probe.recipe.{InjectableProbeConstructor, InjectableProbeService}.
+import std.core.Option.{Option}.
+import std.js.Callable.{AnyArguments, VariadicFunction}.
+import terlan.angular.interfaces.{InjectableClass}.
+import terlan.angular.ng.{Injectable}.
 
 type Callback = (String) -> {label: String}.
 type ServiceConstructor = InjectableProbeConstructor[InjectableProbeService].

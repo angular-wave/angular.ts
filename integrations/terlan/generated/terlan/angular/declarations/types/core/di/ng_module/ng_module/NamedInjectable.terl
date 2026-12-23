@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.Callable.{NeverArguments, VariadicCallable}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,10 +16,6 @@
  */
 module terlan.angular.declarations.types.core.di.ng_module.ng_module.NamedInjectable.
 
-import type std.core.{Option}.
-import type std.js.Callable.{NeverArguments, VariadicCallable}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
-
 pub type NamedInjectable =
       VariadicCallable[NeverArguments]
     | AnnotatedFactory[VariadicCallable[NeverArguments]].
@@ -23,11 +23,11 @@ pub type NamedInjectable =
 /**
  * Invokes the value when it is the callable member of the union.
  */
-pub (receiver: NamedInjectable) call(): Option[std.js.Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NamedInjectable) call(): Option[std.js.Unknown].
 
 /**
  * Returns the original JavaScript array when the value is the array member of the union.
  */
-pub (receiver: NamedInjectable) as_array(): Option[AnnotatedFactory[VariadicCallable[NeverArguments]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NamedInjectable) as_array(): Option[AnnotatedFactory[VariadicCallable[NeverArguments]]].

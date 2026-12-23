@@ -1,8 +1,26 @@
+import std.core.{Option, Unit}.
+import std.js.Callable.{AnyArguments, NeverArguments, UndefinedOr, VariadicCallable, VariadicConstructor, VariadicFunction}.
+import std.js.Dom.{Element, HTMLElement, URL}.
+import std.js.Record.{ObjectLike, StringKeyed}.
+import std.js.String.{JsString}.
+import std.js.{Array, Object, Record, Undefined, Unknown}.
+import terlan.angular.declarations.types.core.di.ng_module.ng_module.{NamedWorkflowConfig, NamedWorkflowSupervisorConfig, NgModule, StoreCreator}.
+import terlan.angular.declarations.types.services.machine_.machine_.{MachineConfig}.
+import terlan.angular.declarations.types.services.rest.rest.{EntityClass, RestOptions}.
+import terlan.angular.declarations.types.services.sse.sse.{SseConfig}.
+import terlan.angular.declarations.types.services.wasm.wasm.{WasmLoadOptions}.
+import terlan.angular.declarations.types.services.websocket.websocket.{WebSocketConfig}.
+import terlan.angular.declarations.types.services.webtransport.webtransport.{WebTransportConfig}.
+import terlan.angular.declarations.types.services.worker.worker.{WorkerConfig}.
+import terlan.angular.declarations.types.services.workflow.workflow.{WorkflowConfig}.
+import terlan.angular.interfaces.{AnnotatedFactory, Controller, Directive}.
+import terlan.angular.ng.{RouterModule, Scope, StorageType, TranscludeFn}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -12,35 +30,17 @@
  */
 module terlan.angular.ng.RouterModuleTest.
 
-import type std.core.{Option, Unit}.
-import type std.js.Callable.{AnyArguments, NeverArguments, UndefinedOr, VariadicCallable, VariadicConstructor, VariadicFunction}.
-import type std.js.Dom.{Element, HTMLElement, URL}.
-import type std.js.Record.{ObjectLike, StringKeyed}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Object, Record, Undefined, Unknown}.
-import type terlan.angular.declarations.types.core.di.ng_module.ng_module.{NamedWorkflowConfig, NamedWorkflowSupervisorConfig, NgModule, StoreCreator}.
-import type terlan.angular.declarations.types.services.machine_.machine_.{MachineConfig}.
-import type terlan.angular.declarations.types.services.rest.rest.{EntityClass, RestOptions}.
-import type terlan.angular.declarations.types.services.sse.sse.{SseConfig}.
-import type terlan.angular.declarations.types.services.wasm.wasm.{WasmLoadOptions}.
-import type terlan.angular.declarations.types.services.websocket.websocket.{WebSocketConfig}.
-import type terlan.angular.declarations.types.services.webtransport.webtransport.{WebTransportConfig}.
-import type terlan.angular.declarations.types.services.worker.worker.{WorkerConfig}.
-import type terlan.angular.declarations.types.services.workflow.workflow.{WorkflowConfig}.
-import type terlan.angular.interfaces.{AnnotatedFactory, Controller, Directive, TController}.
-import type terlan.angular.ng.{RouterModule, Scope, StorageType, TranscludeFn}.
-
-pub router_typechecks[TRouteMap, TDeclaration, BindingOutput](
+pub router_typechecks[TRouteMap: std.js.Callable.TypeScriptMethod[Atom["terlan.angular.declarations.types.core.di.ng_module.ng_module.RouterModule.router"], RouterModule[TRouteMap], TDeclaration, BindingOutput], TDeclaration, BindingOutput](
     receiver: RouterModule[TRouteMap],
     declaration: TDeclaration,
-)[std.js.Callable.TypeScriptMethod[Atom["terlan.angular.declarations.types.core.di.ng_module.ng_module.RouterModule.router"], RouterModule[TRouteMap], TDeclaration, BindingOutput]]: BindingOutput ->
+): BindingOutput ->
     receiver.router(declaration).
 
-pub lazy_state_typechecks[TRouteMap, TKey](
+pub lazy_state_typechecks[TRouteMap: std.js.Record.StringKey[std.js.Record.KeyPaths[TRouteMap, Atom["."], Atom[".**"]], TKey], TKey](
     receiver: RouterModule[TRouteMap],
     prefix: TKey,
     loader: terlan.angular.declarations.types.router.state.interface.LazyStateLoader,
-)[std.js.Record.StringKey[std.js.Record.KeyPaths[TRouteMap, Atom["."], Atom[".**"]], TKey]]: terlan.angular.declarations.types.core.di.ng_module.ng_module.RouterModule[TRouteMap] ->
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.RouterModule[TRouteMap] ->
     receiver.lazy_state(prefix, loader).
 
 pub name_typechecks[TRouteMap](receiver: RouterModule[TRouteMap]): JsString ->
@@ -117,7 +117,7 @@ pub decorator_typechecks[TRouteMap](
 pub directive_typechecks[TRouteMap](
     receiver: RouterModule[TRouteMap],
     name: JsString,
-    directive_factory: Array[VariadicFunction[NeverArguments, ((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Directive[Unknown, Array[Controller] | Record[Controller] | Undefined | Controller, Scope, Element]] | JsString] | VariadicFunction[NeverArguments, ((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Directive[Unknown, Array[Controller] | Record[Controller] | Undefined | Controller, Scope, Element]],
+    directive_factory: Array[VariadicFunction[NeverArguments, ((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, terlan.angular.interfaces.TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Directive[Unknown, Array[Controller] | Record[Controller] | Undefined | Controller, Scope, Element]] | JsString] | VariadicFunction[NeverArguments, ((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, terlan.angular.interfaces.TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Directive[Unknown, Array[Controller] | Record[Controller] | Undefined | Controller, Scope, Element]],
 ): NgModule ->
     receiver.directive(name, directive_factory).
 
@@ -142,11 +142,11 @@ pub controller_typechecks[TRouteMap](
 ): NgModule ->
     receiver.controller(name, ctl_fn).
 
-pub model_typechecks[TRouteMap, T](
+pub model_typechecks[TRouteMap, T: StringKeyed[T]](
     receiver: RouterModule[TRouteMap],
     name: JsString,
     initial: terlan.angular.declarations.types.core.di.ng_module.ng_module.ModelInitializer[T],
-)[StringKeyed[T]]: NgModule ->
+): NgModule ->
     receiver.model(name, initial).
 
 pub machine__typechecks[TRouteMap, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}](
@@ -170,11 +170,11 @@ pub workflow_overload_2_typechecks[TRouteMap, TContract => {data: std.js.Object,
 ): NgModule ->
     receiver.workflow_overload_2(name, config).
 
-pub workflow_supervisor_typechecks[TRouteMap, TWorkflows](
+pub workflow_supervisor_typechecks[TRouteMap, TWorkflows: StringKeyed[TWorkflows]](
     receiver: RouterModule[TRouteMap],
     name: JsString,
     config: (() -> NamedWorkflowSupervisorConfig[TWorkflows]) | NamedWorkflowSupervisorConfig[TWorkflows] | AnnotatedFactory[() -> NamedWorkflowSupervisorConfig[TWorkflows]],
-)[StringKeyed[TWorkflows]]: NgModule ->
+): NgModule ->
     receiver.workflow_supervisor(name, config).
 
 pub wasm_typechecks[TRouteMap](
@@ -241,18 +241,18 @@ pub web_transport_typechecks[TRouteMap](
 ): NgModule ->
     receiver.web_transport(name, url, config).
 
-pub app_component_typechecks[TRouteMap, T](
+pub app_component_typechecks[TRouteMap, T: ObjectLike[T]](
     receiver: RouterModule[TRouteMap],
     name: JsString,
     options: terlan.angular.declarations.types.services.web_component.web_component.AppComponentOptions[T],
-)[ObjectLike[T]]: NgModule ->
+): NgModule ->
     receiver.app_component(name, options).
 
-pub web_component_typechecks[TRouteMap, T](
+pub web_component_typechecks[TRouteMap, T: ObjectLike[T]](
     receiver: RouterModule[TRouteMap],
     name: JsString,
     element_class: terlan.angular.declarations.types.services.web_component.web_component.ScopeElementConstructor[T],
-)[ObjectLike[T]]: NgModule ->
+): NgModule ->
     receiver.web_component(name, element_class).
 
 pub component_overload_3_typechecks[TRouteMap, TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.declarations.types.core.di.ng_module.ng_module.RouterModule.CheckComponent"], Atom["TArgument"], {TArgument}]](

@@ -1,8 +1,12 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,10 +16,6 @@
  */
 module terlan.angular.declarations.types.services.wasm.wasm.WasmScopeWriteOptions.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-
 /**
  * Origin and echo behavior for one Wasm scope write.
  */
@@ -24,20 +24,20 @@ pub opaque type WasmScopeWriteOptions.
 /**
  * Stable source identifier used to prevent synchronization loops.
  */
-pub (receiver: WasmScopeWriteOptions) origin(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeWriteOptions) origin(): Option[JsString].
 
 /**
  * Deliver this write back to guest watches. Defaults to `true` for host calls.
  */
-pub (receiver: WasmScopeWriteOptions) echo(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeWriteOptions) echo(): Option[Bool].
 
-pub construct(origin: Option[JsString], echo: Option[Bool]): WasmScopeWriteOptions ->
-    native.
+@compiler.intrinsic
+pub construct(origin: Option[JsString], echo: Option[Bool]): WasmScopeWriteOptions.
 
-pub (receiver: WasmScopeWriteOptions) set_origin(value: Option[JsString]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeWriteOptions) set_origin(value: Option[JsString]): Unit.
 
-pub (receiver: WasmScopeWriteOptions) set_echo(value: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeWriteOptions) set_echo(value: Option[Bool]): Unit.

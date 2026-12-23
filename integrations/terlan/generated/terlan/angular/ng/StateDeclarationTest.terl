@@ -1,8 +1,18 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, UndefinedOr, UnknownArguments, VariadicCallable, VariadicFunction}.
+import std.js.String.{JsString}.
+import std.js.{Record}.
+import terlan.angular.declarations.types.router.state.interface.{RedirectToResult, RouteMap}.
+import terlan.angular.declarations.types.router.transition.interface.{HookResult}.
+import terlan.angular.declarations.types.router.transition.transition.{Transition}.
+import terlan.angular.interfaces.{AnnotatedFactory, Controller}.
+import terlan.angular.ng.StateDeclaration.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,16 +21,6 @@
  * @source-interface StateDeclaration
  */
 module terlan.angular.ng.StateDeclarationTest.
-
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, UndefinedOr, UnknownArguments, VariadicCallable, VariadicFunction}.
-import type std.js.String.{JsString}.
-import type std.js.{Record}.
-import type terlan.angular.declarations.types.router.state.interface.{RedirectToResult, RouteMap}.
-import type terlan.angular.declarations.types.router.transition.interface.{HookResult}.
-import type terlan.angular.declarations.types.router.transition.transition.{Transition}.
-import type terlan.angular.interfaces.{AnnotatedFactory, Controller}.
-import type terlan.angular.ng.StateDeclaration.
 
 pub name_typechecks(receiver: StateDeclaration): JsString ->
     receiver.name().

@@ -1,8 +1,10 @@
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,13 +14,11 @@
  */
 module terlan.angular.declarations.types.shared.utils.ErrorFactory.
 
-import type std.js.String.{JsString}.
-
 pub opaque type ErrorFactory.
 
+@compiler.intrinsic
 pub (receiver: ErrorFactory) call[RestValue](
     code: JsString,
     template_: JsString,
     params: std.js.Array[RestValue],
-): terlan.angular.declarations.types.shared.utils.AngularTSError ->
-    native.
+): terlan.angular.declarations.types.shared.utils.AngularTSError.

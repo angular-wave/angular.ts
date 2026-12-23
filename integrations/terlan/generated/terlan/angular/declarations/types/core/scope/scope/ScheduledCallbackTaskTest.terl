@@ -1,8 +1,12 @@
+import std.core.{Unit}.
+import terlan.angular.declarations.types.core.scope.scope.ScheduledCallbackTask.
+import terlan.angular.literals.{ScheduledCallbackTaskKind}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface ScheduledCallbackTask
  */
 module terlan.angular.declarations.types.core.scope.scope.ScheduledCallbackTaskTest.
-
-import type std.core.{Unit}.
-import type terlan.angular.declarations.types.core.scope.scope.ScheduledCallbackTask.
-import type terlan.angular.literals.{ScheduledCallbackTaskKind}.
 
 pub kind_typechecks(receiver: ScheduledCallbackTask): ScheduledCallbackTaskKind ->
     receiver.kind().

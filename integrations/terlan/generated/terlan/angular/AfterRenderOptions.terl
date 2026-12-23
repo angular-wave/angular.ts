@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -20,5 +20,5 @@ pub type AfterRenderOptions = terlan.angular.declarations.types.core.render.afte
  * This is opt-in because font loading can depend on external resources and
  * should not delay ordinary post-render layout reads.
  */
-pub (receiver: AfterRenderOptions) fonts(): std.core.Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AfterRenderOptions) fonts(): std.core.Option[Bool].

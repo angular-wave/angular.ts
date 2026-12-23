@@ -1,8 +1,11 @@
+import std.js.String.{JsString}.
+import std.js.{Undefined, Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,19 +15,16 @@
  */
 module terlan.angular.ng.ModelValidators.
 
-import type std.js.String.{JsString}.
-import type std.js.{Undefined, Unknown}.
-
 pub type ModelValidators[TModel, TView] =
       terlan.angular.declarations.types.directive.model.model.ModelValidators[TModel, TView].
 
+@compiler.intrinsic
 pub (receiver: ModelValidators[TModel, TView]) get_string_index(
     key: JsString,
-): std.js.Callable.UndefinedOr[(TModel | Undefined, TView | Undefined) -> Unknown] ->
-    native.
+): std.js.Callable.UndefinedOr[(TModel | Undefined, TView | Undefined) -> Unknown].
 
+@compiler.intrinsic
 pub (receiver: ModelValidators[TModel, TView]) set_string_index(
     key: JsString,
     value: (TModel | Undefined, TView | Undefined) -> Unknown,
-): std.core.Unit ->
-    native.
+): std.core.Unit.

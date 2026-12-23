@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -20,26 +20,26 @@ pub opaque type HttpMethod.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: HttpMethod) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpMethod) as_string(): std.js.String.JsString.
 
-pub delete(): HttpMethod ->
-    native.
+@compiler.intrinsic
+pub delete(): HttpMethod.
 
-pub get(): HttpMethod ->
-    native.
+@compiler.intrinsic
+pub get(): HttpMethod.
 
-pub head(): HttpMethod ->
-    native.
+@compiler.intrinsic
+pub head(): HttpMethod.
 
-pub options(): HttpMethod ->
-    native.
+@compiler.intrinsic
+pub options(): HttpMethod.
 
-pub patch(): HttpMethod ->
-    native.
+@compiler.intrinsic
+pub patch(): HttpMethod.
 
-pub post(): HttpMethod ->
-    native.
+@compiler.intrinsic
+pub post(): HttpMethod.
 
-pub put(): HttpMethod ->
-    native.
+@compiler.intrinsic
+pub put(): HttpMethod.

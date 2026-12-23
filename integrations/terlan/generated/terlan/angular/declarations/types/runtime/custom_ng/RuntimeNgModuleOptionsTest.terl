@@ -1,8 +1,16 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable, VariadicFunction}.
+import std.js.String.{JsString}.
+import std.js.{Array, Record}.
+import terlan.angular.declarations.types.runtime.custom_ng.{DirectiveRegistrations, ProviderRegistration, RuntimeNgModuleOptions}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,14 +19,6 @@
  * @source-interface RuntimeNgModuleOptions
  */
 module terlan.angular.declarations.types.runtime.custom_ng.RuntimeNgModuleOptionsTest.
-
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable, VariadicFunction}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Record}.
-import type terlan.angular.declarations.types.runtime.custom_ng.{DirectiveRegistrations, ProviderRegistration, RuntimeNgModuleOptions}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
 
 pub name_typechecks(receiver: RuntimeNgModuleOptions): Option[JsString] ->
     receiver.name().

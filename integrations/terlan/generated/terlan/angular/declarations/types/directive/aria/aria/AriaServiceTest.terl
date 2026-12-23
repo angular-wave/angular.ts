@@ -1,8 +1,10 @@
+import terlan.angular.declarations.types.directive.aria.aria.{AriaConfig, AriaService}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -12,12 +14,10 @@
  */
 module terlan.angular.declarations.types.directive.aria.aria.AriaServiceTest.
 
-import type terlan.angular.declarations.types.directive.aria.aria.{AriaConfig, AriaService}.
-
-pub config_typechecks[K, TFieldValue](
+pub config_typechecks[K: std.js.Record.FieldType[AriaConfig, K, TFieldValue] + std.js.Record.StringKey[AriaConfig, K], TFieldValue](
     receiver: AriaService,
     key: K,
-)[std.js.Record.FieldType[AriaConfig, K, TFieldValue], std.js.Record.StringKey[AriaConfig, K]]: TFieldValue ->
+): TFieldValue ->
     receiver.config(key).
 
 pub config_aria_checked_typechecks(receiver: AriaService): Bool ->

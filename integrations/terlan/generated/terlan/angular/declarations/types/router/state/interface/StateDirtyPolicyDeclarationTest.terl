@@ -1,8 +1,14 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.router.state.interface.{StateDirtyPolicyDeclaration, StateTransitionPolicyContext}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,12 +17,6 @@
  * @source-interface StateDirtyPolicyDeclaration
  */
 module terlan.angular.declarations.types.router.state.interface.StateDirtyPolicyDeclarationTest.
-
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.router.state.interface.{StateDirtyPolicyDeclaration, StateTransitionPolicyContext}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
 
 pub when__typechecks(
     receiver: StateDirtyPolicyDeclaration,

@@ -1,8 +1,14 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+import terlan.angular.declarations.types.core.scope.scope.{ForeignListenerRef, ForeignWatchDescriptor}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,12 +17,6 @@
  * @source-interface ForeignWatchDescriptor
  */
 module terlan.angular.declarations.types.core.scope.scope.ForeignWatchDescriptorTest.
-
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-import type terlan.angular.declarations.types.core.scope.scope.{ForeignListenerRef, ForeignWatchDescriptor}.
 
 pub watch_prop_typechecks(receiver: ForeignWatchDescriptor): JsString ->
     receiver.watch_prop().

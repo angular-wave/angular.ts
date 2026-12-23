@@ -1,8 +1,15 @@
+import std.core.{Unit}.
+import std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable, VariadicConstructor}.
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+import terlan.angular.interfaces.{AnnotatedFactory, ServiceProvider}.
+import terlan.angular.ng.{StorageType}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,44 +19,37 @@
  */
 module terlan.angular.declarations.types.core.di.interface.ProviderRegistry.
 
-import type std.core.{Unit}.
-import type std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable, VariadicConstructor}.
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-import type terlan.angular.interfaces.{AnnotatedFactory, ServiceProvider}.
-import type terlan.angular.ng.{StorageType}.
-
 pub opaque type ProviderRegistry.
 
+@compiler.intrinsic
 pub (receiver: ProviderRegistry) provider(
     name: JsString,
     definition: VariadicCallable[AnyArguments] | VariadicConstructor[AnyArguments] | AnnotatedFactory[VariadicCallable[AnyArguments]] | {get: VariadicCallable[AnyArguments] | AnnotatedFactory[VariadicCallable[AnyArguments]]},
-): ServiceProvider ->
-    native.
+): ServiceProvider.
 
-pub (receiver: ProviderRegistry) value(name: JsString, value: Unknown): ServiceProvider ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProviderRegistry) value(name: JsString, value: Unknown): ServiceProvider.
 
-pub (receiver: ProviderRegistry) constant(name: JsString, value: Unknown): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProviderRegistry) constant(name: JsString, value: Unknown): Unit.
 
+@compiler.intrinsic
 pub (receiver: ProviderRegistry) store(
     name: JsString,
     constructor_: VariadicCallable[NeverArguments] | VariadicConstructor[AnyArguments],
     type_: StorageType,
     config: std.core.Option[std.js.Intersection[terlan.angular.declarations.types.core.di.interface.StorageLike, terlan.angular.declarations.types.core.di.interface.PersistentStoreConfig]],
-): ServiceProvider ->
-    native.
+): ServiceProvider.
 
+@compiler.intrinsic
 pub (receiver: ProviderRegistry) decorator(
     name: JsString,
     decorator: VariadicCallable[AnyArguments] | AnnotatedFactory[VariadicCallable[AnyArguments]],
-): Unit ->
-    native.
+): Unit.
 
+@compiler.intrinsic
 pub (receiver: ProviderRegistry) store_without_config(
     name: JsString,
     constructor_: VariadicCallable[NeverArguments] | VariadicConstructor[AnyArguments],
     type_: StorageType,
-): ServiceProvider ->
-    native.
+): ServiceProvider.

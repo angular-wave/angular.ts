@@ -1,8 +1,13 @@
+import std.core.{Option, Unit}.
+import std.js.String.{JsString}.
+import std.js.{Array, Record, Unknown}.
+import terlan.angular.declarations.types.directive.model.model.NgModelController.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface NgModelController
  */
 module terlan.angular.declarations.types.directive.model.model.NgModelControllerTest.
-
-import type std.core.{Option, Unit}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Record, Unknown}.
-import type terlan.angular.declarations.types.directive.model.model.NgModelController.
 
 pub get_string_index_typechecks[TModel, TView](
     receiver: NgModelController[TModel, TView],

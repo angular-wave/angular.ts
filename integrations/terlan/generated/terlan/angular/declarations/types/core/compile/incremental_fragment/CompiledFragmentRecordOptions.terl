@@ -1,8 +1,17 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.Dom.{Node}.
+import std.js.String.{JsString}.
+import std.js.{Iterable, Unknown}.
+import terlan.angular.declarations.types.core.app_context.app_context.{AppRootRecord}.
+import terlan.angular.declarations.types.core.compile.incremental_fragment.{CompiledFragmentAsyncWork, CompiledFragmentDisposer, CompiledFragmentRecord}.
+import terlan.angular.ng.{Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,50 +21,42 @@
  */
 module terlan.angular.declarations.types.core.compile.incremental_fragment.CompiledFragmentRecordOptions.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.Dom.{Node}.
-import type std.js.String.{JsString}.
-import type std.js.{Iterable, Unknown}.
-import type terlan.angular.declarations.types.core.app_context.app_context.{AppRootRecord}.
-import type terlan.angular.declarations.types.core.compile.incremental_fragment.{CompiledFragmentAsyncWork, CompiledFragmentDisposer, CompiledFragmentRecord}.
-import type terlan.angular.ng.{Scope}.
-
 pub opaque type CompiledFragmentRecordOptions.
 
-pub (receiver: CompiledFragmentRecordOptions) id(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentRecordOptions) id(): Option[JsString].
 
-pub (receiver: CompiledFragmentRecordOptions) root(): AppRootRecord ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentRecordOptions) root(): AppRootRecord.
 
-pub (receiver: CompiledFragmentRecordOptions) parent_scope(): Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentRecordOptions) parent_scope(): Scope.
 
-pub (receiver: CompiledFragmentRecordOptions) linked(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentRecordOptions) linked(): Option[Bool].
 
-pub (receiver: CompiledFragmentRecordOptions) owns_nodes(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentRecordOptions) owns_nodes(): Option[Bool].
 
-pub (receiver: CompiledFragmentRecordOptions) node(): Option[Node] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentRecordOptions) node(): Option[Node].
 
-pub (receiver: CompiledFragmentRecordOptions) nodes(): Option[Iterable[Node, Unknown, Unknown]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentRecordOptions) nodes(): Option[Iterable[Node, Unknown, Unknown]].
 
-pub (receiver: CompiledFragmentRecordOptions) child_scopes(): Option[Iterable[Scope, Unknown, Unknown]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentRecordOptions) child_scopes(): Option[Iterable[Scope, Unknown, Unknown]].
 
-pub (receiver: CompiledFragmentRecordOptions) child_fragments(): Option[Iterable[CompiledFragmentRecord, Unknown, Unknown]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentRecordOptions) child_fragments(): Option[Iterable[CompiledFragmentRecord, Unknown, Unknown]].
 
-pub (receiver: CompiledFragmentRecordOptions) disposers(): Option[Iterable[CompiledFragmentDisposer, Unknown, Unknown]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentRecordOptions) disposers(): Option[Iterable[CompiledFragmentDisposer, Unknown, Unknown]].
 
-pub (receiver: CompiledFragmentRecordOptions) async_work(): Option[Iterable[CompiledFragmentAsyncWork, Unknown, Unknown]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentRecordOptions) async_work(): Option[Iterable[CompiledFragmentAsyncWork, Unknown, Unknown]].
 
+@compiler.intrinsic
 pub construct(
     id: Option[JsString],
     root: AppRootRecord,
@@ -68,17 +69,16 @@ pub construct(
     child_fragments: Option[Iterable[CompiledFragmentRecord, Unknown, Unknown]],
     disposers: Option[Iterable[CompiledFragmentDisposer, Unknown, Unknown]],
     async_work: Option[Iterable[CompiledFragmentAsyncWork, Unknown, Unknown]],
-): CompiledFragmentRecordOptions ->
-    native.
+): CompiledFragmentRecordOptions.
 
-pub (receiver: CompiledFragmentRecordOptions) set_id(value: Option[JsString]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentRecordOptions) set_id(value: Option[JsString]): Unit.
 
-pub (receiver: CompiledFragmentRecordOptions) set_root(value: AppRootRecord): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentRecordOptions) set_root(value: AppRootRecord): Unit.
 
-pub (receiver: CompiledFragmentRecordOptions) set_linked(value: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentRecordOptions) set_linked(value: Option[Bool]): Unit.
 
-pub (receiver: CompiledFragmentRecordOptions) set_owns_nodes(value: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledFragmentRecordOptions) set_owns_nodes(value: Option[Bool]): Unit.

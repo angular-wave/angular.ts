@@ -1,8 +1,10 @@
+import terlan.angular.declarations.types.router.state.interface.{RedirectToResult, StateTransitionErrorPolicyContext}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,8 +14,6 @@
  */
 module terlan.angular.declarations.types.router.state.interface.StateErrorBoundaryPolicy.
 
-import type terlan.angular.declarations.types.router.state.interface.{RedirectToResult, StateTransitionErrorPolicyContext}.
-
 pub type StateErrorBoundaryPolicy =
       ((StateTransitionErrorPolicyContext) -> RedirectToResult)
     | terlan.angular.interfaces.AnnotatedFactory[(StateTransitionErrorPolicyContext) -> RedirectToResult].
@@ -21,5 +21,5 @@ pub type StateErrorBoundaryPolicy =
 /**
  * Invokes the value when it is the callable member of the union.
  */
-pub (receiver: StateErrorBoundaryPolicy) call(argument1: StateTransitionErrorPolicyContext): std.core.Option[RedirectToResult] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateErrorBoundaryPolicy) call(argument1: StateTransitionErrorPolicyContext): std.core.Option[RedirectToResult].

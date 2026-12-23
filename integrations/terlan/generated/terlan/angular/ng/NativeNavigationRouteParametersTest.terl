@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.runtime.native_capability_contracts.{NativeNavigationTransition}.
+import terlan.angular.ng.NativeNavigationRouteParameters.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface NativeNavigationRouteParameters
  */
 module terlan.angular.ng.NativeNavigationRouteParametersTest.
-
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.runtime.native_capability_contracts.{NativeNavigationTransition}.
-import type terlan.angular.ng.NativeNavigationRouteParameters.
 
 pub url_typechecks(receiver: NativeNavigationRouteParameters): JsString ->
     receiver.url().

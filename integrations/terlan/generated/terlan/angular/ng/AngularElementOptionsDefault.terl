@@ -1,8 +1,18 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable, VariadicFunction}.
+import std.js.String.{JsString}.
+import std.js.{Array, ReadonlyArray, Record, Unknown}.
+import terlan.angular.declarations.types.angular_runtime.{RuntimeModule}.
+import terlan.angular.declarations.types.runtime.custom_ng.{DirectiveRegistrations, ProviderRegistration}.
+import terlan.angular.declarations.types.runtime.web_component.{AngularElementModuleOptions}.
+import terlan.angular.declarations.types.services.web_component.web_component.{AppComponentOptions}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,16 +21,6 @@
  * @source-interface AngularElementOptionsDefault
  */
 module terlan.angular.ng.AngularElementOptionsDefault.
-
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable, VariadicFunction}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, ReadonlyArray, Record, Unknown}.
-import type terlan.angular.declarations.types.angular_runtime.{RuntimeModule}.
-import type terlan.angular.declarations.types.runtime.custom_ng.{DirectiveRegistrations, ProviderRegistration}.
-import type terlan.angular.declarations.types.runtime.web_component.{AngularElementModuleOptions}.
-import type terlan.angular.declarations.types.services.web_component.web_component.{AppComponentOptions}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
 
 /**
  * Operations for the declared default type arguments.
@@ -31,63 +31,64 @@ pub type AngularElementOptionsDefault =
 /**
  * Application module that registers the custom element.
  */
-pub (receiver: AngularElementOptionsDefault) element_module(): Option[AngularElementModuleOptions] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularElementOptionsDefault) element_module(): Option[AngularElementModuleOptions].
 
 /**
  * App component definition passed to `$webComponent.defineAppComponent`.
  */
-pub (receiver: AngularElementOptionsDefault) component(): AppComponentOptions[Record[Unknown]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularElementOptionsDefault) component(): AppComponentOptions[Record[Unknown]].
 
 /**
  * Framework modules included by the composed `ng` module.
  */
-pub (receiver: AngularElementOptionsDefault) modules(): Option[ReadonlyArray[RuntimeModule]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularElementOptionsDefault) modules(): Option[ReadonlyArray[RuntimeModule]].
 
 /**
  * Name of the composed root module. Defaults to `ng`.
  */
-pub (receiver: AngularElementOptionsDefault) name(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularElementOptionsDefault) name(): Option[JsString].
 
 /**
  * Additional application modules required by the composed root module.
  */
-pub (receiver: AngularElementOptionsDefault) requires(): Option[Array[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularElementOptionsDefault) requires(): Option[Array[JsString]].
 
 /**
  * Additional providers registered in the composed root module.
  */
-pub (receiver: AngularElementOptionsDefault) providers(): Option[ProviderRegistration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularElementOptionsDefault) providers(): Option[ProviderRegistration].
 
 /**
  * Directives registered in the composed root module.
  */
-pub (receiver: AngularElementOptionsDefault) directives(): Option[DirectiveRegistrations] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularElementOptionsDefault) directives(): Option[DirectiveRegistrations].
 
 /**
  * Treat this runtime as a sub-application of the current host runtime.
  */
-pub (receiver: AngularElementOptionsDefault) subapp(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularElementOptionsDefault) subapp(): Option[Bool].
 
 /**
  * Services registered in the composed root module.
  */
-pub (receiver: AngularElementOptionsDefault) services(): Option[Array[Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]] | Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularElementOptionsDefault) services(): Option[Array[Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]] | Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]].
 
 /**
  * Filters registered in the composed root module.
  */
-pub (receiver: AngularElementOptionsDefault) filters(): Option[Array[Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]] | Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularElementOptionsDefault) filters(): Option[Array[Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]] | Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]].
 
+@compiler.intrinsic
 pub construct(
     element_module: Option[AngularElementModuleOptions],
     component: AppComponentOptions[Record[Unknown]],
@@ -99,5 +100,4 @@ pub construct(
     services: Option[Array[Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]] | Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]],
     filters: Option[Array[Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]] | Record[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]]]],
     directives: Option[DirectiveRegistrations],
-)[std.js.Record.ObjectLike[Record[Unknown]]]: AngularElementOptionsDefault ->
-    native.
+): AngularElementOptionsDefault.

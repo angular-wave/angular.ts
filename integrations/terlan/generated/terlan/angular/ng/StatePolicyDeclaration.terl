@@ -1,8 +1,12 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import terlan.angular.declarations.types.router.state.interface.{StateNavigationPolicyDeclaration, StateRetentionPolicyDeclaration, StateTransitionPolicyDeclaration}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,36 +16,32 @@
  */
 module terlan.angular.ng.StatePolicyDeclaration.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type terlan.angular.declarations.types.router.state.interface.{StateNavigationPolicyDeclaration, StateRetentionPolicyDeclaration, StateTransitionPolicyDeclaration}.
-
 pub type StatePolicyDeclaration = terlan.angular.declarations.types.router.state.interface.StatePolicyDeclaration.
 
-pub (receiver: StatePolicyDeclaration) navigation(): Option[StateNavigationPolicyDeclaration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StatePolicyDeclaration) navigation(): Option[StateNavigationPolicyDeclaration].
 
-pub (receiver: StatePolicyDeclaration) transition(): Option[StateTransitionPolicyDeclaration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StatePolicyDeclaration) transition(): Option[StateTransitionPolicyDeclaration].
 
-pub (receiver: StatePolicyDeclaration) retention(): Option[StateRetentionPolicyDeclaration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StatePolicyDeclaration) retention(): Option[StateRetentionPolicyDeclaration].
 
-pub construct(): StatePolicyDeclaration ->
-    native.
+@compiler.intrinsic
+pub construct(): StatePolicyDeclaration.
 
+@compiler.intrinsic
 pub construct_2(
     navigation: Option[StateNavigationPolicyDeclaration],
     transition: Option[StateTransitionPolicyDeclaration],
     retention: Option[StateRetentionPolicyDeclaration],
-): StatePolicyDeclaration ->
-    native.
+): StatePolicyDeclaration.
 
-pub (receiver: StatePolicyDeclaration) set_navigation(value: Option[StateNavigationPolicyDeclaration]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: StatePolicyDeclaration) set_navigation(value: Option[StateNavigationPolicyDeclaration]): Unit.
 
-pub (receiver: StatePolicyDeclaration) set_transition(value: Option[StateTransitionPolicyDeclaration]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: StatePolicyDeclaration) set_transition(value: Option[StateTransitionPolicyDeclaration]): Unit.
 
-pub (receiver: StatePolicyDeclaration) set_retention(value: Option[StateRetentionPolicyDeclaration]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: StatePolicyDeclaration) set_retention(value: Option[StateRetentionPolicyDeclaration]): Unit.

@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import terlan.angular.declarations.types.core.scope.scope.{ScheduledBindingTask, ScheduledCallbackTask, ScheduledListenerTask}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,28 +15,25 @@
  */
 module terlan.angular.declarations.types.core.scope.scope.ScheduledTask.
 
-import type std.core.{Option}.
-import type terlan.angular.declarations.types.core.scope.scope.{ScheduledBindingTask, ScheduledCallbackTask, ScheduledListenerTask}.
-
 pub type ScheduledTask = ScheduledBindingTask | ScheduledCallbackTask | ScheduledListenerTask.
 
-pub (receiver: ScheduledTask) kind(): terlan.angular.literals.ScheduledBindingTaskKind | terlan.angular.literals.ScheduledCallbackTaskKind | terlan.angular.literals.ScheduledListenerTaskKind ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScheduledTask) kind(): terlan.angular.literals.ScheduledBindingTaskKind | terlan.angular.literals.ScheduledCallbackTaskKind | terlan.angular.literals.ScheduledListenerTaskKind.
 
 /**
  * Returns the original record when it belongs to `ScheduledListenerTask`.
  */
-pub (receiver: ScheduledTask) as_scheduled_listener_task(): Option[ScheduledListenerTask] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScheduledTask) as_scheduled_listener_task(): Option[ScheduledListenerTask].
 
 /**
  * Returns the original record when it belongs to `ScheduledCallbackTask`.
  */
-pub (receiver: ScheduledTask) as_scheduled_callback_task(): Option[ScheduledCallbackTask] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScheduledTask) as_scheduled_callback_task(): Option[ScheduledCallbackTask].
 
 /**
  * Returns the original record when it belongs to `ScheduledBindingTask`.
  */
-pub (receiver: ScheduledTask) as_scheduled_binding_task(): Option[ScheduledBindingTask] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScheduledTask) as_scheduled_binding_task(): Option[ScheduledBindingTask].

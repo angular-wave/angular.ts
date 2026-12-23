@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,55 +15,52 @@
  */
 module terlan.angular.GeolocationValue.
 
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
-
 pub type GeolocationValue = terlan.angular.declarations.types.directive.geolocation.geolocation.GeolocationValue.
 
 /**
  * Latitude in decimal degrees.
  */
-pub (receiver: GeolocationValue) latitude(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: GeolocationValue) latitude(): JsNumber.
 
 /**
  * Longitude in decimal degrees.
  */
-pub (receiver: GeolocationValue) longitude(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: GeolocationValue) longitude(): JsNumber.
 
 /**
  * Position accuracy in metres.
  */
-pub (receiver: GeolocationValue) accuracy(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: GeolocationValue) accuracy(): JsNumber.
 
 /**
  * Altitude in metres, or `null` when unavailable.
  */
-pub (receiver: GeolocationValue) altitude(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: GeolocationValue) altitude(): Option[JsNumber].
 
 /**
  * Altitude accuracy in metres, or `null` when unavailable.
  */
-pub (receiver: GeolocationValue) altitude_accuracy(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: GeolocationValue) altitude_accuracy(): Option[JsNumber].
 
 /**
  * Direction of travel in degrees, or `null` when unavailable.
  */
-pub (receiver: GeolocationValue) heading(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: GeolocationValue) heading(): Option[JsNumber].
 
 /**
  * Speed in metres per second, or `null` when unavailable.
  */
-pub (receiver: GeolocationValue) speed(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: GeolocationValue) speed(): Option[JsNumber].
 
 /**
  * Time when the position was acquired, in milliseconds since the epoch.
  */
-pub (receiver: GeolocationValue) timestamp(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: GeolocationValue) timestamp(): JsNumber.

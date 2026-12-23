@@ -1,8 +1,12 @@
+import std.js.Record.{ObjectLike}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.runtime.web_component.{AngularElementDefinition, AngularElementOptions}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-module @angular-wave/angular.ts/runtime/web-component
  */
 module terlan.angular.runtime.WebComponent.
-
-import type std.js.Record.{ObjectLike}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.runtime.web_component.{AngularElementDefinition, AngularElementOptions}.
 
 /**
  * Alias for callers that prefer factory-style naming.
@@ -26,11 +26,11 @@ import type terlan.angular.declarations.types.runtime.web_component.{AngularElem
  * builds an injector so the native custom element can be consumed by any host
  * framework without calling `angular.bootstrap`.
  */
-pub create_angular_element[T](
+@compiler.intrinsic
+pub create_angular_element[T: ObjectLike[T]](
     name: JsString,
     options: AngularElementOptions[T],
-)[ObjectLike[T]]: AngularElementDefinition ->
-    native.
+): AngularElementDefinition.
 
 /**
  * Defines a standalone AngularTS-backed custom element.
@@ -40,14 +40,14 @@ pub create_angular_element[T](
  * builds an injector so the native custom element can be consumed by any host
  * framework without calling `angular.bootstrap`.
  */
-pub define_angular_element[T](
+@compiler.intrinsic
+pub define_angular_element[T: ObjectLike[T]](
     name: JsString,
     options: AngularElementOptions[T],
-)[ObjectLike[T]]: AngularElementDefinition ->
-    native.
+): AngularElementDefinition.
 
 /**
  * Register scoped custom-element support in a custom AngularTS runtime.
  */
-pub web_component_module(): terlan.angular.declarations.types.angular_runtime.RuntimeModule ->
-    native.
+@compiler.intrinsic
+pub web_component_module(): terlan.angular.declarations.types.angular_runtime.RuntimeModule.

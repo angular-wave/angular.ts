@@ -1,8 +1,10 @@
+import std.js.{Object}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,15 +14,13 @@
  */
 module terlan.angular.ng.WorkflowContract.
 
-import type std.js.{Object}.
-
 pub type WorkflowContract = terlan.angular.declarations.types.services.workflow.workflow.WorkflowContract.
 
-pub (receiver: WorkflowContract) data(): Object ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowContract) data(): Object.
 
-pub (receiver: WorkflowContract) commands(): Object ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowContract) commands(): Object.
 
-pub (receiver: WorkflowContract) state(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowContract) state(): std.js.String.JsString.

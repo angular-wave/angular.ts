@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -20,14 +20,14 @@ pub opaque type CacheStrategy.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: CacheStrategy) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: CacheStrategy) as_string(): std.js.String.JsString.
 
-pub cache_first(): CacheStrategy ->
-    native.
+@compiler.intrinsic
+pub cache_first(): CacheStrategy.
 
-pub network_first(): CacheStrategy ->
-    native.
+@compiler.intrinsic
+pub network_first(): CacheStrategy.
 
-pub stale_while_revalidate(): CacheStrategy ->
-    native.
+@compiler.intrinsic
+pub stale_while_revalidate(): CacheStrategy.

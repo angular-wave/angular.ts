@@ -1,8 +1,11 @@
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,9 +15,6 @@
  */
 module terlan.angular.declarations.types.router.params.param_type.ParamType.
 
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-
 /**
  * An internal class which implements [[ParamTypeDefinition]].
  *
@@ -22,45 +22,45 @@ import type std.js.{Unknown}.
  */
 pub opaque type ParamType.
 
-pub (receiver: ParamType) get_string_index(key: JsString): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamType) get_string_index(key: JsString): Unknown.
 
-pub (receiver: ParamType) set_string_index(key: JsString, value: Unknown): std.core.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamType) set_string_index(key: JsString, value: Unknown): std.core.Unit.
 
-pub (receiver: ParamType) pattern(): std.js.RegExp ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamType) pattern(): std.js.RegExp.
 
-pub (receiver: ParamType) inherit(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamType) inherit(): Bool.
 
-pub (receiver: ParamType) name(): std.core.Option[JsString] ->
-    native.
-
-/**
- * @param {unknown} val
- */
-pub (receiver: ParamType) is(val: Unknown): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamType) name(): std.core.Option[JsString].
 
 /**
  * @param {unknown} val
  */
-pub (receiver: ParamType) encode(val: Unknown): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamType) is(val: Unknown): Bool.
 
 /**
  * @param {unknown} val
  */
-pub (receiver: ParamType) decode(val: Unknown): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamType) encode(val: Unknown): Unknown.
+
+/**
+ * @param {unknown} val
+ */
+@compiler.intrinsic
+pub (receiver: ParamType) decode(val: Unknown): Unknown.
 
 /**
  * @param {unknown} a
  * @param {unknown} b
  */
-pub (receiver: ParamType) equals(a: Unknown, b: Unknown): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamType) equals(a: Unknown, b: Unknown): Bool.
 
-pub (receiver: ParamType) to_string(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamType) to_string(): JsString.

@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -20,17 +20,17 @@ pub opaque type StorageType.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: StorageType) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: StorageType) as_string(): std.js.String.JsString.
 
-pub cookie(): StorageType ->
-    native.
+@compiler.intrinsic
+pub cookie(): StorageType.
 
-pub custom(): StorageType ->
-    native.
+@compiler.intrinsic
+pub custom(): StorageType.
 
-pub local(): StorageType ->
-    native.
+@compiler.intrinsic
+pub local(): StorageType.
 
-pub session(): StorageType ->
-    native.
+@compiler.intrinsic
+pub session(): StorageType.

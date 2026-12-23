@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{Array}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,10 +16,6 @@
  */
 module terlan.angular.declarations.types.router.state.interface.StateNavigationPolicyDeclaration.
 
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{Array}.
-
 /**
  * Security requirements inherited through a route tree.
  *
@@ -24,48 +24,48 @@ import type std.js.{Array}.
  */
 pub opaque type StateNavigationPolicyDeclaration.
 
-pub (receiver: StateNavigationPolicyDeclaration) public(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateNavigationPolicyDeclaration) public(): Option[Bool].
 
-pub (receiver: StateNavigationPolicyDeclaration) authenticated(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateNavigationPolicyDeclaration) authenticated(): Option[Bool].
 
-pub (receiver: StateNavigationPolicyDeclaration) permissions(): Option[Array[JsString] | JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateNavigationPolicyDeclaration) permissions(): Option[Array[JsString] | JsString].
 
-pub (receiver: StateNavigationPolicyDeclaration) redirect_to(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateNavigationPolicyDeclaration) redirect_to(): Option[JsString].
 
-pub (receiver: StateNavigationPolicyDeclaration) reason(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateNavigationPolicyDeclaration) reason(): Option[JsString].
 
 /**
  * Returns the original record when it matches the `true` case.
  */
-pub (receiver: StateNavigationPolicyDeclaration) as_public_true(): Option[terlan.angular.declarations.types.router.state.interface.StateNavigationPolicyDeclaration.PublicTrue] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateNavigationPolicyDeclaration) as_public_true(): Option[terlan.angular.declarations.types.router.state.interface.StateNavigationPolicyDeclaration.PublicTrue].
 
 /**
  * Returns the original record when it matches the `false` case.
  */
-pub (receiver: StateNavigationPolicyDeclaration) as_public_false(): Option[terlan.angular.declarations.types.router.state.interface.StateNavigationPolicyDeclaration.PublicFalse] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateNavigationPolicyDeclaration) as_public_false(): Option[terlan.angular.declarations.types.router.state.interface.StateNavigationPolicyDeclaration.PublicFalse].
 
-pub from_public_true(): StateNavigationPolicyDeclaration ->
-    native.
+@compiler.intrinsic
+pub from_public_true(): StateNavigationPolicyDeclaration.
 
+@compiler.intrinsic
 pub from_public_false(
     authenticated: Option[Bool],
     permissions: Option[Array[JsString] | JsString],
     redirect_to: Option[JsString],
     reason: Option[JsString],
-): StateNavigationPolicyDeclaration ->
-    native.
+): StateNavigationPolicyDeclaration.
 
+@compiler.intrinsic
 pub without_public(
     authenticated: Option[Bool],
     permissions: Option[Array[JsString] | JsString],
     redirect_to: Option[JsString],
     reason: Option[JsString],
-): StateNavigationPolicyDeclaration ->
-    native.
+): StateNavigationPolicyDeclaration.

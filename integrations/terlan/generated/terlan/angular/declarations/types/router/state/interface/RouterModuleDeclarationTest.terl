@@ -1,8 +1,17 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, UndefinedOr, UnknownArguments, VariadicCallable, VariadicFunction}.
+import std.js.String.{JsString}.
+import std.js.{ReadonlyArray, Record}.
+import terlan.angular.declarations.types.router.state.interface.{RedirectToResult, RouteMap, RouterModuleDeclaration, StateDeclaration}.
+import terlan.angular.declarations.types.router.transition.interface.{HookResult}.
+import terlan.angular.declarations.types.router.transition.transition.{Transition}.
+import terlan.angular.interfaces.{AnnotatedFactory, Controller}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -12,18 +21,9 @@
  */
 module terlan.angular.declarations.types.router.state.interface.RouterModuleDeclarationTest.
 
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, UndefinedOr, UnknownArguments, VariadicCallable, VariadicFunction}.
-import type std.js.String.{JsString}.
-import type std.js.{ReadonlyArray, Record}.
-import type terlan.angular.declarations.types.router.state.interface.{RedirectToResult, RouteMap, RouterModuleDeclaration, StateDeclaration}.
-import type terlan.angular.declarations.types.router.transition.interface.{HookResult}.
-import type terlan.angular.declarations.types.router.transition.transition.{Transition}.
-import type terlan.angular.interfaces.{AnnotatedFactory, Controller}.
-
 pub children_typechecks(
     receiver: RouterModuleDeclaration,
-): Option[ReadonlyArray[RouterModuleDeclaration]] ->
+): Option[ReadonlyArray[terlan.angular.declarations.types.router.state.interface.RouterModuleDeclaration]] ->
     receiver.children().
 
 pub name_typechecks(receiver: RouterModuleDeclaration): JsString ->
@@ -108,7 +108,7 @@ pub template_url_typechecks(
     receiver.template_url().
 
 pub construct_typechecks(
-    children: Option[ReadonlyArray[RouterModuleDeclaration]],
+    children: Option[ReadonlyArray[terlan.angular.declarations.types.router.state.interface.RouterModuleDeclaration]],
     name: JsString,
     abstract: Option[Bool],
     parent: Option[JsString],

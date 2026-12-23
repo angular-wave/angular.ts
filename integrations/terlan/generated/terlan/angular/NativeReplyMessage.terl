@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,23 +15,20 @@
  */
 module terlan.angular.NativeReplyMessage.
 
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-
 pub type NativeReplyMessage[TResult] =
       terlan.angular.declarations.types.services.native_.native_.NativeReplyMessage[TResult].
 
-pub (receiver: NativeReplyMessage[TResult]) protocol(): Option[std.js.Number.JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeReplyMessage[TResult]) protocol(): Option[std.js.Number.JsNumber].
 
-pub (receiver: NativeReplyMessage[TResult]) id(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeReplyMessage[TResult]) id(): JsString.
 
-pub (receiver: NativeReplyMessage[TResult]) ok(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeReplyMessage[TResult]) ok(): Bool.
 
-pub (receiver: NativeReplyMessage[TResult]) result(): Option[TResult] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeReplyMessage[TResult]) result(): Option[TResult].
 
-pub (receiver: NativeReplyMessage[TResult]) error(): Option[JsString | terlan.angular.records.NativeReplyMessageError] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeReplyMessage[TResult]) error(): Option[JsString | terlan.angular.records.NativeReplyMessageError].

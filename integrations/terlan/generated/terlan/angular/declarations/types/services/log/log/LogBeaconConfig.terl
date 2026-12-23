@@ -1,8 +1,15 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{ReadonlyArray}.
+import terlan.angular.declarations.types.services.log.log.{LogLevel}.
+import terlan.angular.literals.{LogBeaconConfigFailure}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,13 +19,6 @@
  */
 module terlan.angular.declarations.types.services.log.log.LogBeaconConfig.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{ReadonlyArray}.
-import type terlan.angular.declarations.types.services.log.log.{LogLevel}.
-import type terlan.angular.literals.{LogBeaconConfigFailure}.
-
 /**
  * Declarative remote logging configuration for `navigator.sendBeacon()`.
  */
@@ -27,47 +27,47 @@ pub opaque type LogBeaconConfig.
 /**
  * Action taken when serialization or Beacon queueing fails.
  */
-pub (receiver: LogBeaconConfig) failure(): Option[LogBeaconConfigFailure] ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogBeaconConfig) failure(): Option[LogBeaconConfigFailure].
 
 /**
  * Levels delivered remotely. Defaults to `error` only.
  */
-pub (receiver: LogBeaconConfig) levels(): Option[ReadonlyArray[LogLevel]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogBeaconConfig) levels(): Option[ReadonlyArray[LogLevel]].
 
 /**
  * Name of an injectable {@link LogBeaconSerializer}.
  */
-pub (receiver: LogBeaconConfig) serializer(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogBeaconConfig) serializer(): Option[JsString].
 
 /**
  * Beacon endpoint URL.
  */
-pub (receiver: LogBeaconConfig) url(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogBeaconConfig) url(): JsString.
 
+@compiler.intrinsic
 pub construct(
     failure: Option[LogBeaconConfigFailure],
     serializer: Option[JsString],
     url: JsString,
-): LogBeaconConfig ->
-    native.
+): LogBeaconConfig.
 
+@compiler.intrinsic
 pub construct_2(
     failure: Option[LogBeaconConfigFailure],
     levels: Option[ReadonlyArray[LogLevel]],
     serializer: Option[JsString],
     url: JsString,
-): LogBeaconConfig ->
-    native.
+): LogBeaconConfig.
 
-pub (receiver: LogBeaconConfig) set_failure(value: Option[LogBeaconConfigFailure]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogBeaconConfig) set_failure(value: Option[LogBeaconConfigFailure]): Unit.
 
-pub (receiver: LogBeaconConfig) set_serializer(value: Option[JsString]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogBeaconConfig) set_serializer(value: Option[JsString]): Unit.
 
-pub (receiver: LogBeaconConfig) set_url(value: JsString): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogBeaconConfig) set_url(value: JsString): Unit.

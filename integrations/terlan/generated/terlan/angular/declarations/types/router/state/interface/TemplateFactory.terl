@@ -1,8 +1,11 @@
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.router.params.interface.{RawParams}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,10 +15,7 @@
  */
 module terlan.angular.declarations.types.router.state.interface.TemplateFactory.
 
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.router.params.interface.{RawParams}.
-
 pub type TemplateFactory = (std.js.Undefined | RawParams) -> JsString.
 
-pub (receiver: TemplateFactory) call(params: std.core.Option[RawParams]): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: TemplateFactory) call(params: std.core.Option[RawParams]): JsString.

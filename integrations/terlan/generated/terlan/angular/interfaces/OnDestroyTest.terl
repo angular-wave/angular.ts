@@ -1,8 +1,10 @@
+import terlan.angular.interfaces.OnDestroy.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface OnDestroy
  */
 module terlan.angular.interfaces.OnDestroyTest.
-
-import type terlan.angular.interfaces.OnDestroy.
 
 pub on_destroy_typechecks(receiver: OnDestroy): std.core.Unit ->
     receiver.on_destroy().

@@ -1,8 +1,12 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,41 +16,37 @@
  */
 module terlan.angular.ng.HtmlCanvasService.HtmlCanvasSourceOptions.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
-
 pub type HtmlCanvasSourceOptions =
       terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasSourceOptions.
 
-pub (receiver: HtmlCanvasSourceOptions) x(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasSourceOptions) x(): Option[JsNumber].
 
-pub (receiver: HtmlCanvasSourceOptions) y(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasSourceOptions) y(): Option[JsNumber].
 
-pub (receiver: HtmlCanvasSourceOptions) width(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasSourceOptions) width(): Option[JsNumber].
 
-pub (receiver: HtmlCanvasSourceOptions) height(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasSourceOptions) height(): Option[JsNumber].
 
+@compiler.intrinsic
 pub construct(
     x: Option[JsNumber],
     y: Option[JsNumber],
     width: Option[JsNumber],
     height: Option[JsNumber],
-): HtmlCanvasSourceOptions ->
-    native.
+): HtmlCanvasSourceOptions.
 
-pub (receiver: HtmlCanvasSourceOptions) set_x(value: Option[JsNumber]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasSourceOptions) set_x(value: Option[JsNumber]): Unit.
 
-pub (receiver: HtmlCanvasSourceOptions) set_y(value: Option[JsNumber]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasSourceOptions) set_y(value: Option[JsNumber]): Unit.
 
-pub (receiver: HtmlCanvasSourceOptions) set_width(value: Option[JsNumber]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasSourceOptions) set_width(value: Option[JsNumber]): Unit.
 
-pub (receiver: HtmlCanvasSourceOptions) set_height(value: Option[JsNumber]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasSourceOptions) set_height(value: Option[JsNumber]): Unit.

@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import std.js.{Object, Undefined, Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,14 +15,11 @@
  */
 module terlan.angular.declarations.types.core.parse.parse.CompiledExpressionFunction.
 
-import type std.core.{Option}.
-import type std.js.{Object, Undefined, Unknown}.
-
 /**
  * Expression function with context and optional locals/assign.
  * Evaluates the compiled expression.
  */
 pub type CompiledExpressionFunction = (Undefined | Unknown, Object | Undefined, Undefined | Unknown) -> Unknown.
 
-pub (receiver: CompiledExpressionFunction) call(context: Option[Unknown], locals: Option[Object], assign: Option[Unknown]): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompiledExpressionFunction) call(context: Option[Unknown], locals: Option[Object], assign: Option[Unknown]): Unknown.

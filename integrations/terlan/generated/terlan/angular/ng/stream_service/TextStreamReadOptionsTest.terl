@@ -1,8 +1,13 @@
+import std.core.{Option, Unit}.
+import std.js.Dom.{AbortSignal}.
+import std.js.String.{JsString}.
+import terlan.angular.ng.StreamService.TextStreamReadOptions.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface TextStreamReadOptions
  */
 module terlan.angular.ng.StreamService.TextStreamReadOptionsTest.
-
-import type std.core.{Option, Unit}.
-import type std.js.Dom.{AbortSignal}.
-import type std.js.String.{JsString}.
-import type terlan.angular.ng.StreamService.TextStreamReadOptions.
 
 pub on_chunk_typechecks(receiver: TextStreamReadOptions): Option[(JsString) -> Unit] ->
     receiver.on_chunk().

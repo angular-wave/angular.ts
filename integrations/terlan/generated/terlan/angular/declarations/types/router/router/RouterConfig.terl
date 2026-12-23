@@ -1,8 +1,17 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{Record, Undefined}.
+import terlan.angular.declarations.types.router.params.interface.{PartialParamTypeDefinition}.
+import terlan.angular.declarations.types.router.router.{RouterFocusConfig, RouterPrefetchConfig, RouterRelayConfig, RouterScrollConfig}.
+import terlan.angular.declarations.types.router.state.interface.{RedirectToResult, StateErrorBoundaryPolicy, StateRetentionPolicyDeclaration, StateRetryPolicy, StateTransitionFallbackTarget, StateTransitionLoadingPolicy}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,62 +21,54 @@
  */
 module terlan.angular.declarations.types.router.router.RouterConfig.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{Record, Undefined}.
-import type terlan.angular.declarations.types.router.params.interface.{PartialParamTypeDefinition}.
-import type terlan.angular.declarations.types.router.router.{RouterFocusConfig, RouterPrefetchConfig, RouterRelayConfig, RouterScrollConfig}.
-import type terlan.angular.declarations.types.router.state.interface.{RedirectToResult, StateErrorBoundaryPolicy, StateRetentionPolicyDeclaration, StateRetryPolicy, StateTransitionFallbackTarget, StateTransitionLoadingPolicy}.
-
 pub opaque type RouterConfig.
 
-pub (receiver: RouterConfig) strict(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) strict(): Option[Bool].
 
-pub (receiver: RouterConfig) case_insensitive(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) case_insensitive(): Option[Bool].
 
-pub (receiver: RouterConfig) default_squash(): Option[Bool | JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) default_squash(): Option[Bool | JsString].
 
-pub (receiver: RouterConfig) param_types(): Option[Record[PartialParamTypeDefinition]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) param_types(): Option[Record[PartialParamTypeDefinition]].
 
-pub (receiver: RouterConfig) scroll(): Option[RouterScrollConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) scroll(): Option[RouterScrollConfig].
 
-pub (receiver: RouterConfig) focus(): Option[RouterFocusConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) focus(): Option[RouterFocusConfig].
 
-pub (receiver: RouterConfig) prefetch(): Option[RouterPrefetchConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) prefetch(): Option[RouterPrefetchConfig].
 
-pub (receiver: RouterConfig) prefetch_delay(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) prefetch_delay(): Option[JsNumber].
 
-pub (receiver: RouterConfig) relay(): Option[Bool | RouterRelayConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) relay(): Option[Bool | RouterRelayConfig].
 
-pub (receiver: RouterConfig) view_transitions(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) view_transitions(): Option[Bool].
 
-pub (receiver: RouterConfig) loading(): Option[Bool | JsString | StateTransitionLoadingPolicy] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) loading(): Option[Bool | JsString | StateTransitionLoadingPolicy].
 
-pub (receiver: RouterConfig) retry(): Option[Bool | JsNumber | StateRetryPolicy] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) retry(): Option[Bool | JsNumber | StateRetryPolicy].
 
-pub (receiver: RouterConfig) fallback_to(): Option[StateTransitionFallbackTarget] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) fallback_to(): Option[StateTransitionFallbackTarget].
 
-pub (receiver: RouterConfig) error_boundary(): Option[JsString | RedirectToResult | StateErrorBoundaryPolicy] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) error_boundary(): Option[JsString | RedirectToResult | StateErrorBoundaryPolicy].
 
-pub (receiver: RouterConfig) retention(): Option[StateRetentionPolicyDeclaration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) retention(): Option[StateRetentionPolicyDeclaration].
 
+@compiler.intrinsic
 pub construct(
     strict: Option[Bool],
     case_insensitive: Option[Bool],
@@ -78,9 +79,9 @@ pub construct(
     loading: Option[Bool | JsString],
     retry: Option[Bool | JsNumber],
     error_boundary: Option[JsString],
-): RouterConfig ->
-    native.
+): RouterConfig.
 
+@compiler.intrinsic
 pub construct_2(
     strict: Option[Bool],
     case_insensitive: Option[Bool],
@@ -97,35 +98,34 @@ pub construct_2(
     fallback_to: Option[Undefined | StateTransitionFallbackTarget],
     error_boundary: Option[JsString | Undefined | RedirectToResult | StateErrorBoundaryPolicy],
     retention: Option[StateRetentionPolicyDeclaration],
-): RouterConfig ->
-    native.
+): RouterConfig.
 
-pub (receiver: RouterConfig) set_strict(value: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) set_strict(value: Option[Bool]): Unit.
 
-pub (receiver: RouterConfig) set_case_insensitive(value: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) set_case_insensitive(value: Option[Bool]): Unit.
 
-pub (receiver: RouterConfig) set_default_squash(value: Option[Bool | JsString]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) set_default_squash(value: Option[Bool | JsString]): Unit.
 
-pub (receiver: RouterConfig) set_param_types(value: Option[Record[PartialParamTypeDefinition]]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) set_param_types(value: Option[Record[PartialParamTypeDefinition]]): Unit.
 
-pub (receiver: RouterConfig) set_scroll(value: Option[RouterScrollConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) set_scroll(value: Option[RouterScrollConfig]): Unit.
 
-pub (receiver: RouterConfig) set_focus(value: Option[RouterFocusConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) set_focus(value: Option[RouterFocusConfig]): Unit.
 
-pub (receiver: RouterConfig) set_prefetch_delay(value: Option[JsNumber]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) set_prefetch_delay(value: Option[JsNumber]): Unit.
 
-pub (receiver: RouterConfig) set_relay(value: Option[Bool | RouterRelayConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) set_relay(value: Option[Bool | RouterRelayConfig]): Unit.
 
-pub (receiver: RouterConfig) set_view_transitions(value: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) set_view_transitions(value: Option[Bool]): Unit.
 
-pub (receiver: RouterConfig) set_retention(value: Option[StateRetentionPolicyDeclaration]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterConfig) set_retention(value: Option[StateRetentionPolicyDeclaration]): Unit.

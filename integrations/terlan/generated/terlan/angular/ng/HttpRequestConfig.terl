@@ -1,8 +1,15 @@
+import std.core.{Option}.
+import std.js.Dom.{AbortSignal, RequestCredentials}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{Array, Record, Undefined, Unknown}.
+import terlan.angular.declarations.types.services.http.http.{HttpCacheOption, HttpMethod, HttpParams, HttpRequestConfigHeaders, HttpRequestTransformer, HttpResponseTransformer}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,32 +19,25 @@
  */
 module terlan.angular.ng.HttpRequestConfig.
 
-import type std.core.{Option}.
-import type std.js.Dom.{AbortSignal, RequestCredentials}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Record, Undefined, Unknown}.
-import type terlan.angular.declarations.types.services.http.http.{HttpCacheOption, HttpMethod, HttpParams, HttpRequestConfigHeaders, HttpRequestTransformer, HttpResponseTransformer}.
-
 pub type HttpRequestConfig = terlan.angular.declarations.types.services.http.http.HttpRequestConfig.
 
 /**
  * HTTP verb to use for the request.
  */
-pub (receiver: HttpRequestConfig) method(): HttpMethod ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpRequestConfig) method(): HttpMethod.
 
 /**
  * Request URL. Query parameters from `params` are appended to this URL.
  */
-pub (receiver: HttpRequestConfig) url(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpRequestConfig) url(): JsString.
 
 /**
  * Query parameters appended to the request URL.
  */
-pub (receiver: HttpRequestConfig) params(): Option[HttpParams] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpRequestConfig) params(): Option[HttpParams].
 
 /**
  * Request body. Objects and arrays are JSON serialized by default; File,
@@ -45,79 +45,80 @@ pub (receiver: HttpRequestConfig) params(): Option[HttpParams] ->
  * headers, override the default with `headers: { "Content-Type": undefined }`.
  * Shorthand methods with an explicit body set this field automatically.
  */
-pub (receiver: HttpRequestConfig) data(): Option[Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpRequestConfig) data(): Option[Unknown].
 
 /**
  * Timeout in milliseconds. Positive values abort with `transportStatus:
  * "timeout"`; zero or negative values disable the timer. Covers response
  * body reading except when `responseType: "stream"` hands the body to the caller.
  */
-pub (receiver: HttpRequestConfig) timeout(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpRequestConfig) timeout(): Option[JsNumber].
 
 /**
  * Native cancellation signal. Aborting it rejects with `transportStatus: "abort"`.
  */
-pub (receiver: HttpRequestConfig) signal(): Option[AbortSignal] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpRequestConfig) signal(): Option[AbortSignal].
 
 /**
  * Response body reader: text (default), json, blob, arraybuffer, document,
  * or stream. Default response transforms still apply; set `transformResponse:
  * []` to preserve raw text. Stream responses skip implicit transforms.
  */
-pub (receiver: HttpRequestConfig) response_type(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpRequestConfig) response_type(): Option[JsString].
 
 /**
  * GET caching: `true` enables the URL cache; a strategy selects strategy-aware caching.
  */
-pub (receiver: HttpRequestConfig) cache(): Option[HttpCacheOption] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpRequestConfig) cache(): Option[HttpCacheOption].
 
 /**
  * Request body transform pipeline.
  */
-pub (receiver: HttpRequestConfig) transform_request(): Option[Array[HttpRequestTransformer] | HttpRequestTransformer] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpRequestConfig) transform_request(): Option[Array[HttpRequestTransformer] | HttpRequestTransformer].
 
 /**
  * Response body transform pipeline.
  */
-pub (receiver: HttpRequestConfig) transform_response(): Option[Array[HttpResponseTransformer] | HttpResponseTransformer] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpRequestConfig) transform_response(): Option[Array[HttpResponseTransformer] | HttpResponseTransformer].
 
 /**
  * Default headers grouped by method and merged into each request case-insensitively.
  */
-pub (receiver: HttpRequestConfig) headers(): Option[HttpRequestConfigHeaders] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpRequestConfig) headers(): Option[HttpRequestConfigHeaders].
 
 /**
  * Header name used when sending the XSRF token.
  */
-pub (receiver: HttpRequestConfig) xsrf_header_name(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpRequestConfig) xsrf_header_name(): Option[JsString].
 
 /**
  * Cookie name used when reading the XSRF token.
  */
-pub (receiver: HttpRequestConfig) xsrf_cookie_name(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpRequestConfig) xsrf_cookie_name(): Option[JsString].
 
 /**
  * Fetch credential mode. Defaults to `"same-origin"`.
  */
-pub (receiver: HttpRequestConfig) credentials(): Option[RequestCredentials] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpRequestConfig) credentials(): Option[RequestCredentials].
 
 /**
  * Query parameter serializer token or function.
  */
-pub (receiver: HttpRequestConfig) param_serializer(): Option[((Record[Unknown]) -> JsString) | JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpRequestConfig) param_serializer(): Option[((Record[Unknown]) -> JsString) | JsString].
 
+@compiler.intrinsic
 pub construct(
     method: HttpMethod,
     url: JsString,
@@ -126,9 +127,9 @@ pub construct(
     xsrf_header_name: Option[JsString],
     xsrf_cookie_name: Option[JsString],
     param_serializer: Option[JsString],
-): HttpRequestConfig ->
-    native.
+): HttpRequestConfig.
 
+@compiler.intrinsic
 pub construct_2(
     method: HttpMethod,
     url: JsString,
@@ -145,5 +146,4 @@ pub construct_2(
     xsrf_cookie_name: Option[JsString | Undefined],
     credentials: Option[RequestCredentials | Undefined],
     param_serializer: Option[((Record[Unknown]) -> JsString) | JsString | Undefined],
-): HttpRequestConfig ->
-    native.
+): HttpRequestConfig.

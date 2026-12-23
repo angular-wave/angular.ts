@@ -7,14 +7,14 @@ import std.js.{Array, Record}.
 import terlan.angular.interfaces.AnnotatedFactory.
 import terlan.angular.ng.{Angular, Model, ModelSyncTarget, NgModule, RouterModule}.
 
-import type std.core.Option.{Option}.
-import type std.js.{Null, Undefined}.
-import type std.js.Promise.{Promise}.
-import type terlan.angular.ng.Angular.{Angular}.
-import type terlan.angular.ng.Model.{Model}.
-import type terlan.angular.ng.ModelSyncTarget.{ModelSyncTarget}.
-import type terlan.angular.ng.NgModule.{NgModule}.
-import type terlan.angular.ng.RouterModule.{RouterModule}.
+import std.core.Option.{Option}.
+import std.js.{Null, Undefined}.
+import std.js.Promise.{Promise}.
+import terlan.angular.ng.Angular.{Angular}.
+import terlan.angular.ng.Model.{Model}.
+import terlan.angular.ng.ModelSyncTarget.{ModelSyncTarget}.
+import terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.RouterModule.{RouterModule}.
 
 type State = {title: String, ready: Bool}.
 
@@ -31,7 +31,7 @@ pub register_dictionary_model(app: NgModule): NgModule ->
 pub register_routed_model[Routes](app: RouterModule[Routes]): NgModule ->
     app.model("terlanRoutedModel", {title: "routed", ready: false}).
 
-pub forward_model[Shape](app: NgModule, name: String, initial: Shape)[std.js.Record.StringKeyed[Shape]]: NgModule ->
+pub forward_model[Shape: std.js.Record.StringKeyed[Shape]](app: NgModule, name: String, initial: Shape): NgModule ->
     NgModule.model[Shape](app, name, initial).
 
 pub model_snapshot(runtime: Angular, name: String): State ->

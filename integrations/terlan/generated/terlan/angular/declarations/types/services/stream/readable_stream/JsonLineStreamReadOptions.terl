@@ -1,8 +1,11 @@
+import std.core.{Option, Unit}.
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,43 +15,40 @@
  */
 module terlan.angular.declarations.types.services.stream.readable_stream.JsonLineStreamReadOptions.
 
-import type std.core.{Option, Unit}.
-import type std.js.String.{JsString}.
-
 pub opaque type JsonLineStreamReadOptions[T].
 
 /**
  * Called for every parsed JSON line.
  */
-pub (receiver: JsonLineStreamReadOptions[T]) on_value(): Option[(T, JsString) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: JsonLineStreamReadOptions[T]) on_value(): Option[(T, JsString) -> Unit].
 
 /**
  * Whether empty lines should be skipped. Defaults to true.
  */
-pub (receiver: JsonLineStreamReadOptions[T]) ignore_empty(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: JsonLineStreamReadOptions[T]) ignore_empty(): Option[Bool].
 
 /**
  * Line separator. Defaults to newline variants.
  */
-pub (receiver: JsonLineStreamReadOptions[T]) separator(): Option[std.js.RegExp | JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: JsonLineStreamReadOptions[T]) separator(): Option[std.js.RegExp | JsString].
 
 /**
  * Called for every complete decoded line.
  */
-pub (receiver: JsonLineStreamReadOptions[T]) on_line(): Option[(JsString) -> Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: JsonLineStreamReadOptions[T]) on_line(): Option[(JsString) -> Unit].
 
 /**
  * TextDecoder encoding. Defaults to utf-8.
  */
-pub (receiver: JsonLineStreamReadOptions[T]) encoding(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: JsonLineStreamReadOptions[T]) encoding(): Option[JsString].
 
 /**
  * Optional cancellation signal.
  */
-pub (receiver: JsonLineStreamReadOptions[T]) signal(): Option[std.js.Dom.AbortSignal] ->
-    native.
+@compiler.intrinsic
+pub (receiver: JsonLineStreamReadOptions[T]) signal(): Option[std.js.Dom.AbortSignal].

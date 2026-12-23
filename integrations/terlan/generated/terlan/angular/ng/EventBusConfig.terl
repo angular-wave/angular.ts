@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -14,8 +14,8 @@ module terlan.angular.ng.EventBusConfig.
 
 pub type EventBusConfig = terlan.angular.declarations.types.services.event_bus.event_bus.EventBusConfig.
 
-pub (receiver: EventBusConfig) delivery_policy(): std.core.Option[terlan.angular.declarations.types.services.event_bus.event_bus.EventDeliveryPolicy] ->
-    native.
+@compiler.intrinsic
+pub (receiver: EventBusConfig) delivery_policy(): std.core.Option[terlan.angular.declarations.types.services.event_bus.event_bus.EventDeliveryPolicy].
 
-pub construct(): EventBusConfig ->
-    native.
+@compiler.intrinsic
+pub construct(): EventBusConfig.

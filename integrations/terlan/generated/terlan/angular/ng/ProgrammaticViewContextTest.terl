@@ -1,8 +1,11 @@
+import std.core.{Unit}.
+import terlan.angular.ng.ProgrammaticViewContext.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface ProgrammaticViewContext
  */
 module terlan.angular.ng.ProgrammaticViewContextTest.
-
-import type std.core.{Unit}.
-import type terlan.angular.ng.ProgrammaticViewContext.
 
 pub controller_typechecks[TController, TRequired, TScope, TElement](
     receiver: ProgrammaticViewContext[TController, TRequired, TScope, TElement],

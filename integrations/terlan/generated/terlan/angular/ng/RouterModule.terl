@@ -1,8 +1,26 @@
+import std.core.{Option, Unit}.
+import std.js.Callable.{AnyArguments, NeverArguments, UndefinedOr, VariadicCallable, VariadicConstructor, VariadicFunction}.
+import std.js.Dom.{Element, HTMLElement, URL}.
+import std.js.Record.{ObjectLike, StringKeyed}.
+import std.js.String.{JsString}.
+import std.js.{Array, Object, Record, Undefined, Unknown}.
+import terlan.angular.declarations.types.core.di.ng_module.ng_module.{NamedWorkflowConfig, NamedWorkflowSupervisorConfig, NgModule, StoreCreator}.
+import terlan.angular.declarations.types.services.machine_.machine_.{MachineConfig}.
+import terlan.angular.declarations.types.services.rest.rest.{EntityClass, RestOptions}.
+import terlan.angular.declarations.types.services.sse.sse.{SseConfig}.
+import terlan.angular.declarations.types.services.wasm.wasm.{WasmLoadOptions}.
+import terlan.angular.declarations.types.services.websocket.websocket.{WebSocketConfig}.
+import terlan.angular.declarations.types.services.webtransport.webtransport.{WebTransportConfig}.
+import terlan.angular.declarations.types.services.worker.worker.{WorkerConfig}.
+import terlan.angular.declarations.types.services.workflow.workflow.{WorkflowConfig}.
+import terlan.angular.interfaces.{AnnotatedFactory, Controller, Directive}.
+import terlan.angular.ng.{Scope, StorageType, TranscludeFn}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,62 +30,44 @@
  */
 module terlan.angular.ng.RouterModule.
 
-import type std.core.{Option, Unit}.
-import type std.js.Callable.{AnyArguments, NeverArguments, UndefinedOr, VariadicCallable, VariadicConstructor, VariadicFunction}.
-import type std.js.Dom.{Element, HTMLElement, URL}.
-import type std.js.Record.{ObjectLike, StringKeyed}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Object, Record, Undefined, Unknown}.
-import type terlan.angular.declarations.types.core.di.ng_module.ng_module.{NamedWorkflowConfig, NamedWorkflowSupervisorConfig, NgModule, StoreCreator}.
-import type terlan.angular.declarations.types.services.machine_.machine_.{MachineConfig}.
-import type terlan.angular.declarations.types.services.rest.rest.{EntityClass, RestOptions}.
-import type terlan.angular.declarations.types.services.sse.sse.{SseConfig}.
-import type terlan.angular.declarations.types.services.wasm.wasm.{WasmLoadOptions}.
-import type terlan.angular.declarations.types.services.websocket.websocket.{WebSocketConfig}.
-import type terlan.angular.declarations.types.services.webtransport.webtransport.{WebTransportConfig}.
-import type terlan.angular.declarations.types.services.worker.worker.{WorkerConfig}.
-import type terlan.angular.declarations.types.services.workflow.workflow.{WorkflowConfig}.
-import type terlan.angular.interfaces.{AnnotatedFactory, Controller, Directive, TController}.
-import type terlan.angular.ng.{Scope, StorageType, TranscludeFn}.
-
 pub type RouterModule[TRouteMap] =
       terlan.angular.declarations.types.core.di.ng_module.ng_module.RouterModule[TRouteMap].
 
 /**
  * Register a router tree while preserving this module's route map.
  */
-pub (receiver: RouterModule[TRouteMap]) router[TDeclaration, BindingOutput](
+@compiler.intrinsic
+pub (receiver: RouterModule[TRouteMap]) router[TDeclaration: std.js.Callable.TypeScriptMethod[Atom["terlan.angular.declarations.types.core.di.ng_module.ng_module.RouterModule.router"], RouterModule[TRouteMap], TDeclaration, BindingOutput], BindingOutput](
     declaration: TDeclaration,
-)[std.js.Callable.TypeScriptMethod[Atom["terlan.angular.declarations.types.core.di.ng_module.ng_module.RouterModule.router"], RouterModule[TRouteMap], TDeclaration, BindingOutput]]: BindingOutput ->
-    native.
+): BindingOutput.
 
 /**
  * Register a lazy state namespace while preserving this module route map.
  */
-pub (receiver: RouterModule[TRouteMap]) lazy_state[TKey](
+@compiler.intrinsic
+pub (receiver: RouterModule[TRouteMap]) lazy_state[TKey: std.js.Record.StringKey[std.js.Record.KeyPaths[TRouteMap, Atom["."], Atom[".**"]], TKey]](
     prefix: TKey,
     loader: terlan.angular.declarations.types.router.state.interface.LazyStateLoader,
-)[std.js.Record.StringKey[std.js.Record.KeyPaths[TRouteMap, Atom["."], Atom[".**"]], TKey]]: terlan.angular.declarations.types.core.di.ng_module.ng_module.RouterModule[TRouteMap] ->
-    native.
+): terlan.angular.declarations.types.core.di.ng_module.ng_module.RouterModule[TRouteMap].
 
-pub (receiver: RouterModule[TRouteMap]) name(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterModule[TRouteMap]) name(): JsString.
 
 /**
  * @param {string} name
  * @param {unknown} object - Allows undefined
  * @returns {NgModule}
  */
-pub (receiver: RouterModule[TRouteMap]) value(name: JsString, object: Unknown): NgModule ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterModule[TRouteMap]) value(name: JsString, object: Unknown): NgModule.
 
 /**
  * @param {string} name
  * @param {Object|string|number} object
  * @returns {NgModule}
  */
-pub (receiver: RouterModule[TRouteMap]) constant(name: JsString, object: std.js.Number.JsNumber | Object | JsString): NgModule ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterModule[TRouteMap]) constant(name: JsString, object: std.js.Number.JsNumber | Object | JsString): NgModule.
 
 /**
  * Declare built-in AngularTS service configuration during the config phase.
@@ -75,17 +75,17 @@ pub (receiver: RouterModule[TRouteMap]) constant(name: JsString, object: std.js.
  * @param config - Built-in config map.
  * @returns {NgModule}
  */
-pub (receiver: RouterModule[TRouteMap]) config(config: terlan.angular.ng.RouterModule.AngularConfigMap): NgModule ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterModule[TRouteMap]) config(config: terlan.angular.ng.RouterModule.AngularConfigMap): NgModule.
 
 /**
  * @param {ng.Injectable<(...args: unknown[]) => unknown>} block
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) run(
     block: VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Registers a component, inferring controller properties for binding checks
@@ -96,8 +96,8 @@ pub (receiver: RouterModule[TRouteMap]) run(
  * @param options - Controller, bindings, and one rendering definition.
  * @returns This module for chained registrations.
  */
-pub (receiver: RouterModule[TRouteMap]) component(name: JsString, options: terlan.angular.ng.RouterModule.ComponentOptions): NgModule ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterModule[TRouteMap]) component(name: JsString, options: terlan.angular.ng.RouterModule.ComponentOptions): NgModule.
 
 /**
  * Registers a component, inferring controller properties for binding checks
@@ -108,55 +108,55 @@ pub (receiver: RouterModule[TRouteMap]) component(name: JsString, options: terla
  * @param options - Controller, bindings, and one rendering definition.
  * @returns This module for chained registrations.
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) component_overload_2[TController => terlan.angular.ng.Controller](
     name: JsString,
     options: terlan.angular.interfaces.ComponentDefinition[TController, Scope, HTMLElement],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * @param {string} name
  * @param {ng.Injectable<(...args: unknown[]) => unknown>} providerFunction
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) factory(
     name: JsString,
     provider_function: VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * @param {string} name
  * @param {ng.Injectable<(...args: unknown[]) => unknown>} serviceFunction
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) service(
     name: JsString,
     service_function: VariadicCallable[NeverArguments] | VariadicConstructor[AnyArguments] | AnnotatedFactory[VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicCallable[NeverArguments]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * @param {string} name
  * @param {ng.ProviderDefinition} providerType
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) provider(
     name: JsString,
     provider_type: VariadicCallable[AnyArguments] | VariadicConstructor[AnyArguments] | AnnotatedFactory[VariadicCallable[AnyArguments]] | {get: VariadicCallable[AnyArguments] | AnnotatedFactory[VariadicCallable[AnyArguments]]},
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * @param {string} name
  * @param {ng.Injectable<(...args: unknown[]) => unknown>} decorFn
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) decorator(
     name: JsString,
     decor_fn: VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Registers a directive factory, checking controller binding names and literal
@@ -167,33 +167,33 @@ pub (receiver: RouterModule[TRouteMap]) decorator(
  * @param directiveFactory - Plain or dependency-annotated directive factory.
  * @returns This module for chained registrations.
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) directive(
     name: JsString,
-    directive_factory: Array[VariadicFunction[NeverArguments, ((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Directive[Unknown, Array[Controller] | Record[Controller] | Undefined | Controller, Scope, Element]] | JsString] | VariadicFunction[NeverArguments, ((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Directive[Unknown, Array[Controller] | Record[Controller] | Undefined | Controller, Scope, Element]],
-): NgModule ->
-    native.
+    directive_factory: Array[VariadicFunction[NeverArguments, ((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, terlan.angular.interfaces.TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Directive[Unknown, Array[Controller] | Record[Controller] | Undefined | Controller, Scope, Element]] | JsString] | VariadicFunction[NeverArguments, ((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, terlan.angular.interfaces.TController[Unknown], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | Directive[Unknown, Array[Controller] | Record[Controller] | Undefined | Controller, Scope, Element]],
+): NgModule.
 
 /**
  * @param {string} name
  * @param {ng.Injectable<(...args: unknown[]) => unknown>} animationFactory
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) animation(
     name: JsString,
     animation_factory: VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * @param {string} name
  * @param {ng.FilterFactory} filterFn
  * @return {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) filter(
     name: JsString,
     filter_fn: VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * The $controller service is used by Angular to create new controllers.
@@ -203,11 +203,11 @@ pub (receiver: RouterModule[TRouteMap]) filter(
  * @param {ng.Injectable<ng.ControllerConstructor>} ctlFn Controller constructor fn (optionally decorated with DI annotations in the array notation)
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) controller(
     name: JsString,
     ctl_fn: std.js.Callable.VariadicConstructorOf[AnyArguments, terlan.angular.ng.Controller] | VariadicFunction[AnyArguments, UndefinedOr[terlan.angular.ng.Controller]] | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[terlan.angular.ng.Controller]] | VariadicFunction[AnyArguments, terlan.angular.ng.Controller]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Register a named reactive model as an injectable app-owned service.
@@ -237,17 +237,17 @@ pub (receiver: RouterModule[TRouteMap]) controller(
  * injectable factory that returns plain object state.
  * @returns {NgModule}
  */
-pub (receiver: RouterModule[TRouteMap]) model[T](
+@compiler.intrinsic
+pub (receiver: RouterModule[TRouteMap]) model[T: StringKeyed[T]](
     name: JsString,
     initial: terlan.angular.declarations.types.core.di.ng_module.ng_module.ModelInitializer[T],
-)[StringKeyed[T]]: NgModule ->
-    native.
+): NgModule.
 
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) machine_[TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}](
     name: JsString,
     config: (() -> MachineConfig[TContract]) | MachineConfig[TContract] | AnnotatedFactory[() -> MachineConfig[TContract]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Register a named workflow as an injectable service.
@@ -261,17 +261,17 @@ pub (receiver: RouterModule[TRouteMap]) machine_[TContract => {data: std.js.Obje
  * or a resolvable config factory.
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) workflow[TDefinition => terlan.angular.declarations.types.core.di.ng_module.ng_module.NamedWorkflowDefinition](
     name: JsString,
     config: (() -> TDefinition) | TDefinition | AnnotatedFactory[() -> TDefinition],
-): NgModule ->
-    native.
+): NgModule.
 
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) workflow_overload_2[TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}](
     name: JsString,
     config: (() -> NamedWorkflowConfig[TContract]) | (() -> WorkflowConfig[TContract]) | NamedWorkflowConfig[TContract] | WorkflowConfig[TContract] | AnnotatedFactory[() -> NamedWorkflowConfig[TContract]] | AnnotatedFactory[() -> WorkflowConfig[TContract]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Register a named workflow supervisor as an injectable service.
@@ -284,11 +284,11 @@ pub (receiver: RouterModule[TRouteMap]) workflow_overload_2[TContract => {data: 
  * @param config - Supervisor configuration or a resolvable config factory.
  * @returns {NgModule}
  */
-pub (receiver: RouterModule[TRouteMap]) workflow_supervisor[TWorkflows](
+@compiler.intrinsic
+pub (receiver: RouterModule[TRouteMap]) workflow_supervisor[TWorkflows: StringKeyed[TWorkflows]](
     name: JsString,
     config: (() -> NamedWorkflowSupervisorConfig[TWorkflows]) | NamedWorkflowSupervisorConfig[TWorkflows] | AnnotatedFactory[() -> NamedWorkflowSupervisorConfig[TWorkflows]],
-)[StringKeyed[TWorkflows]]: NgModule ->
-    native.
+): NgModule.
 
 /**
  * Register a named WebAssembly module as an injectable resource.
@@ -301,11 +301,11 @@ pub (receiver: RouterModule[TRouteMap]) workflow_supervisor[TWorkflows](
  *
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) wasm(
     name: JsString,
     config: VariadicFunction[NeverArguments, WasmLoadOptions] | WasmLoadOptions | AnnotatedFactory[VariadicFunction[NeverArguments, WasmLoadOptions]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Register a named Web Worker connection as an injectable service.
@@ -320,21 +320,21 @@ pub (receiver: RouterModule[TRouteMap]) wasm(
  *   [config] Worker connection options, optionally produced by DI.
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) worker(
     name: JsString,
     script_path: VariadicFunction[NeverArguments, URL | JsString] | URL | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, URL | JsString]],
     config: Option[VariadicFunction[NeverArguments, WorkerConfig[Unknown]] | WorkerConfig[Unknown] | AnnotatedFactory[VariadicFunction[NeverArguments, WorkerConfig[Unknown]]]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Configure the singleton `$serviceWorker` for this application.
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) service_worker(
     script_url: URL | JsString,
     config: Option[terlan.angular.declarations.types.services.service_worker.service_worker.ServiceWorkerConfig],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Register a persistent object store as an injectable service.
@@ -349,13 +349,13 @@ pub (receiver: RouterModule[TRouteMap]) service_worker(
  * @param {StorageLike & PersistentStoreConfig} [backendOrConfig] - Custom backend or persistence options.
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) store(
     name: JsString,
     ctor: Object | StoreCreator,
     type_: StorageType,
     backend_or_config: Option[std.js.Intersection[terlan.angular.declarations.types.services.storage.storage.StorageLike, terlan.angular.declarations.types.services.storage.storage.PersistentStoreConfig]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Register a REST resource as an injectable service.
@@ -371,13 +371,13 @@ pub (receiver: RouterModule[TRouteMap]) store(
  *   Optional RestService options, optionally produced by DI.
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) rest[T](
     name: JsString,
     url: JsString,
     entity_class: Option[EntityClass[T]],
     options: Option[VariadicFunction[NeverArguments, RestOptions] | RestOptions | AnnotatedFactory[VariadicFunction[NeverArguments, RestOptions]]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Register a pre-configured SSE connection as an injectable service.
@@ -390,12 +390,12 @@ pub (receiver: RouterModule[TRouteMap]) rest[T](
  *   SSE connection options, optionally produced by DI.
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) sse(
     name: JsString,
     url: JsString,
     config: Option[VariadicFunction[NeverArguments, SseConfig] | SseConfig | AnnotatedFactory[VariadicFunction[NeverArguments, SseConfig]]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Register a pre-configured WebSocket connection as an injectable service.
@@ -409,12 +409,12 @@ pub (receiver: RouterModule[TRouteMap]) sse(
  *   [config] WebSocket connection options, optionally produced by DI.
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) websocket(
     name: JsString,
     url: JsString,
     config: Option[VariadicFunction[NeverArguments, WebSocketConfig] | WebSocketConfig | AnnotatedFactory[VariadicFunction[NeverArguments, WebSocketConfig]]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Register a pre-configured WebTransport connection as an injectable service.
@@ -428,12 +428,12 @@ pub (receiver: RouterModule[TRouteMap]) websocket(
  *   [config] WebTransport connection options, optionally produced by DI.
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) web_transport(
     name: JsString,
     url: JsString,
     config: Option[VariadicFunction[NeverArguments, WebTransportConfig] | WebTransportConfig | AnnotatedFactory[VariadicFunction[NeverArguments, WebTransportConfig]]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Register an options-backed application host custom element.
@@ -445,11 +445,11 @@ pub (receiver: RouterModule[TRouteMap]) web_transport(
  * @param {AppComponentOptions} options - App component options.
  * @returns {NgModule}
  */
-pub (receiver: RouterModule[TRouteMap]) app_component[T](
+@compiler.intrinsic
+pub (receiver: RouterModule[TRouteMap]) app_component[T: ObjectLike[T]](
     name: JsString,
     options: terlan.angular.declarations.types.services.web_component.web_component.AppComponentOptions[T],
-)[ObjectLike[T]]: NgModule ->
-    native.
+): NgModule.
 
 /**
  * Register a user-authored native custom element backed by an AngularTS scope.
@@ -461,17 +461,17 @@ pub (receiver: RouterModule[TRouteMap]) app_component[T](
  * @param {ScopeElementConstructor} elementClass - Custom element class.
  * @returns {NgModule}
  */
-pub (receiver: RouterModule[TRouteMap]) web_component[T](
+@compiler.intrinsic
+pub (receiver: RouterModule[TRouteMap]) web_component[T: ObjectLike[T]](
     name: JsString,
     element_class: terlan.angular.declarations.types.services.web_component.web_component.ScopeElementConstructor[T],
-)[ObjectLike[T]]: NgModule ->
-    native.
+): NgModule.
 
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) component_overload_3[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.declarations.types.core.di.ng_module.ng_module.RouterModule.CheckComponent"], Atom["TArgument"], {TArgument}]](
     name: JsString,
     options: TArgument,
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Register a named reactive state machine as an injectable service.
@@ -485,11 +485,11 @@ pub (receiver: RouterModule[TRouteMap]) component_overload_3[TArgument => std.js
  * or a resolvable config factory.
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) machine__overload_2[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.declarations.types.core.di.ng_module.ng_module.RouterModule.CheckMachine"], Atom["TArgument"], {TArgument}]](
     name: JsString,
     config: TArgument,
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Register a named reactive state machine as an injectable service.
@@ -503,11 +503,11 @@ pub (receiver: RouterModule[TRouteMap]) machine__overload_2[TArgument => std.js.
  * or a resolvable config factory.
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) machine__overload_3[TArgument => std.js.TypeScript.Argument[Atom["terlan.angular.declarations.types.core.di.ng_module.ng_module.RouterModule.CheckFactoryMachine"], Atom["TArgument"], {TArgument}]](
     name: JsString,
     config: TArgument,
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Registers a directive factory, checking controller binding names and literal
@@ -518,11 +518,11 @@ pub (receiver: RouterModule[TRouteMap]) machine__overload_3[TArgument => std.js.
  * @param directiveFactory - Plain or dependency-annotated directive factory.
  * @returns This module for chained registrations.
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) directive_overload_2[TFactoryResult => terlan.angular.records.DirectiveFactoryResult](
     name: JsString,
     directive_factory: Array[VariadicFunction[NeverArguments, TFactoryResult] | JsString] | VariadicFunction[NeverArguments, TFactoryResult],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Register a named Web Worker connection as an injectable service.
@@ -537,17 +537,17 @@ pub (receiver: RouterModule[TRouteMap]) directive_overload_2[TFactoryResult => t
  *   [config] Worker connection options, optionally produced by DI.
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) worker_without_config(
     name: JsString,
     script_path: VariadicFunction[NeverArguments, URL | JsString] | URL | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, URL | JsString]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Configure the singleton `$serviceWorker` for this application.
  */
-pub (receiver: RouterModule[TRouteMap]) service_worker_without_config(script_url: URL | JsString): NgModule ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterModule[TRouteMap]) service_worker_without_config(script_url: URL | JsString): NgModule.
 
 /**
  * Register a persistent object store as an injectable service.
@@ -562,12 +562,12 @@ pub (receiver: RouterModule[TRouteMap]) service_worker_without_config(script_url
  * @param {StorageLike & PersistentStoreConfig} [backendOrConfig] - Custom backend or persistence options.
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) store_without_backend_or_config(
     name: JsString,
     ctor: Object | StoreCreator,
     type_: StorageType,
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Register a REST resource as an injectable service.
@@ -583,12 +583,12 @@ pub (receiver: RouterModule[TRouteMap]) store_without_backend_or_config(
  *   Optional RestService options, optionally produced by DI.
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModule[TRouteMap]) rest_without_options[T](
     name: JsString,
     url: JsString,
     entity_class: Option[EntityClass[T]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Register a REST resource as an injectable service.
@@ -604,8 +604,8 @@ pub (receiver: RouterModule[TRouteMap]) rest_without_options[T](
  *   Optional RestService options, optionally produced by DI.
  * @returns {NgModule}
  */
-pub (receiver: RouterModule[TRouteMap]) rest_without_entity_class_and_options[T](name: JsString, url: JsString): NgModule ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterModule[TRouteMap]) rest_without_entity_class_and_options[T](name: JsString, url: JsString): NgModule.
 
 /**
  * Register a pre-configured SSE connection as an injectable service.
@@ -618,8 +618,8 @@ pub (receiver: RouterModule[TRouteMap]) rest_without_entity_class_and_options[T]
  *   SSE connection options, optionally produced by DI.
  * @returns {NgModule}
  */
-pub (receiver: RouterModule[TRouteMap]) sse_without_config(name: JsString, url: JsString): NgModule ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterModule[TRouteMap]) sse_without_config(name: JsString, url: JsString): NgModule.
 
 /**
  * Register a pre-configured WebSocket connection as an injectable service.
@@ -633,8 +633,8 @@ pub (receiver: RouterModule[TRouteMap]) sse_without_config(name: JsString, url: 
  *   [config] WebSocket connection options, optionally produced by DI.
  * @returns {NgModule}
  */
-pub (receiver: RouterModule[TRouteMap]) websocket_without_config(name: JsString, url: JsString): NgModule ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterModule[TRouteMap]) websocket_without_config(name: JsString, url: JsString): NgModule.
 
 /**
  * Register a pre-configured WebTransport connection as an injectable service.
@@ -648,5 +648,5 @@ pub (receiver: RouterModule[TRouteMap]) websocket_without_config(name: JsString,
  *   [config] WebTransport connection options, optionally produced by DI.
  * @returns {NgModule}
  */
-pub (receiver: RouterModule[TRouteMap]) web_transport_without_config(name: JsString, url: JsString): NgModule ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterModule[TRouteMap]) web_transport_without_config(name: JsString, url: JsString): NgModule.

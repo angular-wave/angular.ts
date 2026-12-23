@@ -1,8 +1,14 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
+import std.js.{Array}.
+import terlan.angular.declarations.types.core.scope.scope.{Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,64 +18,58 @@
  */
 module terlan.angular.declarations.types.core.scope.scope.ScopeListenerScheduler.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
-import type std.js.{Array}.
-import type terlan.angular.declarations.types.core.scope.scope.{Scope}.
-
 /**
  * Shared microtask scheduler state for a scope family.
  */
 pub opaque type ScopeListenerScheduler.
 
-pub (receiver: ScopeListenerScheduler) queue(): Array[terlan.angular.declarations.types.core.scope.scope.ScheduledTask] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeListenerScheduler) queue(): Array[terlan.angular.declarations.types.core.scope.scope.ScheduledTask].
 
-pub (receiver: ScopeListenerScheduler) binding_queue(): Array[terlan.angular.declarations.types.core.scope.scope.Listener] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeListenerScheduler) binding_queue(): Array[terlan.angular.declarations.types.core.scope.scope.Listener].
 
-pub (receiver: ScopeListenerScheduler) binding_epoch(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeListenerScheduler) binding_epoch(): JsNumber.
 
-pub (receiver: ScopeListenerScheduler) bindings_queued(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeListenerScheduler) bindings_queued(): Bool.
 
-pub (receiver: ScopeListenerScheduler) index(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeListenerScheduler) index(): JsNumber.
 
-pub (receiver: ScopeListenerScheduler) queued(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeListenerScheduler) queued(): Bool.
 
-pub (receiver: ScopeListenerScheduler) flushing(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeListenerScheduler) flushing(): Bool.
 
-pub (receiver: ScopeListenerScheduler) batch_depth(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeListenerScheduler) batch_depth(): JsNumber.
 
-pub (receiver: ScopeListenerScheduler) owner(): Option[Scope] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeListenerScheduler) owner(): Option[Scope].
 
-pub (receiver: ScopeListenerScheduler) flush_task(): (() -> std.core.Unit) ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeListenerScheduler) flush_task(): (() -> std.core.Unit).
 
-pub (receiver: ScopeListenerScheduler) set_binding_epoch(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeListenerScheduler) set_binding_epoch(value: JsNumber): Unit.
 
-pub (receiver: ScopeListenerScheduler) set_bindings_queued(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeListenerScheduler) set_bindings_queued(value: Bool): Unit.
 
-pub (receiver: ScopeListenerScheduler) set_index(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeListenerScheduler) set_index(value: JsNumber): Unit.
 
-pub (receiver: ScopeListenerScheduler) set_queued(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeListenerScheduler) set_queued(value: Bool): Unit.
 
-pub (receiver: ScopeListenerScheduler) set_flushing(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeListenerScheduler) set_flushing(value: Bool): Unit.
 
-pub (receiver: ScopeListenerScheduler) set_batch_depth(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeListenerScheduler) set_batch_depth(value: JsNumber): Unit.
 
-pub (receiver: ScopeListenerScheduler) set_owner(value: Option[Scope]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ScopeListenerScheduler) set_owner(value: Option[Scope]): Unit.

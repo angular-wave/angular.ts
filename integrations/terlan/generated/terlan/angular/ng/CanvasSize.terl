@@ -1,8 +1,10 @@
+import std.js.Number.{JsNumber}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,21 +14,19 @@
  */
 module terlan.angular.ng.CanvasSize.
 
-import type std.js.Number.{JsNumber}.
-
 pub type CanvasSize = terlan.angular.declarations.types.directive.canvas.canvas.CanvasSize.
 
-pub (receiver: CanvasSize) width(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasSize) width(): JsNumber.
 
-pub (receiver: CanvasSize) height(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasSize) height(): JsNumber.
 
-pub (receiver: CanvasSize) pixel_ratio(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasSize) pixel_ratio(): JsNumber.
 
-pub (receiver: CanvasSize) pixel_width(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasSize) pixel_width(): JsNumber.
 
-pub (receiver: CanvasSize) pixel_height(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: CanvasSize) pixel_height(): JsNumber.

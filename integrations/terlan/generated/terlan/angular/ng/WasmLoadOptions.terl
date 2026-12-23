@@ -1,8 +1,13 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.Dom.WebAssembly.{Imports}.
+import terlan.angular.declarations.types.services.wasm.wasm.{WasmCompileOptions, WasmSource}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,50 +17,45 @@
  */
 module terlan.angular.ng.WasmLoadOptions.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.Dom.WebAssembly.{Imports}.
-import type terlan.angular.declarations.types.services.wasm.wasm.{WasmCompileOptions, WasmSource}.
-
 pub type WasmLoadOptions = terlan.angular.declarations.types.services.wasm.wasm.WasmLoadOptions.
 
 /**
  * URL, request, response, bytes, or compiled WebAssembly module.
  */
-pub (receiver: WasmLoadOptions) source(): WasmSource ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmLoadOptions) source(): WasmSource.
 
 /**
  * Imports supplied in addition to the AngularTS reactive ABI.
  */
-pub (receiver: WasmLoadOptions) imports(): Option[Imports] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmLoadOptions) imports(): Option[Imports].
 
 /**
  * Standard options forwarded to WebAssembly compilation.
  */
-pub (receiver: WasmLoadOptions) compile(): Option[WasmCompileOptions] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmLoadOptions) compile(): Option[WasmCompileOptions].
 
 /**
  * Publish lifecycle timing entries through the browser Performance API.
  */
-pub (receiver: WasmLoadOptions) diagnostics(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmLoadOptions) diagnostics(): Option[Bool].
 
+@compiler.intrinsic
 pub construct(
     source: WasmSource,
     imports: Option[Imports],
     compile: Option[WasmCompileOptions],
     diagnostics: Option[Bool],
-): WasmLoadOptions ->
-    native.
+): WasmLoadOptions.
 
-pub (receiver: WasmLoadOptions) set_source(value: WasmSource): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmLoadOptions) set_source(value: WasmSource): Unit.
 
-pub (receiver: WasmLoadOptions) set_compile(value: Option[WasmCompileOptions]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmLoadOptions) set_compile(value: Option[WasmCompileOptions]): Unit.
 
-pub (receiver: WasmLoadOptions) set_diagnostics(value: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmLoadOptions) set_diagnostics(value: Option[Bool]): Unit.

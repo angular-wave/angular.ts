@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{Undefined}.
+import terlan.angular.declarations.types.router.state.interface.{StateRetentionEvictionContext}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,11 +17,6 @@
  */
 module terlan.angular.declarations.types.router.state.interface.StateRetentionEvictionPolicy.
 
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{Undefined}.
-import type terlan.angular.declarations.types.router.state.interface.{StateRetentionEvictionContext}.
-
 pub type StateRetentionEvictionPolicy =
       ((StateRetentionEvictionContext) -> (JsString | Undefined))
     | terlan.angular.interfaces.AnnotatedFactory[(StateRetentionEvictionContext) -> (JsString | Undefined)].
@@ -24,5 +24,5 @@ pub type StateRetentionEvictionPolicy =
 /**
  * Invokes the value when it is the callable member of the union.
  */
-pub (receiver: StateRetentionEvictionPolicy) call(argument1: StateRetentionEvictionContext): Option[Option[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRetentionEvictionPolicy) call(argument1: StateRetentionEvictionContext): Option[Option[JsString]].

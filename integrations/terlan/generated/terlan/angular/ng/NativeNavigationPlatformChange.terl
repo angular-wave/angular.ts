@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import terlan.angular.literals.{NativeNavigationPlatformChangeMethod, NativeNavigationPlatformChangePhase, NativeNavigationPlatformChangeSource}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,33 +16,29 @@
  */
 module terlan.angular.ng.NativeNavigationPlatformChange.
 
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type terlan.angular.literals.{NativeNavigationPlatformChangeMethod, NativeNavigationPlatformChangePhase, NativeNavigationPlatformChangeSource}.
-
 pub type NativeNavigationPlatformChange =
       terlan.angular.declarations.types.runtime.native_capability_contracts.NativeNavigationPlatformChange.
 
-pub (receiver: NativeNavigationPlatformChange) method(): NativeNavigationPlatformChangeMethod ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationPlatformChange) method(): NativeNavigationPlatformChangeMethod.
 
-pub (receiver: NativeNavigationPlatformChange) phase(): NativeNavigationPlatformChangePhase ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationPlatformChange) phase(): NativeNavigationPlatformChangePhase.
 
-pub (receiver: NativeNavigationPlatformChange) source(): NativeNavigationPlatformChangeSource ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationPlatformChange) source(): NativeNavigationPlatformChangeSource.
 
-pub (receiver: NativeNavigationPlatformChange) from_(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationPlatformChange) from_(): Option[JsString].
 
-pub (receiver: NativeNavigationPlatformChange) url(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationPlatformChange) url(): Option[JsString].
 
+@compiler.intrinsic
 pub construct(
     method: NativeNavigationPlatformChangeMethod,
     phase: NativeNavigationPlatformChangePhase,
     source: NativeNavigationPlatformChangeSource,
     from_: JsString,
     url: JsString,
-): NativeNavigationPlatformChange ->
-    native.
+): NativeNavigationPlatformChange.

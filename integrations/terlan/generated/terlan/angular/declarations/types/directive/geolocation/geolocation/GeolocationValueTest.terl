@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
+import terlan.angular.declarations.types.directive.geolocation.geolocation.GeolocationValue.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface GeolocationValue
  */
 module terlan.angular.declarations.types.directive.geolocation.geolocation.GeolocationValueTest.
-
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
-import type terlan.angular.declarations.types.directive.geolocation.geolocation.GeolocationValue.
 
 pub latitude_typechecks(receiver: GeolocationValue): JsNumber ->
     receiver.latitude().

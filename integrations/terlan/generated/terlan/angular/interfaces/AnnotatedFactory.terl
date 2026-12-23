@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -20,8 +20,8 @@ module terlan.angular.interfaces.AnnotatedFactory.
  */
 pub opaque type AnnotatedFactory[+ TFunction].
 
-pub pack[TFunction](
+@compiler.intrinsic
+pub pack[TFunction: std.js.Callable.Callable[TFunction]](
     item_0: std.js.Array[std.js.String.JsString],
     item_1: TFunction,
-)[std.js.Callable.Callable[TFunction]]: terlan.angular.interfaces.AnnotatedFactory[TFunction] ->
-    native.
+): terlan.angular.interfaces.AnnotatedFactory[TFunction].

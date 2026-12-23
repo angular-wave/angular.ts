@@ -1,8 +1,10 @@
+import terlan.angular.interfaces.AfterRender.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface AfterRender
  */
 module terlan.angular.interfaces.AfterRenderTest.
-
-import type terlan.angular.interfaces.AfterRender.
 
 pub after_render_typechecks(receiver: AfterRender): std.core.Unit ->
     receiver.after_render().

@@ -1,8 +1,12 @@
+import std.core.{Option, Unit}.
+import std.js.{Array}.
+import terlan.angular.declarations.types.router.state.interface.{StateDeclaration, StateOrName}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,10 +16,6 @@
  */
 module terlan.angular.declarations.types.router.state.state_registry.StateRegistryService.
 
-import type std.core.{Option, Unit}.
-import type std.js.{Array}.
-import type terlan.angular.declarations.types.router.state.interface.{StateDeclaration, StateOrName}.
-
 /**
  * Public `$stateRegistry` contract for dynamic route registration.
  *
@@ -24,25 +24,25 @@ import type terlan.angular.declarations.types.router.state.interface.{StateDecla
  */
 pub opaque type StateRegistryService.
 
+@compiler.intrinsic
 pub (receiver: StateRegistryService) on_states_changed(
     listener: (terlan.angular.literals.StateRegistryServiceOnStatesChangedListenerArgument1, Array[StateDeclaration]) -> Unit,
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
-pub (receiver: StateRegistryService) root(): StateDeclaration ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRegistryService) root(): StateDeclaration.
 
-pub (receiver: StateRegistryService) register(state_definition: StateDeclaration): StateDeclaration ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRegistryService) register(state_definition: StateDeclaration): StateDeclaration.
 
-pub (receiver: StateRegistryService) deregister(state_or_name: StateOrName): Array[StateDeclaration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRegistryService) deregister(state_or_name: StateOrName): Array[StateDeclaration].
 
-pub (receiver: StateRegistryService) get_states(): Array[StateDeclaration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRegistryService) get_states(): Array[StateDeclaration].
 
-pub (receiver: StateRegistryService) get_state(state_or_name: StateOrName, base: Option[StateOrName]): Option[StateDeclaration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRegistryService) get_state(state_or_name: StateOrName, base: Option[StateOrName]): Option[StateDeclaration].
 
-pub (receiver: StateRegistryService) get_state_without_base(state_or_name: StateOrName): Option[StateDeclaration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRegistryService) get_state_without_base(state_or_name: StateOrName): Option[StateDeclaration].

@@ -1,8 +1,15 @@
+import std.core.{Option, Unit}.
+import std.js.Callable.{NeverArguments, VariadicFunction}.
+import std.js.String.{JsString}.
+import std.js.{Object, Record, Undefined, Unknown}.
+import terlan.angular.declarations.types.core.app_context.app_context.{ModelSyncTarget}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,23 +19,16 @@
  */
 module terlan.angular.ng.ModelDefault.
 
-import type std.core.{Option, Unit}.
-import type std.js.Callable.{NeverArguments, VariadicFunction}.
-import type std.js.String.{JsString}.
-import type std.js.{Object, Record, Undefined, Unknown}.
-import type terlan.angular.declarations.types.core.app_context.app_context.{ModelSyncTarget}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
-
 /**
  * Operations for the declared default type arguments.
  */
 pub type ModelDefault = terlan.angular.declarations.types.core.app_context.app_context.Model[Record[Unknown]].
 
+@compiler.intrinsic
 pub (receiver: ModelDefault) sync(
     target_: VariadicFunction[NeverArguments, ModelSyncTarget[Record[Unknown]]] | ModelSyncTarget[Record[Unknown]] | AnnotatedFactory[VariadicFunction[NeverArguments, ModelSyncTarget[Record[Unknown]]]],
     options: Option[terlan.angular.declarations.types.core.app_context.app_context.ModelSyncOptions],
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -40,6 +40,7 @@ pub (receiver: ModelDefault) sync(
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: ModelDefault) watch(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
@@ -50,22 +51,21 @@ pub (receiver: ModelDefault) watch(
     resolved_value: Option[Unknown],
     has_resolved_value: Option[Bool],
     listener_context: Option[Unknown],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers an event listener on this scope and returns a deregistration function.
  */
+@compiler.intrinsic
 pub (receiver: ModelDefault) on(
     name: JsString,
     listener: std.js.Callable.VariadicCallable[std.js.Callable.UnknownArguments],
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
+@compiler.intrinsic
 pub (receiver: ModelDefault) sync_without_options(
     target_: VariadicFunction[NeverArguments, ModelSyncTarget[Record[Unknown]]] | ModelSyncTarget[Record[Unknown]] | AnnotatedFactory[VariadicFunction[NeverArguments, ModelSyncTarget[Record[Unknown]]]],
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -77,6 +77,7 @@ pub (receiver: ModelDefault) sync_without_options(
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: ModelDefault) watch_without_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
@@ -86,8 +87,7 @@ pub (receiver: ModelDefault) watch_without_listener_context(
     synchronous_initial: Option[Bool],
     resolved_value: Option[Unknown],
     has_resolved_value: Option[Bool],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -99,6 +99,7 @@ pub (receiver: ModelDefault) watch_without_listener_context(
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: ModelDefault) watch_without_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
@@ -107,8 +108,7 @@ pub (receiver: ModelDefault) watch_without_has_resolved_value_and_listener_conte
     return_deregister: Option[Bool],
     synchronous_initial: Option[Bool],
     resolved_value: Option[Unknown],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -120,6 +120,7 @@ pub (receiver: ModelDefault) watch_without_has_resolved_value_and_listener_conte
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: ModelDefault) watch_without_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
@@ -127,8 +128,7 @@ pub (receiver: ModelDefault) watch_without_resolved_value_and_has_resolved_value
     direct_leaf: Option[Bool],
     return_deregister: Option[Bool],
     synchronous_initial: Option[Bool],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -140,14 +140,14 @@ pub (receiver: ModelDefault) watch_without_resolved_value_and_has_resolved_value
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: ModelDefault) watch_without_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
     lazy: Option[Bool],
     direct_leaf: Option[Bool],
     return_deregister: Option[Bool],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -159,13 +159,13 @@ pub (receiver: ModelDefault) watch_without_synchronous_initial_and_resolved_valu
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: ModelDefault) watch_without_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
     lazy: Option[Bool],
     direct_leaf: Option[Bool],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -177,12 +177,12 @@ pub (receiver: ModelDefault) watch_without_return_deregister_and_synchronous_ini
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: ModelDefault) watch_without_direct_leaf_and_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
     lazy: Option[Bool],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -194,11 +194,11 @@ pub (receiver: ModelDefault) watch_without_direct_leaf_and_return_deregister_and
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: ModelDefault) watch_without_lazy_and_direct_leaf_and_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -210,7 +210,7 @@ pub (receiver: ModelDefault) watch_without_lazy_and_direct_leaf_and_return_dereg
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: ModelDefault) watch_without_listener_fn_and_lazy_and_direct_leaf_and_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].

@@ -1,8 +1,10 @@
+import std.core.{Option}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface AnchorScrollConfig
  */
 module terlan.angular.declarations.types.services.anchor_scroll.anchor_scroll.AnchorScrollConfig.
-
-import type std.core.{Option}.
 
 /**
  * Declarative configuration accepted by
@@ -23,11 +23,11 @@ pub opaque type AnchorScrollConfig.
 /**
  * Whether `$anchorScroll` automatically reacts to URL hash changes.
  */
-pub (receiver: AnchorScrollConfig) auto_scrolling(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnchorScrollConfig) auto_scrolling(): Option[Bool].
 
-pub construct(auto_scrolling: Option[Bool]): AnchorScrollConfig ->
-    native.
+@compiler.intrinsic
+pub construct(auto_scrolling: Option[Bool]): AnchorScrollConfig.
 
-pub (receiver: AnchorScrollConfig) set_auto_scrolling(value: Option[Bool]): std.core.Unit.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnchorScrollConfig) set_auto_scrolling(value: Option[Bool]): std.core.Unit.Unit.

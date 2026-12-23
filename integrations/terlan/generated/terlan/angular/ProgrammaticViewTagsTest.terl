@@ -1,8 +1,12 @@
+import std.js.Dom.{HTMLElement, HTMLHeadingElement, HTMLModElement, HTMLQuoteElement, HTMLTableCellElement, HTMLTableColElement, HTMLTableSectionElement}.
+import terlan.angular.ProgrammaticViewTags.
+import terlan.angular.declarations.types.core.compile.programmatic_view.{ProgrammaticViewTag}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface ProgrammaticViewTags
  */
 module terlan.angular.ProgrammaticViewTagsTest.
-
-import type std.js.Dom.{HTMLElement, HTMLHeadingElement, HTMLModElement, HTMLQuoteElement, HTMLTableCellElement, HTMLTableColElement, HTMLTableSectionElement}.
-import type terlan.angular.ProgrammaticViewTags.
-import type terlan.angular.declarations.types.core.compile.programmatic_view.{ProgrammaticViewTag}.
 
 pub a_typechecks(receiver: ProgrammaticViewTags): ProgrammaticViewTag[std.js.Dom.HTMLAnchorElement] ->
     receiver.a().

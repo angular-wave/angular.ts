@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,9 +15,6 @@
  */
 module terlan.angular.declarations.types.services.wasm.wasm.WasmScopeOptions.
 
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-
 /**
  * Options for creating an AngularTS scope wrapper for Wasm clients.
  */
@@ -23,11 +23,11 @@ pub opaque type WasmScopeOptions.
 /**
  * Stable name exposed to Wasm clients. Defaults to `scopeName` or `id`.
  */
-pub (receiver: WasmScopeOptions) name(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeOptions) name(): Option[JsString].
 
-pub construct(name: Option[JsString]): WasmScopeOptions ->
-    native.
+@compiler.intrinsic
+pub construct(name: Option[JsString]): WasmScopeOptions.
 
-pub (receiver: WasmScopeOptions) set_name(value: Option[JsString]): std.core.Unit.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeOptions) set_name(value: Option[JsString]): std.core.Unit.Unit.

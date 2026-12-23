@@ -1,8 +1,12 @@
+import std.js.String.{JsString}.
+import std.js.{Record, Unknown}.
+import terlan.angular.ng.{DirectiveFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,15 +16,11 @@
  */
 module terlan.angular.declarations.types.core.compile.compile.RegisterDirectiveFn.
 
-import type std.js.String.{JsString}.
-import type std.js.{Record, Unknown}.
-import type terlan.angular.ng.{DirectiveFactory}.
-
 pub type RegisterDirectiveFn =
       (Record[DirectiveFactory[Unknown]] | JsString, std.js.Undefined | DirectiveFactory[Unknown]) -> Unknown.
 
+@compiler.intrinsic
 pub (receiver: RegisterDirectiveFn) call(
     name: Record[DirectiveFactory[Unknown]] | JsString,
     directive_factory: std.core.Option[DirectiveFactory[Unknown]],
-): Unknown ->
-    native.
+): Unknown.

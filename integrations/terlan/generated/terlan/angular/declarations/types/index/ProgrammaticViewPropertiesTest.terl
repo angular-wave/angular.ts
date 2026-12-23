@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.Dom.{AnimationEvent, ClipboardEvent, CompositionEvent, DragEvent, Event, EventListenerObject, FocusEvent, KeyboardEvent, MouseEvent, PointerEvent, ToggleEvent, TouchEvent, TransitionEvent, UIEvent}.
+import std.js.{Unknown}.
+import terlan.angular.declarations.types.index.ProgrammaticViewProperties.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface ProgrammaticViewProperties
  */
 module terlan.angular.declarations.types.index.ProgrammaticViewPropertiesTest.
-
-import type std.core.{Option}.
-import type std.js.Dom.{AnimationEvent, ClipboardEvent, CompositionEvent, DragEvent, Event, EventListenerObject, FocusEvent, KeyboardEvent, MouseEvent, PointerEvent, ToggleEvent, TouchEvent, TransitionEvent, UIEvent}.
-import type std.js.{Unknown}.
-import type terlan.angular.declarations.types.index.ProgrammaticViewProperties.
 
 pub onabort_typechecks[TElement](
     receiver: ProgrammaticViewProperties[TElement],

@@ -1,8 +1,11 @@
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.router.state.interface.{StateDeclaration}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,19 +15,16 @@
  */
 module terlan.angular.declarations.types.router.state.interface.StateRetentionPolicyContext.
 
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.router.state.interface.{StateDeclaration}.
-
 pub opaque type StateRetentionPolicyContext.
 
-pub (receiver: StateRetentionPolicyContext) transition(): terlan.angular.declarations.types.router.transition.transition.Transition[terlan.angular.declarations.types.router.state.interface.RouteMap, {from: JsString, to: JsString}] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRetentionPolicyContext) transition(): terlan.angular.declarations.types.router.transition.transition.Transition[terlan.angular.declarations.types.router.state.interface.RouteMap, {from: JsString, to: JsString}].
 
-pub (receiver: StateRetentionPolicyContext) state(): StateDeclaration ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRetentionPolicyContext) state(): StateDeclaration.
 
-pub (receiver: StateRetentionPolicyContext) params(): terlan.angular.declarations.types.router.params.interface.RawParams ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRetentionPolicyContext) params(): terlan.angular.declarations.types.router.params.interface.RawParams.
 
-pub (receiver: StateRetentionPolicyContext) set_state(value: StateDeclaration): std.core.Unit.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRetentionPolicyContext) set_state(value: StateDeclaration): std.core.Unit.Unit.

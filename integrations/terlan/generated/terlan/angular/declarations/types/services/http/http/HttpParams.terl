@@ -1,8 +1,11 @@
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,16 +15,13 @@
  */
 module terlan.angular.declarations.types.services.http.http.HttpParams.
 
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-
 /**
  * Query parameter bag that can be serialized into a URL query string.
  */
 pub type HttpParams = std.js.Record[Unknown].
 
-pub (receiver: HttpParams) get_string_index(key: JsString): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpParams) get_string_index(key: JsString): Unknown.
 
-pub (receiver: HttpParams) set_string_index(key: JsString, value: Unknown): std.core.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpParams) set_string_index(key: JsString, value: Unknown): std.core.Unit.

@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,11 +17,11 @@ pub opaque type CurrencyFilterOptionsLocaleMatcher.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: CurrencyFilterOptionsLocaleMatcher) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: CurrencyFilterOptionsLocaleMatcher) as_string(): std.js.String.JsString.
 
-pub best_fit(): CurrencyFilterOptionsLocaleMatcher ->
-    native.
+@compiler.intrinsic
+pub best_fit(): CurrencyFilterOptionsLocaleMatcher.
 
-pub lookup(): CurrencyFilterOptionsLocaleMatcher ->
-    native.
+@compiler.intrinsic
+pub lookup(): CurrencyFilterOptionsLocaleMatcher.

@@ -1,8 +1,14 @@
+import std.core.{Option, Unit}.
+import std.js.Record.{StringKeyed}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.core.app_context.app_context.{AppRootRecord, Model, ModelStateFactory, RootHook}.
+import terlan.angular.ng.{Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,96 +18,90 @@
  */
 module terlan.angular.declarations.types.core.app_context.app_context.AppContext.
 
-import type std.core.{Option, Unit}.
-import type std.js.Record.{StringKeyed}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.core.app_context.app_context.{AppRootRecord, Model, ModelStateFactory, RootHook}.
-import type terlan.angular.ng.{Scope}.
-
 pub opaque type AppContext.
 
-pub (receiver: AppContext) model_scheduler(): terlan.angular.declarations.types.core.app_context.app_context.AppModelScheduler ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppContext) model_scheduler(): terlan.angular.declarations.types.core.app_context.app_context.AppModelScheduler.
 
-pub (receiver: AppContext) generation(): std.js.Number.JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppContext) generation(): std.js.Number.JsNumber.
 
-pub (receiver: AppContext) destroyed(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppContext) destroyed(): Bool.
 
-pub (receiver: AppContext) roots(): std.js.ReadonlyArray[AppRootRecord] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppContext) roots(): std.js.ReadonlyArray[AppRootRecord].
 
-pub (receiver: AppContext) models(): std.js.ReadonlyMap[JsString, Model[std.js.Record[std.js.Unknown]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppContext) models(): std.js.ReadonlyMap[JsString, Model[std.js.Record[std.js.Unknown]]].
 
-pub (receiver: AppContext) get_current_root(): Option[AppRootRecord] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppContext) get_current_root(): Option[AppRootRecord].
 
-pub (receiver: AppContext) is_destroyed(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppContext) is_destroyed(): Bool.
 
-pub (receiver: AppContext) set_exception_handler(exception_handler: terlan.angular.ng.ExceptionHandlerService): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppContext) set_exception_handler(exception_handler: terlan.angular.ng.ExceptionHandlerService): Unit.
 
-pub (receiver: AppContext) run_with_root[T](root: AppRootRecord, operation: () -> T): T ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppContext) run_with_root[T](root: AppRootRecord, operation: () -> T): T.
 
+@compiler.intrinsic
 pub (receiver: AppContext) create_root(
     options: terlan.angular.declarations.types.core.app_context.app_context.AppRootCreateOptions,
-): AppRootRecord ->
-    native.
+): AppRootRecord.
 
+@compiler.intrinsic
 pub (receiver: AppContext) attach_root(
     root_or_scope: AppRootRecord | Scope,
     options: terlan.angular.declarations.types.core.app_context.app_context.AppRootAttachOptions,
-): AppRootRecord ->
-    native.
+): AppRootRecord.
 
-pub (receiver: AppContext) register_model[T](
+@compiler.intrinsic
+pub (receiver: AppContext) register_model[T: StringKeyed[T]](
     name: JsString,
     factory: ModelStateFactory[T],
     options: Option[terlan.angular.declarations.types.core.app_context.app_context.AppModelRegisterOptions],
-)[StringKeyed[T]]: Model[T] ->
-    native.
+): Model[T].
 
-pub (receiver: AppContext) get_model[T](name: JsString)[StringKeyed[T]]: Option[Model[T]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppContext) get_model[T: StringKeyed[T]](name: JsString): Option[Model[T]].
 
-pub (receiver: AppContext) create_reactive[T](
+@compiler.intrinsic
+pub (receiver: AppContext) create_reactive[T: StringKeyed[T]](
     target_: T,
     options: Option[{injector: Option[terlan.angular.ng.InjectorService[std.js.Object]], name: Option[JsString]}],
-)[StringKeyed[T]]: Model[T] ->
-    native.
+): Model[T].
 
-pub (receiver: AppContext) get_root_by_element(element: std.js.Dom.Document | std.js.Dom.Element): Option[AppRootRecord] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppContext) get_root_by_element(element: std.js.Dom.Document | std.js.Dom.Element): Option[AppRootRecord].
 
-pub (receiver: AppContext) get_root_by_scope(scope: Scope): Option[AppRootRecord] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppContext) get_root_by_scope(scope: Scope): Option[AppRootRecord].
 
-pub (receiver: AppContext) destroy_root(root_or_scope: AppRootRecord | Scope): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppContext) destroy_root(root_or_scope: AppRootRecord | Scope): Unit.
 
+@compiler.intrinsic
 pub (receiver: AppContext) on_destroy(
     callback: terlan.angular.declarations.types.core.app_context.app_context.AppDestroyHook,
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
-pub (receiver: AppContext) destroy(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppContext) destroy(): Unit.
 
-pub (receiver: AppContext) on_root_attach(callback: RootHook): (() -> Unit) ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppContext) on_root_attach(callback: RootHook): (() -> Unit).
 
-pub (receiver: AppContext) on_root_destroy(callback: RootHook): (() -> Unit) ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppContext) on_root_destroy(callback: RootHook): (() -> Unit).
 
-pub (receiver: AppContext) register_model_without_options[T](
+@compiler.intrinsic
+pub (receiver: AppContext) register_model_without_options[T: StringKeyed[T]](
     name: JsString,
     factory: ModelStateFactory[T],
-)[StringKeyed[T]]: Model[T] ->
-    native.
+): Model[T].
 
-pub (receiver: AppContext) create_reactive_without_options[T](target_: T)[StringKeyed[T]]: Model[T] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppContext) create_reactive_without_options[T: StringKeyed[T]](target_: T): Model[T].

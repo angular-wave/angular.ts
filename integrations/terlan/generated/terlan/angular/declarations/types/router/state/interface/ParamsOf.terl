@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -21,18 +21,18 @@ pub type ParamsOf[TRouteMap => terlan.angular.declarations.types.router.state.in
 /**
  * Reads the original JavaScript value for a key in the projected record.
  */
-pub get_string_index[TRouteMap => terlan.angular.declarations.types.router.state.interface.RouteMap, TRouteName => std.js.StringKeys[TRouteMap], Key](
+@compiler.intrinsic
+pub get_string_index[TRouteMap => terlan.angular.declarations.types.router.state.interface.RouteMap: std.js.Record.StringKey[terlan.angular.declarations.types.router.state.interface.ParamsOf[TRouteMap, TRouteName], Key], TRouteName => std.js.StringKeys[TRouteMap], Key](
     receiver: terlan.angular.declarations.types.router.state.interface.ParamsOf[TRouteMap, TRouteName],
     key: Key,
-)[std.js.Record.StringKey[terlan.angular.declarations.types.router.state.interface.ParamsOf[TRouteMap, TRouteName], Key]]: std.js.Record.ReadIndex[terlan.angular.declarations.types.router.state.interface.ParamsOf[TRouteMap, TRouteName], Key] ->
-    native.
+): std.js.Record.ReadIndex[terlan.angular.declarations.types.router.state.interface.ParamsOf[TRouteMap, TRouteName], Key].
 
 /**
  * Writes a value compatible with every field selected by the key.
  */
-pub set_string_index[TRouteMap => terlan.angular.declarations.types.router.state.interface.RouteMap, TRouteName => std.js.StringKeys[TRouteMap], Key](
+@compiler.intrinsic
+pub set_string_index[TRouteMap => terlan.angular.declarations.types.router.state.interface.RouteMap: std.js.Record.WritableKey[terlan.angular.declarations.types.router.state.interface.ParamsOf[TRouteMap, TRouteName], Key], TRouteName => std.js.StringKeys[TRouteMap], Key](
     receiver: terlan.angular.declarations.types.router.state.interface.ParamsOf[TRouteMap, TRouteName],
     key: Key,
     value: std.js.Record.WriteIndex[terlan.angular.declarations.types.router.state.interface.ParamsOf[TRouteMap, TRouteName], Key],
-)[std.js.Record.WritableKey[terlan.angular.declarations.types.router.state.interface.ParamsOf[TRouteMap, TRouteName], Key]]: std.core.Unit ->
-    native.
+): std.core.Unit.

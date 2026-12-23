@@ -1,8 +1,12 @@
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+import terlan.angular.declarations.types.router.params.param_type.ArrayParamType.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface ArrayParamType
  */
 module terlan.angular.declarations.types.router.params.param_type.ArrayParamTypeTest.
-
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-import type terlan.angular.declarations.types.router.params.param_type.ArrayParamType.
 
 pub encode_typechecks(receiver: ArrayParamType, val: Unknown): Unknown ->
     receiver.encode(val).

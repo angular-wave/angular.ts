@@ -1,8 +1,11 @@
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,19 +15,16 @@
  */
 module terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewLiteralProperties.
 
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-
 /**
  * Explicit literal property map accepted by {@link Angular.view | view.props()}.
  */
 pub opaque type ProgrammaticViewLiteralProperties.
 
-pub (receiver: ProgrammaticViewLiteralProperties) get_string_index(key: JsString): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticViewLiteralProperties) get_string_index(key: JsString): Unknown.
 
 /**
  * Constructs a JavaScript record from key-value pairs.
  */
-pub from_entries(entries: List[{JsString, Unknown}]): ProgrammaticViewLiteralProperties ->
-    native.
+@compiler.intrinsic
+pub from_entries(entries: List[{JsString, Unknown}]): ProgrammaticViewLiteralProperties.

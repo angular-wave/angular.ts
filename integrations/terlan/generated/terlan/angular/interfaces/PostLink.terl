@@ -1,8 +1,10 @@
+import std.core.{Unit}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface PostLink
  */
 module terlan.angular.interfaces.PostLink.
-
-import type std.core.{Unit}.
 
 /**
  * Interface for the postLink lifecycle hook
@@ -28,8 +28,8 @@ pub opaque type PostLink.
  * analogous to the ngAfterViewInit and ngAfterContentInit hooks in Angular 2. Since the compilation process is rather
  * different in Angular 1 there is no direct mapping and care should be taken when upgrading.
  */
-pub (receiver: PostLink) post_link(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: PostLink) post_link(): Unit.
 
-pub with_members[BindingTarget](binding_target: BindingTarget, post_link: () -> Unit): BindingTarget ->
-    native.
+@compiler.intrinsic
+pub with_members[BindingTarget](binding_target: BindingTarget, post_link: () -> Unit): BindingTarget.

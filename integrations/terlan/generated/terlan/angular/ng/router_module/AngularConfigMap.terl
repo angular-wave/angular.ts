@@ -1,8 +1,29 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import terlan.angular.declarations.types.core.compile.compile.{CompileConfig}.
+import terlan.angular.declarations.types.core.di.ng_module.ng_module.{SseModuleConfig, WebSocketModuleConfig, WebTransportModuleConfig}.
+import terlan.angular.declarations.types.core.interpolate.interpolate.{InterpolateConfig}.
+import terlan.angular.declarations.types.router.router.{RouterConfig}.
+import terlan.angular.declarations.types.services.anchor_scroll.anchor_scroll.{AnchorScrollConfig}.
+import terlan.angular.declarations.types.services.cookie.cookie.{CookieConfig}.
+import terlan.angular.declarations.types.services.event_bus.event_bus.{EventBusConfig}.
+import terlan.angular.declarations.types.services.exception.exception.{ExceptionHandlerConfig}.
+import terlan.angular.declarations.types.services.html_canvas.html_canvas.{HtmlCanvasConfig}.
+import terlan.angular.declarations.types.services.http.http.{HttpConfig}.
+import terlan.angular.declarations.types.services.location.location.{LocationConfig}.
+import terlan.angular.declarations.types.services.log.log.{LogConfig}.
+import terlan.angular.declarations.types.services.native_.native_.{NativeConfig}.
+import terlan.angular.declarations.types.services.rest.rest.{RestConfig}.
+import terlan.angular.declarations.types.services.security.security.{SecurityConfig}.
+import terlan.angular.declarations.types.services.template_cache.template_cache.{TemplateCacheConfig}.
+import terlan.angular.declarations.types.services.template_request.template_request.{TemplateRequestConfig}.
+import terlan.angular.declarations.types.services.web_component.web_component.{WebComponentConfig}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,148 +33,127 @@
  */
 module terlan.angular.ng.RouterModule.AngularConfigMap.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type terlan.angular.declarations.types.core.compile.compile.{CompileConfig}.
-import type terlan.angular.declarations.types.core.di.ng_module.ng_module.{SseModuleConfig, WebSocketModuleConfig, WebTransportModuleConfig}.
-import type terlan.angular.declarations.types.core.interpolate.interpolate.{InterpolateConfig}.
-import type terlan.angular.declarations.types.router.router.{RouterConfig}.
-import type terlan.angular.declarations.types.services.anchor_scroll.anchor_scroll.{AnchorScrollConfig}.
-import type terlan.angular.declarations.types.services.cookie.cookie.{CookieConfig}.
-import type terlan.angular.declarations.types.services.event_bus.event_bus.{EventBusConfig}.
-import type terlan.angular.declarations.types.services.exception.exception.{ExceptionHandlerConfig}.
-import type terlan.angular.declarations.types.services.html_canvas.html_canvas.{HtmlCanvasConfig}.
-import type terlan.angular.declarations.types.services.http.http.{HttpConfig}.
-import type terlan.angular.declarations.types.services.location.location.{LocationConfig}.
-import type terlan.angular.declarations.types.services.log.log.{LogConfig}.
-import type terlan.angular.declarations.types.services.native_.native_.{NativeConfig}.
-import type terlan.angular.declarations.types.services.rest.rest.{RestConfig}.
-import type terlan.angular.declarations.types.services.security.security.{SecurityConfig}.
-import type terlan.angular.declarations.types.services.template_cache.template_cache.{TemplateCacheConfig}.
-import type terlan.angular.declarations.types.services.template_request.template_request.{TemplateRequestConfig}.
-import type terlan.angular.declarations.types.services.web_component.web_component.{WebComponentConfig}.
-
 pub type AngularConfigMap = terlan.angular.declarations.types.core.di.ng_module.ng_module.AngularConfigMap.
 
-pub (receiver: AngularConfigMap) compile(): Option[CompileConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) compile(): Option[CompileConfig].
 
-pub (receiver: AngularConfigMap) anchor_scroll(): Option[AnchorScrollConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) anchor_scroll(): Option[AnchorScrollConfig].
 
-pub (receiver: AngularConfigMap) cookie(): Option[CookieConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) cookie(): Option[CookieConfig].
 
-pub (receiver: AngularConfigMap) event_bus(): Option[EventBusConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) event_bus(): Option[EventBusConfig].
 
-pub (receiver: AngularConfigMap) exception_handler(): Option[ExceptionHandlerConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) exception_handler(): Option[ExceptionHandlerConfig].
 
-pub (receiver: AngularConfigMap) html_canvas(): Option[HtmlCanvasConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) html_canvas(): Option[HtmlCanvasConfig].
 
-pub (receiver: AngularConfigMap) http(): Option[HttpConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) http(): Option[HttpConfig].
 
-pub (receiver: AngularConfigMap) interpolate(): Option[InterpolateConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) interpolate(): Option[InterpolateConfig].
 
-pub (receiver: AngularConfigMap) location(): Option[LocationConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) location(): Option[LocationConfig].
 
-pub (receiver: AngularConfigMap) log(): Option[LogConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) log(): Option[LogConfig].
 
-pub (receiver: AngularConfigMap) native_(): Option[NativeConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) native_(): Option[NativeConfig].
 
-pub (receiver: AngularConfigMap) rest(): Option[RestConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) rest(): Option[RestConfig].
 
-pub (receiver: AngularConfigMap) router(): Option[RouterConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) router(): Option[RouterConfig].
 
-pub (receiver: AngularConfigMap) security(): Option[SecurityConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) security(): Option[SecurityConfig].
 
-pub (receiver: AngularConfigMap) sse(): Option[SseModuleConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) sse(): Option[SseModuleConfig].
 
-pub (receiver: AngularConfigMap) template_cache(): Option[TemplateCacheConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) template_cache(): Option[TemplateCacheConfig].
 
-pub (receiver: AngularConfigMap) template_request(): Option[TemplateRequestConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) template_request(): Option[TemplateRequestConfig].
 
-pub (receiver: AngularConfigMap) web_component(): Option[WebComponentConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) web_component(): Option[WebComponentConfig].
 
-pub (receiver: AngularConfigMap) web_transport(): Option[WebTransportModuleConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) web_transport(): Option[WebTransportModuleConfig].
 
-pub (receiver: AngularConfigMap) websocket(): Option[WebSocketModuleConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) websocket(): Option[WebSocketModuleConfig].
 
-pub construct(): AngularConfigMap ->
-    native.
+@compiler.intrinsic
+pub construct(): AngularConfigMap.
 
-pub (receiver: AngularConfigMap) set_compile(value: Option[CompileConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) set_compile(value: Option[CompileConfig]): Unit.
 
-pub (receiver: AngularConfigMap) set_anchor_scroll(value: Option[AnchorScrollConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) set_anchor_scroll(value: Option[AnchorScrollConfig]): Unit.
 
-pub (receiver: AngularConfigMap) set_cookie(value: Option[CookieConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) set_cookie(value: Option[CookieConfig]): Unit.
 
-pub (receiver: AngularConfigMap) set_event_bus(value: Option[EventBusConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) set_event_bus(value: Option[EventBusConfig]): Unit.
 
-pub (receiver: AngularConfigMap) set_exception_handler(value: Option[ExceptionHandlerConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) set_exception_handler(value: Option[ExceptionHandlerConfig]): Unit.
 
-pub (receiver: AngularConfigMap) set_html_canvas(value: Option[HtmlCanvasConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) set_html_canvas(value: Option[HtmlCanvasConfig]): Unit.
 
-pub (receiver: AngularConfigMap) set_http(value: Option[HttpConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) set_http(value: Option[HttpConfig]): Unit.
 
-pub (receiver: AngularConfigMap) set_interpolate(value: Option[InterpolateConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) set_interpolate(value: Option[InterpolateConfig]): Unit.
 
-pub (receiver: AngularConfigMap) set_location(value: Option[LocationConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) set_location(value: Option[LocationConfig]): Unit.
 
-pub (receiver: AngularConfigMap) set_log(value: Option[LogConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) set_log(value: Option[LogConfig]): Unit.
 
-pub (receiver: AngularConfigMap) set_native_(value: Option[NativeConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) set_native_(value: Option[NativeConfig]): Unit.
 
-pub (receiver: AngularConfigMap) set_rest(value: Option[RestConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) set_rest(value: Option[RestConfig]): Unit.
 
-pub (receiver: AngularConfigMap) set_router(value: Option[RouterConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) set_router(value: Option[RouterConfig]): Unit.
 
-pub (receiver: AngularConfigMap) set_security(value: Option[SecurityConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) set_security(value: Option[SecurityConfig]): Unit.
 
-pub (receiver: AngularConfigMap) set_sse(value: Option[SseModuleConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) set_sse(value: Option[SseModuleConfig]): Unit.
 
-pub (receiver: AngularConfigMap) set_template_cache(value: Option[TemplateCacheConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) set_template_cache(value: Option[TemplateCacheConfig]): Unit.
 
-pub (receiver: AngularConfigMap) set_template_request(value: Option[TemplateRequestConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) set_template_request(value: Option[TemplateRequestConfig]): Unit.
 
-pub (receiver: AngularConfigMap) set_web_component(value: Option[WebComponentConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) set_web_component(value: Option[WebComponentConfig]): Unit.
 
-pub (receiver: AngularConfigMap) set_web_transport(value: Option[WebTransportModuleConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) set_web_transport(value: Option[WebTransportModuleConfig]): Unit.
 
-pub (receiver: AngularConfigMap) set_websocket(value: Option[WebSocketModuleConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularConfigMap) set_websocket(value: Option[WebSocketModuleConfig]): Unit.

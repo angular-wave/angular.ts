@@ -1,8 +1,11 @@
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,22 +15,19 @@
  */
 module terlan.angular.declarations.types.services.cache.cache.CacheStore.
 
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-
 /**
  * Synchronous or asynchronous cache store.
  */
 pub opaque type CacheStore[T].
 
-pub (receiver: CacheStore[T]) get(key: JsString): std.core.Option[T | std.js.PromiseLike[T | std.js.Undefined]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CacheStore[T]) get(key: JsString): std.core.Option[T | std.js.PromiseLike[T | std.js.Undefined]].
 
-pub (receiver: CacheStore[T]) set(key: JsString, value: T): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: CacheStore[T]) set(key: JsString, value: T): Unknown.
 
-pub (receiver: CacheStore[T]) delete(key: JsString): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: CacheStore[T]) delete(key: JsString): Unknown.
 
-pub (receiver: CacheStore[T]) delete_prefix(prefix: JsString): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: CacheStore[T]) delete_prefix(prefix: JsString): Unknown.

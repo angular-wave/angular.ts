@@ -1,8 +1,15 @@
+import std.core.{Option, Unit}.
+import std.js.String.{JsString}.
+import std.js.{Promise}.
+import terlan.angular.declarations.types.router.params.interface.{RawParams}.
+import terlan.angular.declarations.types.router.state.interface.{StateOrName, TransitionPromise}.
+import terlan.angular.declarations.types.router.transition.interface.{TransitionOptions}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,13 +18,6 @@
  * @source-interface StateServiceDefault
  */
 module terlan.angular.ng.StateServiceDefault.
-
-import type std.core.{Option, Unit}.
-import type std.js.String.{JsString}.
-import type std.js.{Promise}.
-import type terlan.angular.declarations.types.router.params.interface.{RawParams}.
-import type terlan.angular.declarations.types.router.state.interface.{StateOrName, TransitionPromise}.
-import type terlan.angular.declarations.types.router.transition.interface.{TransitionOptions}.
 
 /**
  * Operations for the declared default type arguments.
@@ -28,65 +28,65 @@ pub type StateServiceDefault =
 /**
  * Untyped overload used when no route map is supplied.
  */
+@compiler.intrinsic
 pub (receiver: StateServiceDefault) go(
     to: StateOrName,
     params: Option[RawParams],
     options: Option[TransitionOptions],
-): TransitionPromise ->
-    native.
+): TransitionPromise.
 
 /**
  * Prefetch lazy declarations and templates without navigating.
  */
+@compiler.intrinsic
 pub (receiver: StateServiceDefault) prefetch(
     state_or_name: StateOrName,
     params: Option[RawParams],
     options: Option[TransitionOptions],
-): Promise[Unit] ->
-    native.
+): Promise[Unit].
 
 /**
  * Untyped overload used when no route map is supplied.
  */
+@compiler.intrinsic
 pub (receiver: StateServiceDefault) href(
     state_or_name: StateOrName,
     params: Option[RawParams],
     options: Option[terlan.angular.declarations.types.router.state.interface.HrefOptions],
-): Option[JsString] ->
-    native.
+): Option[JsString].
 
 /**
  * Untyped overload used when no route map is supplied.
  */
-pub (receiver: StateServiceDefault) go_without_options(to: StateOrName, params: Option[RawParams]): TransitionPromise ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateServiceDefault) go_without_options(to: StateOrName, params: Option[RawParams]): TransitionPromise.
 
 /**
  * Untyped overload used when no route map is supplied.
  */
-pub (receiver: StateServiceDefault) go_without_params_and_options(to: StateOrName): TransitionPromise ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateServiceDefault) go_without_params_and_options(to: StateOrName): TransitionPromise.
 
 /**
  * Prefetch lazy declarations and templates without navigating.
  */
-pub (receiver: StateServiceDefault) prefetch_without_options(state_or_name: StateOrName, params: Option[RawParams]): Promise[Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateServiceDefault) prefetch_without_options(state_or_name: StateOrName, params: Option[RawParams]): Promise[Unit].
 
 /**
  * Prefetch lazy declarations and templates without navigating.
  */
-pub (receiver: StateServiceDefault) prefetch_without_params_and_options(state_or_name: StateOrName): Promise[Unit] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateServiceDefault) prefetch_without_params_and_options(state_or_name: StateOrName): Promise[Unit].
 
 /**
  * Untyped overload used when no route map is supplied.
  */
-pub (receiver: StateServiceDefault) href_without_options(state_or_name: StateOrName, params: Option[RawParams]): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateServiceDefault) href_without_options(state_or_name: StateOrName, params: Option[RawParams]): Option[JsString].
 
 /**
  * Untyped overload used when no route map is supplied.
  */
-pub (receiver: StateServiceDefault) href_without_params_and_options(state_or_name: StateOrName): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateServiceDefault) href_without_params_and_options(state_or_name: StateOrName): Option[JsString].

@@ -1,8 +1,13 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{Array, Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface ParamTypeDefinition
  */
 module terlan.angular.declarations.types.router.params.interface.ParamTypeDefinition.
-
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Unknown}.
 
 /**
  * Describes a built-in [[ParamType]].
@@ -49,8 +49,8 @@ pub opaque type ParamTypeDefinition.
  * - No pattern modifiers like case insensitive
  * - No start-of-string or end-of-string: `/^foo$/`
  */
-pub (receiver: ParamTypeDefinition) pattern(): Option[std.js.RegExp] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamTypeDefinition) pattern(): Option[std.js.RegExp].
 
 /**
  * Disables url-encoding of parameter values
@@ -62,8 +62,8 @@ pub (receiver: ParamTypeDefinition) pattern(): Option[std.js.RegExp] ->
  * The decoding behavior of raw parameters is not defined.
  * See: [[ParamDeclaration.raw]] for details
  */
-pub (receiver: ParamTypeDefinition) raw(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamTypeDefinition) raw(): Option[Bool].
 
 /**
  * Enables/disables inheriting of parameter values (of this type)
@@ -89,8 +89,8 @@ pub (receiver: ParamTypeDefinition) raw(): Option[Bool] ->
  *
  * See also [[TransitionOptions.inherit]] and [[ParamDeclaration.inherit]]
  */
-pub (receiver: ParamTypeDefinition) inherit(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamTypeDefinition) inherit(): Option[Bool].
 
 /**
  * Dynamic flag
@@ -102,8 +102,8 @@ pub (receiver: ParamTypeDefinition) inherit(): Option[Bool] ->
  *
  * Default: `false`
  */
-pub (receiver: ParamTypeDefinition) dynamic(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamTypeDefinition) dynamic(): Option[Bool].
 
 /**
  * Tests if some object type is compatible with this parameter type
@@ -121,8 +121,8 @@ pub (receiver: ParamTypeDefinition) dynamic(): Option[Bool] ->
  *        meta-programming of `ParamType` objects.
  * @returns `true` if the value matches the type, otherwise `false`.
  */
-pub (receiver: ParamTypeDefinition) is(val: Unknown, key: Option[JsString]): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamTypeDefinition) is(val: Unknown, key: Option[JsString]): Bool.
 
 /**
  * Encodes a built-in/native type value to a string that can be embedded in a URL.
@@ -136,8 +136,8 @@ pub (receiver: ParamTypeDefinition) is(val: Unknown, key: Option[JsString]): Boo
  * @param key The name of the parameter in which `val` is stored. Can be used for meta-programming of `ParamType` objects.
  * @returns a string representation of `val` that can be encoded in a URL.
  */
-pub (receiver: ParamTypeDefinition) encode(val: Unknown, key: Option[JsString]): Array[JsString] | JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamTypeDefinition) encode(val: Unknown, key: Option[JsString]): Array[JsString] | JsString.
 
 /**
  * Decodes a parameter value string (from URL string or transition param) to a custom/native value.
@@ -153,8 +153,8 @@ pub (receiver: ParamTypeDefinition) encode(val: Unknown, key: Option[JsString]):
  * @param key The name of the parameter in which `val` is stored. Can be used for meta-programming of `ParamType` objects.
  * @returns a custom representation of the URL parameter value.
  */
-pub (receiver: ParamTypeDefinition) decode(val: JsString, key: Option[JsString]): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamTypeDefinition) decode(val: JsString, key: Option[JsString]): Unknown.
 
 /**
  * Determines whether two decoded values are equivalent.
@@ -168,8 +168,8 @@ pub (receiver: ParamTypeDefinition) decode(val: JsString, key: Option[JsString])
  * @param b A value to compare against.
  * @returns `true` if the values are equivalent/equal, otherwise `false`.
  */
-pub (receiver: ParamTypeDefinition) equals(a: Unknown, b: Unknown): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamTypeDefinition) equals(a: Unknown, b: Unknown): Bool.
 
 /**
  * Tests if some object type is compatible with this parameter type
@@ -187,8 +187,8 @@ pub (receiver: ParamTypeDefinition) equals(a: Unknown, b: Unknown): Bool ->
  *        meta-programming of `ParamType` objects.
  * @returns `true` if the value matches the type, otherwise `false`.
  */
-pub (receiver: ParamTypeDefinition) is_without_key(val: Unknown): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamTypeDefinition) is_without_key(val: Unknown): Bool.
 
 /**
  * Encodes a built-in/native type value to a string that can be embedded in a URL.
@@ -202,8 +202,8 @@ pub (receiver: ParamTypeDefinition) is_without_key(val: Unknown): Bool ->
  * @param key The name of the parameter in which `val` is stored. Can be used for meta-programming of `ParamType` objects.
  * @returns a string representation of `val` that can be encoded in a URL.
  */
-pub (receiver: ParamTypeDefinition) encode_without_key(val: Unknown): Array[JsString] | JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamTypeDefinition) encode_without_key(val: Unknown): Array[JsString] | JsString.
 
 /**
  * Decodes a parameter value string (from URL string or transition param) to a custom/native value.
@@ -219,14 +219,14 @@ pub (receiver: ParamTypeDefinition) encode_without_key(val: Unknown): Array[JsSt
  * @param key The name of the parameter in which `val` is stored. Can be used for meta-programming of `ParamType` objects.
  * @returns a custom representation of the URL parameter value.
  */
-pub (receiver: ParamTypeDefinition) decode_without_key(val: JsString): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamTypeDefinition) decode_without_key(val: JsString): Unknown.
 
-pub (receiver: ParamTypeDefinition) set_raw(value: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamTypeDefinition) set_raw(value: Option[Bool]): Unit.
 
-pub (receiver: ParamTypeDefinition) set_inherit(value: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamTypeDefinition) set_inherit(value: Option[Bool]): Unit.
 
-pub (receiver: ParamTypeDefinition) set_dynamic(value: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ParamTypeDefinition) set_dynamic(value: Option[Bool]): Unit.

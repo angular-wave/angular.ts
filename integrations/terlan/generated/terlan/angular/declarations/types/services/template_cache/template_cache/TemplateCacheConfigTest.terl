@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import terlan.angular.declarations.types.services.template_cache.template_cache.{TemplateCache, TemplateCacheConfig}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface TemplateCacheConfig
  */
 module terlan.angular.declarations.types.services.template_cache.template_cache.TemplateCacheConfigTest.
-
-import type std.core.{Option}.
-import type terlan.angular.declarations.types.services.template_cache.template_cache.{TemplateCache, TemplateCacheConfig}.
 
 pub cache_typechecks(receiver: TemplateCacheConfig): Option[TemplateCache] ->
     receiver.cache().

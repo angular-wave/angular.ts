@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import terlan.angular.ng.{HttpRequestOptions}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface TemplateRequestConfig
  */
 module terlan.angular.declarations.types.services.template_request.template_request.TemplateRequestConfig.
-
-import type std.core.{Option}.
-import type terlan.angular.ng.{HttpRequestOptions}.
 
 /**
  * Declarative configuration accepted by
@@ -25,11 +25,11 @@ pub opaque type TemplateRequestConfig.
  * `$http.get()` options merged into every template request, including Fetch
  * credentials, a numeric timeout, and a native cancellation signal.
  */
-pub (receiver: TemplateRequestConfig) http_options(): Option[HttpRequestOptions] ->
-    native.
+@compiler.intrinsic
+pub (receiver: TemplateRequestConfig) http_options(): Option[HttpRequestOptions].
 
-pub construct(): TemplateRequestConfig ->
-    native.
+@compiler.intrinsic
+pub construct(): TemplateRequestConfig.
 
-pub construct_2(http_options: Option[HttpRequestOptions]): TemplateRequestConfig ->
-    native.
+@compiler.intrinsic
+pub construct_2(http_options: Option[HttpRequestOptions]): TemplateRequestConfig.

@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,15 +16,12 @@
  */
 module terlan.angular.declarations.types.router.params.interface.PartialParamTypeDefinition.
 
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-
 /**
  * Optional fields of the TypeScript ParamTypeDefinition declaration.
  */
 pub opaque type PartialParamTypeDefinition.
 
+@compiler.intrinsic
 pub construct(
     pattern: Option[std.js.RegExp],
     raw: Option[Bool],
@@ -30,5 +31,4 @@ pub construct(
     encode: Option[(Unknown) -> (std.js.Array[JsString] | JsString)],
     decode: Option[(JsString) -> Unknown],
     equals: Option[(Unknown, Unknown) -> Bool],
-): PartialParamTypeDefinition ->
-    native.
+): PartialParamTypeDefinition.

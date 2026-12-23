@@ -1,8 +1,13 @@
+import std.core.{Unit}.
+import std.js.Dom.{HTMLElement}.
+import std.js.{Undefined}.
+import terlan.angular.ng.{Scope, TranscludeFn}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface DirectiveCompileFn
  */
 module terlan.angular.interfaces.DirectiveCompileFn.
-
-import type std.core.{Unit}.
-import type std.js.Dom.{HTMLElement}.
-import type std.js.{Undefined}.
-import type terlan.angular.ng.{Scope, TranscludeFn}.
 
 /**
  * A compile function used to prepare directives before linking.

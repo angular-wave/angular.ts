@@ -1,8 +1,12 @@
+import std.js.String.{JsString}.
+import std.js.{PromiseLike, Undefined, Unknown}.
+import terlan.angular.declarations.types.directive.model.model.{ModelValidationContext}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,23 +16,19 @@
  */
 module terlan.angular.declarations.types.directive.model.model.AsyncModelValidators.
 
-import type std.js.String.{JsString}.
-import type std.js.{PromiseLike, Undefined, Unknown}.
-import type terlan.angular.declarations.types.directive.model.model.{ModelValidationContext}.
-
 /**
  * Rejection marks a validation failure; superseded runs cannot change validity.
  */
 pub type AsyncModelValidators[TModel, TView] =
       std.js.Record[(TModel | Undefined, TView | Undefined, ModelValidationContext) -> PromiseLike[Unknown]].
 
+@compiler.intrinsic
 pub (receiver: AsyncModelValidators[TModel, TView]) get_string_index(
     key: JsString,
-): std.js.Callable.UndefinedOr[(TModel | Undefined, TView | Undefined, ModelValidationContext) -> PromiseLike[Unknown]] ->
-    native.
+): std.js.Callable.UndefinedOr[(TModel | Undefined, TView | Undefined, ModelValidationContext) -> PromiseLike[Unknown]].
 
+@compiler.intrinsic
 pub (receiver: AsyncModelValidators[TModel, TView]) set_string_index(
     key: JsString,
     value: (TModel | Undefined, TView | Undefined, ModelValidationContext) -> PromiseLike[Unknown],
-): std.core.Unit ->
-    native.
+): std.core.Unit.

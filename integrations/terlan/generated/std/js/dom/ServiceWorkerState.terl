@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,23 +17,23 @@ pub opaque type ServiceWorkerState.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: ServiceWorkerState) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerState) as_string(): std.js.String.JsString.
 
-pub activated(): ServiceWorkerState ->
-    native.
+@compiler.intrinsic
+pub activated(): ServiceWorkerState.
 
-pub activating(): ServiceWorkerState ->
-    native.
+@compiler.intrinsic
+pub activating(): ServiceWorkerState.
 
-pub installed(): ServiceWorkerState ->
-    native.
+@compiler.intrinsic
+pub installed(): ServiceWorkerState.
 
-pub installing(): ServiceWorkerState ->
-    native.
+@compiler.intrinsic
+pub installing(): ServiceWorkerState.
 
-pub parsed(): ServiceWorkerState ->
-    native.
+@compiler.intrinsic
+pub parsed(): ServiceWorkerState.
 
-pub redundant(): ServiceWorkerState ->
-    native.
+@compiler.intrinsic
+pub redundant(): ServiceWorkerState.

@@ -5,8 +5,8 @@ import std.core.Option.{Some, None}.
 import std.js.{Null, Undefined}.
 import terlan.angular.ng.InjectorService.
 
-import type probe.recipe.{ProbeImpossibleHttp, ProbeNullish, ProbeNullishHost, ProbeNullishServices, ProbeOnlyNull, ProbeOnlyUndefined}.
-import type terlan.angular.ng.{InjectorService}.
+import probe.recipe.{ProbeImpossibleHttp, ProbeNullish, ProbeNullishHost, ProbeNullishServices, ProbeOnlyNull, ProbeOnlyUndefined}.
+import terlan.angular.ng.{InjectorService}.
 
 pub null_service(injector: InjectorService[ProbeNullishServices]): ProbeOnlyNull ->
     injector.get("probeNullOnly").

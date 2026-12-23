@@ -1,8 +1,13 @@
+import std.core.{Option, Unit}.
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+import terlan.angular.ng.{CookieOptions}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface CookieService
  */
 module terlan.angular.declarations.types.services.cookie.cookie.CookieService.
-
-import type std.core.{Option, Unit}.
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-import type terlan.angular.ng.{CookieOptions}.
 
 /**
  * High-level API for reading, writing, serializing, and removing browser
@@ -30,8 +30,8 @@ pub opaque type CookieService.
  * @returns The decoded cookie value, or `null` when not set.
  * @throws {URIError} – If decodeURIComponent fails.
  */
-pub (receiver: CookieService) get(key: JsString): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CookieService) get(key: JsString): Option[JsString].
 
 /**
  * Retrieves a cookie and deserializes its JSON content.
@@ -41,16 +41,16 @@ pub (receiver: CookieService) get(key: JsString): Option[JsString] ->
  * @returns The parsed value, or `null` when not set.
  * @throws {SyntaxError} if cookie JSON is invalid
  */
-pub (receiver: CookieService) get_object(key: JsString): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: CookieService) get_object(key: JsString): Unknown.
 
 /**
  * Returns an object containing all raw cookies.
  *
  * @throws {URIError} – If decodeURIComponent fails
  */
-pub (receiver: CookieService) get_all(): std.js.Record[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CookieService) get_all(): std.js.Record[JsString].
 
 /**
  * Sets a raw cookie value.
@@ -60,8 +60,8 @@ pub (receiver: CookieService) get_all(): std.js.Record[JsString] ->
  * @param options - Cookie attributes for this write.
  * @throws {URIError} if key or value cannot be encoded
  */
-pub (receiver: CookieService) put(key: JsString, value: JsString, options: Option[CookieOptions]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CookieService) put(key: JsString, value: JsString, options: Option[CookieOptions]): Unit.
 
 /**
  * Serializes an object as JSON and stores it as a cookie.
@@ -71,8 +71,8 @@ pub (receiver: CookieService) put(key: JsString, value: JsString, options: Optio
  * @param options - Cookie attributes for this write.
  * @throws {TypeError} if Object cannot be converted to JSON
  */
-pub (receiver: CookieService) put_object(key: JsString, value: Unknown, options: Option[CookieOptions]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CookieService) put_object(key: JsString, value: Unknown, options: Option[CookieOptions]): Unit.
 
 /**
  * Removes a cookie by setting an expired date.
@@ -80,8 +80,8 @@ pub (receiver: CookieService) put_object(key: JsString, value: Unknown, options:
  * @param key - Cookie name to remove.
  * @param options - Cookie attributes that must match the existing cookie.
  */
-pub (receiver: CookieService) remove(key: JsString, options: Option[CookieOptions]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CookieService) remove(key: JsString, options: Option[CookieOptions]): Unit.
 
 /**
  * Sets a raw cookie value.
@@ -91,8 +91,8 @@ pub (receiver: CookieService) remove(key: JsString, options: Option[CookieOption
  * @param options - Cookie attributes for this write.
  * @throws {URIError} if key or value cannot be encoded
  */
-pub (receiver: CookieService) put_without_options(key: JsString, value: JsString): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CookieService) put_without_options(key: JsString, value: JsString): Unit.
 
 /**
  * Serializes an object as JSON and stores it as a cookie.
@@ -102,8 +102,8 @@ pub (receiver: CookieService) put_without_options(key: JsString, value: JsString
  * @param options - Cookie attributes for this write.
  * @throws {TypeError} if Object cannot be converted to JSON
  */
-pub (receiver: CookieService) put_object_without_options(key: JsString, value: Unknown): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CookieService) put_object_without_options(key: JsString, value: Unknown): Unit.
 
 /**
  * Removes a cookie by setting an expired date.
@@ -111,5 +111,5 @@ pub (receiver: CookieService) put_object_without_options(key: JsString, value: U
  * @param key - Cookie name to remove.
  * @param options - Cookie attributes that must match the existing cookie.
  */
-pub (receiver: CookieService) remove_without_options(key: JsString): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CookieService) remove_without_options(key: JsString): Unit.

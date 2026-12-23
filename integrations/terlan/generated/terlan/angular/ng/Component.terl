@@ -1,8 +1,14 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, NeverArguments, UndefinedOr, VariadicFunction}.
+import std.js.String.{JsString}.
+import std.js.{Record}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,27 +18,21 @@
  */
 module terlan.angular.ng.Component.
 
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, NeverArguments, UndefinedOr, VariadicFunction}.
-import type std.js.String.{JsString}.
-import type std.js.{Record}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
-
 pub type Component[TControllerInstance, TScopeInstance, TElement] =
       terlan.angular.interfaces.Component[TControllerInstance, TScopeInstance, TElement].
 
 /**
  * Controller constructor or factory. Its instance type supplies binding names and view context.
  */
-pub (receiver: Component[TControllerInstance, TScopeInstance, TElement]) controller(): Option[std.js.Callable.VariadicConstructorOf[AnyArguments, TControllerInstance] | VariadicFunction[AnyArguments, UndefinedOr[TControllerInstance]] | JsString | AnnotatedFactory[VariadicFunction[AnyArguments, TControllerInstance] | VariadicFunction[AnyArguments, UndefinedOr[TControllerInstance]]] | terlan.angular.tuples.RestTail[JsString, terlan.angular.interfaces.ControllerConstructor[TControllerInstance]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Component[TControllerInstance, TScopeInstance, TElement]) controller(): Option[std.js.Callable.VariadicConstructorOf[AnyArguments, TControllerInstance] | VariadicFunction[AnyArguments, UndefinedOr[TControllerInstance]] | JsString | AnnotatedFactory[VariadicFunction[AnyArguments, TControllerInstance] | VariadicFunction[AnyArguments, UndefinedOr[TControllerInstance]]] | terlan.angular.tuples.RestTail[JsString, terlan.angular.interfaces.ControllerConstructor[TControllerInstance]]].
 
 /**
  * An identifier name for a reference to the controller. If present, the controller will be published to its scope under
  * the specified name. If not present, this will default to '$ctrl'.
  */
-pub (receiver: Component[TControllerInstance, TScopeInstance, TElement]) controller_as(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Component[TControllerInstance, TScopeInstance, TElement]) controller_as(): Option[JsString].
 
 /**
  * html template as a string or a function that returns an html template as a string which should be used as the
@@ -41,8 +41,8 @@ pub (receiver: Component[TControllerInstance, TScopeInstance, TElement]) control
  * $element - Current element
  * Use the array form to define dependencies.
  */
-pub (receiver: Component[TControllerInstance, TScopeInstance, TElement]) template_(): Option[VariadicFunction[NeverArguments, JsString] | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, JsString]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Component[TControllerInstance, TScopeInstance, TElement]) template_(): Option[VariadicFunction[NeverArguments, JsString] | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, JsString]]].
 
 /**
  * Path or function that returns a path to an html template that should be used as the contents of this component.
@@ -50,16 +50,16 @@ pub (receiver: Component[TControllerInstance, TScopeInstance, TElement]) templat
  * $element - Current element
  * Use the array form to define dependencies.
  */
-pub (receiver: Component[TControllerInstance, TScopeInstance, TElement]) template_url(): Option[VariadicFunction[NeverArguments, JsString] | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, JsString]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Component[TControllerInstance, TScopeInstance, TElement]) template_url(): Option[VariadicFunction[NeverArguments, JsString] | JsString | AnnotatedFactory[VariadicFunction[NeverArguments, JsString]]].
 
 /**
  * Programmatic real-DOM view factory. It runs during linking after controller
  * bindings and `onInit`, and is mutually exclusive with template, templateUrl,
  * and replace.
  */
-pub (receiver: Component[TControllerInstance, TScopeInstance, TElement]) view(): Option[((terlan.angular.interfaces.ProgrammaticViewContext[TControllerInstance, std.js.Undefined, TScopeInstance, TElement]) -> terlan.angular.interfaces.ProgrammaticViewChild)] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Component[TControllerInstance, TScopeInstance, TElement]) view(): Option[((terlan.angular.interfaces.ProgrammaticViewContext[TControllerInstance, std.js.Undefined, TScopeInstance, TElement]) -> terlan.angular.interfaces.ProgrammaticViewChild)].
 
 /**
  * Bind DOM attributes to controller properties. Known controller types restrict
@@ -67,20 +67,20 @@ pub (receiver: Component[TControllerInstance, TScopeInstance, TElement]) view():
  * `NgModule.component()` also checks literal `&` bindings against callable
  * properties. Existing binding modes, aliases, and optional markers are preserved.
  */
-pub (receiver: Component[TControllerInstance, TScopeInstance, TElement]) bindings(): Option[terlan.angular.interfaces.ControllerBindings[TControllerInstance]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Component[TControllerInstance, TScopeInstance, TElement]) bindings(): Option[terlan.angular.interfaces.ControllerBindings[TControllerInstance]].
 
 /**
  * Replaces the generated component host element with the component template.
  */
-pub (receiver: Component[TControllerInstance, TScopeInstance, TElement]) replace(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Component[TControllerInstance, TScopeInstance, TElement]) replace(): Option[Bool].
 
 /**
  * Whether transclusion is enabled. Disabled by default.
  */
-pub (receiver: Component[TControllerInstance, TScopeInstance, TElement]) transclude(): Option[Bool | Record[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Component[TControllerInstance, TScopeInstance, TElement]) transclude(): Option[Bool | Record[JsString]].
 
 /**
  * Requires the controllers of other directives and binds them to this component's controller.
@@ -88,5 +88,5 @@ pub (receiver: Component[TControllerInstance, TScopeInstance, TElement]) transcl
  * Note that the required controllers will not be available during the instantiation of the controller,
  * but they are guaranteed to be available just before the onInit method is executed!
  */
-pub (receiver: Component[TControllerInstance, TScopeInstance, TElement]) require(): Option[Record[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Component[TControllerInstance, TScopeInstance, TElement]) require(): Option[Record[JsString]].

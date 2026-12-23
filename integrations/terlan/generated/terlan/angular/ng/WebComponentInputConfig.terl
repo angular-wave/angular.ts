@@ -1,8 +1,14 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+import terlan.angular.declarations.types.services.web_component.web_component.{WebComponentInputType}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,55 +18,49 @@
  */
 module terlan.angular.ng.WebComponentInputConfig.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-import type terlan.angular.declarations.types.services.web_component.web_component.{WebComponentInputType}.
-
 pub type WebComponentInputConfig =
       terlan.angular.declarations.types.services.web_component.web_component.WebComponentInputConfig.
 
 /**
  * Attribute name. Defaults to the kebab-case property name.
  */
-pub (receiver: WebComponentInputConfig) attribute(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebComponentInputConfig) attribute(): Option[JsString].
 
 /**
  * Attribute/property coercion function. Defaults to `String`.
  */
-pub (receiver: WebComponentInputConfig) type_(): Option[WebComponentInputType] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebComponentInputConfig) type_(): Option[WebComponentInputType].
 
 /**
  * Reflect property writes back to the DOM attribute.
  */
-pub (receiver: WebComponentInputConfig) reflect(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebComponentInputConfig) reflect(): Option[Bool].
 
 /**
  * Initial value used when no attribute or property was provided.
  */
-pub (receiver: WebComponentInputConfig) default(): Option[Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebComponentInputConfig) default(): Option[Unknown].
 
-pub construct(attribute: Option[JsString], reflect: Option[Bool]): WebComponentInputConfig ->
-    native.
+@compiler.intrinsic
+pub construct(attribute: Option[JsString], reflect: Option[Bool]): WebComponentInputConfig.
 
+@compiler.intrinsic
 pub construct_2(
     attribute: Option[JsString],
     type_: Option[WebComponentInputType],
     reflect: Option[Bool],
     default: Option[Unknown],
-): WebComponentInputConfig ->
-    native.
+): WebComponentInputConfig.
 
-pub (receiver: WebComponentInputConfig) set_attribute(value: Option[JsString]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebComponentInputConfig) set_attribute(value: Option[JsString]): Unit.
 
-pub (receiver: WebComponentInputConfig) set_type_(value: Option[WebComponentInputType]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebComponentInputConfig) set_type_(value: Option[WebComponentInputType]): Unit.
 
-pub (receiver: WebComponentInputConfig) set_reflect(value: Option[Bool]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebComponentInputConfig) set_reflect(value: Option[Bool]): Unit.

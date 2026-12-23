@@ -1,8 +1,15 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, NeverArguments, UndefinedOr, VariadicFunction}.
+import std.js.String.{JsString}.
+import std.js.{Record}.
+import terlan.angular.declarations.types.index.ComponentDefinition.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,13 +18,6 @@
  * @source-interface ComponentDefinition
  */
 module terlan.angular.declarations.types.index.ComponentDefinitionTest.
-
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, NeverArguments, UndefinedOr, VariadicFunction}.
-import type std.js.String.{JsString}.
-import type std.js.{Record}.
-import type terlan.angular.declarations.types.index.ComponentDefinition.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
 
 pub controller_typechecks[TController, TScope, TElement](
     receiver: ComponentDefinition[TController, TScope, TElement],

@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import std.js.Callable.{UnknownArguments, VariadicCallable}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,13 +15,10 @@
  */
 module terlan.angular.declarations.types.core.compile.compile.ContextualDirectivePrePost.
 
-import type std.core.{Option}.
-import type std.js.Callable.{UnknownArguments, VariadicCallable}.
-
 pub opaque type ContextualDirectivePrePost[TPreLinkCtx, TPostLinkCtx].
 
-pub (receiver: ContextualDirectivePrePost[TPreLinkCtx, TPostLinkCtx]) pre(): Option[VariadicCallable[UnknownArguments]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ContextualDirectivePrePost[TPreLinkCtx, TPostLinkCtx]) pre(): Option[VariadicCallable[UnknownArguments]].
 
-pub (receiver: ContextualDirectivePrePost[TPreLinkCtx, TPostLinkCtx]) post(): Option[VariadicCallable[UnknownArguments]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ContextualDirectivePrePost[TPreLinkCtx, TPostLinkCtx]) post(): Option[VariadicCallable[UnknownArguments]].

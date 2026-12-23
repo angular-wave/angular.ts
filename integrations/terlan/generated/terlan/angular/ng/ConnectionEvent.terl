@@ -1,8 +1,10 @@
+import std.js.{Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,19 +14,17 @@
  */
 module terlan.angular.ng.ConnectionEvent.
 
-import type std.js.{Unknown}.
-
 pub type ConnectionEvent =
       terlan.angular.declarations.types.services.connection.connection_manager.ConnectionEvent[Unknown].
 
-pub (receiver: ConnectionEvent) type_(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: ConnectionEvent) type_(): std.js.String.JsString.
 
-pub (receiver: ConnectionEvent) data(): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: ConnectionEvent) data(): Unknown.
 
-pub (receiver: ConnectionEvent) raw_data(): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: ConnectionEvent) raw_data(): Unknown.
 
-pub (receiver: ConnectionEvent) event(): std.js.Dom.Event | std.js.Dom.MessageEvent ->
-    native.
+@compiler.intrinsic
+pub (receiver: ConnectionEvent) event(): std.js.Dom.Event | std.js.Dom.MessageEvent.

@@ -3,9 +3,9 @@ module probe.InlineWorkflow.
 import std.js.Intersection.
 import terlan.angular.Exports.
 import terlan.angular.ng.{InjectorService, Workflow, WorkflowService}.
-import type std.js.Object.{Object as JsObject}.
-import type std.js.Promise.{Promise}.
-import type terlan.angular.ng.{InjectorService, WorkflowResult}.
+import std.js.Object.{Object as JsObject}.
+import std.js.Promise.{Promise}.
+import terlan.angular.ng.{InjectorService, WorkflowResult}.
 
 pub run_inline(injector: InjectorService[JsObject], input: String): {String, Bool, Promise[WorkflowResult[String]]} ->
     let workflow = injector.get_workflow().call({

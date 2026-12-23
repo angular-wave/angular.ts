@@ -1,8 +1,10 @@
+import terlan.angular.literals.Number16.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface number.literal
  */
 module terlan.angular.literals.Number16Test.
-
-import type terlan.angular.literals.Number16.
 
 pub as_number_typechecks(receiver: Number16): std.js.Number.JsNumber ->
     receiver.as_number().

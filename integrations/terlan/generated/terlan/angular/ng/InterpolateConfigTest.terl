@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import terlan.angular.ng.InterpolateConfig.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface InterpolateConfig
  */
 module terlan.angular.ng.InterpolateConfigTest.
-
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type terlan.angular.ng.InterpolateConfig.
 
 pub start_symbol_typechecks(receiver: InterpolateConfig): Option[JsString] ->
     receiver.start_symbol().

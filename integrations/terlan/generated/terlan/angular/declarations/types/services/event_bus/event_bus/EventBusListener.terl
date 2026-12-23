@@ -1,8 +1,11 @@
+import std.js.{Array, Unknown}.
+import terlan.angular.callbacks.{ReceiverFunctionWithArguments}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,9 +15,6 @@
  */
 module terlan.angular.declarations.types.services.event_bus.event_bus.EventBusListener.
 
-import type std.js.{Array, Unknown}.
-import type terlan.angular.callbacks.{ReceiverFunctionWithArguments}.
-
 /**
  * Callback signature used by {@link EventBus} subscriptions.
  *
@@ -23,10 +23,10 @@ import type terlan.angular.callbacks.{ReceiverFunctionWithArguments}.
  */
 pub type EventBusListener[TContext] = ReceiverFunctionWithArguments[TContext, Unknown, Unknown].
 
+@compiler.intrinsic
 pub from_function[TContext](
     callback: (TContext, Array[Unknown]) -> Unknown,
-): ReceiverFunctionWithArguments[TContext, Unknown, Unknown] ->
-    native.
+): ReceiverFunctionWithArguments[TContext, Unknown, Unknown].
 
-pub (receiver: EventBusListener[TContext]) call_with_receiver(this_value: TContext, arguments: Array[Unknown]): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: EventBusListener[TContext]) call_with_receiver(this_value: TContext, arguments: Array[Unknown]): Unknown.

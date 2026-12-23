@@ -1,8 +1,13 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import terlan.angular.records.{LocationConfigHtml5Mode}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,11 +17,6 @@
  */
 module terlan.angular.declarations.types.services.location.location.LocationConfig.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type terlan.angular.records.{LocationConfigHtml5Mode}.
-
 /**
  * Declarative configuration accepted by `NgModule.config({ $location: ... })`.
  */
@@ -25,20 +25,20 @@ pub opaque type LocationConfig.
 /**
  * Enable/disable HTML5 mode or override individual HTML5 mode fields.
  */
-pub (receiver: LocationConfig) html5_mode(): Option[Bool | LocationConfigHtml5Mode] ->
-    native.
+@compiler.intrinsic
+pub (receiver: LocationConfig) html5_mode(): Option[Bool | LocationConfigHtml5Mode].
 
 /**
  * Prefix used for hashbang-style URLs.
  */
-pub (receiver: LocationConfig) hash_prefix(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: LocationConfig) hash_prefix(): Option[JsString].
 
-pub construct(html5_mode: Option[Bool], hash_prefix: Option[JsString]): LocationConfig ->
-    native.
+@compiler.intrinsic
+pub construct(html5_mode: Option[Bool], hash_prefix: Option[JsString]): LocationConfig.
 
-pub (receiver: LocationConfig) set_html5_mode(value: Option[Bool | LocationConfigHtml5Mode]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: LocationConfig) set_html5_mode(value: Option[Bool | LocationConfigHtml5Mode]): Unit.
 
-pub (receiver: LocationConfig) set_hash_prefix(value: Option[JsString]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: LocationConfig) set_hash_prefix(value: Option[JsString]): Unit.

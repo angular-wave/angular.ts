@@ -5,7 +5,7 @@ import std.js.Number.
 import terlan.angular.literals.CurrencyFilterOptionsCurrencyDisplay.
 import terlan.angular.ng.CurrencyFilterOptions.
 
-import type terlan.angular.ng.CurrencyFilterOptions.{CurrencyFilterOptions}.
+import terlan.angular.ng.CurrencyFilterOptions.{CurrencyFilterOptions}.
 
 pub currency_options(currency: String): CurrencyFilterOptions ->
     let digits = Number.from_float(2.0);

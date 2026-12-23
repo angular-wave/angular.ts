@@ -1,8 +1,14 @@
+import std.core.{Option}.
+import std.js.Dom.{Document}.
+import std.js.{Null}.
+import terlan.angular.declarations.types.services.html_canvas.html_canvas.{HtmlCanvasRuntimeSupport}.
+import terlan.angular.{Window}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,32 +18,26 @@
  */
 module terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasRuntimeSupportOptions.
 
-import type std.core.{Option}.
-import type std.js.Dom.{Document}.
-import type std.js.{Null}.
-import type terlan.angular.declarations.types.services.html_canvas.html_canvas.{HtmlCanvasRuntimeSupport}.
-import type terlan.angular.{Window}.
-
 pub opaque type HtmlCanvasRuntimeSupportOptions.
 
-pub (receiver: HtmlCanvasRuntimeSupportOptions) document(): Option[Document] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRuntimeSupportOptions) document(): Option[Document].
 
-pub (receiver: HtmlCanvasRuntimeSupportOptions) window(): Option[Window] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRuntimeSupportOptions) window(): Option[Window].
 
-pub (receiver: HtmlCanvasRuntimeSupportOptions) support(): Option[HtmlCanvasRuntimeSupport] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRuntimeSupportOptions) support(): Option[HtmlCanvasRuntimeSupport].
 
-pub construct(): HtmlCanvasRuntimeSupportOptions ->
-    native.
+@compiler.intrinsic
+pub construct(): HtmlCanvasRuntimeSupportOptions.
 
+@compiler.intrinsic
 pub construct_2(
     document: Option[Document | Null],
     window: Option[Null | Window],
     support: Option[HtmlCanvasRuntimeSupport],
-): HtmlCanvasRuntimeSupportOptions ->
-    native.
+): HtmlCanvasRuntimeSupportOptions.
 
-pub (receiver: HtmlCanvasRuntimeSupportOptions) set_support(value: Option[HtmlCanvasRuntimeSupport]): std.core.Unit.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRuntimeSupportOptions) set_support(value: Option[HtmlCanvasRuntimeSupport]): std.core.Unit.Unit.

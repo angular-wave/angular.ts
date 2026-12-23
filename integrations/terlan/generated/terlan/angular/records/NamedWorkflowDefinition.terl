@@ -1,8 +1,15 @@
+import std.core.{Option}.
+import std.js.Callable.{NeverArguments, VariadicCallable}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{Object, Record}.
+import terlan.angular.records.{NamedWorkflowDefinitionCommands}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,36 +19,30 @@
  */
 module terlan.angular.records.NamedWorkflowDefinition.
 
-import type std.core.{Option}.
-import type std.js.Callable.{NeverArguments, VariadicCallable}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{Object, Record}.
-import type terlan.angular.records.{NamedWorkflowDefinitionCommands}.
-
 pub opaque type NamedWorkflowDefinition.
 
-pub (receiver: NamedWorkflowDefinition) id(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NamedWorkflowDefinition) id(): Option[JsString].
 
-pub (receiver: NamedWorkflowDefinition) initial(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: NamedWorkflowDefinition) initial(): JsString.
 
-pub (receiver: NamedWorkflowDefinition) data(): Option[Object] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NamedWorkflowDefinition) data(): Option[Object].
 
-pub (receiver: NamedWorkflowDefinition) commands(): Record[NamedWorkflowDefinitionCommands] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NamedWorkflowDefinition) commands(): Record[NamedWorkflowDefinitionCommands].
 
-pub (receiver: NamedWorkflowDefinition) diagnostic_limit(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NamedWorkflowDefinition) diagnostic_limit(): Option[JsNumber].
 
-pub (receiver: NamedWorkflowDefinition) history_limit(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NamedWorkflowDefinition) history_limit(): Option[JsNumber].
 
-pub (receiver: NamedWorkflowDefinition) migrate_snapshot(): Option[VariadicCallable[NeverArguments]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NamedWorkflowDefinition) migrate_snapshot(): Option[VariadicCallable[NeverArguments]].
 
+@compiler.intrinsic
 pub construct(
     id: Option[JsString],
     initial: JsString,
@@ -50,5 +51,4 @@ pub construct(
     diagnostic_limit: Option[JsNumber],
     history_limit: Option[JsNumber],
     migrate_snapshot: Option[VariadicCallable[NeverArguments]],
-): NamedWorkflowDefinition ->
-    native.
+): NamedWorkflowDefinition.

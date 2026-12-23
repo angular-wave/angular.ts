@@ -1,8 +1,14 @@
+import std.core.{Option, Unit}.
+import std.js.Record.{StringKeyed}.
+import std.js.{Promise}.
+import terlan.angular.declarations.types.core.app_context.app_context.{ModelSyncTarget}.
+import terlan.angular.declarations.types.services.worker.worker.{WorkerError}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,92 +18,86 @@
  */
 module terlan.angular.ng.WorkerHandle.
 
-import type std.core.{Option, Unit}.
-import type std.js.Record.{StringKeyed}.
-import type std.js.{Promise}.
-import type terlan.angular.declarations.types.core.app_context.app_context.{ModelSyncTarget}.
-import type terlan.angular.declarations.types.services.worker.worker.{WorkerError}.
-
 pub type WorkerHandle[TSend, TReceive] =
       terlan.angular.declarations.types.services.worker.worker.WorkerHandle[TSend, TReceive].
 
 /**
  * Current managed lifecycle state.
  */
-pub (receiver: WorkerHandle[TSend, TReceive]) status(): terlan.angular.declarations.types.services.worker.worker.WorkerStatus ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerHandle[TSend, TReceive]) status(): terlan.angular.declarations.types.services.worker.worker.WorkerStatus.
 
 /**
  * Latest managed failure, retained across worker replacement.
  */
-pub (receiver: WorkerHandle[TSend, TReceive]) error(): Option[WorkerError] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerHandle[TSend, TReceive]) error(): Option[WorkerError].
 
 /**
  * Number of explicit or automatic worker restarts.
  */
-pub (receiver: WorkerHandle[TSend, TReceive]) restart_count(): std.js.Number.JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerHandle[TSend, TReceive]) restart_count(): std.js.Number.JsNumber.
 
 /**
  * Send a typed message and optional transferable ownership list.
  */
-pub (receiver: WorkerHandle[TSend, TReceive]) post(message: TSend, transfer: Option[std.js.ReadonlyArray[std.js.Dom.Transferable]]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerHandle[TSend, TReceive]) post(message: TSend, transfer: Option[std.js.ReadonlyArray[std.js.Dom.Transferable]]): Unit.
 
 /**
  * Send a correlated request using the AngularTS worker envelope.
  */
+@compiler.intrinsic
 pub (receiver: WorkerHandle[TSend, TReceive]) request(
     message: TSend,
     options: Option[terlan.angular.declarations.types.services.worker.worker.WorkerRequestOptions],
-): Promise[TReceive] ->
-    native.
+): Promise[TReceive].
 
 /**
  * Adapt this handle to the standard model synchronization contract.
  */
-pub (receiver: WorkerHandle[TSend, TReceive]) model[T](channel: Option[std.js.String.JsString])[StringKeyed[T]]: ModelSyncTarget[T] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerHandle[TSend, TReceive]) model[T: StringKeyed[T]](channel: Option[std.js.String.JsString]): ModelSyncTarget[T].
 
 /**
  * Subscribe to decoded worker messages.
  */
-pub (receiver: WorkerHandle[TSend, TReceive]) on_message(listener: (TReceive, std.js.Dom.MessageEvent[std.js.Unknown]) -> Unit): (() -> Unit) ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerHandle[TSend, TReceive]) on_message(listener: (TReceive, std.js.Dom.MessageEvent[std.js.Unknown]) -> Unit): (() -> Unit).
 
 /**
  * Subscribe to runtime, message, decoding, and request failures.
  */
-pub (receiver: WorkerHandle[TSend, TReceive]) on_error(listener: (WorkerError) -> Unit): (() -> Unit) ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerHandle[TSend, TReceive]) on_error(listener: (WorkerError) -> Unit): (() -> Unit).
 
 /**
  * Permanently terminate this managed connection.
  */
-pub (receiver: WorkerHandle[TSend, TReceive]) terminate(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerHandle[TSend, TReceive]) terminate(): Unit.
 
 /**
  * Replace the native worker unless this connection was terminated.
  */
-pub (receiver: WorkerHandle[TSend, TReceive]) restart(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerHandle[TSend, TReceive]) restart(): Unit.
 
 /**
  * Send a typed message and optional transferable ownership list.
  */
-pub (receiver: WorkerHandle[TSend, TReceive]) post_without_transfer(message: TSend): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerHandle[TSend, TReceive]) post_without_transfer(message: TSend): Unit.
 
 /**
  * Send a correlated request using the AngularTS worker envelope.
  */
-pub (receiver: WorkerHandle[TSend, TReceive]) request_without_options(message: TSend): Promise[TReceive] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerHandle[TSend, TReceive]) request_without_options(message: TSend): Promise[TReceive].
 
 /**
  * Adapt this handle to the standard model synchronization contract.
  */
-pub (receiver: WorkerHandle[TSend, TReceive]) model_without_channel[T]()[StringKeyed[T]]: ModelSyncTarget[T] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerHandle[TSend, TReceive]) model_without_channel[T: StringKeyed[T]](): ModelSyncTarget[T].

@@ -1,8 +1,10 @@
+import terlan.angular.interfaces.{ProgrammaticViewChild}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,15 +14,13 @@
  */
 module terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag.
 
-import type terlan.angular.interfaces.{ProgrammaticViewChild}.
-
 /**
  * Factory that creates one real DOM element without parsing HTML.
  */
 pub opaque type ProgrammaticViewTag[TElement].
 
+@compiler.intrinsic
 pub (receiver: ProgrammaticViewTag[TElement]) call(
     first: std.core.Option[terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[TElement] | terlan.angular.declarations.types.core.compile.programmatic_view.PropertyGroup | ProgrammaticViewChild],
     children: std.js.ReadonlyArray[ProgrammaticViewChild],
-): TElement ->
-    native.
+): TElement.

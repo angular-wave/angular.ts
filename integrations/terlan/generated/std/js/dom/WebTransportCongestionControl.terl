@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,14 +17,14 @@ pub opaque type WebTransportCongestionControl.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: WebTransportCongestionControl) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebTransportCongestionControl) as_string(): std.js.String.JsString.
 
-pub default(): WebTransportCongestionControl ->
-    native.
+@compiler.intrinsic
+pub default(): WebTransportCongestionControl.
 
-pub low_latency(): WebTransportCongestionControl ->
-    native.
+@compiler.intrinsic
+pub low_latency(): WebTransportCongestionControl.
 
-pub throughput(): WebTransportCongestionControl ->
-    native.
+@compiler.intrinsic
+pub throughput(): WebTransportCongestionControl.

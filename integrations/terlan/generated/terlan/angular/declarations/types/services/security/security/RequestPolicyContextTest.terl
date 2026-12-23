@@ -1,8 +1,16 @@
+import std.core.{Option}.
+import std.js.Dom.{RequestCredentials}.
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+import terlan.angular.declarations.types.services.security.security.RequestPolicyContext.
+import terlan.angular.literals.{RequestPolicyContextOperation, RequestPolicyContextTransport}.
+import terlan.angular.records.{ReadonlyDictionary}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,14 +19,6 @@
  * @source-interface RequestPolicyContext
  */
 module terlan.angular.declarations.types.services.security.security.RequestPolicyContextTest.
-
-import type std.core.{Option}.
-import type std.js.Dom.{RequestCredentials}.
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-import type terlan.angular.declarations.types.services.security.security.RequestPolicyContext.
-import type terlan.angular.literals.{RequestPolicyContextOperation, RequestPolicyContextTransport}.
-import type terlan.angular.records.{ReadonlyDictionary}.
 
 pub transport_typechecks(receiver: RequestPolicyContext): RequestPolicyContextTransport ->
     receiver.transport().

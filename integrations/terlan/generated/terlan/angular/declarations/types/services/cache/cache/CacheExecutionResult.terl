@@ -1,8 +1,11 @@
+import std.core.Unit.{Unit}.
+import terlan.angular.literals.{CacheExecutionResultSource}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,25 +15,22 @@
  */
 module terlan.angular.declarations.types.services.cache.cache.CacheExecutionResult.
 
-import type std.core.Unit.{Unit}.
-import type terlan.angular.literals.{CacheExecutionResultSource}.
-
 pub opaque type CacheExecutionResult[T].
 
-pub (receiver: CacheExecutionResult[T]) value(): T ->
-    native.
+@compiler.intrinsic
+pub (receiver: CacheExecutionResult[T]) value(): T.
 
-pub (receiver: CacheExecutionResult[T]) source(): CacheExecutionResultSource ->
-    native.
+@compiler.intrinsic
+pub (receiver: CacheExecutionResult[T]) source(): CacheExecutionResultSource.
 
-pub (receiver: CacheExecutionResult[T]) stale(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: CacheExecutionResult[T]) stale(): Bool.
 
-pub (receiver: CacheExecutionResult[T]) set_value(value: T): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CacheExecutionResult[T]) set_value(value: T): Unit.
 
-pub (receiver: CacheExecutionResult[T]) set_source(value: CacheExecutionResultSource): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CacheExecutionResult[T]) set_source(value: CacheExecutionResultSource): Unit.
 
-pub (receiver: CacheExecutionResult[T]) set_stale(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CacheExecutionResult[T]) set_stale(value: Bool): Unit.

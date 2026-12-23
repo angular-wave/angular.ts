@@ -1,8 +1,14 @@
+import std.core.{Option, Unit}.
+import std.js.Record.{StringKeyed}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.core.app_context.app_context.{AppContext, AppRootRecord, Model, ModelStateFactory, RootHook}.
+import terlan.angular.ng.{Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,12 +17,6 @@
  * @source-interface AppContext
  */
 module terlan.angular.declarations.types.core.app_context.app_context.AppContextTest.
-
-import type std.core.{Option, Unit}.
-import type std.js.Record.{StringKeyed}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.core.app_context.app_context.{AppContext, AppRootRecord, Model, ModelStateFactory, RootHook}.
-import type terlan.angular.ng.{Scope}.
 
 pub model_scheduler_typechecks(
     receiver: AppContext,
@@ -65,25 +65,25 @@ pub attach_root_typechecks(
 ): AppRootRecord ->
     receiver.attach_root(root_or_scope, options).
 
-pub register_model_typechecks[T](
+pub register_model_typechecks[T: StringKeyed[T]](
     receiver: AppContext,
     name: JsString,
     factory: ModelStateFactory[T],
     options: Option[terlan.angular.declarations.types.core.app_context.app_context.AppModelRegisterOptions],
-)[StringKeyed[T]]: Model[T] ->
+): Model[T] ->
     receiver.register_model(name, factory, options).
 
-pub get_model_typechecks[T](receiver: AppContext, name: JsString)[StringKeyed[T]]: Option[Model[T]] ->
+pub get_model_typechecks[T: StringKeyed[T]](receiver: AppContext, name: JsString): Option[Model[T]] ->
     terlan.angular.declarations.types.core.app_context.app_context.AppContext.get_model[T](
         receiver,
         name,
     ).
 
-pub create_reactive_typechecks[T](
+pub create_reactive_typechecks[T: StringKeyed[T]](
     receiver: AppContext,
     target_: T,
     options: Option[{injector: Option[terlan.angular.ng.InjectorService[std.js.Object]], name: Option[JsString]}],
-)[StringKeyed[T]]: Model[T] ->
+): Model[T] ->
     receiver.create_reactive(target_, options).
 
 pub get_root_by_element_typechecks(
@@ -113,15 +113,15 @@ pub on_root_attach_typechecks(receiver: AppContext, callback: RootHook): (() -> 
 pub on_root_destroy_typechecks(receiver: AppContext, callback: RootHook): (() -> Unit) ->
     receiver.on_root_destroy(callback).
 
-pub register_model_without_options_typechecks[T](
+pub register_model_without_options_typechecks[T: StringKeyed[T]](
     receiver: AppContext,
     name: JsString,
     factory: ModelStateFactory[T],
-)[StringKeyed[T]]: Model[T] ->
+): Model[T] ->
     receiver.register_model_without_options(name, factory).
 
-pub create_reactive_without_options_typechecks[T](
+pub create_reactive_without_options_typechecks[T: StringKeyed[T]](
     receiver: AppContext,
     target_: T,
-)[StringKeyed[T]]: Model[T] ->
+): Model[T] ->
     receiver.create_reactive_without_options(target_).

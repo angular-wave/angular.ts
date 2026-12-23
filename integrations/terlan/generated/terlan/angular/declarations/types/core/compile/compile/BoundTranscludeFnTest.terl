@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import terlan.angular.declarations.types.core.compile.compile.BoundTranscludeFn.
+import terlan.angular.declarations.types.core.scope.scope.{Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface BoundTranscludeFn
  */
 module terlan.angular.declarations.types.core.compile.compile.BoundTranscludeFnTest.
-
-import type std.core.{Option}.
-import type terlan.angular.declarations.types.core.compile.compile.BoundTranscludeFn.
-import type terlan.angular.declarations.types.core.scope.scope.{Scope}.
 
 pub call_typechecks(
     receiver: BoundTranscludeFn,

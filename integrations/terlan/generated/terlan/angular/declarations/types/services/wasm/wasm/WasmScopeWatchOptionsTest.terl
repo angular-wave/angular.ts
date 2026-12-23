@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import terlan.angular.declarations.types.services.wasm.wasm.WasmScopeWatchOptions.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface WasmScopeWatchOptions
  */
 module terlan.angular.declarations.types.services.wasm.wasm.WasmScopeWatchOptionsTest.
-
-import type std.core.{Option}.
-import type terlan.angular.declarations.types.services.wasm.wasm.WasmScopeWatchOptions.
 
 pub initial_typechecks(receiver: WasmScopeWatchOptions): Option[Bool] ->
     receiver.initial().

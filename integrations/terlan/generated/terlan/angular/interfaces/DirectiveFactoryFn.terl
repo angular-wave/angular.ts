@@ -1,8 +1,14 @@
+import std.core.{Unit}.
+import std.js.Dom.{HTMLElement}.
+import std.js.{Array, Undefined}.
+import terlan.angular.interfaces.{Controller}.
+import terlan.angular.ng.{Scope, TranscludeFn}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,19 +18,13 @@
  */
 module terlan.angular.interfaces.DirectiveFactoryFn.
 
-import type std.core.{Unit}.
-import type std.js.Dom.{HTMLElement}.
-import type std.js.{Array, Undefined}.
-import type terlan.angular.interfaces.{Controller}.
-import type terlan.angular.ng.{Scope, TranscludeFn}.
-
 /**
  * Injectable factory returning a directive definition or a link function.
  * Structural results let registries accept definitions with known controller types.
  */
 pub opaque type DirectiveFactoryFn[TController].
 
+@compiler.intrinsic
 pub (receiver: DirectiveFactoryFn[TController]) call(
     args: Array[Never],
-): (((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, terlan.angular.interfaces.TController[TController], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | terlan.angular.interfaces.Directive[TController, Array[Controller] | std.js.Record[Controller] | Undefined | Controller, Scope, std.js.Dom.Element]) ->
-    native.
+): (((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, terlan.angular.interfaces.TController[TController], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | terlan.angular.interfaces.Directive[TController, Array[Controller] | std.js.Record[Controller] | Undefined | Controller, Scope, std.js.Dom.Element]).

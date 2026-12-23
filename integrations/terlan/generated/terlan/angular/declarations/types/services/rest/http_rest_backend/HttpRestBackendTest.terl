@@ -1,8 +1,10 @@
+import terlan.angular.declarations.types.services.rest.http_rest_backend.HttpRestBackend.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface HttpRestBackend
  */
 module terlan.angular.declarations.types.services.rest.http_rest_backend.HttpRestBackendTest.
-
-import type terlan.angular.declarations.types.services.rest.http_rest_backend.HttpRestBackend.
 
 pub request_typechecks[T](
     receiver: HttpRestBackend,

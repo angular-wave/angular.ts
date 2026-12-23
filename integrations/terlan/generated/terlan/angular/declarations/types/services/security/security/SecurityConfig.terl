@@ -1,8 +1,15 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{Promise, ReadonlyArray}.
+import terlan.angular.declarations.types.services.security.security.{NavigationPolicyContext, SecurityCredentialsConfig}.
+import terlan.angular.literals.{SecurityConfigFallback}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,51 +19,44 @@
  */
 module terlan.angular.declarations.types.services.security.security.SecurityConfig.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{Promise, ReadonlyArray}.
-import type terlan.angular.declarations.types.services.security.security.{NavigationPolicyContext, SecurityCredentialsConfig}.
-import type terlan.angular.literals.{SecurityConfigFallback}.
-
 pub opaque type SecurityConfig.
 
-pub (receiver: SecurityConfig) fallback(): Option[SecurityConfigFallback] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SecurityConfig) fallback(): Option[SecurityConfigFallback].
 
 /**
  * HTTP origins explicitly permitted to carry credentials.
  */
-pub (receiver: SecurityConfig) allow_insecure_origins(): Option[ReadonlyArray[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SecurityConfig) allow_insecure_origins(): Option[ReadonlyArray[JsString]].
 
-pub (receiver: SecurityConfig) credentials(): Option[SecurityCredentialsConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SecurityConfig) credentials(): Option[SecurityCredentialsConfig].
 
-pub (receiver: SecurityConfig) is_authenticated(): Option[((NavigationPolicyContext) -> (Bool | Promise[Bool])) | Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SecurityConfig) is_authenticated(): Option[((NavigationPolicyContext) -> (Bool | Promise[Bool])) | Bool].
 
-pub (receiver: SecurityConfig) permissions(): Option[((JsString, NavigationPolicyContext) -> (Bool | Promise[Bool])) | ReadonlyArray[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SecurityConfig) permissions(): Option[((JsString, NavigationPolicyContext) -> (Bool | Promise[Bool])) | ReadonlyArray[JsString]].
 
+@compiler.intrinsic
 pub construct(
     allow_insecure_origins: Option[ReadonlyArray[JsString]],
     is_authenticated: Option[Bool],
     permissions: Option[ReadonlyArray[JsString]],
-): SecurityConfig ->
-    native.
+): SecurityConfig.
 
+@compiler.intrinsic
 pub construct_2(
     fallback: Option[SecurityConfigFallback],
     allow_insecure_origins: Option[ReadonlyArray[JsString]],
     credentials: Option[SecurityCredentialsConfig],
     is_authenticated: Option[((NavigationPolicyContext) -> (Bool | Promise[Bool])) | Bool],
     permissions: Option[((JsString, NavigationPolicyContext) -> (Bool | Promise[Bool])) | ReadonlyArray[JsString]],
-): SecurityConfig ->
-    native.
+): SecurityConfig.
 
-pub (receiver: SecurityConfig) set_allow_insecure_origins(value: Option[ReadonlyArray[JsString]]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: SecurityConfig) set_allow_insecure_origins(value: Option[ReadonlyArray[JsString]]): Unit.
 
-pub (receiver: SecurityConfig) set_credentials(value: Option[SecurityCredentialsConfig]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: SecurityConfig) set_credentials(value: Option[SecurityCredentialsConfig]): Unit.

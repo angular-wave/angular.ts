@@ -1,8 +1,10 @@
+import terlan.angular.routing.RoutesOfDefault.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -12,17 +14,15 @@
  */
 module terlan.angular.routing.RoutesOfDefaultTest.
 
-import type terlan.angular.routing.RoutesOfDefault.
-
-pub get_string_index_typechecks[TTree => std.js.TypeScript.Argument[Atom["terlan.angular.routing.RoutesOf"], Atom["TTree"], {TTree}], Key](
-    receiver: RoutesOfDefault[TTree],
+pub get_string_index_typechecks[TTree => std.js.TypeScript.Argument[Atom["terlan.angular.routing.RoutesOf"], Atom["TTree"], {TTree}]: std.js.Record.StringKey[terlan.angular.routing.RoutesOfDefault[TTree], Key], Key](
+    receiver: terlan.angular.routing.RoutesOfDefault[TTree],
     key: Key,
-)[std.js.Record.StringKey[RoutesOfDefault[TTree], Key]]: std.js.Record.ReadIndex[RoutesOfDefault[TTree], Key] ->
+): std.js.Record.ReadIndex[terlan.angular.routing.RoutesOfDefault[TTree], Key] ->
     terlan.angular.routing.RoutesOfDefault.get_string_index(receiver, key).
 
-pub set_string_index_typechecks[TTree => std.js.TypeScript.Argument[Atom["terlan.angular.routing.RoutesOf"], Atom["TTree"], {TTree}], Key](
-    receiver: RoutesOfDefault[TTree],
+pub set_string_index_typechecks[TTree => std.js.TypeScript.Argument[Atom["terlan.angular.routing.RoutesOf"], Atom["TTree"], {TTree}]: std.js.Record.WritableKey[terlan.angular.routing.RoutesOfDefault[TTree], Key], Key](
+    receiver: terlan.angular.routing.RoutesOfDefault[TTree],
     key: Key,
-    value: std.js.Record.WriteIndex[RoutesOfDefault[TTree], Key],
-)[std.js.Record.WritableKey[RoutesOfDefault[TTree], Key]]: std.core.Unit ->
+    value: std.js.Record.WriteIndex[terlan.angular.routing.RoutesOfDefault[TTree], Key],
+): std.core.Unit ->
     terlan.angular.routing.RoutesOfDefault.set_string_index(receiver, key, value).

@@ -1,8 +1,10 @@
+import terlan.angular.declarations.types.runtime.native_capability_contracts.NativeOpenResult.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface NativeOpenResult
  */
 module terlan.angular.declarations.types.runtime.native_capability_contracts.NativeOpenResultTest.
-
-import type terlan.angular.declarations.types.runtime.native_capability_contracts.NativeOpenResult.
 
 pub opened_typechecks(receiver: NativeOpenResult): Bool ->
     receiver.opened().

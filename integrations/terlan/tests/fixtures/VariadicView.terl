@@ -10,9 +10,9 @@ import terlan.angular.ng.Angular.
 import terlan.angular.interfaces.ProgrammaticViewChild.
 import terlan.angular.Exports.{tag as exported_tag}.
 
-import type terlan.angular.interfaces.ProgrammaticViewChild.{ProgrammaticViewChild}.
-import type std.js.Dom.{HTMLButtonElement, HTMLElement, HTMLInputElement}.
-import type terlan.angular.ng.Angular.{Angular}.
+import terlan.angular.interfaces.ProgrammaticViewChild.{ProgrammaticViewChild}.
+import std.js.Dom.{HTMLButtonElement, HTMLElement, HTMLInputElement}.
+import terlan.angular.ng.Angular.{Angular}.
 
 pub create(runtime: Angular, read_text: () -> String): HTMLElement ->
     let text = ProgrammaticViewChild.from_programmatic_view_primitive("checked ");

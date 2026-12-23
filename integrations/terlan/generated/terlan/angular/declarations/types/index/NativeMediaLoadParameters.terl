@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -15,8 +15,8 @@ module terlan.angular.declarations.types.index.NativeMediaLoadParameters.
 pub type NativeMediaLoadParameters =
       terlan.angular.declarations.types.runtime.native_capability_contracts.NativeMediaLoadParameters.
 
-pub (receiver: NativeMediaLoadParameters) url(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeMediaLoadParameters) url(): std.js.String.JsString.
 
-pub (receiver: NativeMediaLoadParameters) autoplay(): std.core.Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeMediaLoadParameters) autoplay(): std.core.Option[Bool].

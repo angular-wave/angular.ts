@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.{ReadonlyArray}.
+import terlan.angular.declarations.types.services.workflow.workflow.{WorkflowDiagnostic, WorkflowResult}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface WorkflowResult
  */
 module terlan.angular.declarations.types.services.workflow.workflow.WorkflowResultTest.
-
-import type std.core.{Option}.
-import type std.js.{ReadonlyArray}.
-import type terlan.angular.declarations.types.services.workflow.workflow.{WorkflowDiagnostic, WorkflowResult}.
 
 pub ok_typechecks[TOutput](receiver: WorkflowResult[TOutput]): Bool ->
     receiver.ok().

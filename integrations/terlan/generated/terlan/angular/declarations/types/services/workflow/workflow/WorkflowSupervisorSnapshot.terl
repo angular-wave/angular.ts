@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -14,20 +14,20 @@ module terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupe
 
 pub opaque type WorkflowSupervisorSnapshot[TWorkflowSnapshots].
 
-pub (receiver: WorkflowSupervisorSnapshot[TWorkflowSnapshots]) version(): terlan.angular.literals.Number1 ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSupervisorSnapshot[TWorkflowSnapshots]) version(): terlan.angular.literals.Number1.
 
-pub (receiver: WorkflowSupervisorSnapshot[TWorkflowSnapshots]) id(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSupervisorSnapshot[TWorkflowSnapshots]) id(): std.js.String.JsString.
 
-pub (receiver: WorkflowSupervisorSnapshot[TWorkflowSnapshots]) status(): terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorStatus ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSupervisorSnapshot[TWorkflowSnapshots]) status(): terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorStatus.
 
-pub (receiver: WorkflowSupervisorSnapshot[TWorkflowSnapshots]) workflows(): TWorkflowSnapshots ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSupervisorSnapshot[TWorkflowSnapshots]) workflows(): TWorkflowSnapshots.
 
-pub (receiver: WorkflowSupervisorSnapshot[TWorkflowSnapshots]) diagnostics(): std.js.ReadonlyArray[terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorDiagnostic] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSupervisorSnapshot[TWorkflowSnapshots]) diagnostics(): std.js.ReadonlyArray[terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorDiagnostic].
 
-pub (receiver: WorkflowSupervisorSnapshot[TWorkflowSnapshots]) updated_at(): std.js.Number.JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSupervisorSnapshot[TWorkflowSnapshots]) updated_at(): std.js.Number.JsNumber.

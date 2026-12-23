@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.{Unknown}.
+import terlan.angular.declarations.types.services.cache.cache.{CacheStore, CacheStrategy}.
+import terlan.angular.declarations.types.services.http.http.{HttpCacheConfig, HttpResponse}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface HttpCacheConfig
  */
 module terlan.angular.declarations.types.services.http.http.HttpCacheConfigTest.
-
-import type std.core.{Option}.
-import type std.js.{Unknown}.
-import type terlan.angular.declarations.types.services.cache.cache.{CacheStore, CacheStrategy}.
-import type terlan.angular.declarations.types.services.http.http.{HttpCacheConfig, HttpResponse}.
 
 pub strategy_typechecks(receiver: HttpCacheConfig): Option[CacheStrategy] ->
     receiver.strategy().

@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.router.params.interface.{RawParams}.
+import terlan.angular.records.StateTransitionFallbackTarget.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface StateTransitionFallbackTarget
  */
 module terlan.angular.records.StateTransitionFallbackTargetTest.
-
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.router.params.interface.{RawParams}.
-import type terlan.angular.records.StateTransitionFallbackTarget.
 
 pub state_typechecks(receiver: StateTransitionFallbackTarget): Option[JsString] ->
     receiver.state().

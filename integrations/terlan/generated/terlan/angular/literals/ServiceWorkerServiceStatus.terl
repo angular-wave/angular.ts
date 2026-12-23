@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -20,29 +20,29 @@ pub opaque type ServiceWorkerServiceStatus.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: ServiceWorkerServiceStatus) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerServiceStatus) as_string(): std.js.String.JsString.
 
-pub error(): ServiceWorkerServiceStatus ->
-    native.
+@compiler.intrinsic
+pub error(): ServiceWorkerServiceStatus.
 
-pub idle(): ServiceWorkerServiceStatus ->
-    native.
+@compiler.intrinsic
+pub idle(): ServiceWorkerServiceStatus.
 
-pub ready(): ServiceWorkerServiceStatus ->
-    native.
+@compiler.intrinsic
+pub ready(): ServiceWorkerServiceStatus.
 
-pub registered(): ServiceWorkerServiceStatus ->
-    native.
+@compiler.intrinsic
+pub registered(): ServiceWorkerServiceStatus.
 
-pub registering(): ServiceWorkerServiceStatus ->
-    native.
+@compiler.intrinsic
+pub registering(): ServiceWorkerServiceStatus.
 
-pub unregistered(): ServiceWorkerServiceStatus ->
-    native.
+@compiler.intrinsic
+pub unregistered(): ServiceWorkerServiceStatus.
 
-pub unsupported(): ServiceWorkerServiceStatus ->
-    native.
+@compiler.intrinsic
+pub unsupported(): ServiceWorkerServiceStatus.
 
-pub updating(): ServiceWorkerServiceStatus ->
-    native.
+@compiler.intrinsic
+pub updating(): ServiceWorkerServiceStatus.

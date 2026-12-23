@@ -1,8 +1,15 @@
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{ReadonlyArray}.
+import terlan.angular.declarations.types.services.native_.native_.NativeEnvironment.
+import terlan.angular.records.{ReadonlyDictionary}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,13 +18,6 @@
  * @source-interface NativeEnvironment
  */
 module terlan.angular.declarations.types.services.native_.native_.NativeEnvironmentTest.
-
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{ReadonlyArray}.
-import type terlan.angular.declarations.types.services.native_.native_.NativeEnvironment.
-import type terlan.angular.records.{ReadonlyDictionary}.
 
 pub platform_typechecks(receiver: NativeEnvironment): JsString ->
     receiver.platform().

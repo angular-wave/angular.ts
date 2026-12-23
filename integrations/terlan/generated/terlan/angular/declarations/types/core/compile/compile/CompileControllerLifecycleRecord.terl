@@ -1,8 +1,12 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface CompileControllerLifecycleRecord
  */
 module terlan.angular.declarations.types.core.compile.compile.CompileControllerLifecycleRecord.
-
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
 
 /**
  * Describes a controller instance created by `$compile`.
@@ -28,35 +28,35 @@ pub opaque type CompileControllerLifecycleRecord.
 /**
  * The element the controller was attached to after template replacement.
  */
-pub (receiver: CompileControllerLifecycleRecord) element(): std.js.Dom.Element ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompileControllerLifecycleRecord) element(): std.js.Dom.Element.
 
 /**
  * The scope used to link the controller.
  */
-pub (receiver: CompileControllerLifecycleRecord) scope(): terlan.angular.ng.Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompileControllerLifecycleRecord) scope(): terlan.angular.ng.Scope.
 
 /**
  * The controller instance produced by the directive/component factory.
  */
-pub (receiver: CompileControllerLifecycleRecord) controller(): std.js.Object ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompileControllerLifecycleRecord) controller(): std.js.Object.
 
 /**
  * The normalized directive/component name that produced the controller.
  */
-pub (receiver: CompileControllerLifecycleRecord) directive_name(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompileControllerLifecycleRecord) directive_name(): JsString.
 
 /**
  * The controller alias when one was declared.
  */
-pub (receiver: CompileControllerLifecycleRecord) controller_as(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompileControllerLifecycleRecord) controller_as(): Option[JsString].
 
-pub (receiver: CompileControllerLifecycleRecord) set_directive_name(value: JsString): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompileControllerLifecycleRecord) set_directive_name(value: JsString): Unit.
 
-pub (receiver: CompileControllerLifecycleRecord) set_controller_as(value: Option[JsString]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompileControllerLifecycleRecord) set_controller_as(value: Option[JsString]): Unit.

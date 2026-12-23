@@ -1,8 +1,14 @@
+import std.core.{Unit}.
+import std.js.Dom.{HTMLElement}.
+import std.js.{Intersection}.
+import terlan.angular.interfaces.{TController}.
+import terlan.angular.ng.{DirectiveLinkFn, Scope, TranscludeFn}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,12 +17,6 @@
  * @source-interface DirectiveLinkFn
  */
 module terlan.angular.ng.DirectiveLinkFnTest.
-
-import type std.core.{Unit}.
-import type std.js.Dom.{HTMLElement}.
-import type std.js.{Intersection}.
-import type terlan.angular.interfaces.{TController}.
-import type terlan.angular.ng.{DirectiveLinkFn, Scope, TranscludeFn}.
 
 pub call_typechecks[T](
     receiver: DirectiveLinkFn[T],

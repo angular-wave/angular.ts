@@ -1,8 +1,12 @@
+import std.js.String.{JsString}.
+import std.js.{Null, Undefined}.
+import terlan.angular.declarations.types.core.compile.compile.CompileRegistry.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface CompileRegistry
  */
 module terlan.angular.declarations.types.core.compile.compile.CompileRegistryTest.
-
-import type std.js.String.{JsString}.
-import type std.js.{Null, Undefined}.
-import type terlan.angular.declarations.types.core.compile.compile.CompileRegistry.
 
 pub directive_typechecks(
     receiver: CompileRegistry,
@@ -31,12 +31,12 @@ pub is_strict_component_bindings_enabled_typechecks(receiver: CompileRegistry): 
 
 pub set_strict_component_bindings_enabled_typechecks(
     receiver: CompileRegistry,
-): ((Bool) -> CompileRegistry) ->
+): ((Bool) -> terlan.angular.declarations.types.core.compile.compile.CompileRegistry) ->
     receiver.set_strict_component_bindings_enabled().
 
 pub add_property_security_context_typechecks(
     receiver: CompileRegistry,
-): ((JsString, JsString, JsString) -> CompileRegistry) ->
+): ((JsString, JsString, JsString) -> terlan.angular.declarations.types.core.compile.compile.CompileRegistry) ->
     receiver.add_property_security_context().
 
 pub create_service_typechecks(
@@ -46,7 +46,7 @@ pub create_service_typechecks(
 
 pub configure_typechecks(
     receiver: CompileRegistry,
-): ((terlan.angular.declarations.types.core.compile.compile.CompileConfig) -> CompileRegistry) ->
+): ((terlan.angular.declarations.types.core.compile.compile.CompileConfig) -> terlan.angular.declarations.types.core.compile.compile.CompileRegistry) ->
     receiver.configure().
 
 pub destroy_typechecks(receiver: CompileRegistry): (() -> std.core.Unit) ->

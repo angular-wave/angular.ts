@@ -1,8 +1,13 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
+import terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasSourceOptions.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface HtmlCanvasSourceOptions
  */
 module terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasSourceOptionsTest.
-
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
-import type terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasSourceOptions.
 
 pub x_typechecks(receiver: HtmlCanvasSourceOptions): Option[JsNumber] ->
     receiver.x().

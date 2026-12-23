@@ -2,8 +2,7 @@ module probe.ComponentOverloads.
 
 import terlan.angular.ng.{NgModule, RouterModule}.
 
-import type probe.recipe.{ProbeConcreteDefinition, RecipeController}.
-import type terlan.angular.ng.{NgModule, RouterModule}.
+import probe.recipe.{ProbeConcreteDefinition, RecipeController}.
 
 pub register(app: NgModule, name: String, options: ProbeConcreteDefinition): NgModule ->
     app.component(name, options).

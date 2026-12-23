@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.Record.{FieldType}.
+import terlan.angular.declarations.types.services.machine_.machine_.MachineConfig.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -12,26 +16,22 @@
  */
 module terlan.angular.declarations.types.services.machine_.machine_.MachineConfigTest.
 
-import type std.core.{Option}.
-import type std.js.Record.{FieldType}.
-import type terlan.angular.declarations.types.services.machine_.machine_.MachineConfig.
-
-pub data_typechecks[TFieldValue, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}](
+pub data_typechecks[TFieldValue, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}: std.js.Record.KeyDependentFieldType[TContract, Atom["data"], TFieldValue]](
     receiver: MachineConfig[TContract],
-)[std.js.Record.KeyDependentFieldType[TContract, Atom["data"], TFieldValue]]: TFieldValue ->
+): TFieldValue ->
     receiver.data().
 
-pub hooks_typechecks[TFieldValue, TFieldValue_, TFieldValue__, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}](
+pub hooks_typechecks[TFieldValue, TFieldValue_, TFieldValue__, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}: FieldType[TContract, Atom["data"], TFieldValue] + FieldType[TContract, Atom["events"], TFieldValue_] + FieldType[TContract, Atom["state"], TFieldValue__]](
     receiver: MachineConfig[TContract],
-)[FieldType[TContract, Atom["data"], TFieldValue], FieldType[TContract, Atom["events"], TFieldValue_], FieldType[TContract, Atom["state"], TFieldValue__]]: Option[terlan.angular.declarations.types.services.machine_.machine_.MachineHooks[TFieldValue, TFieldValue_, TFieldValue__]] ->
+): Option[terlan.angular.declarations.types.services.machine_.machine_.MachineHooks[TFieldValue, TFieldValue_, TFieldValue__]] ->
     receiver.hooks().
 
 pub id_typechecks[TContract](receiver: MachineConfig[TContract]): Option[std.js.String.JsString] ->
     receiver.id().
 
-pub initial_typechecks[TFieldValue, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}](
+pub initial_typechecks[TFieldValue, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}: FieldType[TContract, Atom["state"], TFieldValue]](
     receiver: MachineConfig[TContract],
-)[FieldType[TContract, Atom["state"], TFieldValue]]: TFieldValue ->
+): TFieldValue ->
     receiver.initial().
 
 pub meta_typechecks[TContract](
@@ -39,9 +39,9 @@ pub meta_typechecks[TContract](
 ): Option[terlan.angular.records.ReadonlyDictionary[std.js.Unknown]] ->
     receiver.meta().
 
-pub policy_typechecks[TFieldValue, TFieldValue_, TFieldValue__, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}](
+pub policy_typechecks[TFieldValue, TFieldValue_, TFieldValue__, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}: FieldType[TContract, Atom["data"], TFieldValue] + FieldType[TContract, Atom["events"], TFieldValue_] + FieldType[TContract, Atom["state"], TFieldValue__]](
     receiver: MachineConfig[TContract],
-)[FieldType[TContract, Atom["data"], TFieldValue], FieldType[TContract, Atom["events"], TFieldValue_], FieldType[TContract, Atom["state"], TFieldValue__]]: Option[terlan.angular.declarations.types.services.machine_.machine_.MachineTransitionPolicy[TFieldValue, TFieldValue_, TFieldValue__]] ->
+): Option[terlan.angular.declarations.types.services.machine_.machine_.MachineTransitionPolicy[TFieldValue, TFieldValue_, TFieldValue__]] ->
     receiver.policy().
 
 pub states_typechecks[TContract](

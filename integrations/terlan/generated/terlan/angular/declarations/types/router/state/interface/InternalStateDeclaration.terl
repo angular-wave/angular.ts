@@ -1,8 +1,17 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, UndefinedOr, UnknownArguments, VariadicCallable, VariadicFunction}.
+import std.js.String.{JsString}.
+import std.js.{Record}.
+import terlan.angular.declarations.types.router.state.interface.{RedirectToResult, RouteMap, StateDeclaration}.
+import terlan.angular.declarations.types.router.transition.interface.{HookResult}.
+import terlan.angular.declarations.types.router.transition.transition.{Transition}.
+import terlan.angular.interfaces.{AnnotatedFactory, Controller}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,15 +20,6 @@
  * @source-interface InternalStateDeclaration
  */
 module terlan.angular.declarations.types.router.state.interface.InternalStateDeclaration.
-
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, UndefinedOr, UnknownArguments, VariadicCallable, VariadicFunction}.
-import type std.js.String.{JsString}.
-import type std.js.{Record}.
-import type terlan.angular.declarations.types.router.state.interface.{RedirectToResult, RouteMap, StateDeclaration}.
-import type terlan.angular.declarations.types.router.transition.interface.{HookResult}.
-import type terlan.angular.declarations.types.router.transition.transition.{Transition}.
-import type terlan.angular.interfaces.{AnnotatedFactory, Controller}.
 
 /**
  * Internal router augmentation added after a state declaration is registered.
@@ -35,8 +35,8 @@ pub opaque type InternalStateDeclaration.
  * Note: [State] objects require unique names.
  * The name is used like an id.
  */
-pub (receiver: InternalStateDeclaration) name(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: InternalStateDeclaration) name(): JsString.
 
 /**
  * Abstract state indicator
@@ -44,8 +44,8 @@ pub (receiver: InternalStateDeclaration) name(): JsString ->
  * An abstract state can never be directly activated.
  * Use an abstract state to provide inherited properties (url, resolve, data, etc) to children states.
  */
-pub (receiver: InternalStateDeclaration) abstract(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InternalStateDeclaration) abstract(): Option[Bool].
 
 /**
  * The parent state
@@ -71,8 +71,8 @@ pub (receiver: InternalStateDeclaration) abstract(): Option[Bool] ->
  * }
  * ```
  */
-pub (receiver: InternalStateDeclaration) parent(): Option[JsString | StateDeclaration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InternalStateDeclaration) parent(): Option[JsString | StateDeclaration].
 
 /**
  * Named view declarations for this state.
@@ -89,8 +89,8 @@ pub (receiver: InternalStateDeclaration) parent(): Option[JsString | StateDeclar
  * }
  * ```
  */
-pub (receiver: InternalStateDeclaration) views(): Option[Record[terlan.angular.declarations.types.router.state.interface.RawViewConfig]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InternalStateDeclaration) views(): Option[Record[terlan.angular.declarations.types.router.state.interface.RawViewConfig]].
 
 /**
  * Resolve - a mechanism to asynchronously fetch data, participating in the Transition lifecycle
@@ -203,8 +203,8 @@ pub (receiver: InternalStateDeclaration) views(): Option[Record[terlan.angular.d
  * }
  * ```
  */
-pub (receiver: InternalStateDeclaration) resolve(): Option[Record[VariadicCallable[UnknownArguments] | AnnotatedFactory[VariadicCallable[UnknownArguments]]] | terlan.angular.declarations.types.router.state.interface.StateResolveArray] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InternalStateDeclaration) resolve(): Option[Record[VariadicCallable[UnknownArguments] | AnnotatedFactory[VariadicCallable[UnknownArguments]]] | terlan.angular.declarations.types.router.state.interface.StateResolveArray].
 
 /**
  * The url fragment for the state
@@ -234,8 +234,8 @@ pub (receiver: InternalStateDeclaration) resolve(): Option[Record[VariadicCallab
  * url: "/messages/:mailboxid?{before:date}&{after:date}"
  * ```
  */
-pub (receiver: InternalStateDeclaration) url(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InternalStateDeclaration) url(): Option[JsString].
 
 /**
  * Params configuration
@@ -257,8 +257,8 @@ pub (receiver: InternalStateDeclaration) url(): Option[JsString] ->
  * }
  * ```
  */
-pub (receiver: InternalStateDeclaration) params(): Option[Record[terlan.angular.declarations.types.router.params.interface.ParamDeclaration]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InternalStateDeclaration) params(): Option[Record[terlan.angular.declarations.types.router.params.interface.ParamDeclaration]].
 
 /**
  * An inherited property to store state data
@@ -273,8 +273,8 @@ pub (receiver: InternalStateDeclaration) params(): Option[Record[terlan.angular.
  * Care should be taken if you are using `hasOwnProperty` on the `data` object.
  * Properties from parent objects will return false for `hasOwnProperty`.
  */
-pub (receiver: InternalStateDeclaration) data(): Option[std.js.Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InternalStateDeclaration) data(): Option[std.js.Unknown].
 
 /**
  * Declarative state policy metadata consumed by AngularTS framework services.
@@ -285,8 +285,8 @@ pub (receiver: InternalStateDeclaration) data(): Option[std.js.Unknown] ->
  * are torn down. `policy.retention` declares keep-alive route subtree
  * behavior and can override router-wide retention defaults.
  */
-pub (receiver: InternalStateDeclaration) policy(): Option[terlan.angular.declarations.types.router.state.interface.StatePolicyDeclaration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InternalStateDeclaration) policy(): Option[terlan.angular.declarations.types.router.state.interface.StatePolicyDeclaration].
 
 /**
  * Synchronously or asynchronously redirects Transitions to a different state/params
@@ -353,8 +353,8 @@ pub (receiver: InternalStateDeclaration) policy(): Option[terlan.angular.declara
  * })
  * ```
  */
-pub (receiver: InternalStateDeclaration) redirect_to(): Option[((Transition[RouteMap, {from: JsString, to: JsString}]) -> std.js.Promise[RedirectToResult]) | ((Transition[RouteMap, {from: JsString, to: JsString}]) -> RedirectToResult) | RedirectToResult] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InternalStateDeclaration) redirect_to(): Option[((Transition[RouteMap, {from: JsString, to: JsString}]) -> std.js.Promise[RedirectToResult]) | ((Transition[RouteMap, {from: JsString, to: JsString}]) -> RedirectToResult) | RedirectToResult].
 
 /**
  * A state hook invoked when a state is being entered.
@@ -382,8 +382,8 @@ pub (receiver: InternalStateDeclaration) redirect_to(): Option[((Transition[Rout
  * });
  * ```
  */
-pub (receiver: InternalStateDeclaration) on_enter(): Option[((Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult) | VariadicCallable[UnknownArguments] | AnnotatedFactory[VariadicCallable[UnknownArguments]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InternalStateDeclaration) on_enter(): Option[((Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult) | VariadicCallable[UnknownArguments] | AnnotatedFactory[VariadicCallable[UnknownArguments]]].
 
 /**
  * A state hook invoked when a state is being retained.
@@ -411,8 +411,8 @@ pub (receiver: InternalStateDeclaration) on_enter(): Option[((Transition[RouteMa
  * });
  * ```
  */
-pub (receiver: InternalStateDeclaration) on_retain(): Option[((Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult) | VariadicCallable[UnknownArguments] | AnnotatedFactory[VariadicCallable[UnknownArguments]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InternalStateDeclaration) on_retain(): Option[((Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult) | VariadicCallable[UnknownArguments] | AnnotatedFactory[VariadicCallable[UnknownArguments]]].
 
 /**
  * A state hook invoked when a state is being exited.
@@ -440,8 +440,8 @@ pub (receiver: InternalStateDeclaration) on_retain(): Option[((Transition[RouteM
  * });
  * ```
  */
-pub (receiver: InternalStateDeclaration) on_exit(): Option[((Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult) | VariadicCallable[UnknownArguments] | AnnotatedFactory[VariadicCallable[UnknownArguments]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InternalStateDeclaration) on_exit(): Option[((Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult) | VariadicCallable[UnknownArguments] | AnnotatedFactory[VariadicCallable[UnknownArguments]]].
 
 /**
  * Marks all the state's parameters as `dynamic`.
@@ -451,8 +451,8 @@ pub (receiver: InternalStateDeclaration) on_exit(): Option[((Transition[RouteMap
  *
  * This default applies to all parameters declared on this state.
  */
-pub (receiver: InternalStateDeclaration) dynamic(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InternalStateDeclaration) dynamic(): Option[Bool].
 
 /**
  * The name of the component to use for this view.
@@ -476,8 +476,8 @@ pub (receiver: InternalStateDeclaration) dynamic(): Option[Bool] ->
  *
  * Note: When using `component` to define a view, you may _not_ use any of: `template`, `templateUrl`, `controller`.
  */
-pub (receiver: InternalStateDeclaration) component(): Option[JsString | terlan.angular.ng.Component[Controller, terlan.angular.ng.Scope, std.js.Dom.HTMLElement]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InternalStateDeclaration) component(): Option[JsString | terlan.angular.ng.Component[Controller, terlan.angular.ng.Scope, std.js.Dom.HTMLElement]].
 
 /**
  * An object which maps `resolve`s to [[component]] `bindings`.
@@ -516,8 +516,8 @@ pub (receiver: InternalStateDeclaration) component(): Option[JsString | terlan.a
  * });
  * ```
  */
-pub (receiver: InternalStateDeclaration) bindings(): Option[Record[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InternalStateDeclaration) bindings(): Option[Record[JsString]].
 
 /**
  * The view's controller function or name
@@ -527,8 +527,8 @@ pub (receiver: InternalStateDeclaration) bindings(): Option[Record[JsString]] ->
  *
  * See: [[Ng1Controller]] for information about component-level router hooks.
  */
-pub (receiver: InternalStateDeclaration) controller(): Option[std.js.Callable.VariadicConstructorOf[AnyArguments, Controller] | VariadicFunction[AnyArguments, UndefinedOr[Controller]] | JsString | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[Controller]] | VariadicFunction[AnyArguments, Controller]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InternalStateDeclaration) controller(): Option[std.js.Callable.VariadicConstructorOf[AnyArguments, Controller] | VariadicFunction[AnyArguments, UndefinedOr[Controller]] | JsString | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[Controller]] | VariadicFunction[AnyArguments, Controller]]].
 
 /**
  * The HTML template for the view.
@@ -552,8 +552,8 @@ pub (receiver: InternalStateDeclaration) controller(): Option[std.js.Callable.Va
  * }
  * ```
  */
-pub (receiver: InternalStateDeclaration) template_(): Option[JsString | terlan.angular.declarations.types.router.state.interface.TemplateFactory] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InternalStateDeclaration) template_(): Option[JsString | terlan.angular.declarations.types.router.state.interface.TemplateFactory].
 
 /**
  * The URL for the HTML template for the view.
@@ -575,5 +575,5 @@ pub (receiver: InternalStateDeclaration) template_(): Option[JsString | terlan.a
  * }
  * ```
  */
-pub (receiver: InternalStateDeclaration) template_url(): Option[JsString | terlan.angular.declarations.types.router.state.interface.TemplateUrlFactory] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InternalStateDeclaration) template_url(): Option[JsString | terlan.angular.declarations.types.router.state.interface.TemplateUrlFactory].

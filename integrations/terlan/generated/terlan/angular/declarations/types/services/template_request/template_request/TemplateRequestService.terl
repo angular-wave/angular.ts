@@ -1,8 +1,12 @@
+import std.js.String.{JsString}.
+import std.js.{Promise}.
+import terlan.angular.declarations.types.services.template_request.template_request.{TemplateRequestOptions}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface TemplateRequestService
  */
 module terlan.angular.declarations.types.services.template_request.template_request.TemplateRequestService.
-
-import type std.js.String.{JsString}.
-import type std.js.{Promise}.
-import type terlan.angular.declarations.types.services.template_request.template_request.{TemplateRequestOptions}.
 
 /**
  * Returns cached template text or downloads it through `$http` and stores it in
@@ -31,8 +31,8 @@ import type terlan.angular.declarations.types.services.template_request.template
  */
 pub type TemplateRequestService = (JsString, std.js.Undefined | TemplateRequestOptions) -> Promise[JsString].
 
+@compiler.intrinsic
 pub (receiver: TemplateRequestService) call(
     template_url: JsString,
     options: std.core.Option[TemplateRequestOptions],
-): Promise[JsString] ->
-    native.
+): Promise[JsString].

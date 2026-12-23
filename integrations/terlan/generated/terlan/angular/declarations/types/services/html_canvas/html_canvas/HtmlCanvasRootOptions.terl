@@ -1,8 +1,12 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import terlan.angular.declarations.types.services.html_canvas.html_canvas.{HtmlCanvasMode, HtmlCanvasScheduler}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,26 +16,22 @@
  */
 module terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasRootOptions.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type terlan.angular.declarations.types.services.html_canvas.html_canvas.{HtmlCanvasMode, HtmlCanvasScheduler}.
-
 pub opaque type HtmlCanvasRootOptions.
 
-pub (receiver: HtmlCanvasRootOptions) mode(): Option[HtmlCanvasMode] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRootOptions) mode(): Option[HtmlCanvasMode].
 
-pub (receiver: HtmlCanvasRootOptions) scheduler(): Option[HtmlCanvasScheduler] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRootOptions) scheduler(): Option[HtmlCanvasScheduler].
 
+@compiler.intrinsic
 pub construct(
     mode: Option[HtmlCanvasMode],
     scheduler: Option[HtmlCanvasScheduler],
-): HtmlCanvasRootOptions ->
-    native.
+): HtmlCanvasRootOptions.
 
-pub (receiver: HtmlCanvasRootOptions) set_mode(value: Option[HtmlCanvasMode]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRootOptions) set_mode(value: Option[HtmlCanvasMode]): Unit.
 
-pub (receiver: HtmlCanvasRootOptions) set_scheduler(value: Option[HtmlCanvasScheduler]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasRootOptions) set_scheduler(value: Option[HtmlCanvasScheduler]): Unit.

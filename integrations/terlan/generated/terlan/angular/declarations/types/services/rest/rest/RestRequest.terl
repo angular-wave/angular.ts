@@ -1,8 +1,14 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{Record, Unknown}.
+import terlan.angular.declarations.types.services.http.http.{HttpMethod}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,12 +17,6 @@
  * @source-interface RestRequest
  */
 module terlan.angular.declarations.types.services.rest.rest.RestRequest.
-
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{Record, Unknown}.
-import type terlan.angular.declarations.types.services.http.http.{HttpMethod}.
 
 /**
  * Normalized request object passed from {@link RestService} to a
@@ -30,54 +30,55 @@ pub opaque type RestRequest.
 /**
  * Resource operation method.
  */
-pub (receiver: RestRequest) method(): HttpMethod ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestRequest) method(): HttpMethod.
 
 /**
  * Expanded request URL.
  */
-pub (receiver: RestRequest) url(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestRequest) url(): JsString.
 
 /**
  * Collection URL used for broad cache invalidation.
  */
-pub (receiver: RestRequest) collection_url(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestRequest) collection_url(): Option[JsString].
 
 /**
  * Resource identifier for entity operations.
  */
-pub (receiver: RestRequest) id(): Option[Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestRequest) id(): Option[Unknown].
 
 /**
  * Request body for write operations.
  */
-pub (receiver: RestRequest) data(): Option[Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestRequest) data(): Option[Unknown].
 
 /**
  * URI template and query parameters.
  */
-pub (receiver: RestRequest) params(): Option[Record[Unknown]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestRequest) params(): Option[Record[Unknown]].
 
 /**
  * Backend-specific request options.
  */
-pub (receiver: RestRequest) options(): Option[Record[Unknown]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestRequest) options(): Option[Record[Unknown]].
 
+@compiler.intrinsic
 pub construct(
     method: HttpMethod,
     url: JsString,
     collection_url: Option[JsString],
     params: Option[Record[Unknown]],
     options: Option[Record[Unknown]],
-): RestRequest ->
-    native.
+): RestRequest.
 
+@compiler.intrinsic
 pub construct_2(
     method: HttpMethod,
     url: JsString,
@@ -86,14 +87,13 @@ pub construct_2(
     data: Option[Unknown],
     params: Option[Record[Unknown]],
     options: Option[Record[Unknown]],
-): RestRequest ->
-    native.
+): RestRequest.
 
-pub (receiver: RestRequest) set_method(value: HttpMethod): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestRequest) set_method(value: HttpMethod): Unit.
 
-pub (receiver: RestRequest) set_url(value: JsString): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestRequest) set_url(value: JsString): Unit.
 
-pub (receiver: RestRequest) set_collection_url(value: Option[JsString]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestRequest) set_collection_url(value: Option[JsString]): Unit.

@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,37 +15,34 @@
  */
 module terlan.angular.declarations.types.services.worker.worker.WorkerResponse.
 
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-
 /**
  * Response envelope returned for a correlated worker request.
  */
 pub opaque type WorkerResponse[TResult].
 
-pub (receiver: WorkerResponse[TResult]) type_(): terlan.angular.literals.WorkerResponseType ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerResponse[TResult]) type_(): terlan.angular.literals.WorkerResponseType.
 
-pub (receiver: WorkerResponse[TResult]) id(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerResponse[TResult]) id(): JsString.
 
-pub (receiver: WorkerResponse[TResult]) ok(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerResponse[TResult]) ok(): Bool.
 
 /**
  * Returns the original record when it matches the `true` case.
  */
-pub (receiver: WorkerResponse[TResult]) as_ok_true(): Option[terlan.angular.declarations.types.services.worker.worker.WorkerResponse.OkTrue[TResult]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerResponse[TResult]) as_ok_true(): Option[terlan.angular.declarations.types.services.worker.worker.WorkerResponse.OkTrue[TResult]].
 
 /**
  * Returns the original record when it matches the `false` case.
  */
-pub (receiver: WorkerResponse[TResult]) as_ok_false(): Option[terlan.angular.declarations.types.services.worker.worker.WorkerResponse.OkFalse[TResult]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkerResponse[TResult]) as_ok_false(): Option[terlan.angular.declarations.types.services.worker.worker.WorkerResponse.OkFalse[TResult]].
 
-pub from_ok_true[TResult](id: JsString, result: TResult): WorkerResponse[TResult] ->
-    native.
+@compiler.intrinsic
+pub from_ok_true[TResult](id: JsString, result: TResult): WorkerResponse[TResult].
 
-pub from_ok_false[TResult](id: JsString, error: Option[std.js.Unknown]): WorkerResponse[TResult] ->
-    native.
+@compiler.intrinsic
+pub from_ok_false[TResult](id: JsString, error: Option[std.js.Unknown]): WorkerResponse[TResult].

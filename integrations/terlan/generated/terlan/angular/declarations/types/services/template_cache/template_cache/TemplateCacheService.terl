@@ -1,8 +1,10 @@
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface TemplateCacheService
  */
 module terlan.angular.declarations.types.services.template_cache.template_cache.TemplateCacheService.
-
-import type std.js.String.{JsString}.
 
 /**
  * Public contract implemented by the `$templateCache` injectable.

@@ -1,9 +1,9 @@
 module probe.NativeExplicitKeys.
 
-import type std.core.Option.{Option}.
-import type std.js.Promise.{Promise}.
-import type std.js.String.{Literal}.
-import type terlan.angular.ng.{NativeConnectivityStatus, NativeService, NativeWindowStatus}.
+import std.core.Option.{Option}.
+import std.js.Promise.{Promise}.
+import std.js.String.{Literal}.
+import terlan.angular.ng.{NativeConnectivityStatus, NativeService, NativeWindowStatus}.
 
 type Connectivity = Literal[Atom["connectivity"]].
 type Status = Literal[Atom["status"]].

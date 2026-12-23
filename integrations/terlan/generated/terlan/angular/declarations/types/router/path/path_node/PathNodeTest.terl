@@ -1,8 +1,16 @@
+import std.core.{Option}.
+import std.js.{Array}.
+import terlan.angular.declarations.types.router.params.interface.{RawParams}.
+import terlan.angular.declarations.types.router.params.param.{Param}.
+import terlan.angular.declarations.types.router.path.interface.{GetParamsFn}.
+import terlan.angular.declarations.types.router.path.path_node.PathNode.
+import terlan.angular.literals.{BooleanFalse}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,14 +19,6 @@
  * @source-interface PathNode
  */
 module terlan.angular.declarations.types.router.path.path_node.PathNodeTest.
-
-import type std.core.{Option}.
-import type std.js.{Array}.
-import type terlan.angular.declarations.types.router.params.interface.{RawParams}.
-import type terlan.angular.declarations.types.router.params.param.{Param}.
-import type terlan.angular.declarations.types.router.path.interface.{GetParamsFn}.
-import type terlan.angular.declarations.types.router.path.path_node.PathNode.
-import type terlan.angular.literals.{BooleanFalse}.
 
 pub state_typechecks(
     receiver: PathNode,
@@ -36,30 +36,42 @@ pub resolvables_typechecks(
 ): Array[terlan.angular.declarations.types.router.resolve.resolvable.Resolvable] ->
     receiver.resolvables().
 
-pub clone_typechecks(receiver: PathNode): PathNode ->
+pub clone_typechecks(
+    receiver: PathNode,
+): terlan.angular.declarations.types.router.path.path_node.PathNode ->
     receiver.clone().
 
-pub apply_raw_params_typechecks(receiver: PathNode, params: RawParams): PathNode ->
+pub apply_raw_params_typechecks(
+    receiver: PathNode,
+    params: RawParams,
+): terlan.angular.declarations.types.router.path.path_node.PathNode ->
     receiver.apply_raw_params(params).
 
 pub parameter_typechecks(receiver: PathNode, name: std.js.String.JsString): Option[Param] ->
     receiver.parameter(name).
 
-pub equals_typechecks(receiver: PathNode, node: PathNode, params_fn: Option[GetParamsFn]): Bool ->
+pub equals_typechecks(
+    receiver: PathNode,
+    node: terlan.angular.declarations.types.router.path.path_node.PathNode,
+    params_fn: Option[GetParamsFn],
+): Bool ->
     receiver.equals(node, params_fn).
 
 pub diff_typechecks(
     receiver: PathNode,
-    node: PathNode,
+    node: terlan.angular.declarations.types.router.path.path_node.PathNode,
     params_fn: Option[GetParamsFn],
 ): Array[Param] | BooleanFalse ->
     receiver.diff(node, params_fn).
 
-pub equals_without_params_fn_typechecks(receiver: PathNode, node: PathNode): Bool ->
+pub equals_without_params_fn_typechecks(
+    receiver: PathNode,
+    node: terlan.angular.declarations.types.router.path.path_node.PathNode,
+): Bool ->
     receiver.equals_without_params_fn(node).
 
 pub diff_without_params_fn_typechecks(
     receiver: PathNode,
-    node: PathNode,
+    node: terlan.angular.declarations.types.router.path.path_node.PathNode,
 ): Array[Param] | BooleanFalse ->
     receiver.diff_without_params_fn(node).

@@ -1,8 +1,14 @@
+import std.core.{Option, Unit}.
+import std.js.Dom.{HTMLElement}.
+import std.js.{Undefined}.
+import terlan.angular.interfaces.{Controller}.
+import terlan.angular.ng.{Scope, TranscludeFn}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,22 +18,16 @@
  */
 module terlan.angular.ng.DirectiveFactory.
 
-import type std.core.{Option, Unit}.
-import type std.js.Dom.{HTMLElement}.
-import type std.js.{Undefined}.
-import type terlan.angular.interfaces.{Controller}.
-import type terlan.angular.ng.{Scope, TranscludeFn}.
-
 pub type DirectiveFactory[TController] = terlan.angular.interfaces.DirectiveFactory[TController].
 
 /**
  * Invokes the value when it is the callable member of the union.
  */
-pub (receiver: DirectiveFactory[TController]) call(): Option[((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, terlan.angular.interfaces.TController[TController], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | terlan.angular.interfaces.Directive[TController, std.js.Array[Controller] | std.js.Record[Controller] | Undefined | Controller, Scope, std.js.Dom.Element]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactory[TController]) call(): Option[((Scope, HTMLElement) -> Unit) | ((Scope, HTMLElement, terlan.angular.interfaces.TController[TController], Undefined | TranscludeFn) -> Unit) | ((Scope, HTMLElement, TranscludeFn) -> Unit) | terlan.angular.interfaces.Directive[TController, std.js.Array[Controller] | std.js.Record[Controller] | Undefined | Controller, Scope, std.js.Dom.Element]].
 
 /**
  * Returns the original JavaScript array when the value is the array member of the union.
  */
-pub (receiver: DirectiveFactory[TController]) as_array(): Option[terlan.angular.interfaces.AnnotatedDirectiveFactory[TController]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: DirectiveFactory[TController]) as_array(): Option[terlan.angular.interfaces.AnnotatedDirectiveFactory[TController]].

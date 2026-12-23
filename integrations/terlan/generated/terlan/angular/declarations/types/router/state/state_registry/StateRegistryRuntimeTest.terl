@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.{Array}.
+import terlan.angular.declarations.types.router.state.interface.{StateDeclaration, StateOrName}.
+import terlan.angular.declarations.types.router.state.state_registry.StateRegistryRuntime.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface StateRegistryRuntime
  */
 module terlan.angular.declarations.types.router.state.state_registry.StateRegistryRuntimeTest.
-
-import type std.core.{Option}.
-import type std.js.{Array}.
-import type terlan.angular.declarations.types.router.state.interface.{StateDeclaration, StateOrName}.
-import type terlan.angular.declarations.types.router.state.state_registry.StateRegistryRuntime.
 
 pub root_typechecks(receiver: StateRegistryRuntime): StateDeclaration ->
     receiver.root().

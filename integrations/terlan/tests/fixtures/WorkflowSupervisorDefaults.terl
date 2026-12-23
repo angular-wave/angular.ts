@@ -1,15 +1,13 @@
 module probe.WorkflowSupervisorDefaults.
 
-import terlan.angular.ng.{Workflow, WorkflowSupervisor}.
 import terlan.angular.ng.WorkflowSupervisor.
-import terlan.angular.ng.WorkflowSupervisor.{workflow as selected_workflow}.
-import type probe.recipe.{ProbeOptionalWorkflowSlot, ProbeOptionalWorkflowSlotContract}.
-import type std.js.Number.{JsNumber}.
-import type std.js.Object.{Object as JsObject}.
-import type std.js.Record.{Record}.
-import type std.js.String.{Literal}.
-import type std.js.Unknown.{Unknown}.
-import type terlan.angular.ng.{Workflow, WorkflowContract, WorkflowSnapshot, WorkflowSupervisor}.
+import probe.recipe.{ProbeOptionalWorkflowSlot, ProbeOptionalWorkflowSlotContract}.
+import std.js.Number.{JsNumber}.
+import std.js.Object.{Object as JsObject}.
+import std.js.Record.{Record}.
+import std.js.String.{Literal}.
+import std.js.Unknown.{Unknown}.
+import terlan.angular.ng.{Workflow, WorkflowContract, WorkflowSnapshot, WorkflowSupervisor}.
 
 type DefaultContract = {data: JsObject, commands: {}, state: String}.
 type KnownContract = {data: {label: String}, commands: {}, state: String}.
@@ -51,8 +49,8 @@ pub qualified_optional_workflow(supervisor: WorkflowSupervisor[ProbeOptionalWork
 pub qualified_widened_workflow(supervisor: WorkflowSupervisor[DistinctWorkflows]): DistinctWorkflow ->
     WorkflowSupervisor.workflow[MixedKey](supervisor, "primary").
 
-pub selected_optional_workflow(supervisor: WorkflowSupervisor[ProbeOptionalWorkflowSlot], key: () -> EntryKey): OptionalEntryWorkflow ->
-    selected_workflow[EntryKey](supervisor, key()).
+pub optional_workflow_from_key(supervisor: WorkflowSupervisor[ProbeOptionalWorkflowSlot], key: () -> EntryKey): OptionalEntryWorkflow ->
+    supervisor.workflow[EntryKey](key()).
 
 type Definition = {id: String, initial: String, commands: {}}.
 type DefinitionWithData = {id: String, initial: String, commands: {}, data: {label: String}}.

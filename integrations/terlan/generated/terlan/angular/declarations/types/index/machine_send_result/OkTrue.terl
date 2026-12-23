@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,5 +17,5 @@ module terlan.angular.declarations.types.index.MachineSendResult.OkTrue.
  */
 pub type OkTrue[TState] = terlan.angular.declarations.types.services.machine_.machine_.MachineSendResult.OkTrue[TState].
 
-pub (receiver: OkTrue[TState]) status(): terlan.angular.literals.MachineSendResultStatus ->
-    native.
+@compiler.intrinsic
+pub (receiver: OkTrue[TState]) status(): terlan.angular.literals.MachineSendResultStatus.

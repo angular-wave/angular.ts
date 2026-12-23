@@ -1,8 +1,16 @@
+import std.core.{Option, Unit}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.router.state.interface.{RouteMap, StateDeclaration}.
+import terlan.angular.declarations.types.router.transition.interface.{HookResult}.
+import terlan.angular.declarations.types.router.transition.transition.{Transition}.
+import terlan.angular.ng.TransitionsService.
+import terlan.angular.ng.TransitionsService.{HookMatchCriteria, HookRegOptions}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,14 +19,6 @@
  * @source-interface TransitionsService
  */
 module terlan.angular.ng.TransitionsServiceTest.
-
-import type std.core.{Option, Unit}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.router.state.interface.{RouteMap, StateDeclaration}.
-import type terlan.angular.declarations.types.router.transition.interface.{HookResult}.
-import type terlan.angular.declarations.types.router.transition.transition.{Transition}.
-import type terlan.angular.ng.TransitionsService.
-import type terlan.angular.ng.TransitionsService.{HookMatchCriteria, HookRegOptions}.
 
 pub on_before_typechecks(
     receiver: TransitionsService,

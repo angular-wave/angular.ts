@@ -1,8 +1,18 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, UndefinedOr, VariadicConstructorOf, VariadicFunction}.
+import std.js.Dom.{HTMLElement}.
+import std.js.String.{JsString}.
+import std.js.{Record}.
+import terlan.angular.declarations.types.router.state.interface.{TemplateFactory, TemplateUrlFactory, ViewDeclarationCommon}.
+import terlan.angular.interfaces.{AnnotatedFactory, Controller}.
+import terlan.angular.ng.{Component, Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,16 +21,6 @@
  * @source-interface ViewDeclarationCommon
  */
 module terlan.angular.declarations.types.router.state.interface.ViewDeclarationCommonTest.
-
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, UndefinedOr, VariadicConstructorOf, VariadicFunction}.
-import type std.js.Dom.{HTMLElement}.
-import type std.js.String.{JsString}.
-import type std.js.{Record}.
-import type terlan.angular.declarations.types.router.state.interface.{TemplateFactory, TemplateUrlFactory, ViewDeclarationCommon}.
-import type terlan.angular.interfaces.{AnnotatedFactory, Controller}.
-import type terlan.angular.ng.{Component, Scope}.
 
 pub component_typechecks(
     receiver: ViewDeclarationCommon,

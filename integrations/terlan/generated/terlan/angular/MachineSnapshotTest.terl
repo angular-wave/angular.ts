@@ -1,8 +1,11 @@
+import std.js.Record.{FieldType}.
+import terlan.angular.MachineSnapshot.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -12,15 +15,12 @@
  */
 module terlan.angular.MachineSnapshotTest.
 
-import type std.js.Record.{FieldType}.
-import type terlan.angular.MachineSnapshot.
-
-pub state_typechecks[TFieldValue, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}](
+pub state_typechecks[TFieldValue, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}: FieldType[TContract, Atom["state"], TFieldValue]](
     receiver: MachineSnapshot[TContract],
-)[FieldType[TContract, Atom["state"], TFieldValue]]: TFieldValue ->
+): TFieldValue ->
     receiver.state().
 
-pub data_typechecks[TFieldValue, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}](
+pub data_typechecks[TFieldValue, TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}: FieldType[TContract, Atom["data"], TFieldValue]](
     receiver: MachineSnapshot[TContract],
-)[FieldType[TContract, Atom["data"], TFieldValue]]: TFieldValue ->
+): TFieldValue ->
     receiver.data().

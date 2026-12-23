@@ -1,8 +1,12 @@
+import std.core.Unit.{Unit}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.router.state.interface.{LazyStateLoader}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,32 +16,28 @@
  */
 module terlan.angular.declarations.types.router.state.state_service.LazyStateRegistration.
 
-import type std.core.Unit.{Unit}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.router.state.interface.{LazyStateLoader}.
-
 pub opaque type LazyStateRegistration.
 
-pub (receiver: LazyStateRegistration) prefix(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: LazyStateRegistration) prefix(): JsString.
 
-pub (receiver: LazyStateRegistration) loader(): LazyStateLoader ->
-    native.
+@compiler.intrinsic
+pub (receiver: LazyStateRegistration) loader(): LazyStateLoader.
 
-pub (receiver: LazyStateRegistration) promise(): std.core.Option[std.js.Promise[std.core.Unit]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: LazyStateRegistration) promise(): std.core.Option[std.js.Promise[std.core.Unit]].
 
-pub (receiver: LazyStateRegistration) loaded(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: LazyStateRegistration) loaded(): Bool.
 
-pub construct(prefix: JsString, loader: LazyStateLoader, loaded: Bool): LazyStateRegistration ->
-    native.
+@compiler.intrinsic
+pub construct(prefix: JsString, loader: LazyStateLoader, loaded: Bool): LazyStateRegistration.
 
-pub (receiver: LazyStateRegistration) set_prefix(value: JsString): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: LazyStateRegistration) set_prefix(value: JsString): Unit.
 
-pub (receiver: LazyStateRegistration) set_loader(value: LazyStateLoader): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: LazyStateRegistration) set_loader(value: LazyStateLoader): Unit.
 
-pub (receiver: LazyStateRegistration) set_loaded(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: LazyStateRegistration) set_loaded(value: Bool): Unit.

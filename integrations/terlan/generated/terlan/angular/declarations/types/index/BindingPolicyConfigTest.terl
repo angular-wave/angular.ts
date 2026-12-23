@@ -1,8 +1,14 @@
+import std.core.{Option}.
+import terlan.angular.declarations.types.core.compile.binding_policy.{UrlPolicy}.
+import terlan.angular.declarations.types.core.compile.html_policy.{HtmlPolicy}.
+import terlan.angular.declarations.types.core.compile.script_policy.{ScriptPolicy, ScriptUrlPolicy}.
+import terlan.angular.declarations.types.index.BindingPolicyConfig.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,12 +17,6 @@
  * @source-interface BindingPolicyConfig
  */
 module terlan.angular.declarations.types.index.BindingPolicyConfigTest.
-
-import type std.core.{Option}.
-import type terlan.angular.declarations.types.core.compile.binding_policy.{UrlPolicy}.
-import type terlan.angular.declarations.types.core.compile.html_policy.{HtmlPolicy}.
-import type terlan.angular.declarations.types.core.compile.script_policy.{ScriptPolicy, ScriptUrlPolicy}.
-import type terlan.angular.declarations.types.index.BindingPolicyConfig.
 
 pub html_policy_typechecks(receiver: BindingPolicyConfig): Option[HtmlPolicy] ->
     receiver.html_policy().

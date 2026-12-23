@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -20,11 +20,11 @@ pub opaque type ChangesObject[T].
 /**
  * New value of the binding
  */
-pub (receiver: ChangesObject[T]) current_value(): T ->
-    native.
+@compiler.intrinsic
+pub (receiver: ChangesObject[T]) current_value(): T.
 
 /**
  * Whether this is the first change
  */
-pub (receiver: ChangesObject[T]) first_change(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: ChangesObject[T]) first_change(): Bool.

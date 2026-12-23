@@ -1,8 +1,14 @@
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.router.params.param.{Param}.
+import terlan.angular.declarations.types.router.params.param_factory.ParamFactory.
+import terlan.angular.declarations.types.router.params.param_type.{ParamType}.
+import terlan.angular.ng.{StateDeclaration}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,12 +17,6 @@
  * @source-interface ParamFactory
  */
 module terlan.angular.declarations.types.router.params.param_factory.ParamFactoryTest.
-
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.router.params.param.{Param}.
-import type terlan.angular.declarations.types.router.params.param_factory.ParamFactory.
-import type terlan.angular.declarations.types.router.params.param_type.{ParamType}.
-import type terlan.angular.ng.{StateDeclaration}.
 
 pub url_service_config_typechecks(
     receiver: ParamFactory,

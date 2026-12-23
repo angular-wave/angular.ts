@@ -1,8 +1,10 @@
+import std.core.{Option}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,18 +14,16 @@
  */
 module terlan.angular.declarations.types.services.security.security.SecurityPolicyDecision.TypeDeny.
 
-import type std.core.{Option}.
-
 /**
  * Checked view of the `type` case `deny`.
  */
 pub opaque type TypeDeny.
 
-pub (receiver: TypeDeny) reason(): Option[std.js.String.JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: TypeDeny) reason(): Option[std.js.String.JsString].
 
-pub (receiver: TypeDeny) status(): Option[std.js.Number.JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: TypeDeny) status(): Option[std.js.Number.JsNumber].
 
-pub (receiver: TypeDeny) error(): Option[std.js.Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: TypeDeny) error(): Option[std.js.Unknown].

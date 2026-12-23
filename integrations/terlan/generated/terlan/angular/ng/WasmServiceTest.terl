@@ -1,8 +1,10 @@
+import terlan.angular.ng.WasmService.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface WasmService
  */
 module terlan.angular.ng.WasmServiceTest.
-
-import type terlan.angular.ng.WasmService.
 
 pub load_typechecks[TExports => std.js.Dom.WebAssembly.Exports](
     receiver: WasmService,

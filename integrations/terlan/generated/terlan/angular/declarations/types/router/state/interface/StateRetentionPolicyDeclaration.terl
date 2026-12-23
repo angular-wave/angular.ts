@@ -1,8 +1,16 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{Undefined}.
+import terlan.angular.declarations.types.router.state.interface.{StateRetentionEvictionContext, StateRetentionEvictionMode, StateRetentionMode, StateRetentionPauseMode, StateRetentionPolicyContext}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,80 +20,72 @@
  */
 module terlan.angular.declarations.types.router.state.interface.StateRetentionPolicyDeclaration.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{Undefined}.
-import type terlan.angular.declarations.types.router.state.interface.{StateRetentionEvictionContext, StateRetentionEvictionMode, StateRetentionMode, StateRetentionPauseMode, StateRetentionPolicyContext}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
-
 pub opaque type StateRetentionPolicyDeclaration.
 
 /**
  * Controls whether this route subtree is destroyed on exit or deactivated
  * and retained for later reactivation.
  */
-pub (receiver: StateRetentionPolicyDeclaration) mode(): Option[StateRetentionMode] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRetentionPolicyDeclaration) mode(): Option[StateRetentionMode].
 
 /**
  * Optional cache key override. By default, retained route instances are keyed
  * by state identity and params.
  */
-pub (receiver: StateRetentionPolicyDeclaration) key(): Option[((StateRetentionPolicyContext) -> JsString) | JsString | AnnotatedFactory[(StateRetentionPolicyContext) -> JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRetentionPolicyDeclaration) key(): Option[((StateRetentionPolicyContext) -> JsString) | JsString | AnnotatedFactory[(StateRetentionPolicyContext) -> JsString]].
 
 /**
  * Maximum number of retained route instances allowed for this policy.
  */
-pub (receiver: StateRetentionPolicyDeclaration) max(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRetentionPolicyDeclaration) max(): Option[JsNumber].
 
 /**
  * Controls how inactive retained route trees pause work while deactivated.
  */
-pub (receiver: StateRetentionPolicyDeclaration) pause(): Option[StateRetentionPauseMode] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRetentionPolicyDeclaration) pause(): Option[StateRetentionPauseMode].
 
 /**
  * Eviction strategy used when the retained route cache exceeds `max`.
  */
-pub (receiver: StateRetentionPolicyDeclaration) evict(): Option[((StateRetentionEvictionContext) -> (JsString | Undefined)) | StateRetentionEvictionMode | AnnotatedFactory[(StateRetentionEvictionContext) -> (JsString | Undefined)]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRetentionPolicyDeclaration) evict(): Option[((StateRetentionEvictionContext) -> (JsString | Undefined)) | StateRetentionEvictionMode | AnnotatedFactory[(StateRetentionEvictionContext) -> (JsString | Undefined)]].
 
+@compiler.intrinsic
 pub construct(
     mode: Option[StateRetentionMode],
     key: Option[JsString],
     max: Option[JsNumber],
     pause: Option[StateRetentionPauseMode],
-): StateRetentionPolicyDeclaration ->
-    native.
+): StateRetentionPolicyDeclaration.
 
+@compiler.intrinsic
 pub construct_2(
     mode: Option[StateRetentionMode],
     key: Option[((StateRetentionPolicyContext) -> JsString) | JsString | AnnotatedFactory[(StateRetentionPolicyContext) -> JsString]],
     max: Option[JsNumber],
     pause: Option[StateRetentionPauseMode],
     evict: Option[((StateRetentionEvictionContext) -> (JsString | Undefined)) | StateRetentionEvictionMode | AnnotatedFactory[(StateRetentionEvictionContext) -> (JsString | Undefined)]],
-): StateRetentionPolicyDeclaration ->
-    native.
+): StateRetentionPolicyDeclaration.
 
-pub (receiver: StateRetentionPolicyDeclaration) set_mode(value: Option[StateRetentionMode]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRetentionPolicyDeclaration) set_mode(value: Option[StateRetentionMode]): Unit.
 
+@compiler.intrinsic
 pub (receiver: StateRetentionPolicyDeclaration) set_key(
     value: Option[((StateRetentionPolicyContext) -> JsString) | JsString | AnnotatedFactory[(StateRetentionPolicyContext) -> JsString]],
-): Unit ->
-    native.
+): Unit.
 
-pub (receiver: StateRetentionPolicyDeclaration) set_max(value: Option[JsNumber]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRetentionPolicyDeclaration) set_max(value: Option[JsNumber]): Unit.
 
-pub (receiver: StateRetentionPolicyDeclaration) set_pause(value: Option[StateRetentionPauseMode]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRetentionPolicyDeclaration) set_pause(value: Option[StateRetentionPauseMode]): Unit.
 
+@compiler.intrinsic
 pub (receiver: StateRetentionPolicyDeclaration) set_evict(
     value: Option[((StateRetentionEvictionContext) -> (JsString | Undefined)) | StateRetentionEvictionMode | AnnotatedFactory[(StateRetentionEvictionContext) -> (JsString | Undefined)]],
-): Unit ->
-    native.
+): Unit.

@@ -1,8 +1,10 @@
+import terlan.angular.declarations.types.router.state.interface.{StateTransitionPolicyContext}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,8 +14,6 @@
  */
 module terlan.angular.declarations.types.router.state.interface.StateDirtyPolicy.
 
-import type terlan.angular.declarations.types.router.state.interface.{StateTransitionPolicyContext}.
-
 pub type StateDirtyPolicy =
       ((StateTransitionPolicyContext) -> Bool)
     | terlan.angular.interfaces.AnnotatedFactory[(StateTransitionPolicyContext) -> Bool].
@@ -21,5 +21,5 @@ pub type StateDirtyPolicy =
 /**
  * Invokes the value when it is the callable member of the union.
  */
-pub (receiver: StateDirtyPolicy) call(argument1: StateTransitionPolicyContext): std.core.Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateDirtyPolicy) call(argument1: StateTransitionPolicyContext): std.core.Option[Bool].

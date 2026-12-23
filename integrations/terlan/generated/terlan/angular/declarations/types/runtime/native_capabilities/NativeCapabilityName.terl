@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,56 +17,56 @@ pub opaque type NativeCapabilityName.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: NativeCapabilityName) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeCapabilityName) as_string(): std.js.String.JsString.
 
-pub biometrics(): NativeCapabilityName ->
-    native.
+@compiler.intrinsic
+pub biometrics(): NativeCapabilityName.
 
-pub camera(): NativeCapabilityName ->
-    native.
+@compiler.intrinsic
+pub camera(): NativeCapabilityName.
 
-pub clipboard(): NativeCapabilityName ->
-    native.
+@compiler.intrinsic
+pub clipboard(): NativeCapabilityName.
 
-pub connectivity(): NativeCapabilityName ->
-    native.
+@compiler.intrinsic
+pub connectivity(): NativeCapabilityName.
 
-pub credentials(): NativeCapabilityName ->
-    native.
+@compiler.intrinsic
+pub credentials(): NativeCapabilityName.
 
-pub files(): NativeCapabilityName ->
-    native.
+@compiler.intrinsic
+pub files(): NativeCapabilityName.
 
-pub geolocation(): NativeCapabilityName ->
-    native.
+@compiler.intrinsic
+pub geolocation(): NativeCapabilityName.
 
-pub haptics(): NativeCapabilityName ->
-    native.
+@compiler.intrinsic
+pub haptics(): NativeCapabilityName.
 
-pub intents(): NativeCapabilityName ->
-    native.
+@compiler.intrinsic
+pub intents(): NativeCapabilityName.
 
-pub lifecycle(): NativeCapabilityName ->
-    native.
+@compiler.intrinsic
+pub lifecycle(): NativeCapabilityName.
 
-pub media(): NativeCapabilityName ->
-    native.
+@compiler.intrinsic
+pub media(): NativeCapabilityName.
 
-pub navigation(): NativeCapabilityName ->
-    native.
+@compiler.intrinsic
+pub navigation(): NativeCapabilityName.
 
-pub notifications(): NativeCapabilityName ->
-    native.
+@compiler.intrinsic
+pub notifications(): NativeCapabilityName.
 
-pub permissions(): NativeCapabilityName ->
-    native.
+@compiler.intrinsic
+pub permissions(): NativeCapabilityName.
 
-pub platform(): NativeCapabilityName ->
-    native.
+@compiler.intrinsic
+pub platform(): NativeCapabilityName.
 
-pub sharing(): NativeCapabilityName ->
-    native.
+@compiler.intrinsic
+pub sharing(): NativeCapabilityName.
 
-pub window(): NativeCapabilityName ->
-    native.
+@compiler.intrinsic
+pub window(): NativeCapabilityName.

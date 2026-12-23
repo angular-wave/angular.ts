@@ -1,8 +1,11 @@
+import std.js.{Promise}.
+import terlan.angular.ng.SecurityPolicy.{SecurityPolicyDecision}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,20 +15,17 @@
  */
 module terlan.angular.ng.SecurityPolicy.
 
-import type std.js.{Promise}.
-import type terlan.angular.ng.SecurityPolicy.{SecurityPolicyDecision}.
-
 pub type SecurityPolicy = terlan.angular.declarations.types.services.security.security.SecurityPolicy.
 
-pub (receiver: SecurityPolicy) check(context: terlan.angular.ng.SecurityPolicy.RequestPolicyContext): SecurityPolicyDecision ->
-    native.
+@compiler.intrinsic
+pub (receiver: SecurityPolicy) check(context: terlan.angular.ng.SecurityPolicy.RequestPolicyContext): SecurityPolicyDecision.
 
+@compiler.intrinsic
 pub (receiver: SecurityPolicy) check_overload_2(
     context: terlan.angular.ng.SecurityPolicy.NavigationPolicyContext,
-): Promise[SecurityPolicyDecision] ->
-    native.
+): Promise[SecurityPolicyDecision].
 
+@compiler.intrinsic
 pub (receiver: SecurityPolicy) check_overload_3(
     context: terlan.angular.ng.SecurityPolicy.SecurityPolicyContext,
-): Promise[SecurityPolicyDecision] | SecurityPolicyDecision ->
-    native.
+): Promise[SecurityPolicyDecision] | SecurityPolicyDecision.

@@ -5,7 +5,7 @@ import std.js.Array.{ToArray}.
 import probe.recipe.{ComponentBindings, ProbeViewComponent, RecipeController, RegisterInferredComponent}.
 import probe.recipe.{ProbeButtonProperties, ProbeConcreteButtonProperties, ProbeFullscreenProperties}.
 import probe.recipe.{ProbeConcreteBindings, ProbeConcreteDefinition, RegisterConcreteDefinition}.
-import probe.recipe.RegisterInferredComponent.ComponentOptions.{from_view as inferred_view_options}.
+import probe.recipe.RegisterInferredComponent.ComponentOptions.{ComponentOptions as InferredOptions, from_view as inferred_view_options}.
 import std.core.Option.{None, Some, and_then, is_some, map, with_default}.
 import std.js.{Array, Undefined, Unknown}.
 import std.js.Dom.PointerEvent.
@@ -24,33 +24,33 @@ import terlan.angular.ng.{ControllerService, InjectorService}.
 import terlan.angular.records.{ControllerInstance, ControllerInstanceConstructor, DeferredControllerInitializer}.
 import terlan.angular.tuples.RestTail.
 
-import type std.js.BigInt.{BigInt}.
-import type std.js.Callable.{UndefinedOr}.
-import type std.js.Dom.{ChildNode, Element, Event, HTMLButtonElement, HTMLDivElement, HTMLElement, MathMLElement, Node, NodeListOf, PointerEvent, SVGCircleElement}.
-import type std.js.Number.{JsNumber}.
-import type std.js.Object.{Object as JsObject}.
-import type std.js.String.{JsString}.
-import type std.js.Undefined.{Undefined}.
-import type std.js.Unknown.{Unknown}.
-import type std.core.Option.{Option}.
-import type terlan.angular.callbacks.ReceiverFunction1.{ReceiverFunction1}.
-import type terlan.angular.interfaces.ProgrammaticViewChild.{ProgrammaticViewChild}.
-import type terlan.angular.interfaces.ProgrammaticViewContext.{ProgrammaticViewContext}.
-import type terlan.angular.interfaces.ControllerBindings.{ControllerBindings}.
-import type terlan.angular.interfaces.ControllerConstructor.{ControllerConstructor}.
-import type terlan.angular.ng.Angular.{Angular}.
-import type terlan.angular.ng.ComponentDefinition.{ComponentDefinition}.
-import type terlan.angular.ng.ComponentDefinitionDefault.{ComponentDefinitionDefault}.
-import type terlan.angular.ng.NgModule.{NgModule}.
-import type terlan.angular.ng.ProgrammaticView.{ProgrammaticView}.
-import type terlan.angular.ng.ProgrammaticViewDefault.{ProgrammaticViewDefault}.
-import type terlan.angular.ng.ProgrammaticViewProperties.{ProgrammaticViewProperties}.
-import type terlan.angular.ng.ProgrammaticViewTag.{ProgrammaticViewTag}.
-import type terlan.angular.ng.Scope.{Scope}.
-import type terlan.angular.tuples.RestTail.{RestTail}.
-import type probe.recipe.RecipeController.{RecipeController}.
-import type probe.recipe.ProbeConcreteBindings.{ProbeConcreteBindings}.
-import type probe.recipe.ProbeViewComponent.{ProbeViewComponent}.
+import std.js.BigInt.{BigInt}.
+import std.js.Callable.{UndefinedOr}.
+import std.js.Dom.{ChildNode, Element, Event, HTMLButtonElement, HTMLDivElement, HTMLElement, MathMLElement, Node, NodeListOf, PointerEvent, SVGCircleElement}.
+import std.js.Number.{JsNumber}.
+import std.js.Object.{Object as JsObject}.
+import std.js.String.{JsString}.
+import std.js.Undefined.{Undefined}.
+import std.js.Unknown.{Unknown}.
+import std.core.Option.{Option}.
+import terlan.angular.callbacks.ReceiverFunction1.{ReceiverFunction1}.
+import terlan.angular.interfaces.ProgrammaticViewChild.{ProgrammaticViewChild}.
+import terlan.angular.interfaces.ProgrammaticViewContext.{ProgrammaticViewContext}.
+import terlan.angular.interfaces.ControllerBindings.{ControllerBindings}.
+import terlan.angular.interfaces.ControllerConstructor.{ControllerConstructor}.
+import terlan.angular.ng.Angular.{Angular}.
+import terlan.angular.ng.ComponentDefinition.{ComponentDefinition}.
+import terlan.angular.ng.ComponentDefinitionDefault.{ComponentDefinitionDefault}.
+import terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.ProgrammaticView.{ProgrammaticView}.
+import terlan.angular.ng.ProgrammaticViewDefault.{ProgrammaticViewDefault}.
+import terlan.angular.ng.ProgrammaticViewProperties.{ProgrammaticViewProperties}.
+import terlan.angular.ng.ProgrammaticViewTag.{ProgrammaticViewTag}.
+import terlan.angular.ng.Scope.{Scope}.
+import terlan.angular.tuples.RestTail.{RestTail}.
+import probe.recipe.RecipeController.{RecipeController}.
+import probe.recipe.ProbeConcreteBindings.{ProbeConcreteBindings}.
+import probe.recipe.ProbeViewComponent.{ProbeViewComponent}.
 
 pub programmatic_tags(runtime: Angular): {HTMLDivElement, SVGCircleElement, MathMLElement} ->
     let tags = runtime.tags();

@@ -1,8 +1,18 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable, VariadicConstructor, VariadicFunction}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.core.di.ng_module.ng_module.{NgModule}.
+import terlan.angular.declarations.types.services.sse.sse.{SseConfig}.
+import terlan.angular.declarations.types.services.wasm.wasm.{WasmLoadOptions}.
+import terlan.angular.declarations.types.services.websocket.websocket.{WebSocketConfig}.
+import terlan.angular.declarations.types.services.webtransport.webtransport.{WebTransportConfig}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,16 +21,6 @@
  * @source-interface RouterModuleDefault
  */
 module terlan.angular.ng.RouterModuleDefault.
-
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable, VariadicConstructor, VariadicFunction}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.core.di.ng_module.ng_module.{NgModule}.
-import type terlan.angular.declarations.types.services.sse.sse.{SseConfig}.
-import type terlan.angular.declarations.types.services.wasm.wasm.{WasmLoadOptions}.
-import type terlan.angular.declarations.types.services.websocket.websocket.{WebSocketConfig}.
-import type terlan.angular.declarations.types.services.webtransport.webtransport.{WebTransportConfig}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
 
 /**
  * Operations for the declared default type arguments.
@@ -32,76 +32,76 @@ pub type RouterModuleDefault =
  * @param {ng.Injectable<(...args: unknown[]) => unknown>} block
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModuleDefault) run(
     block: VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * @param {string} name
  * @param {ng.Injectable<(...args: unknown[]) => unknown>} providerFunction
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModuleDefault) factory(
     name: JsString,
     provider_function: VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * @param {string} name
  * @param {ng.Injectable<(...args: unknown[]) => unknown>} serviceFunction
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModuleDefault) service(
     name: JsString,
     service_function: VariadicCallable[NeverArguments] | VariadicConstructor[AnyArguments] | AnnotatedFactory[VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicCallable[NeverArguments]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * @param {string} name
  * @param {ng.ProviderDefinition} providerType
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModuleDefault) provider(
     name: JsString,
     provider_type: VariadicCallable[AnyArguments] | VariadicConstructor[AnyArguments] | AnnotatedFactory[VariadicCallable[AnyArguments]] | {get: VariadicCallable[AnyArguments] | AnnotatedFactory[VariadicCallable[AnyArguments]]},
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * @param {string} name
  * @param {ng.Injectable<(...args: unknown[]) => unknown>} decorFn
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModuleDefault) decorator(
     name: JsString,
     decor_fn: VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * @param {string} name
  * @param {ng.Injectable<(...args: unknown[]) => unknown>} animationFactory
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModuleDefault) animation(
     name: JsString,
     animation_factory: VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * @param {string} name
  * @param {ng.FilterFactory} filterFn
  * @return {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModuleDefault) filter(
     name: JsString,
     filter_fn: VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]] | AnnotatedFactory[VariadicFunction[AnyArguments, VariadicCallable[AnyArguments]]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Register a named WebAssembly module as an injectable resource.
@@ -114,11 +114,11 @@ pub (receiver: RouterModuleDefault) filter(
  *
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModuleDefault) wasm(
     name: JsString,
     config: VariadicFunction[NeverArguments, WasmLoadOptions] | WasmLoadOptions | AnnotatedFactory[VariadicFunction[NeverArguments, WasmLoadOptions]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Register a pre-configured SSE connection as an injectable service.
@@ -131,12 +131,12 @@ pub (receiver: RouterModuleDefault) wasm(
  *   SSE connection options, optionally produced by DI.
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModuleDefault) sse(
     name: JsString,
     url: JsString,
     config: Option[VariadicFunction[NeverArguments, SseConfig] | SseConfig | AnnotatedFactory[VariadicFunction[NeverArguments, SseConfig]]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Register a pre-configured WebSocket connection as an injectable service.
@@ -150,12 +150,12 @@ pub (receiver: RouterModuleDefault) sse(
  *   [config] WebSocket connection options, optionally produced by DI.
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModuleDefault) websocket(
     name: JsString,
     url: JsString,
     config: Option[VariadicFunction[NeverArguments, WebSocketConfig] | WebSocketConfig | AnnotatedFactory[VariadicFunction[NeverArguments, WebSocketConfig]]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Register a pre-configured WebTransport connection as an injectable service.
@@ -169,12 +169,12 @@ pub (receiver: RouterModuleDefault) websocket(
  *   [config] WebTransport connection options, optionally produced by DI.
  * @returns {NgModule}
  */
+@compiler.intrinsic
 pub (receiver: RouterModuleDefault) web_transport(
     name: JsString,
     url: JsString,
     config: Option[VariadicFunction[NeverArguments, WebTransportConfig] | WebTransportConfig | AnnotatedFactory[VariadicFunction[NeverArguments, WebTransportConfig]]],
-): NgModule ->
-    native.
+): NgModule.
 
 /**
  * Register a pre-configured SSE connection as an injectable service.
@@ -187,8 +187,8 @@ pub (receiver: RouterModuleDefault) web_transport(
  *   SSE connection options, optionally produced by DI.
  * @returns {NgModule}
  */
-pub (receiver: RouterModuleDefault) sse_without_config(name: JsString, url: JsString): NgModule ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterModuleDefault) sse_without_config(name: JsString, url: JsString): NgModule.
 
 /**
  * Register a pre-configured WebSocket connection as an injectable service.
@@ -202,8 +202,8 @@ pub (receiver: RouterModuleDefault) sse_without_config(name: JsString, url: JsSt
  *   [config] WebSocket connection options, optionally produced by DI.
  * @returns {NgModule}
  */
-pub (receiver: RouterModuleDefault) websocket_without_config(name: JsString, url: JsString): NgModule ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterModuleDefault) websocket_without_config(name: JsString, url: JsString): NgModule.
 
 /**
  * Register a pre-configured WebTransport connection as an injectable service.
@@ -217,5 +217,5 @@ pub (receiver: RouterModuleDefault) websocket_without_config(name: JsString, url
  *   [config] WebTransport connection options, optionally produced by DI.
  * @returns {NgModule}
  */
-pub (receiver: RouterModuleDefault) web_transport_without_config(name: JsString, url: JsString): NgModule ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouterModuleDefault) web_transport_without_config(name: JsString, url: JsString): NgModule.

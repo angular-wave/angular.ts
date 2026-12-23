@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import terlan.angular.ng.{ElementScopeOptions, Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface ElementScopeOptions
  */
 module terlan.angular.ng.ElementScopeOptionsTest.
-
-import type std.core.{Option}.
-import type terlan.angular.ng.{ElementScopeOptions, Scope}.
 
 pub parent_scope_typechecks(receiver: ElementScopeOptions): Option[Scope] ->
     receiver.parent_scope().

@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,20 +17,20 @@ pub opaque type WorkflowResultStatus.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: WorkflowResultStatus) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowResultStatus) as_string(): std.js.String.JsString.
 
-pub cancelled(): WorkflowResultStatus ->
-    native.
+@compiler.intrinsic
+pub cancelled(): WorkflowResultStatus.
 
-pub completed(): WorkflowResultStatus ->
-    native.
+@compiler.intrinsic
+pub completed(): WorkflowResultStatus.
 
-pub failed(): WorkflowResultStatus ->
-    native.
+@compiler.intrinsic
+pub failed(): WorkflowResultStatus.
 
-pub rejected(): WorkflowResultStatus ->
-    native.
+@compiler.intrinsic
+pub rejected(): WorkflowResultStatus.
 
-pub timeout(): WorkflowResultStatus ->
-    native.
+@compiler.intrinsic
+pub timeout(): WorkflowResultStatus.

@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.{ReadonlyArray}.
+import terlan.angular.declarations.types.services.workflow.workflow.{WorkflowDiagnostic}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,41 +16,37 @@
  */
 module terlan.angular.ng.WorkflowResult.
 
-import type std.core.{Option}.
-import type std.js.{ReadonlyArray}.
-import type terlan.angular.declarations.types.services.workflow.workflow.{WorkflowDiagnostic}.
-
 pub type WorkflowResult[TOutput] = terlan.angular.declarations.types.services.workflow.workflow.WorkflowResult[TOutput].
 
-pub (receiver: WorkflowResult[TOutput]) ok(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowResult[TOutput]) ok(): Bool.
 
-pub (receiver: WorkflowResult[TOutput]) status(): terlan.angular.literals.WorkflowResultStatus ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowResult[TOutput]) status(): terlan.angular.literals.WorkflowResultStatus.
 
-pub (receiver: WorkflowResult[TOutput]) diagnostics(): Option[ReadonlyArray[WorkflowDiagnostic]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowResult[TOutput]) diagnostics(): Option[ReadonlyArray[WorkflowDiagnostic]].
 
 /**
  * Returns the original record when it matches the `true` case.
  */
-pub (receiver: WorkflowResult[TOutput]) as_ok_true(): Option[terlan.angular.ng.WorkflowResult.OkTrue[TOutput]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowResult[TOutput]) as_ok_true(): Option[terlan.angular.ng.WorkflowResult.OkTrue[TOutput]].
 
 /**
  * Returns the original record when it matches the `false` case.
  */
-pub (receiver: WorkflowResult[TOutput]) as_ok_false(): Option[terlan.angular.ng.WorkflowResult.OkFalse[TOutput]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowResult[TOutput]) as_ok_false(): Option[terlan.angular.ng.WorkflowResult.OkFalse[TOutput]].
 
+@compiler.intrinsic
 pub from_ok_true[TOutput](
     output: TOutput,
     diagnostics: Option[ReadonlyArray[WorkflowDiagnostic]],
-): WorkflowResult[TOutput] ->
-    native.
+): WorkflowResult[TOutput].
 
+@compiler.intrinsic
 pub from_ok_false[TOutput](
     status: terlan.angular.declarations.types.services.workflow.workflow.WorkflowFailureStatus,
     diagnostics: ReadonlyArray[WorkflowDiagnostic],
-): WorkflowResult[TOutput] ->
-    native.
+): WorkflowResult[TOutput].

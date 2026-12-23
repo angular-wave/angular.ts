@@ -1,8 +1,11 @@
+import std.js.String.{JsString}.
+import std.js.{Object}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,20 +15,17 @@
  */
 module terlan.angular.ng.MachineDefault.
 
-import type std.js.String.{JsString}.
-import type std.js.{Object}.
-
 /**
  * Operations for the declared default type arguments.
  */
 pub type MachineDefault =
       terlan.angular.declarations.types.services.machine_.machine_.Machine[{data: Object, events: std.js.Record[std.js.Unknown], state: JsString}].
 
-pub (receiver: MachineDefault) state(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineDefault) state(): JsString.
 
-pub (receiver: MachineDefault) data(): Object ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineDefault) data(): Object.
 
-pub (receiver: MachineDefault) matches(state: JsString): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineDefault) matches(state: JsString): Bool.

@@ -1,8 +1,10 @@
+import terlan.angular.declarations.types.runtime.native_capability_contracts.NativeNavigationRouteResult.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface NativeNavigationRouteResult
  */
 module terlan.angular.declarations.types.runtime.native_capability_contracts.NativeNavigationRouteResultTest.
-
-import type terlan.angular.declarations.types.runtime.native_capability_contracts.NativeNavigationRouteResult.
 
 pub routed_typechecks(receiver: NativeNavigationRouteResult): terlan.angular.literals.BooleanTrue ->
     receiver.routed().

@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.Dom.{AbortSignal}.
+import terlan.angular.ng.TemplateRequestOptions.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface TemplateRequestOptions
  */
 module terlan.angular.ng.TemplateRequestOptionsTest.
-
-import type std.core.{Option}.
-import type std.js.Dom.{AbortSignal}.
-import type terlan.angular.ng.TemplateRequestOptions.
 
 pub signal_typechecks(receiver: TemplateRequestOptions): Option[AbortSignal] ->
     receiver.signal().

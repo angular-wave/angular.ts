@@ -1,8 +1,10 @@
+import std.js.Number.{JsNumber}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,24 +14,22 @@
  */
 module terlan.angular.declarations.types.runtime.native_capability_contracts.NativeWindowBounds.
 
-import type std.js.Number.{JsNumber}.
-
 /**
  * Bounds, in density-independent pixels, of a native display feature.
  */
 pub opaque type NativeWindowBounds.
 
-pub (receiver: NativeWindowBounds) left(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeWindowBounds) left(): JsNumber.
 
-pub (receiver: NativeWindowBounds) top(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeWindowBounds) top(): JsNumber.
 
-pub (receiver: NativeWindowBounds) right(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeWindowBounds) right(): JsNumber.
 
-pub (receiver: NativeWindowBounds) bottom(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeWindowBounds) bottom(): JsNumber.
 
-pub construct(left: JsNumber, top: JsNumber, right: JsNumber, bottom: JsNumber): NativeWindowBounds ->
-    native.
+@compiler.intrinsic
+pub construct(left: JsNumber, top: JsNumber, right: JsNumber, bottom: JsNumber): NativeWindowBounds.

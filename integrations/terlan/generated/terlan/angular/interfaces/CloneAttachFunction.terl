@@ -1,8 +1,10 @@
+import std.core.{Option}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,15 +14,13 @@
  */
 module terlan.angular.interfaces.CloneAttachFunction.
 
-import type std.core.{Option}.
-
 /**
  * Callback used when transcluded content is cloned.
  */
 pub type CloneAttachFunction = terlan.angular.declarations.types.core.compile.compile.CloneAttachFn.
 
+@compiler.intrinsic
 pub (receiver: CloneAttachFunction) call(
     clone: Option[terlan.angular.declarations.types.core.compile.compile.TranscludedNodes],
     scope: Option[Option[terlan.angular.declarations.types.core.scope.scope.Scope]],
-): std.js.Unknown ->
-    native.
+): std.js.Unknown.

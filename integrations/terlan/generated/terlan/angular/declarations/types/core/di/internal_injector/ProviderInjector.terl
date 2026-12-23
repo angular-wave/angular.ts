@@ -1,8 +1,15 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, NeverArguments, VariadicConstructorOf, VariadicFunction}.
+import std.js.String.{JsString}.
+import std.js.{Object, Unknown}.
+import terlan.angular.declarations.types.core.di.internal_injector.{AnnotatedInjectable, InjectableFn}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,20 +19,13 @@
  */
 module terlan.angular.declarations.types.core.di.internal_injector.ProviderInjector.
 
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, NeverArguments, VariadicConstructorOf, VariadicFunction}.
-import type std.js.String.{JsString}.
-import type std.js.{Object, Unknown}.
-import type terlan.angular.declarations.types.core.di.internal_injector.{AnnotatedInjectable, InjectableFn}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
-
 /**
  * Injector for providers
  */
 pub opaque type ProviderInjector.
 
-pub (receiver: ProviderInjector) get[T](service_name: JsString): T ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProviderInjector) get[T](service_name: JsString): T.
 
 /**
  * Invoke a function with optional context and locals.
@@ -36,29 +36,29 @@ pub (receiver: ProviderInjector) get[T](service_name: JsString): T ->
  * @param {string} [serviceName]
  * @returns {*}
  */
+@compiler.intrinsic
 pub (receiver: ProviderInjector) invoke[TResult](
     fn: VariadicFunction[NeverArguments, TResult] | AnnotatedFactory[VariadicFunction[NeverArguments, TResult]],
     self: Option[Unknown],
     locals: Option[Object | JsString],
     service_name: Option[JsString],
-): TResult ->
-    native.
+): TResult.
 
+@compiler.intrinsic
 pub (receiver: ProviderInjector) invoke_overload_2[TInstance](
     fn: VariadicConstructorOf[AnyArguments, TInstance] | AnnotatedInjectable[TInstance],
     self: Option[Unknown],
     locals: Option[Object | JsString],
     service_name: Option[JsString],
-): TInstance ->
-    native.
+): TInstance.
 
+@compiler.intrinsic
 pub (receiver: ProviderInjector) invoke_overload_3(
     fn: JsString | InjectableFn[Unknown],
     self: Option[Unknown],
     locals: Option[Object | JsString],
     service_name: Option[JsString],
-): Unknown ->
-    native.
+): Unknown.
 
 /**
  * Instantiate a type constructor with optional locals.
@@ -66,19 +66,19 @@ pub (receiver: ProviderInjector) invoke_overload_3(
  * @param {*} [locals]
  * @param {string} [serviceName]
  */
+@compiler.intrinsic
 pub (receiver: ProviderInjector) instantiate[TInstance](
     type_: VariadicConstructorOf[AnyArguments, TInstance] | AnnotatedInjectable[TInstance],
     locals: Option[Object],
     service_name: Option[JsString],
-): TInstance ->
-    native.
+): TInstance.
 
+@compiler.intrinsic
 pub (receiver: ProviderInjector) instantiate_overload_2(
     type_: InjectableFn[Unknown],
     locals: Option[Object],
     service_name: Option[JsString],
-): Unknown ->
-    native.
+): Unknown.
 
 /**
  * Invoke a function with optional context and locals.
@@ -89,12 +89,12 @@ pub (receiver: ProviderInjector) instantiate_overload_2(
  * @param {string} [serviceName]
  * @returns {*}
  */
+@compiler.intrinsic
 pub (receiver: ProviderInjector) invoke_without_service_name[TResult](
     fn: VariadicFunction[NeverArguments, TResult] | AnnotatedFactory[VariadicFunction[NeverArguments, TResult]],
     self: Option[Unknown],
     locals: Option[Object | JsString],
-): TResult ->
-    native.
+): TResult.
 
 /**
  * Invoke a function with optional context and locals.
@@ -105,11 +105,11 @@ pub (receiver: ProviderInjector) invoke_without_service_name[TResult](
  * @param {string} [serviceName]
  * @returns {*}
  */
+@compiler.intrinsic
 pub (receiver: ProviderInjector) invoke_without_locals_and_service_name[TResult](
     fn: VariadicFunction[NeverArguments, TResult] | AnnotatedFactory[VariadicFunction[NeverArguments, TResult]],
     self: Option[Unknown],
-): TResult ->
-    native.
+): TResult.
 
 /**
  * Invoke a function with optional context and locals.
@@ -120,46 +120,46 @@ pub (receiver: ProviderInjector) invoke_without_locals_and_service_name[TResult]
  * @param {string} [serviceName]
  * @returns {*}
  */
+@compiler.intrinsic
 pub (receiver: ProviderInjector) invoke_without_self_and_locals_and_service_name[TResult](
     fn: VariadicFunction[NeverArguments, TResult] | AnnotatedFactory[VariadicFunction[NeverArguments, TResult]],
-): TResult ->
-    native.
+): TResult.
 
+@compiler.intrinsic
 pub (receiver: ProviderInjector) invoke_overload_2_without_service_name[TInstance](
     fn: VariadicConstructorOf[AnyArguments, TInstance] | AnnotatedInjectable[TInstance],
     self: Option[Unknown],
     locals: Option[Object | JsString],
-): TInstance ->
-    native.
+): TInstance.
 
+@compiler.intrinsic
 pub (receiver: ProviderInjector) invoke_overload_2_without_locals_and_service_name[TInstance](
     fn: VariadicConstructorOf[AnyArguments, TInstance] | AnnotatedInjectable[TInstance],
     self: Option[Unknown],
-): TInstance ->
-    native.
+): TInstance.
 
+@compiler.intrinsic
 pub (receiver: ProviderInjector) invoke_overload_2_without_self_and_locals_and_service_name[TInstance](
     fn: VariadicConstructorOf[AnyArguments, TInstance] | AnnotatedInjectable[TInstance],
-): TInstance ->
-    native.
+): TInstance.
 
+@compiler.intrinsic
 pub (receiver: ProviderInjector) invoke_overload_3_without_service_name(
     fn: JsString | InjectableFn[Unknown],
     self: Option[Unknown],
     locals: Option[Object | JsString],
-): Unknown ->
-    native.
+): Unknown.
 
+@compiler.intrinsic
 pub (receiver: ProviderInjector) invoke_overload_3_without_locals_and_service_name(
     fn: JsString | InjectableFn[Unknown],
     self: Option[Unknown],
-): Unknown ->
-    native.
+): Unknown.
 
+@compiler.intrinsic
 pub (receiver: ProviderInjector) invoke_overload_3_without_self_and_locals_and_service_name(
     fn: JsString | InjectableFn[Unknown],
-): Unknown ->
-    native.
+): Unknown.
 
 /**
  * Instantiate a type constructor with optional locals.
@@ -167,11 +167,11 @@ pub (receiver: ProviderInjector) invoke_overload_3_without_self_and_locals_and_s
  * @param {*} [locals]
  * @param {string} [serviceName]
  */
+@compiler.intrinsic
 pub (receiver: ProviderInjector) instantiate_without_service_name[TInstance](
     type_: VariadicConstructorOf[AnyArguments, TInstance] | AnnotatedInjectable[TInstance],
     locals: Option[Object],
-): TInstance ->
-    native.
+): TInstance.
 
 /**
  * Instantiate a type constructor with optional locals.
@@ -179,16 +179,16 @@ pub (receiver: ProviderInjector) instantiate_without_service_name[TInstance](
  * @param {*} [locals]
  * @param {string} [serviceName]
  */
+@compiler.intrinsic
 pub (receiver: ProviderInjector) instantiate_without_locals_and_service_name[TInstance](
     type_: VariadicConstructorOf[AnyArguments, TInstance] | AnnotatedInjectable[TInstance],
-): TInstance ->
-    native.
+): TInstance.
 
+@compiler.intrinsic
 pub (receiver: ProviderInjector) instantiate_overload_2_without_service_name(
     type_: InjectableFn[Unknown],
     locals: Option[Object],
-): Unknown ->
-    native.
+): Unknown.
 
-pub (receiver: ProviderInjector) instantiate_overload_2_without_locals_and_service_name(type_: InjectableFn[Unknown]): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProviderInjector) instantiate_overload_2_without_locals_and_service_name(type_: InjectableFn[Unknown]): Unknown.

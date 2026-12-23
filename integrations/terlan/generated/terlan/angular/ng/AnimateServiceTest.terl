@@ -1,8 +1,16 @@
+import std.core.{Option, Unit}.
+import std.js.Dom.{ChildNode, Element, ParentNode}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{Promise, Record}.
+import terlan.angular.declarations.types.animations.animate.{AnimationHandle, AnimationOptions}.
+import terlan.angular.ng.AnimateService.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,14 +19,6 @@
  * @source-interface AnimateService
  */
 module terlan.angular.ng.AnimateServiceTest.
-
-import type std.core.{Option, Unit}.
-import type std.js.Dom.{ChildNode, Element, ParentNode}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{Promise, Record}.
-import type terlan.angular.declarations.types.animations.animate.{AnimationHandle, AnimationOptions}.
-import type terlan.angular.ng.AnimateService.
 
 pub cancel_typechecks(receiver: AnimateService, handle: Option[AnimationHandle]): Unit ->
     receiver.cancel(handle).

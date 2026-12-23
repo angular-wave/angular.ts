@@ -1,8 +1,10 @@
+import terlan.angular.declarations.types.directive.aria.aria.{AriaConfig}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,53 +14,51 @@
  */
 module terlan.angular.declarations.types.directive.aria.aria.AriaService.
 
-import type terlan.angular.declarations.types.directive.aria.aria.{AriaConfig}.
-
 pub opaque type AriaService.
 
-pub (receiver: AriaService) config[K, TFieldValue](
+@compiler.intrinsic
+pub (receiver: AriaService) config[K: std.js.Record.FieldType[AriaConfig, K, TFieldValue] + std.js.Record.StringKey[AriaConfig, K], TFieldValue](
     key: K,
-)[std.js.Record.FieldType[AriaConfig, K, TFieldValue], std.js.Record.StringKey[AriaConfig, K]]: TFieldValue ->
-    native.
+): TFieldValue.
 
-pub (receiver: AriaService) config_aria_checked(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaService) config_aria_checked(): Bool.
 
-pub (receiver: AriaService) config_aria_current(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaService) config_aria_current(): Bool.
 
-pub (receiver: AriaService) config_aria_current_token(): terlan.angular.literals.AriaServiceConfigAriaCurrentToken ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaService) config_aria_current_token(): terlan.angular.literals.AriaServiceConfigAriaCurrentToken.
 
-pub (receiver: AriaService) config_aria_disabled(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaService) config_aria_disabled(): Bool.
 
-pub (receiver: AriaService) config_aria_hidden(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaService) config_aria_hidden(): Bool.
 
-pub (receiver: AriaService) config_aria_invalid(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaService) config_aria_invalid(): Bool.
 
-pub (receiver: AriaService) config_aria_readonly(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaService) config_aria_readonly(): Bool.
 
-pub (receiver: AriaService) config_aria_required(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaService) config_aria_required(): Bool.
 
-pub (receiver: AriaService) config_aria_value(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaService) config_aria_value(): Bool.
 
-pub (receiver: AriaService) config_bind_keydown(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaService) config_bind_keydown(): Bool.
 
-pub (receiver: AriaService) config_bind_role_for_click(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaService) config_bind_role_for_click(): Bool.
 
-pub (receiver: AriaService) config_bind_role_for_state(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaService) config_bind_role_for_state(): Bool.
 
-pub (receiver: AriaService) config_diagnostics(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaService) config_diagnostics(): Bool.
 
-pub (receiver: AriaService) config_tabindex(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaService) config_tabindex(): Bool.

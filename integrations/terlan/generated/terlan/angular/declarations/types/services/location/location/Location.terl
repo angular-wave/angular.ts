@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{Record, Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,30 +17,25 @@
  */
 module terlan.angular.declarations.types.services.location.location.Location.
 
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{Record, Unknown}.
-
 pub opaque type Location.
 
-pub (receiver: Location) app_base(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: Location) app_base(): JsString.
 
-pub (receiver: Location) app_base_no_file(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: Location) app_base_no_file(): JsString.
 
-pub (receiver: Location) html5(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: Location) html5(): Bool.
 
-pub (receiver: Location) base_prefix(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Location) base_prefix(): Option[JsString].
 
-pub (receiver: Location) hash_prefix(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Location) hash_prefix(): Option[JsString].
 
-pub (receiver: Location) abs_url(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: Location) abs_url(): JsString.
 
 /**
  * Set the path, search, and hash, then return `$location`.
@@ -43,49 +43,49 @@ pub (receiver: Location) abs_url(): JsString ->
  * @param url - New URL without base prefix (e.g. `/path?a=b#hash`).
  * @returns The `Location` instance.
  */
-pub (receiver: Location) set_url(url: JsString): terlan.angular.declarations.types.services.location.location.Location ->
-    native.
+@compiler.intrinsic
+pub (receiver: Location) set_url(url: JsString): terlan.angular.declarations.types.services.location.location.Location.
 
 /**
  * Return the current URL (for example, `/path?a=b#hash`).
  *
  * @returns The current path/search/hash string.
  */
-pub (receiver: Location) get_url(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: Location) get_url(): JsString.
 
 /**
  * Changes the path parameter and returns `$location`.
  *
  * @param path - New path.
  */
+@compiler.intrinsic
 pub (receiver: Location) set_path(
     path: Option[JsNumber | JsString],
-): terlan.angular.declarations.types.services.location.location.Location ->
-    native.
+): terlan.angular.declarations.types.services.location.location.Location.
 
 /**
  * Returns the path of the current URL.
  */
-pub (receiver: Location) get_path(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: Location) get_path(): JsString.
 
 /**
  * Set the hash fragment and return `$location`.
  * @param hash - New hash fragment.
  * @returns The `Location` instance.
  */
+@compiler.intrinsic
 pub (receiver: Location) set_hash(
     hash: Option[JsNumber | JsString],
-): terlan.angular.declarations.types.services.location.location.Location ->
-    native.
+): terlan.angular.declarations.types.services.location.location.Location.
 
 /**
  * Return the current hash fragment.
  * @returns The current hash fragment.
  */
-pub (receiver: Location) get_hash(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: Location) get_hash(): JsString.
 
 /**
  * Sets the search part of the current URL as an object.
@@ -93,27 +93,27 @@ pub (receiver: Location) get_hash(): JsString ->
  * @param search - New search params as a string or object.
  * @returns The `Location` instance.
  */
+@compiler.intrinsic
 pub (receiver: Location) set_search(
     search: JsNumber | Record[Unknown] | JsString,
-): terlan.angular.declarations.types.services.location.location.Location ->
-    native.
+): terlan.angular.declarations.types.services.location.location.Location.
 
 /**
  * Set or remove one search parameter.
  */
+@compiler.intrinsic
 pub (receiver: Location) set_search_param(
     name: JsNumber | JsString,
     value: Option[Bool | std.js.Array[JsString] | JsNumber | JsString],
-): terlan.angular.declarations.types.services.location.location.Location ->
-    native.
+): terlan.angular.declarations.types.services.location.location.Location.
 
 /**
  * Returns the search part of the current URL as an object.
  *
  * @returns The current search object.
  */
-pub (receiver: Location) get_search(): Record[Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Location) get_search(): Record[Unknown].
 
 /**
  * Set the history state object and return `$location`.
@@ -124,24 +124,24 @@ pub (receiver: Location) get_search(): Record[Unknown] ->
  *
  * @returns The `Location` instance.
  */
-pub (receiver: Location) set_state(state: Unknown): terlan.angular.declarations.types.services.location.location.Location ->
-    native.
+@compiler.intrinsic
+pub (receiver: Location) set_state(state: Unknown): terlan.angular.declarations.types.services.location.location.Location.
 
 /**
  * Returns the current history state object.
  */
-pub (receiver: Location) get_state(): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: Location) get_state(): Unknown.
 
 /**
  * Attempts to parse a clicked link into an app-relative URL update.
  */
-pub (receiver: Location) parse_link_url(url: JsString, rel_href: Option[JsString]): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: Location) parse_link_url(url: JsString, rel_href: Option[JsString]): Bool.
 
 /**
  * Parse given HTML5 (regular) URL string into properties
  * @param url HTML5 URL
  */
-pub (receiver: Location) parse(url: JsString): std.core.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: Location) parse(url: JsString): std.core.Unit.

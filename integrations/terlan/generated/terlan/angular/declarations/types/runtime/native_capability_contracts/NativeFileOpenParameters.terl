@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{ReadonlyArray}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,23 +16,19 @@
  */
 module terlan.angular.declarations.types.runtime.native_capability_contracts.NativeFileOpenParameters.
 
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{ReadonlyArray}.
-
 /**
  * File types and selection mode passed to the native file picker.
  */
 pub opaque type NativeFileOpenParameters.
 
-pub (receiver: NativeFileOpenParameters) accept(): Option[ReadonlyArray[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeFileOpenParameters) accept(): Option[ReadonlyArray[JsString]].
 
-pub (receiver: NativeFileOpenParameters) multiple(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeFileOpenParameters) multiple(): Option[Bool].
 
+@compiler.intrinsic
 pub construct(
     accept: Option[ReadonlyArray[JsString]],
     multiple: Option[Bool],
-): NativeFileOpenParameters ->
-    native.
+): NativeFileOpenParameters.

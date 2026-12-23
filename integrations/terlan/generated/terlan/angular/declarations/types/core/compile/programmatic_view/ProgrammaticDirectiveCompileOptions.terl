@@ -1,8 +1,12 @@
+import std.js.Dom.{Element}.
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,23 +16,19 @@
  */
 module terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticDirectiveCompileOptions.
 
-import type std.js.Dom.{Element}.
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-
 pub opaque type ProgrammaticDirectiveCompileOptions.
 
-pub (receiver: ProgrammaticDirectiveCompileOptions) name(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticDirectiveCompileOptions) name(): JsString.
 
-pub (receiver: ProgrammaticDirectiveCompileOptions) view(): ((terlan.angular.interfaces.ProgrammaticViewContext[Unknown, std.js.Undefined, terlan.angular.ng.Scope, Element]) -> terlan.angular.interfaces.ProgrammaticViewChild) ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticDirectiveCompileOptions) view(): ((terlan.angular.interfaces.ProgrammaticViewContext[Unknown, std.js.Undefined, terlan.angular.ng.Scope, Element]) -> terlan.angular.interfaces.ProgrammaticViewChild).
 
-pub (receiver: ProgrammaticDirectiveCompileOptions) has_require(): std.core.Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticDirectiveCompileOptions) has_require(): std.core.Option[Bool].
 
-pub (receiver: ProgrammaticDirectiveCompileOptions) injector(): terlan.angular.ng.InjectorService[std.js.Object] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticDirectiveCompileOptions) injector(): terlan.angular.ng.InjectorService[std.js.Object].
 
-pub (receiver: ProgrammaticDirectiveCompileOptions) sanitize_property(): ((Element, JsString, Unknown) -> Unknown) ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticDirectiveCompileOptions) sanitize_property(): ((Element, JsString, Unknown) -> Unknown).

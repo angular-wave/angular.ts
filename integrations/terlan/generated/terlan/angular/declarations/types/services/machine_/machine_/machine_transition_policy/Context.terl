@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,39 +15,36 @@
  */
 module terlan.angular.declarations.types.services.machine_.machine_.MachineTransitionPolicy.Context.
 
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-
 pub opaque type Context[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState].
 
-pub (receiver: Context[TData, TEvents, TState]) machine_id[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Context[TData, TEvents, TState]) machine_id[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](): Option[JsString].
 
-pub (receiver: Context[TData, TEvents, TState]) type_[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: Context[TData, TEvents, TState]) type_[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](): JsString.
 
-pub (receiver: Context[TData, TEvents, TState]) from_[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](): TState ->
-    native.
+@compiler.intrinsic
+pub (receiver: Context[TData, TEvents, TState]) from_[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](): TState.
 
-pub (receiver: Context[TData, TEvents, TState]) to[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](): TState ->
-    native.
+@compiler.intrinsic
+pub (receiver: Context[TData, TEvents, TState]) to[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](): TState.
 
-pub (receiver: Context[TData, TEvents, TState]) data[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](): std.js.ReadonlyRecord[TData] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Context[TData, TEvents, TState]) data[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](): std.js.ReadonlyRecord[TData].
 
-pub (receiver: Context[TData, TEvents, TState]) machine_[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](): terlan.angular.declarations.types.services.machine_.machine_.MachineReadonlyMachine[TData, TEvents, TState] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Context[TData, TEvents, TState]) machine_[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](): terlan.angular.declarations.types.services.machine_.machine_.MachineReadonlyMachine[TData, TEvents, TState].
 
-pub (receiver: Context[TData, TEvents, TState]) operation[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](): terlan.angular.literals.MachineTransitionPolicyContextOperation ->
-    native.
+@compiler.intrinsic
+pub (receiver: Context[TData, TEvents, TState]) operation[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](): terlan.angular.literals.MachineTransitionPolicyContextOperation.
 
-pub (receiver: Context[TData, TEvents, TState]) meta[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](): Option[terlan.angular.records.ReadonlyDictionary[std.js.Unknown]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Context[TData, TEvents, TState]) meta[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](): Option[terlan.angular.records.ReadonlyDictionary[std.js.Unknown]].
 
 /**
  * Returns the original record when `type` matches the supplied key.
  */
-pub (receiver: Context[TData, TEvents, TState]) as_type[TKey, TPayload, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](
+@compiler.intrinsic
+pub (receiver: Context[TData, TEvents, TState]) as_type[TKey, TPayload: std.js.Record.RawValue[TPayload], TData => std.js.Object, TEvents => std.js.Object: std.js.Record.FieldType[TEvents, TKey, TPayload] + std.js.Record.StringKey[TEvents, TKey], TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](
     key: TKey,
-)[std.js.Record.FieldType[TEvents, TKey, TPayload], std.js.Record.StringKey[TEvents, TKey], std.js.Record.RawValue[TPayload]]: Option[terlan.angular.declarations.types.services.machine_.machine_.MachineTransitionPolicy.Context.Case[TData, TEvents, TState, TKey, TPayload]] ->
-    native.
+): Option[terlan.angular.declarations.types.services.machine_.machine_.MachineTransitionPolicy.Context.Case[TData, TEvents, TState, TKey, TPayload]].

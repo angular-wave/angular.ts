@@ -1,8 +1,13 @@
+import std.core.Unit.{Unit}.
+import std.js.Number.{JsNumber}.
+import terlan.angular.declarations.types.core.scope.scope.ArrayMutationMeta.
+import terlan.angular.literals.{ArrayMutationMetaKind}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface ArrayMutationMeta
  */
 module terlan.angular.declarations.types.core.scope.scope.ArrayMutationMetaTest.
-
-import type std.core.Unit.{Unit}.
-import type std.js.Number.{JsNumber}.
-import type terlan.angular.declarations.types.core.scope.scope.ArrayMutationMeta.
-import type terlan.angular.literals.{ArrayMutationMetaKind}.
 
 pub version_typechecks(receiver: ArrayMutationMeta): JsNumber ->
     receiver.version().

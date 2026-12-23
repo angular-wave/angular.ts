@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.runtime.native_capability_contracts.NativeNotificationStatus.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface NativeNotificationStatus
  */
 module terlan.angular.declarations.types.runtime.native_capability_contracts.NativeNotificationStatusTest.
-
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.runtime.native_capability_contracts.NativeNotificationStatus.
 
 pub available_typechecks(receiver: NativeNotificationStatus): Bool ->
     receiver.available().

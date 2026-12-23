@@ -1,8 +1,10 @@
+import std.core.{Option}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,21 +14,19 @@
  */
 module terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorConfig.
 
-import type std.core.{Option}.
-
 pub opaque type WorkflowSupervisorConfig[TWorkflows].
 
-pub (receiver: WorkflowSupervisorConfig[TWorkflows]) id(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSupervisorConfig[TWorkflows]) id(): std.js.String.JsString.
 
-pub (receiver: WorkflowSupervisorConfig[TWorkflows]) workflows(): TWorkflows ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSupervisorConfig[TWorkflows]) workflows(): TWorkflows.
 
-pub (receiver: WorkflowSupervisorConfig[TWorkflows]) persistence(): Option[terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorPersistenceConfig | terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorPersistence[terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorSnapshot[terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorSnapshotMap[TWorkflows]]] | terlan.angular.literals.WorkflowSupervisorConfigPersistence] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSupervisorConfig[TWorkflows]) persistence(): Option[terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorPersistenceConfig | terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorPersistence[terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorSnapshot[terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorSnapshotMap[TWorkflows]]] | terlan.angular.literals.WorkflowSupervisorConfigPersistence].
 
-pub (receiver: WorkflowSupervisorConfig[TWorkflows]) auto_persist(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSupervisorConfig[TWorkflows]) auto_persist(): Option[Bool].
 
-pub (receiver: WorkflowSupervisorConfig[TWorkflows]) auto_recover(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSupervisorConfig[TWorkflows]) auto_recover(): Option[Bool].

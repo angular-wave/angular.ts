@@ -1,8 +1,12 @@
+import std.core.Unit.{Unit}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.core.compile.binding_policy.{BindingContext}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,42 +16,38 @@
  */
 module terlan.angular.declarations.types.core.compile.compile.CompilePropertySecurityContext.
 
-import type std.core.Unit.{Unit}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.core.compile.binding_policy.{BindingContext}.
-
 pub opaque type CompilePropertySecurityContext.
 
 /**
  * Element name selector. Use `"*"` for all elements.
  */
-pub (receiver: CompilePropertySecurityContext) element_name(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompilePropertySecurityContext) element_name(): JsString.
 
 /**
  * DOM property name for which to enforce the context.
  */
-pub (receiver: CompilePropertySecurityContext) property_name(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompilePropertySecurityContext) property_name(): JsString.
 
 /**
  * Security context to use for property value binding.
  */
-pub (receiver: CompilePropertySecurityContext) context(): BindingContext ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompilePropertySecurityContext) context(): BindingContext.
 
+@compiler.intrinsic
 pub construct(
     element_name: JsString,
     property_name: JsString,
     context: BindingContext,
-): CompilePropertySecurityContext ->
-    native.
+): CompilePropertySecurityContext.
 
-pub (receiver: CompilePropertySecurityContext) set_element_name(value: JsString): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompilePropertySecurityContext) set_element_name(value: JsString): Unit.
 
-pub (receiver: CompilePropertySecurityContext) set_property_name(value: JsString): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompilePropertySecurityContext) set_property_name(value: JsString): Unit.
 
-pub (receiver: CompilePropertySecurityContext) set_context(value: BindingContext): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CompilePropertySecurityContext) set_context(value: BindingContext): Unit.

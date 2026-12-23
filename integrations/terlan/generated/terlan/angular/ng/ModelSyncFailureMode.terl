@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,14 +17,14 @@ pub type ModelSyncFailureMode = terlan.angular.declarations.types.core.app_conte
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: ModelSyncFailureMode) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: ModelSyncFailureMode) as_string(): std.js.String.JsString.
 
-pub ignore(): ModelSyncFailureMode ->
-    native.
+@compiler.intrinsic
+pub ignore(): ModelSyncFailureMode.
 
-pub report(): ModelSyncFailureMode ->
-    native.
+@compiler.intrinsic
+pub report(): ModelSyncFailureMode.
 
-pub throw(): ModelSyncFailureMode ->
-    native.
+@compiler.intrinsic
+pub throw(): ModelSyncFailureMode.

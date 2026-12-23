@@ -1,8 +1,12 @@
+import std.core.{Option, Unit}.
+import terlan.angular.declarations.types.services.wasm.wasm.{WasmScope}.
+import terlan.angular.ng.{Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface WasmScopeAbi
  */
 module terlan.angular.declarations.types.services.wasm.wasm.WasmScopeAbi.
-
-import type std.core.{Option, Unit}.
-import type terlan.angular.declarations.types.services.wasm.wasm.{WasmScope}.
-import type terlan.angular.ng.{Scope}.
 
 /**
  * Language-neutral AngularTS scope ABI contract for raw Wasm clients.
@@ -29,54 +29,54 @@ pub opaque type WasmScopeAbi.
 /**
  * Import object passed to `WebAssembly.instantiate`.
  */
-pub (receiver: WasmScopeAbi) imports(): terlan.angular.declarations.types.services.wasm.wasm.WasmScopeAbiImportObject ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeAbi) imports(): terlan.angular.declarations.types.services.wasm.wasm.WasmScopeAbiImportObject.
 
 /**
  * True after this ABI and all of its bindings have been disposed.
  */
-pub (receiver: WasmScopeAbi) disposed(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeAbi) disposed(): Bool.
 
 /**
  * Attaches and validates guest exports after instantiation.
  */
-pub (receiver: WasmScopeAbi) attach(exports: std.js.Dom.WebAssembly.Exports): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeAbi) attach(exports: std.js.Dom.WebAssembly.Exports): Unit.
 
 /**
  * Creates and registers a scope wrapper.
  */
+@compiler.intrinsic
 pub (receiver: WasmScopeAbi) create_scope(
     scope: Scope,
     options: Option[terlan.angular.declarations.types.services.wasm.wasm.WasmScopeOptions],
-): WasmScope ->
-    native.
+): WasmScope.
 
 /**
  * Returns a previously registered scope wrapper.
  */
+@compiler.intrinsic
 pub (receiver: WasmScopeAbi) get_scope(
     reference: terlan.angular.declarations.types.services.wasm.wasm.WasmScopeReference,
-): Option[WasmScope] ->
-    native.
+): Option[WasmScope].
 
 /**
  * Consumes a guest-created node for a component or directive view.
  */
+@compiler.intrinsic
 pub (receiver: WasmScopeAbi) take_view(
     handle: terlan.angular.declarations.types.services.wasm.wasm.WasmViewHandle,
-): std.js.Dom.Node ->
-    native.
+): std.js.Dom.Node.
 
 /**
  * Disposes every scope, watch, and result buffer owned by this ABI.
  */
-pub (receiver: WasmScopeAbi) dispose(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeAbi) dispose(): Unit.
 
 /**
  * Creates and registers a scope wrapper.
  */
-pub (receiver: WasmScopeAbi) create_scope_without_options(scope: Scope): WasmScope ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeAbi) create_scope_without_options(scope: Scope): WasmScope.

@@ -6,10 +6,10 @@ import std.core.String.{trim}.
 import std.data.Json.
 import std.http.{Request, Response, Router, Session}.
 
-import type std.data.Json.{Json}.
-import type std.http.Request.{Request}.
-import type std.http.Response.{Response}.
-import type std.http.Router.{Router}.
+import std.data.Json.{Json}.
+import std.http.Request.{Request}.
+import std.http.Response.{Response}.
+import std.http.Router.{Router}.
 
 pub router(): Router ->
     Router()

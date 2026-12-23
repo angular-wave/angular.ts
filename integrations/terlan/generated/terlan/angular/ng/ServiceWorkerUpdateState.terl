@@ -1,8 +1,14 @@
+import std.core.{Option}.
+import std.js.Dom.{ServiceWorker, ServiceWorkerRegistration, ServiceWorkerState}.
+import std.js.Number.{JsNumber}.
+import std.js.{Unknown}.
+import terlan.angular.literals.{ServiceWorkerUpdateStateErrorCode}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,69 +18,64 @@
  */
 module terlan.angular.ng.ServiceWorkerUpdateState.
 
-import type std.core.{Option}.
-import type std.js.Dom.{ServiceWorker, ServiceWorkerRegistration, ServiceWorkerState}.
-import type std.js.Number.{JsNumber}.
-import type std.js.{Unknown}.
-import type terlan.angular.literals.{ServiceWorkerUpdateStateErrorCode}.
-
 pub type ServiceWorkerUpdateState =
       terlan.angular.declarations.types.services.service_worker.service_worker.ServiceWorkerUpdateState.
 
 /**
  * True while an explicit update check is in flight.
  */
-pub (receiver: ServiceWorkerUpdateState) checking(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerUpdateState) checking(): Bool.
 
 /**
  * True when a waiting worker has been discovered.
  */
-pub (receiver: ServiceWorkerUpdateState) waiting(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerUpdateState) waiting(): Bool.
 
 /**
  * True when the active worker changed during the current page lifetime.
  */
-pub (receiver: ServiceWorkerUpdateState) controller_changed(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerUpdateState) controller_changed(): Bool.
 
 /**
  * Last successful update-check time in epoch milliseconds.
  */
-pub (receiver: ServiceWorkerUpdateState) last_checked_at(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerUpdateState) last_checked_at(): Option[JsNumber].
 
 /**
  * Latest observed service worker lifecycle phase.
  */
-pub (receiver: ServiceWorkerUpdateState) phase(): Option[ServiceWorkerState] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerUpdateState) phase(): Option[ServiceWorkerState].
 
 /**
  * Worker associated with the latest update event.
  */
-pub (receiver: ServiceWorkerUpdateState) worker(): Option[ServiceWorker] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerUpdateState) worker(): Option[ServiceWorker].
 
 /**
  * Registration associated with the latest update event.
  */
-pub (receiver: ServiceWorkerUpdateState) registration(): Option[ServiceWorkerRegistration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerUpdateState) registration(): Option[ServiceWorkerRegistration].
 
 /**
  * Stable failure code from the last update-related operation.
  */
-pub (receiver: ServiceWorkerUpdateState) error_code(): Option[ServiceWorkerUpdateStateErrorCode] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerUpdateState) error_code(): Option[ServiceWorkerUpdateStateErrorCode].
 
 /**
  * Native error preserved for diagnostics.
  */
-pub (receiver: ServiceWorkerUpdateState) error(): Option[Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerUpdateState) error(): Option[Unknown].
 
+@compiler.intrinsic
 pub construct(
     checking: Bool,
     waiting: Bool,
@@ -82,9 +83,9 @@ pub construct(
     last_checked_at: Option[JsNumber],
     phase: Option[ServiceWorkerState],
     error_code: Option[ServiceWorkerUpdateStateErrorCode],
-): ServiceWorkerUpdateState ->
-    native.
+): ServiceWorkerUpdateState.
 
+@compiler.intrinsic
 pub construct_2(
     checking: Bool,
     waiting: Bool,
@@ -95,5 +96,4 @@ pub construct_2(
     registration: Option[ServiceWorkerRegistration],
     error_code: Option[ServiceWorkerUpdateStateErrorCode],
     error: Option[Unknown],
-): ServiceWorkerUpdateState ->
-    native.
+): ServiceWorkerUpdateState.

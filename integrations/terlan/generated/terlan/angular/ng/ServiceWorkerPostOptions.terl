@@ -1,8 +1,14 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.Dom.{Transferable}.
+import std.js.{ReadonlyArray}.
+import terlan.angular.declarations.types.services.service_worker.service_worker.{ServiceWorkerMessageTarget}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,35 +18,29 @@
  */
 module terlan.angular.ng.ServiceWorkerPostOptions.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.Dom.{Transferable}.
-import type std.js.{ReadonlyArray}.
-import type terlan.angular.declarations.types.services.service_worker.service_worker.{ServiceWorkerMessageTarget}.
-
 pub type ServiceWorkerPostOptions =
       terlan.angular.declarations.types.services.service_worker.service_worker.ServiceWorkerPostOptions.
 
 /**
  * Transferable objects sent with `postMessage(...)`.
  */
-pub (receiver: ServiceWorkerPostOptions) transfer(): Option[ReadonlyArray[Transferable]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerPostOptions) transfer(): Option[ReadonlyArray[Transferable]].
 
 /**
  * Worker target for this message.
  */
-pub (receiver: ServiceWorkerPostOptions) target_(): Option[ServiceWorkerMessageTarget] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerPostOptions) target_(): Option[ServiceWorkerMessageTarget].
 
+@compiler.intrinsic
 pub construct(
     transfer: Option[ReadonlyArray[Transferable]],
     target_: Option[ServiceWorkerMessageTarget],
-): ServiceWorkerPostOptions ->
-    native.
+): ServiceWorkerPostOptions.
 
-pub (receiver: ServiceWorkerPostOptions) set_transfer(value: Option[ReadonlyArray[Transferable]]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerPostOptions) set_transfer(value: Option[ReadonlyArray[Transferable]]): Unit.
 
-pub (receiver: ServiceWorkerPostOptions) set_target_(value: Option[ServiceWorkerMessageTarget]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerPostOptions) set_target_(value: Option[ServiceWorkerMessageTarget]): Unit.

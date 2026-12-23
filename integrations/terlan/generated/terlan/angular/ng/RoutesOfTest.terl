@@ -1,8 +1,10 @@
+import terlan.angular.ng.RoutesOf.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -12,17 +14,15 @@
  */
 module terlan.angular.ng.RoutesOfTest.
 
-import type terlan.angular.ng.RoutesOf.
-
-pub get_string_index_typechecks[TTree => std.js.TypeScript.Argument[Atom["terlan.angular.ng.RoutesOf"], Atom["TTree"], {TTree, TParamTypes}], TParamTypes => std.js.TypeScript.Argument[Atom["terlan.angular.ng.RoutesOf"], Atom["TParamTypes"], {TTree, TParamTypes}], Key](
-    receiver: RoutesOf[TTree, TParamTypes],
+pub get_string_index_typechecks[TTree => std.js.TypeScript.Argument[Atom["terlan.angular.ng.RoutesOf"], Atom["TTree"], {TTree, TParamTypes}]: std.js.Record.StringKey[terlan.angular.ng.RoutesOf[TTree, TParamTypes], Key], TParamTypes => std.js.TypeScript.Argument[Atom["terlan.angular.ng.RoutesOf"], Atom["TParamTypes"], {TTree, TParamTypes}], Key](
+    receiver: terlan.angular.ng.RoutesOf[TTree, TParamTypes],
     key: Key,
-)[std.js.Record.StringKey[RoutesOf[TTree, TParamTypes], Key]]: std.js.Record.ReadIndex[RoutesOf[TTree, TParamTypes], Key] ->
+): std.js.Record.ReadIndex[terlan.angular.ng.RoutesOf[TTree, TParamTypes], Key] ->
     terlan.angular.ng.RoutesOf.get_string_index(receiver, key).
 
-pub set_string_index_typechecks[TTree => std.js.TypeScript.Argument[Atom["terlan.angular.ng.RoutesOf"], Atom["TTree"], {TTree, TParamTypes}], TParamTypes => std.js.TypeScript.Argument[Atom["terlan.angular.ng.RoutesOf"], Atom["TParamTypes"], {TTree, TParamTypes}], Key](
-    receiver: RoutesOf[TTree, TParamTypes],
+pub set_string_index_typechecks[TTree => std.js.TypeScript.Argument[Atom["terlan.angular.ng.RoutesOf"], Atom["TTree"], {TTree, TParamTypes}]: std.js.Record.WritableKey[terlan.angular.ng.RoutesOf[TTree, TParamTypes], Key], TParamTypes => std.js.TypeScript.Argument[Atom["terlan.angular.ng.RoutesOf"], Atom["TParamTypes"], {TTree, TParamTypes}], Key](
+    receiver: terlan.angular.ng.RoutesOf[TTree, TParamTypes],
     key: Key,
-    value: std.js.Record.WriteIndex[RoutesOf[TTree, TParamTypes], Key],
-)[std.js.Record.WritableKey[RoutesOf[TTree, TParamTypes], Key]]: std.core.Unit ->
+    value: std.js.Record.WriteIndex[terlan.angular.ng.RoutesOf[TTree, TParamTypes], Key],
+): std.core.Unit ->
     terlan.angular.ng.RoutesOf.set_string_index(receiver, key, value).

@@ -1,8 +1,13 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.Dom.{Document, Element}.
+import std.js.Number.{JsNumber}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,42 +17,37 @@
  */
 module terlan.angular.declarations.types.core.app_context.app_context.AppRootRecord.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.Dom.{Document, Element}.
-import type std.js.Number.{JsNumber}.
-
 pub opaque type AppRootRecord.
 
-pub (receiver: AppRootRecord) id(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppRootRecord) id(): std.js.String.JsString.
 
-pub (receiver: AppRootRecord) root_scope(): terlan.angular.ng.Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppRootRecord) root_scope(): terlan.angular.ng.Scope.
 
-pub (receiver: AppRootRecord) scheduler(): terlan.angular.declarations.types.core.app_context.app_context.RootDomScheduler ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppRootRecord) scheduler(): terlan.angular.declarations.types.core.app_context.app_context.RootDomScheduler.
 
-pub (receiver: AppRootRecord) injector(): Option[terlan.angular.ng.InjectorService[std.js.Object]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppRootRecord) injector(): Option[terlan.angular.ng.InjectorService[std.js.Object]].
 
-pub (receiver: AppRootRecord) root_element(): Option[Document | Element] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppRootRecord) root_element(): Option[Document | Element].
 
-pub (receiver: AppRootRecord) generation(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppRootRecord) generation(): JsNumber.
 
-pub (receiver: AppRootRecord) destroyed(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppRootRecord) destroyed(): Bool.
 
-pub (receiver: AppRootRecord) destroy(): std.core.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppRootRecord) destroy(): std.core.Unit.
 
-pub (receiver: AppRootRecord) set_root_element(value: Option[Document | Element]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppRootRecord) set_root_element(value: Option[Document | Element]): Unit.
 
-pub (receiver: AppRootRecord) set_generation(value: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppRootRecord) set_generation(value: JsNumber): Unit.
 
-pub (receiver: AppRootRecord) set_destroyed(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppRootRecord) set_destroyed(value: Bool): Unit.

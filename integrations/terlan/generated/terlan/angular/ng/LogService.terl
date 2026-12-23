@@ -1,8 +1,11 @@
+import std.core.Unit.{Unit}.
+import terlan.angular.declarations.types.services.log.log.{LogCall}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,61 +15,58 @@
  */
 module terlan.angular.ng.LogService.
 
-import type std.core.Unit.{Unit}.
-import type terlan.angular.declarations.types.services.log.log.{LogCall}.
-
 pub type LogService = terlan.angular.declarations.types.services.log.log.LogService.
 
 /**
  * Log a debug message.
  */
-pub (receiver: LogService) debug(): LogCall ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogService) debug(): LogCall.
 
 /**
  * Log an error message.
  */
-pub (receiver: LogService) error(): LogCall ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogService) error(): LogCall.
 
 /**
  * Log an info message.
  */
-pub (receiver: LogService) info(): LogCall ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogService) info(): LogCall.
 
 /**
  * Log a general message.
  */
-pub (receiver: LogService) log(): LogCall ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogService) log(): LogCall.
 
 /**
  * Log a warning message.
  */
-pub (receiver: LogService) warn(): LogCall ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogService) warn(): LogCall.
 
+@compiler.intrinsic
 pub construct(
     debug: LogCall,
     error: LogCall,
     info: LogCall,
     log: LogCall,
     warn: LogCall,
-): LogService ->
-    native.
+): LogService.
 
-pub (receiver: LogService) set_debug(value: LogCall): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogService) set_debug(value: LogCall): Unit.
 
-pub (receiver: LogService) set_error(value: LogCall): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogService) set_error(value: LogCall): Unit.
 
-pub (receiver: LogService) set_info(value: LogCall): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogService) set_info(value: LogCall): Unit.
 
-pub (receiver: LogService) set_log(value: LogCall): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogService) set_log(value: LogCall): Unit.
 
-pub (receiver: LogService) set_warn(value: LogCall): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogService) set_warn(value: LogCall): Unit.

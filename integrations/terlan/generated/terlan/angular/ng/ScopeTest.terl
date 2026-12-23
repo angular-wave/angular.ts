@@ -1,8 +1,16 @@
+import std.core.{Option, Unit}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{Array, Object, Symbol, Undefined, Unknown}.
+import terlan.angular.declarations.types.core.scope.scope.{ScopeEvent, ScopeProxy}.
+import terlan.angular.ng.Scope.
+import terlan.angular.ng.Scope.{ScopeTarget}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,14 +19,6 @@
  * @source-interface Scope
  */
 module terlan.angular.ng.ScopeTest.
-
-import type std.core.{Option, Unit}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Object, Symbol, Undefined, Unknown}.
-import type terlan.angular.declarations.types.core.scope.scope.{ScopeEvent, ScopeProxy}.
-import type terlan.angular.ng.Scope.
-import type terlan.angular.ng.Scope.{ScopeTarget}.
 
 pub get_string_index_typechecks(receiver: Scope, key: JsString): Unknown ->
     receiver.get_string_index(key).
@@ -41,10 +41,10 @@ pub set_symbol_index_typechecks(receiver: Scope, key: Symbol, value: Unknown): U
 pub id_typechecks(receiver: Scope): JsNumber ->
     receiver.id().
 
-pub root_typechecks(receiver: Scope): Scope ->
+pub root_typechecks(receiver: Scope): terlan.angular.ng.Scope ->
     receiver.root().
 
-pub parent_typechecks(receiver: Scope): Option[Scope] ->
+pub parent_typechecks(receiver: Scope): Option[terlan.angular.ng.Scope] ->
     receiver.parent().
 
 pub scope_name_typechecks(receiver: Scope): Option[JsString] ->
@@ -102,13 +102,22 @@ pub watch_typechecks(
             listener_context,
         ).
 
-pub new_typechecks(receiver: Scope, child_instance: Option[Scope]): Scope ->
+pub new_typechecks(
+    receiver: Scope,
+    child_instance: Option[terlan.angular.ng.Scope],
+): terlan.angular.ng.Scope ->
     receiver.new(child_instance).
 
-pub new_isolate_typechecks(receiver: Scope, instance: Option[Scope]): Scope ->
+pub new_isolate_typechecks(
+    receiver: Scope,
+    instance: Option[terlan.angular.ng.Scope],
+): terlan.angular.ng.Scope ->
     receiver.new_isolate(instance).
 
-pub transcluded_typechecks(receiver: Scope, parent_instance: Option[Scope]): Scope ->
+pub transcluded_typechecks(
+    receiver: Scope,
+    parent_instance: Option[terlan.angular.ng.Scope],
+): terlan.angular.ng.Scope ->
     receiver.transcluded(parent_instance).
 
 pub merge_typechecks(receiver: Scope, new_target: Object): Unit ->
@@ -136,7 +145,7 @@ pub get_by_id_typechecks(
 ): Option[terlan.angular.declarations.types.core.scope.scope.Scope] ->
     receiver.get_by_id(id).
 
-pub search_by_name_typechecks(receiver: Scope, name: JsString): Option[Scope] ->
+pub search_by_name_typechecks(receiver: Scope, name: JsString): Option[terlan.angular.ng.Scope] ->
     receiver.search_by_name(name).
 
 pub watch_without_listener_context_typechecks(
@@ -267,11 +276,11 @@ pub watch_without_listener_fn_and_lazy_and_direct_leaf_and_return_deregister_and
             watch_prop,
         ).
 
-pub new_without_child_instance_typechecks(receiver: Scope): Scope ->
+pub new_without_child_instance_typechecks(receiver: Scope): terlan.angular.ng.Scope ->
     receiver.new_without_child_instance().
 
-pub new_isolate_without_instance_typechecks(receiver: Scope): Scope ->
+pub new_isolate_without_instance_typechecks(receiver: Scope): terlan.angular.ng.Scope ->
     receiver.new_isolate_without_instance().
 
-pub transcluded_without_parent_instance_typechecks(receiver: Scope): Scope ->
+pub transcluded_without_parent_instance_typechecks(receiver: Scope): terlan.angular.ng.Scope ->
     receiver.transcluded_without_parent_instance().

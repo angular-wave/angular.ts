@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -18,5 +18,5 @@ module terlan.angular.NativeCredentialResult.TypePublicKey.
 pub type TypePublicKey =
       terlan.angular.declarations.types.runtime.native_capability_contracts.NativeCredentialResult.TypePublicKey.
 
-pub (receiver: TypePublicKey) authentication_response_json(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: TypePublicKey) authentication_response_json(): std.js.String.JsString.

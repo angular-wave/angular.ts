@@ -1,7 +1,7 @@
 module probe.NativeIndexes.
 
-import type std.js.{Undefined}.
-import type terlan.angular.ng.{NativeCapabilityEventName, NativeCapabilityEventPayload, NativeCapabilityMethodContract, NativeCapabilityMethodName, NativeCapabilityParameters, NativeCapabilityResult, NativeFileUploadParameters, NativeFileUploadProgress, NativeFileUploadResult}.
+import std.js.{Undefined}.
+import terlan.angular.ng.{NativeCapabilityEventName, NativeCapabilityEventPayload, NativeCapabilityMethodContract, NativeCapabilityMethodName, NativeCapabilityParameters, NativeCapabilityResult, NativeFileUploadParameters, NativeFileUploadProgress, NativeFileUploadResult}.
 
 type FileMethods = NativeCapabilityMethodName[Atom["files"]].
 type SharedMethods = NativeCapabilityMethodName[Atom["files"] | Atom["media"]].

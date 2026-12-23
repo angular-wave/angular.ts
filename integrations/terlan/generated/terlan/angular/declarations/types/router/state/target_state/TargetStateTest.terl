@@ -1,8 +1,15 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.router.params.interface.{RawParams}.
+import terlan.angular.declarations.types.router.state.interface.{StateOrName}.
+import terlan.angular.declarations.types.router.state.target_state.TargetState.
+import terlan.angular.declarations.types.router.transition.interface.{TransitionOptions}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,13 +18,6 @@
  * @source-interface TargetState
  */
 module terlan.angular.declarations.types.router.state.target_state.TargetStateTest.
-
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.router.params.interface.{RawParams}.
-import type terlan.angular.declarations.types.router.state.interface.{StateOrName}.
-import type terlan.angular.declarations.types.router.state.target_state.TargetState.
-import type terlan.angular.declarations.types.router.transition.interface.{TransitionOptions}.
 
 pub name_typechecks(receiver: TargetState): StateOrName ->
     receiver.name().
@@ -48,28 +48,34 @@ pub error_typechecks(receiver: TargetState): Option[JsString] ->
 pub to_string_typechecks(receiver: TargetState): JsString ->
     receiver.to_string().
 
-pub with_state_typechecks(receiver: TargetState, state: StateOrName): TargetState ->
+pub with_state_typechecks(
+    receiver: TargetState,
+    state: StateOrName,
+): terlan.angular.declarations.types.router.state.target_state.TargetState ->
     receiver.with_state(state).
 
 pub with_params_typechecks(
     receiver: TargetState,
     params: RawParams,
     replace: Option[Bool],
-): TargetState ->
+): terlan.angular.declarations.types.router.state.target_state.TargetState ->
     receiver.with_params(params, replace).
 
 pub with_options_typechecks(
     receiver: TargetState,
     options: TransitionOptions,
     replace: Option[Bool],
-): TargetState ->
+): terlan.angular.declarations.types.router.state.target_state.TargetState ->
     receiver.with_options(options, replace).
 
-pub with_params_without_replace_typechecks(receiver: TargetState, params: RawParams): TargetState ->
+pub with_params_without_replace_typechecks(
+    receiver: TargetState,
+    params: RawParams,
+): terlan.angular.declarations.types.router.state.target_state.TargetState ->
     receiver.with_params_without_replace(params).
 
 pub with_options_without_replace_typechecks(
     receiver: TargetState,
     options: TransitionOptions,
-): TargetState ->
+): terlan.angular.declarations.types.router.state.target_state.TargetState ->
     receiver.with_options_without_replace(options).

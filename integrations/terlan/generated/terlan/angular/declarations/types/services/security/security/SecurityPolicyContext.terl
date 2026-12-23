@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import terlan.angular.declarations.types.services.security.security.{NavigationPolicyContext, RequestPolicyContext}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,25 +15,22 @@
  */
 module terlan.angular.declarations.types.services.security.security.SecurityPolicyContext.
 
-import type std.core.{Option}.
-import type terlan.angular.declarations.types.services.security.security.{NavigationPolicyContext, RequestPolicyContext}.
-
 pub type SecurityPolicyContext = NavigationPolicyContext | RequestPolicyContext.
 
-pub (receiver: SecurityPolicyContext) operation(): terlan.angular.literals.NavigationPolicyContextOperation | terlan.angular.literals.RequestPolicyContextOperation ->
-    native.
+@compiler.intrinsic
+pub (receiver: SecurityPolicyContext) operation(): terlan.angular.literals.NavigationPolicyContextOperation | terlan.angular.literals.RequestPolicyContextOperation.
 
-pub (receiver: SecurityPolicyContext) meta(): Option[terlan.angular.records.ReadonlyDictionary[std.js.Unknown]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SecurityPolicyContext) meta(): Option[terlan.angular.records.ReadonlyDictionary[std.js.Unknown]].
 
 /**
  * Returns the original record when it belongs to `NavigationPolicyContext`.
  */
-pub (receiver: SecurityPolicyContext) as_navigation_policy_context(): Option[NavigationPolicyContext] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SecurityPolicyContext) as_navigation_policy_context(): Option[NavigationPolicyContext].
 
 /**
  * Returns the original record when it belongs to `RequestPolicyContext`.
  */
-pub (receiver: SecurityPolicyContext) as_request_policy_context(): Option[RequestPolicyContext] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SecurityPolicyContext) as_request_policy_context(): Option[RequestPolicyContext].

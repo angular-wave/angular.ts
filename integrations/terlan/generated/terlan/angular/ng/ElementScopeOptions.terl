@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import terlan.angular.ng.{Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,29 +15,26 @@
  */
 module terlan.angular.ng.ElementScopeOptions.
 
-import type std.core.{Option}.
-import type terlan.angular.ng.{Scope}.
-
 pub type ElementScopeOptions =
       terlan.angular.declarations.types.services.web_component.web_component.ElementScopeOptions.
 
 /**
  * Explicit parent scope. Defaults to nearest inherited DOM scope.
  */
-pub (receiver: ElementScopeOptions) parent_scope(): Option[Scope] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ElementScopeOptions) parent_scope(): Option[Scope].
 
 /**
  * Use an isolate child scope.
  */
-pub (receiver: ElementScopeOptions) isolate(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ElementScopeOptions) isolate(): Option[Bool].
 
-pub construct(isolate: Option[Bool]): ElementScopeOptions ->
-    native.
+@compiler.intrinsic
+pub construct(isolate: Option[Bool]): ElementScopeOptions.
 
-pub construct_2(parent_scope: Option[Scope], isolate: Option[Bool]): ElementScopeOptions ->
-    native.
+@compiler.intrinsic
+pub construct_2(parent_scope: Option[Scope], isolate: Option[Bool]): ElementScopeOptions.
 
-pub (receiver: ElementScopeOptions) set_isolate(value: Option[Bool]): std.core.Unit.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: ElementScopeOptions) set_isolate(value: Option[Bool]): std.core.Unit.Unit.

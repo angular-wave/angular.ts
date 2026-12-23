@@ -1,8 +1,10 @@
+import std.core.{Option}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,24 +14,22 @@
  */
 module terlan.angular.ng.SecurityPolicy.SecurityPolicyContext.
 
-import type std.core.{Option}.
-
 pub type SecurityPolicyContext = terlan.angular.declarations.types.services.security.security.SecurityPolicyContext.
 
-pub (receiver: SecurityPolicyContext) operation(): terlan.angular.literals.NavigationPolicyContextOperation | terlan.angular.literals.RequestPolicyContextOperation ->
-    native.
+@compiler.intrinsic
+pub (receiver: SecurityPolicyContext) operation(): terlan.angular.literals.NavigationPolicyContextOperation | terlan.angular.literals.RequestPolicyContextOperation.
 
-pub (receiver: SecurityPolicyContext) meta(): Option[terlan.angular.records.ReadonlyDictionary[std.js.Unknown]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SecurityPolicyContext) meta(): Option[terlan.angular.records.ReadonlyDictionary[std.js.Unknown]].
 
 /**
  * Returns the original record when it belongs to `NavigationPolicyContext`.
  */
-pub (receiver: SecurityPolicyContext) as_navigation_policy_context(): Option[terlan.angular.declarations.types.services.security.security.NavigationPolicyContext] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SecurityPolicyContext) as_navigation_policy_context(): Option[terlan.angular.declarations.types.services.security.security.NavigationPolicyContext].
 
 /**
  * Returns the original record when it belongs to `RequestPolicyContext`.
  */
-pub (receiver: SecurityPolicyContext) as_request_policy_context(): Option[terlan.angular.declarations.types.services.security.security.RequestPolicyContext] ->
-    native.
+@compiler.intrinsic
+pub (receiver: SecurityPolicyContext) as_request_policy_context(): Option[terlan.angular.declarations.types.services.security.security.RequestPolicyContext].

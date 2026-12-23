@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -14,7 +14,7 @@ module terlan.angular.ng.HttpParamSerializerService.
 
 pub type HttpParamSerializerService = terlan.angular.declarations.types.services.http.http.HttpParamSerializer.
 
+@compiler.intrinsic
 pub (receiver: HttpParamSerializerService) call(
     params: std.core.Option[terlan.angular.declarations.types.services.http.http.HttpParams],
-): std.js.String.JsString ->
-    native.
+): std.js.String.JsString.

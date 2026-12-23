@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.{Object}.
+import terlan.angular.ng.{InjectorService}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,17 +16,13 @@
  */
 module terlan.angular.declarations.types.core.app_context.app_context.AppModelRegisterOptions.
 
-import type std.core.{Option}.
-import type std.js.{Object}.
-import type terlan.angular.ng.{InjectorService}.
-
 pub opaque type AppModelRegisterOptions.
 
-pub (receiver: AppModelRegisterOptions) injector(): Option[InjectorService[Object]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AppModelRegisterOptions) injector(): Option[InjectorService[Object]].
 
-pub construct(): AppModelRegisterOptions ->
-    native.
+@compiler.intrinsic
+pub construct(): AppModelRegisterOptions.
 
-pub construct_2(injector: Option[InjectorService[Object]]): AppModelRegisterOptions ->
-    native.
+@compiler.intrinsic
+pub construct_2(injector: Option[InjectorService[Object]]): AppModelRegisterOptions.

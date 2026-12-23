@@ -1,8 +1,10 @@
+import terlan.angular.ng.RestRevalidateEvent.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface RestRevalidateEvent
  */
 module terlan.angular.ng.RestRevalidateEventTest.
-
-import type terlan.angular.ng.RestRevalidateEvent.
 
 pub key_typechecks[T](receiver: RestRevalidateEvent[T]): std.js.String.JsString ->
     receiver.key().

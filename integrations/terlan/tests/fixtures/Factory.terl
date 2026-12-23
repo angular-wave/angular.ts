@@ -15,52 +15,55 @@ import terlan.angular.ng.NgModule.
 import terlan.angular.ng.NgModule.ComponentOptions.
 import terlan.angular.ng.RouterModule.
 
-import type probe.recipe.ConstructorRecipe.{ConstructorRecipe}.
-import type probe.recipe.ControllerAlias.{ControllerAlias}.
-import type probe.recipe.FirstChange.{FirstChange}.
-import type probe.recipe.Recipe.{Recipe}.
-import type probe.recipe.Replacement.{Replacement}.
-import type probe.recipe.State.{State}.
-import type std.core.Option.{Option}.
-import type std.js.Array.{Array}.
-import type std.js.Callable.{AnyArguments, UndefinedOr, VariadicCallable, VariadicConstructor}.
-import type std.js.Object.{Object as JsObject}.
-import type std.js.String.{JsString}.
-import type std.js.Unknown.{Unknown}.
-import type terlan.angular.interfaces.AnnotatedFactory.{AnnotatedFactory}.
-import type terlan.angular.interfaces.Controller.{Controller}.
-import type terlan.angular.interfaces.OnChangesObject.{OnChangesObject}.
-import type terlan.angular.interfaces.{ServiceProvider, ServiceProviderClass}.
-import type terlan.angular.ng.FilterFn.{FilterFn}.
-import type terlan.angular.ng.InjectorService.{InjectorService}.
-import type terlan.angular.ng.NgModule.{NgModule}.
-import type terlan.angular.ng.NgModule.ComponentOptions.{ComponentOptions}.
-import type terlan.angular.ng.RouterModule.{RouterModule}.
-import type terlan.angular.ng.SseConfig.{SseConfig}.
+import probe.recipe.ConstructorRecipe.{ConstructorRecipe}.
+import probe.recipe.ControllerAlias.{ControllerAlias}.
+import probe.recipe.FirstChange.{FirstChange}.
+import probe.recipe.Recipe.{Recipe}.
+import probe.recipe.Replacement.{Replacement}.
+import probe.recipe.State.{State}.
+import std.core.Option.{Option}.
+import std.js.Array.{Array}.
+import std.js.Callable.{AnyArguments, UndefinedOr, VariadicCallable, VariadicConstructor}.
+import std.js.Object.{Object as JsObject}.
+import std.js.String.{JsString}.
+import std.js.Unknown.{Unknown}.
+import terlan.angular.interfaces.AnnotatedFactory.{AnnotatedFactory}.
+import terlan.angular.interfaces.Controller.{Controller}.
+import terlan.angular.interfaces.OnChangesObject.{OnChangesObject}.
+import terlan.angular.interfaces.{ServiceProvider, ServiceProviderClass}.
+import terlan.angular.ng.FilterFn.{FilterFn}.
+import terlan.angular.ng.InjectorService.{InjectorService}.
+import terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.NgModule.ComponentOptions.{ComponentOptions}.
+import terlan.angular.ng.RouterModule.{RouterModule}.
+import terlan.angular.ng.SseConfig.{SseConfig}.
 
 pub create(value: JsString): State ->
     {label: value}.
 
+label_tokens(): Array[JsString] ->
+    ["probeLabel"].to_array().
+
 pub recipe(factory: (JsString) -> State): Recipe ->
-    Recipe.pack((["probeLabel"]).to_array(), factory).
+    Recipe.pack(label_tokens(), factory).
 
 pub constructor_recipe(factory: (JsString) -> State): ConstructorRecipe ->
-    ConstructorRecipe.pack((["probeLabel"]).to_array(), factory).
+    ConstructorRecipe.pack(label_tokens(), factory).
 
 pub generic_recipe(factory: (JsString) -> State): AnnotatedFactory[(JsString) -> State] ->
-    AnnotatedFactory.pack((["probeLabel"]).to_array(), factory).
+    AnnotatedFactory.pack(label_tokens(), factory).
 
-pub forward_recipe[Factory](
+pub forward_recipe[Factory: std.js.Callable.Callable[Factory]](
     factory: Factory,
-)[std.js.Callable.Callable[Factory]]: AnnotatedFactory[Factory] ->
-    AnnotatedFactory.pack((["probeLabel"]).to_array(), factory).
+): AnnotatedFactory[Factory] ->
+    AnnotatedFactory.pack(label_tokens(), factory).
 
 pub register_recipe(app: NgModule, factory: (JsString) -> State): NgModule ->
     NgModule.service(
         app,
         "probeState",
         AnnotatedFactory.pack(
-            (["probeLabel"]).to_array(),
+            label_tokens(),
             from_function(factory),
         ),
     ).
@@ -73,7 +76,7 @@ pub register_callback(app: NgModule): NgModule ->
 
 pub register_filters(app: NgModule): NgModule ->
     app.filter("terlanPlain", plain_filter);
-    let annotated = AnnotatedFactory.pack((["probeLabel"]).to_array(), labeled_filter);
+    let annotated = AnnotatedFactory.pack(label_tokens(), labeled_filter);
     app.filter("terlanLabeled", annotated).
 
 pub register_routed_filter[Routes](app: RouterModule[Routes]): NgModule ->
@@ -98,7 +101,7 @@ filter_text(value: Unknown): String ->
     Unknown.as_string(value).with_default("unknown").
 
 pub register_providers(app: NgModule, host_class: VariadicConstructor[AnyArguments]): NgModule ->
-    let get = AnnotatedFactory.pack((["probeLabel"]).to_array(), from_function_with_any_arguments(provider_label));
+    let get = AnnotatedFactory.pack(label_tokens(), from_function_with_any_arguments(provider_label));
     app.provider("probeObjectProvider", {get: get});
     app.provider("probeFunctionProvider", from_function_with_any_arguments(provider_factory));
     app.provider("probeConstructorProvider", host_class).

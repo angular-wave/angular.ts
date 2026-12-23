@@ -1,8 +1,11 @@
+import std.js.{Array}.
+import terlan.angular.declarations.types.core.scope.scope.{Listener}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,8 +14,5 @@
  * @source-interface ListenerScheduleFilter
  */
 module terlan.angular.declarations.types.core.scope.scope.ListenerScheduleFilter.
-
-import type std.js.{Array}.
-import type terlan.angular.declarations.types.core.scope.scope.{Listener}.
 
 pub type ListenerScheduleFilter = (Array[Listener]) -> Array[Listener].

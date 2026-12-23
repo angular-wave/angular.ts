@@ -3,8 +3,7 @@ module probe.EventPolicy.
 import std.core.Option.{None, Some}.
 import terlan.angular.literals.EventDeliveryPolicyDecisionType.
 import terlan.angular.ng.{EventBusService, EventDeliveryPolicyContext, NativeCapabilityName}.
-import type terlan.angular.literals.{EventDeliveryPolicyDecisionType}.
-import type terlan.angular.ng.{EventBusService, EventDeliveryPolicyContext, NativeCapabilityName}.
+import terlan.angular.literals.{EventDeliveryPolicyDecisionType}.
 
 decide(context: EventDeliveryPolicyContext): EventDeliveryPolicyDecisionType ->
     if {

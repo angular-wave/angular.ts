@@ -9,20 +9,20 @@ import std.core.Option.{None, Some}.
 import std.js.Array.
 import terlan.angular.interfaces.AnnotatedFactory.
 import terlan.angular.ng.{NgModule, RouterModule}.
-import type probe.recipe.{ProbeOptionalWorkflowDataContext, ProbePendingContext, ProbePendingTransition, ProbeWorkflowConfig, ProbeWorkflowExecuteContext, ProbeWorkflowNoteContext}.
-import type std.core.Option.{Option}.
-import type std.js.{Null, Promise}.
-import type std.js.String.{JsString}.
-import type terlan.angular.ng.NgModule.{NgModule}.
-import type terlan.angular.ng.RouterModule.{RouterModule}.
+import probe.recipe.{ProbeOptionalWorkflowDataContext, ProbePendingContext, ProbePendingTransition as Pending, ProbeWorkflowConfig, ProbeWorkflowExecuteContext, ProbeWorkflowNoteContext}.
+import std.core.Option.{Option}.
+import std.js.{Null, Promise}.
+import std.js.String.{JsString}.
+import terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.RouterModule.{RouterModule}.
 
-pub pending_state(): ProbePendingTransition ->
+pub pending_state(): Pending ->
     ProbeWorkflowState.running().
 
-pub pending_record(): ProbePendingTransition ->
+pub pending_record(): Pending ->
     construct(ProbeWorkflowState.running(), None).
 
-pub pending_callback(notify: (String, String) -> Unit): ProbePendingTransition ->
+pub pending_callback(notify: (String, String) -> Unit): Pending ->
     construct(ProbeWorkflowState.running(), Some((context: ProbePendingContext) ->
         notify(context.input(), context.data().label)
     )).
@@ -41,7 +41,7 @@ pub workflow_note(context: ProbeWorkflowNoteContext): String ->
 
 workflow_config(
     name: String,
-    pending: ProbePendingTransition,
+    pending: Pending,
     execute: (String) -> (String | Promise[String]),
     array_from: Bool,
 ): ProbeWorkflowConfig ->
@@ -63,7 +63,7 @@ workflow_config(
 pub register_workflow(
     app: NgModule,
     name: String,
-    pending: ProbePendingTransition,
+    pending: Pending,
     execute: (String) -> (String | Promise[String]),
     array_from: Bool,
     mode: String,
@@ -81,7 +81,7 @@ pub register_workflow(
 pub register_routed_workflow[Routes](
     app: RouterModule[Routes],
     name: String,
-    pending: ProbePendingTransition,
+    pending: Pending,
     execute: (String) -> (String | Promise[String]),
 ): {NgModule, ProbeWorkflowConfig} ->
     let config = workflow_config(name, pending, execute, false);

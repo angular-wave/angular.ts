@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,26 +17,26 @@ pub opaque type AriaServiceConfigAriaCurrentToken.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: AriaServiceConfigAriaCurrentToken) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: AriaServiceConfigAriaCurrentToken) as_string(): std.js.String.JsString.
 
-pub date(): AriaServiceConfigAriaCurrentToken ->
-    native.
+@compiler.intrinsic
+pub date(): AriaServiceConfigAriaCurrentToken.
 
-pub false_(): AriaServiceConfigAriaCurrentToken ->
-    native.
+@compiler.intrinsic
+pub false_(): AriaServiceConfigAriaCurrentToken.
 
-pub location(): AriaServiceConfigAriaCurrentToken ->
-    native.
+@compiler.intrinsic
+pub location(): AriaServiceConfigAriaCurrentToken.
 
-pub page(): AriaServiceConfigAriaCurrentToken ->
-    native.
+@compiler.intrinsic
+pub page(): AriaServiceConfigAriaCurrentToken.
 
-pub step(): AriaServiceConfigAriaCurrentToken ->
-    native.
+@compiler.intrinsic
+pub step(): AriaServiceConfigAriaCurrentToken.
 
-pub time(): AriaServiceConfigAriaCurrentToken ->
-    native.
+@compiler.intrinsic
+pub time(): AriaServiceConfigAriaCurrentToken.
 
-pub true_(): AriaServiceConfigAriaCurrentToken ->
-    native.
+@compiler.intrinsic
+pub true_(): AriaServiceConfigAriaCurrentToken.

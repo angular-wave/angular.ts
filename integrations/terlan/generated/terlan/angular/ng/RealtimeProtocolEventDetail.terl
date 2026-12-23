@@ -1,8 +1,10 @@
+import std.core.{Option}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,22 +14,20 @@
  */
 module terlan.angular.ng.RealtimeProtocolEventDetail.
 
-import type std.core.{Option}.
-
 pub type RealtimeProtocolEventDetail[T, TSource] =
       terlan.angular.declarations.types.directive.realtime.protocol.RealtimeProtocolEventDetail[T, TSource].
 
-pub (receiver: RealtimeProtocolEventDetail[T, TSource]) data(): Option[T] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RealtimeProtocolEventDetail[T, TSource]) data(): Option[T].
 
-pub (receiver: RealtimeProtocolEventDetail[T, TSource]) event(): Option[std.js.Dom.Event | std.js.Dom.MessageEvent] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RealtimeProtocolEventDetail[T, TSource]) event(): Option[std.js.Dom.Event | std.js.Dom.MessageEvent].
 
-pub (receiver: RealtimeProtocolEventDetail[T, TSource]) source(): Option[TSource] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RealtimeProtocolEventDetail[T, TSource]) source(): Option[TSource].
 
-pub (receiver: RealtimeProtocolEventDetail[T, TSource]) url(): Option[std.js.String.JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RealtimeProtocolEventDetail[T, TSource]) url(): Option[std.js.String.JsString].
 
-pub (receiver: RealtimeProtocolEventDetail[T, TSource]) error(): Option[std.js.Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RealtimeProtocolEventDetail[T, TSource]) error(): Option[std.js.Unknown].

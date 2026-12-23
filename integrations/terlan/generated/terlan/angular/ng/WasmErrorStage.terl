@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,20 +17,20 @@ pub type WasmErrorStage = terlan.angular.declarations.types.services.wasm.wasm.W
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: WasmErrorStage) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmErrorStage) as_string(): std.js.String.JsString.
 
-pub bind(): WasmErrorStage ->
-    native.
+@compiler.intrinsic
+pub bind(): WasmErrorStage.
 
-pub compile(): WasmErrorStage ->
-    native.
+@compiler.intrinsic
+pub compile(): WasmErrorStage.
 
-pub fetch(): WasmErrorStage ->
-    native.
+@compiler.intrinsic
+pub fetch(): WasmErrorStage.
 
-pub link(): WasmErrorStage ->
-    native.
+@compiler.intrinsic
+pub link(): WasmErrorStage.
 
-pub start(): WasmErrorStage ->
-    native.
+@compiler.intrinsic
+pub start(): WasmErrorStage.

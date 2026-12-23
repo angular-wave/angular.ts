@@ -1,8 +1,14 @@
+import std.core.{Option}.
+import std.js.Dom.{AbortSignal}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.index.NativeCallOptions.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,12 +17,6 @@
  * @source-interface NativeCallOptions
  */
 module terlan.angular.declarations.types.index.NativeCallOptionsTest.
-
-import type std.core.{Option}.
-import type std.js.Dom.{AbortSignal}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.index.NativeCallOptions.
 
 pub id_typechecks(receiver: NativeCallOptions): Option[JsString] ->
     receiver.id().

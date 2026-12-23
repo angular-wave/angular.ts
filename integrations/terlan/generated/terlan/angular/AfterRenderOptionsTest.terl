@@ -1,8 +1,10 @@
+import terlan.angular.AfterRenderOptions.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface AfterRenderOptions
  */
 module terlan.angular.AfterRenderOptionsTest.
-
-import type terlan.angular.AfterRenderOptions.
 
 pub fonts_typechecks(receiver: AfterRenderOptions): std.core.Option[Bool] ->
     receiver.fonts().

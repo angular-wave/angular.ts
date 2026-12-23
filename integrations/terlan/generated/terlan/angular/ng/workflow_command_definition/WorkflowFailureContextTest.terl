@@ -1,8 +1,11 @@
+import terlan.angular.declarations.types.services.workflow.workflow.{WorkflowDiagnostic}.
+import terlan.angular.ng.WorkflowCommandDefinition.WorkflowFailureContext.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface WorkflowFailureContext
  */
 module terlan.angular.ng.WorkflowCommandDefinition.WorkflowFailureContextTest.
-
-import type terlan.angular.declarations.types.services.workflow.workflow.{WorkflowDiagnostic}.
-import type terlan.angular.ng.WorkflowCommandDefinition.WorkflowFailureContext.
 
 pub diagnostic_typechecks[TContract, TInput](
     receiver: WorkflowFailureContext[TContract, TInput],
@@ -33,7 +33,7 @@ pub command_typechecks[TContract, TInput](
 pub input_typechecks[TContract, TInput](receiver: WorkflowFailureContext[TContract, TInput]): TInput ->
     receiver.input().
 
-pub data_typechecks[TInput, TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}](
+pub data_typechecks[TInput, TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: std.js.Record.FieldType[TContract, Atom["data"], TFieldValue]](
     receiver: WorkflowFailureContext[TContract, TInput],
-)[std.js.Record.FieldType[TContract, Atom["data"], TFieldValue]]: TFieldValue ->
+): TFieldValue ->
     receiver.data().

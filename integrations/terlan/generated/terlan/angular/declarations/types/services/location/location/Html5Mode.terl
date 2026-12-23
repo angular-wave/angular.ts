@@ -1,8 +1,11 @@
+import std.core.Unit.{Unit}.
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface Html5Mode
  */
 module terlan.angular.declarations.types.services.location.location.Html5Mode.
-
-import type std.core.Unit.{Unit}.
-import type std.js.String.{JsString}.
 
 /**
  * Represents the configuration options for HTML5 mode.
@@ -25,8 +25,8 @@ pub opaque type Html5Mode.
  * Both modes use the native History API.
  * @default true
  */
-pub (receiver: Html5Mode) enabled(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: Html5Mode) enabled(): Bool.
 
 /**
  * When html5Mode is enabled, specifies whether or not a `<base>` tag is required to be present.
@@ -34,8 +34,8 @@ pub (receiver: Html5Mode) enabled(): Bool ->
  * an error will be thrown when `$location` is injected.
  * @default false
  */
-pub (receiver: Html5Mode) require_base(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: Html5Mode) require_base(): Bool.
 
 /**
  * When html5Mode is enabled, enables or disables URL rewriting for relative links.
@@ -44,17 +44,17 @@ pub (receiver: Html5Mode) require_base(): Bool ->
  * Attribute name normalization does not apply here.
  * @default true
  */
-pub (receiver: Html5Mode) rewrite_links(): Bool | JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: Html5Mode) rewrite_links(): Bool | JsString.
 
-pub construct(enabled: Bool, require_base: Bool, rewrite_links: Bool | JsString): Html5Mode ->
-    native.
+@compiler.intrinsic
+pub construct(enabled: Bool, require_base: Bool, rewrite_links: Bool | JsString): Html5Mode.
 
-pub (receiver: Html5Mode) set_enabled(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: Html5Mode) set_enabled(value: Bool): Unit.
 
-pub (receiver: Html5Mode) set_require_base(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: Html5Mode) set_require_base(value: Bool): Unit.
 
-pub (receiver: Html5Mode) set_rewrite_links(value: Bool | JsString): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: Html5Mode) set_rewrite_links(value: Bool | JsString): Unit.

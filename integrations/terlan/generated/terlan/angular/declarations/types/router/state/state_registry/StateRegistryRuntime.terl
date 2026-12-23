@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.{Array}.
+import terlan.angular.declarations.types.router.state.interface.{StateDeclaration, StateOrName}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface StateRegistryRuntime
  */
 module terlan.angular.declarations.types.router.state.state_registry.StateRegistryRuntime.
-
-import type std.core.{Option}.
-import type std.js.{Array}.
-import type terlan.angular.declarations.types.router.state.interface.{StateDeclaration, StateOrName}.
 
 /**
  * A registry for all of the application's [[StateDeclaration]]s
@@ -30,8 +30,8 @@ pub opaque type StateRegistryRuntime.
  * The root state is implicitly created by ng-router.
  * @return the public root state declaration
  */
-pub (receiver: StateRegistryRuntime) root(): StateDeclaration ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRegistryRuntime) root(): StateDeclaration.
 
 /**
  * Removes a state from the registry
@@ -42,27 +42,27 @@ pub (receiver: StateRegistryRuntime) root(): StateDeclaration ->
  * @param {StateOrName} stateOrName the state's name or object representation
  * @returns {StateDeclaration[]} a list of removed state declarations
  */
-pub (receiver: StateRegistryRuntime) deregister(state_or_name: StateOrName): Array[StateDeclaration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRegistryRuntime) deregister(state_or_name: StateOrName): Array[StateDeclaration].
 
 /**
  * @return {StateDeclaration[]}
  */
-pub (receiver: StateRegistryRuntime) get_states(): Array[StateDeclaration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRegistryRuntime) get_states(): Array[StateDeclaration].
 
 /**
  * @param {StateOrName} [stateOrName]
  * @param {StateOrName} [base]
  * @returns {StateDeclaration | StateDeclaration[] | null}
  */
-pub (receiver: StateRegistryRuntime) get_state(state_or_name: StateOrName, base: Option[StateOrName]): Option[StateDeclaration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRegistryRuntime) get_state(state_or_name: StateOrName, base: Option[StateOrName]): Option[StateDeclaration].
 
 /**
  * @param {StateOrName} [stateOrName]
  * @param {StateOrName} [base]
  * @returns {StateDeclaration | StateDeclaration[] | null}
  */
-pub (receiver: StateRegistryRuntime) get_state_without_base(state_or_name: StateOrName): Option[StateDeclaration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRegistryRuntime) get_state_without_base(state_or_name: StateOrName): Option[StateDeclaration].

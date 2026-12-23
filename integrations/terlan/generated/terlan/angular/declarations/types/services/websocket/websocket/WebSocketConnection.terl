@@ -1,8 +1,11 @@
+import std.core.{Unit}.
+import std.js.{Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,9 +15,6 @@
  */
 module terlan.angular.declarations.types.services.websocket.websocket.WebSocketConnection.
 
-import type std.core.{Unit}.
-import type std.js.{Unknown}.
-
 /**
  * Managed WebSocket connection returned by $websocket.
  */
@@ -23,25 +23,25 @@ pub opaque type WebSocketConnection.
 /**
  * Manually restart the WebSocket connection.
  */
-pub (receiver: WebSocketConnection) reconnect(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebSocketConnection) reconnect(): Unit.
 
 /**
  * Send a JSON-serialized message through the native WebSocket.
  */
-pub (receiver: WebSocketConnection) send(data: Unknown): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebSocketConnection) send(data: Unknown): Unit.
 
 /**
  * Close the WebSocket connection and stop reconnect attempts.
  */
-pub (receiver: WebSocketConnection) close(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WebSocketConnection) close(): Unit.
 
+@compiler.intrinsic
 pub with_members[BindingTarget](
     binding_target: BindingTarget,
     reconnect: () -> Unit,
     send: (Unknown) -> Unit,
     close: () -> Unit,
-): BindingTarget ->
-    native.
+): BindingTarget.

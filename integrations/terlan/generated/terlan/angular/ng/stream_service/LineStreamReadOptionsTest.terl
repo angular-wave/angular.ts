@@ -1,8 +1,14 @@
+import std.core.{Option, Unit}.
+import std.js.Dom.{AbortSignal}.
+import std.js.String.{JsString}.
+import std.js.{RegExp}.
+import terlan.angular.ng.StreamService.LineStreamReadOptions.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,12 +17,6 @@
  * @source-interface LineStreamReadOptions
  */
 module terlan.angular.ng.StreamService.LineStreamReadOptionsTest.
-
-import type std.core.{Option, Unit}.
-import type std.js.Dom.{AbortSignal}.
-import type std.js.String.{JsString}.
-import type std.js.{RegExp}.
-import type terlan.angular.ng.StreamService.LineStreamReadOptions.
 
 pub separator_typechecks(receiver: LineStreamReadOptions): Option[RegExp | JsString] ->
     receiver.separator().

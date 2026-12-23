@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,35 +16,31 @@
  */
 module terlan.angular.declarations.types.runtime.native_capability_contracts.NativeFileDescriptor.
 
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-
 /**
  * File returned by the native file picker.
  */
 pub opaque type NativeFileDescriptor.
 
-pub (receiver: NativeFileDescriptor) uri(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeFileDescriptor) uri(): JsString.
 
-pub (receiver: NativeFileDescriptor) name(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeFileDescriptor) name(): Option[JsString].
 
-pub (receiver: NativeFileDescriptor) size(): Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeFileDescriptor) size(): Option[JsNumber].
 
-pub (receiver: NativeFileDescriptor) type_(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeFileDescriptor) type_(): Option[JsString].
 
-pub (receiver: NativeFileDescriptor) persisted(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeFileDescriptor) persisted(): Bool.
 
+@compiler.intrinsic
 pub construct(
     uri: JsString,
     name: Option[JsString],
     size: Option[JsNumber],
     type_: Option[JsString],
     persisted: Bool,
-): NativeFileDescriptor ->
-    native.
+): NativeFileDescriptor.

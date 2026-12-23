@@ -1,8 +1,10 @@
+import terlan.angular.ng.{NgModule}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,42 +14,40 @@
  */
 module terlan.angular.ng.AngularElementDefinition.
 
-import type terlan.angular.ng.{NgModule}.
-
 pub type AngularElementDefinition = terlan.angular.declarations.types.runtime.web_component.AngularElementDefinition.
 
 /**
  * AngularTS runtime instance that owns the element injector.
  */
-pub (receiver: AngularElementDefinition) angular(): terlan.angular.ng.Angular ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularElementDefinition) angular(): terlan.angular.ng.Angular.
 
 /**
  * Custom runtime `ng` module.
  */
-pub (receiver: AngularElementDefinition) ng_module(): NgModule ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularElementDefinition) ng_module(): NgModule.
 
 /**
  * Application module that registered the element.
  */
-pub (receiver: AngularElementDefinition) element_module(): NgModule ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularElementDefinition) element_module(): NgModule.
 
 /**
  * Injector used by all instances of this custom element definition.
  */
-pub (receiver: AngularElementDefinition) injector(): terlan.angular.ng.InjectorService[std.js.Object] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularElementDefinition) injector(): terlan.angular.ng.InjectorService[std.js.Object].
 
 /**
  * Native custom element constructor registered with `customElements`.
  */
-pub (receiver: AngularElementDefinition) element(): std.js.Dom.CustomElementConstructor ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularElementDefinition) element(): std.js.Dom.CustomElementConstructor.
 
 /**
  * Registered custom element tag name.
  */
-pub (receiver: AngularElementDefinition) name(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularElementDefinition) name(): std.js.String.JsString.

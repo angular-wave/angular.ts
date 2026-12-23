@@ -1,8 +1,11 @@
+import terlan.angular.NativeLifecycleStatus.
+import terlan.angular.literals.{NativeLifecycleStatusState}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface NativeLifecycleStatus
  */
 module terlan.angular.NativeLifecycleStatusTest.
-
-import type terlan.angular.NativeLifecycleStatus.
-import type terlan.angular.literals.{NativeLifecycleStatusState}.
 
 pub state_typechecks(receiver: NativeLifecycleStatus): NativeLifecycleStatusState ->
     receiver.state().

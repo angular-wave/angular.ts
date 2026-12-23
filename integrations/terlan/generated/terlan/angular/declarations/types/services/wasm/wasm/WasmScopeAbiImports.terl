@@ -1,8 +1,12 @@
+import std.core.{Unit}.
+import std.js.Number.{JsNumber}.
+import terlan.angular.declarations.types.services.wasm.wasm.{WasmViewHandle}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,10 +16,6 @@
  */
 module terlan.angular.declarations.types.services.wasm.wasm.WasmScopeAbiImports.
 
-import type std.core.{Unit}.
-import type std.js.Number.{JsNumber}.
-import type terlan.angular.declarations.types.services.wasm.wasm.{WasmViewHandle}.
-
 /**
  * Imports exposed to a language-neutral Wasm client.
  */
@@ -24,46 +24,47 @@ pub opaque type WasmScopeAbiImports.
 /**
  * Resolves a scope name to a numeric scope handle.
  */
-pub (receiver: WasmScopeAbiImports) scope_resolve(name_ptr: JsNumber, name_len: JsNumber): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeAbiImports) scope_resolve(name_ptr: JsNumber, name_len: JsNumber): JsNumber.
 
 /**
  * Returns a host-owned result buffer handle containing JSON for a scope path.
  */
-pub (receiver: WasmScopeAbiImports) scope_get(scope_handle: JsNumber, path_ptr: JsNumber, path_len: JsNumber): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeAbiImports) scope_get(scope_handle: JsNumber, path_ptr: JsNumber, path_len: JsNumber): JsNumber.
 
 /**
  * Writes a JSON payload into a scope path. Returns `1` on success.
  */
+@compiler.intrinsic
 pub (receiver: WasmScopeAbiImports) scope_set(
     scope_handle: JsNumber,
     path_ptr: JsNumber,
     path_len: JsNumber,
     value_ptr: JsNumber,
     value_len: JsNumber,
-): JsNumber ->
-    native.
+): JsNumber.
 
 /**
  * Applies an atomic JSON transaction. Returns `1` on success.
  */
+@compiler.intrinsic
 pub (receiver: WasmScopeAbiImports) scope_apply(
     scope_handle: JsNumber,
     transaction_ptr: JsNumber,
     transaction_len: JsNumber,
-): JsNumber ->
-    native.
+): JsNumber.
 
 /**
  * Returns a host-owned result buffer containing raw bytes for a scope path.
  */
-pub (receiver: WasmScopeAbiImports) scope_get_binary(scope_handle: JsNumber, path_ptr: JsNumber, path_len: JsNumber): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeAbiImports) scope_get_binary(scope_handle: JsNumber, path_ptr: JsNumber, path_len: JsNumber): JsNumber.
 
 /**
  * Writes raw bytes and JSON-encoded write options into a scope path.
  */
+@compiler.intrinsic
 pub (receiver: WasmScopeAbiImports) scope_set_binary(
     scope_handle: JsNumber,
     path_ptr: JsNumber,
@@ -72,42 +73,42 @@ pub (receiver: WasmScopeAbiImports) scope_set_binary(
     value_len: JsNumber,
     options_ptr: JsNumber,
     options_len: JsNumber,
-): JsNumber ->
-    native.
+): JsNumber.
 
 /**
  * Deletes a scope path. Returns `1` on success.
  */
-pub (receiver: WasmScopeAbiImports) scope_delete(scope_handle: JsNumber, path_ptr: JsNumber, path_len: JsNumber): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeAbiImports) scope_delete(scope_handle: JsNumber, path_ptr: JsNumber, path_len: JsNumber): JsNumber.
 
 /**
  * Runs queued Wasm scope bridge callbacks. Returns `1` on success.
  */
-pub (receiver: WasmScopeAbiImports) scope_sync(scope_handle: JsNumber): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeAbiImports) scope_sync(scope_handle: JsNumber): JsNumber.
 
 /**
  * Watches a scope path and returns a watch handle.
  */
-pub (receiver: WasmScopeAbiImports) scope_watch(scope_handle: JsNumber, path_ptr: JsNumber, path_len: JsNumber): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeAbiImports) scope_watch(scope_handle: JsNumber, path_ptr: JsNumber, path_len: JsNumber): JsNumber.
 
 /**
  * Removes a watch handle. Returns `1` on success.
  */
-pub (receiver: WasmScopeAbiImports) scope_unwatch(watch_handle: JsNumber): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeAbiImports) scope_unwatch(watch_handle: JsNumber): JsNumber.
 
 /**
  * Unbinds a scope handle without destroying the AngularTS scope.
  */
-pub (receiver: WasmScopeAbiImports) scope_unbind(scope_handle: JsNumber): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeAbiImports) scope_unbind(scope_handle: JsNumber): JsNumber.
 
 /**
  * Creates an element and consumes its child view handles.
  */
+@compiler.intrinsic
 pub (receiver: WasmScopeAbiImports) view_tag(
     namespace_ptr: JsNumber,
     namespace_len: JsNumber,
@@ -117,45 +118,45 @@ pub (receiver: WasmScopeAbiImports) view_tag(
     properties_len: JsNumber,
     children_ptr: JsNumber,
     children_len: JsNumber,
-): WasmViewHandle ->
-    native.
+): WasmViewHandle.
 
 /**
  * Creates a text-node view handle.
  */
-pub (receiver: WasmScopeAbiImports) view_text(value_ptr: JsNumber, value_len: JsNumber): WasmViewHandle ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeAbiImports) view_text(value_ptr: JsNumber, value_len: JsNumber): WasmViewHandle.
 
 /**
  * Releases an unconsumed view handle. Returns `1` on success.
  */
-pub (receiver: WasmScopeAbiImports) view_release(view_handle: WasmViewHandle): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeAbiImports) view_release(view_handle: WasmViewHandle): JsNumber.
 
 /**
  * Returns the guest pointer for a host-owned result buffer.
  */
-pub (receiver: WasmScopeAbiImports) buffer_ptr(buffer_handle: JsNumber): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeAbiImports) buffer_ptr(buffer_handle: JsNumber): JsNumber.
 
 /**
  * Returns the byte length for a host-owned result buffer.
  */
-pub (receiver: WasmScopeAbiImports) buffer_len(buffer_handle: JsNumber): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeAbiImports) buffer_len(buffer_handle: JsNumber): JsNumber.
 
 /**
  * Releases a host-owned result buffer and its guest-memory allocation.
  */
-pub (receiver: WasmScopeAbiImports) buffer_free(buffer_handle: JsNumber): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeAbiImports) buffer_free(buffer_handle: JsNumber): Unit.
 
 /**
  * Clears the last guest-call failure.
  */
-pub (receiver: WasmScopeAbiImports) error_clear(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeAbiImports) error_clear(): Unit.
 
+@compiler.intrinsic
 pub with_members[BindingTarget](
     binding_target: BindingTarget,
     scope_resolve: (JsNumber, JsNumber) -> JsNumber,
@@ -176,5 +177,4 @@ pub with_members[BindingTarget](
     buffer_len: (JsNumber) -> JsNumber,
     buffer_free: (JsNumber) -> Unit,
     error_clear: () -> Unit,
-): BindingTarget ->
-    native.
+): BindingTarget.

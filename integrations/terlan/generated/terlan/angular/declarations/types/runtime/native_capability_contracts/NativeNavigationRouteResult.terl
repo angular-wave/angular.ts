@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,23 +17,23 @@ module terlan.angular.declarations.types.runtime.native_capability_contracts.Nat
  */
 pub opaque type NativeNavigationRouteResult.
 
-pub (receiver: NativeNavigationRouteResult) routed(): terlan.angular.literals.BooleanTrue ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationRouteResult) routed(): terlan.angular.literals.BooleanTrue.
 
-pub (receiver: NativeNavigationRouteResult) method(): terlan.angular.literals.NativeNavigationRouteResultMethod ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationRouteResult) method(): terlan.angular.literals.NativeNavigationRouteResultMethod.
 
-pub (receiver: NativeNavigationRouteResult) phase(): terlan.angular.literals.NativeNavigationRouteResultPhase ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationRouteResult) phase(): terlan.angular.literals.NativeNavigationRouteResultPhase.
 
-pub (receiver: NativeNavigationRouteResult) transaction(): std.js.Number.JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationRouteResult) transaction(): std.js.Number.JsNumber.
 
-pub (receiver: NativeNavigationRouteResult) url(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationRouteResult) url(): std.js.String.JsString.
 
-pub (receiver: NativeNavigationRouteResult) action(): terlan.angular.literals.NativeNavigationRouteResultAction ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationRouteResult) action(): terlan.angular.literals.NativeNavigationRouteResultAction.
 
-pub (receiver: NativeNavigationRouteResult) transition(): terlan.angular.declarations.types.runtime.native_capability_contracts.NativeNavigationTransition ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationRouteResult) transition(): terlan.angular.declarations.types.runtime.native_capability_contracts.NativeNavigationTransition.

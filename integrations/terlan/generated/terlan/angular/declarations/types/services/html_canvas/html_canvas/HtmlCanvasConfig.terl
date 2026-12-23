@@ -1,8 +1,10 @@
+import std.core.{Option}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface HtmlCanvasConfig
  */
 module terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasConfig.
-
-import type std.core.{Option}.
 
 /**
  * Declarative config accepted by `NgModule.config({ $htmlCanvas: ... })`.
@@ -23,17 +23,17 @@ pub type HtmlCanvasConfig =
       terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasActiveConfig
     | terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasDisabledConfig.
 
-pub (receiver: HtmlCanvasConfig) enabled(): Option[terlan.angular.literals.BooleanFalse | terlan.angular.literals.BooleanTrue | terlan.angular.literals.ParamDeclarationArray] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasConfig) enabled(): Option[terlan.angular.literals.BooleanFalse | terlan.angular.literals.BooleanTrue | terlan.angular.literals.ParamDeclarationArray].
 
-pub (receiver: HtmlCanvasConfig) throw_on_unsupported(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasConfig) throw_on_unsupported(): Option[Bool].
 
-pub (receiver: HtmlCanvasConfig) default_scheduler(): Option[terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasScheduler] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasConfig) default_scheduler(): Option[terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasScheduler].
 
-pub (receiver: HtmlCanvasConfig) default_mode(): Option[terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasMode] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasConfig) default_mode(): Option[terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasMode].
 
-pub (receiver: HtmlCanvasConfig) require_flag(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HtmlCanvasConfig) require_flag(): Option[Bool].

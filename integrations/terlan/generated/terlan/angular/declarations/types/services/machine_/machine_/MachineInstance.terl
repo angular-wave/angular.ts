@@ -1,8 +1,10 @@
+import terlan.angular.declarations.types.services.machine_.machine_.{MachineContractOf}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,13 +14,11 @@
  */
 module terlan.angular.declarations.types.services.machine_.machine_.MachineInstance.
 
-import type terlan.angular.declarations.types.services.machine_.machine_.{MachineContractOf}.
-
 pub type MachineInstance[TData, TEvents, TState] =
       terlan.angular.declarations.types.services.machine_.machine_.Machine[MachineContractOf[TData, TEvents, TState]].
 
-pub (receiver: MachineInstance[TData, TEvents, TState]) snapshot(): terlan.angular.declarations.types.services.machine_.machine_.MachineSnapshot[MachineContractOf[TData, TEvents, TState]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineInstance[TData, TEvents, TState]) snapshot(): terlan.angular.declarations.types.services.machine_.machine_.MachineSnapshot[MachineContractOf[TData, TEvents, TState]].
 
-pub (receiver: MachineInstance[TData, TEvents, TState]) restore(snapshot: std.js.Unknown): std.core.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineInstance[TData, TEvents, TState]) restore(snapshot: std.js.Unknown): std.core.Unit.

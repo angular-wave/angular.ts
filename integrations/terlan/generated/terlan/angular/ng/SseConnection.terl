@@ -1,8 +1,10 @@
+import std.core.{Unit}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,20 +14,18 @@
  */
 module terlan.angular.ng.SseConnection.
 
-import type std.core.{Unit}.
-
 pub type SseConnection = terlan.angular.declarations.types.services.sse.sse.SseConnection.
 
 /**
  * Manually close the SSE connection and stop all reconnect attempts
  */
-pub (receiver: SseConnection) close(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: SseConnection) close(): Unit.
 
 /**
  * Manually restart the SSE connection.
  * @remarks
  * Any previous event listeners are preserved; reconnects use the original configuration.
  */
-pub (receiver: SseConnection) reconnect(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: SseConnection) reconnect(): Unit.

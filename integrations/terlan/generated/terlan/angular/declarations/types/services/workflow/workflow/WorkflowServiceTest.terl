@@ -1,8 +1,10 @@
+import terlan.angular.declarations.types.services.workflow.workflow.WorkflowService.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface WorkflowService
  */
 module terlan.angular.declarations.types.services.workflow.workflow.WorkflowServiceTest.
-
-import type terlan.angular.declarations.types.services.workflow.workflow.WorkflowService.
 
 pub call_typechecks[TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}](
     receiver: WorkflowService,

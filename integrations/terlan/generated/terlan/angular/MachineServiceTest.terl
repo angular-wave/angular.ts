@@ -1,8 +1,11 @@
+import std.js.TypeScript.{Evaluate}.
+import terlan.angular.MachineService.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface MachineService
  */
 module terlan.angular.MachineServiceTest.
-
-import type std.js.TypeScript.{Evaluate}.
-import type terlan.angular.MachineService.
 
 pub call_typechecks[TContract => {data: std.js.Object, events: std.js.Object, state: terlan.angular.declarations.types.services.machine_.machine_.MachineState}](
     receiver: MachineService,

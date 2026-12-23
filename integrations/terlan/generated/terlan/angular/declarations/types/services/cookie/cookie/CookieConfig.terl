@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import terlan.angular.declarations.types.services.cookie.cookie.{CookieOptions}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,9 +15,6 @@
  */
 module terlan.angular.declarations.types.services.cookie.cookie.CookieConfig.
 
-import type std.core.{Option}.
-import type terlan.angular.declarations.types.services.cookie.cookie.{CookieOptions}.
-
 /**
  * Declarative configuration accepted by `NgModule.config({ $cookie: ... })`.
  */
@@ -23,14 +23,14 @@ pub opaque type CookieConfig.
 /**
  * Default cookie attributes merged into each write and remove call.
  */
-pub (receiver: CookieConfig) defaults(): Option[CookieOptions] ->
-    native.
+@compiler.intrinsic
+pub (receiver: CookieConfig) defaults(): Option[CookieOptions].
 
-pub construct(): CookieConfig ->
-    native.
+@compiler.intrinsic
+pub construct(): CookieConfig.
 
-pub construct_2(defaults: Option[CookieOptions]): CookieConfig ->
-    native.
+@compiler.intrinsic
+pub construct_2(defaults: Option[CookieOptions]): CookieConfig.
 
-pub (receiver: CookieConfig) set_defaults(value: Option[CookieOptions]): std.core.Unit.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: CookieConfig) set_defaults(value: Option[CookieOptions]): std.core.Unit.Unit.

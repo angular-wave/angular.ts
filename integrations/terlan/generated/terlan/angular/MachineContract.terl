@@ -1,8 +1,10 @@
+import std.js.{Object}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,15 +14,13 @@
  */
 module terlan.angular.MachineContract.
 
-import type std.js.{Object}.
-
 pub type MachineContract = terlan.angular.declarations.types.services.machine_.machine_.MachineContract.
 
-pub (receiver: MachineContract) data(): Object ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineContract) data(): Object.
 
-pub (receiver: MachineContract) events(): Object ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineContract) events(): Object.
 
-pub (receiver: MachineContract) state(): terlan.angular.declarations.types.services.machine_.machine_.MachineState ->
-    native.
+@compiler.intrinsic
+pub (receiver: MachineContract) state(): terlan.angular.declarations.types.services.machine_.machine_.MachineState.

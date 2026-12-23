@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable}.
+import std.js.{Unknown}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface NamedServiceInjectable
  */
 module terlan.angular.declarations.types.core.di.ng_module.ng_module.NamedServiceInjectable.
-
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable}.
-import type std.js.{Unknown}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
 
 pub type NamedServiceInjectable =
       VariadicCallable[NeverArguments]
@@ -26,11 +26,11 @@ pub type NamedServiceInjectable =
 /**
  * Calls a function that cannot be used as a JavaScript constructor.
  */
-pub (receiver: NamedServiceInjectable) call(): Option[Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NamedServiceInjectable) call(): Option[Unknown].
 
 /**
  * Constructs the instance when the value is a JavaScript class.
  */
-pub (receiver: NamedServiceInjectable) new[RestValue](arguments: std.js.Array[RestValue]): Option[Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NamedServiceInjectable) new[RestValue](arguments: std.js.Array[RestValue]): Option[Unknown].

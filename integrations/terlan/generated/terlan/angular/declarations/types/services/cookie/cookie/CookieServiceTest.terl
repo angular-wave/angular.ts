@@ -1,8 +1,14 @@
+import std.core.{Option, Unit}.
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+import terlan.angular.declarations.types.services.cookie.cookie.CookieService.
+import terlan.angular.ng.{CookieOptions}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,12 +17,6 @@
  * @source-interface CookieService
  */
 module terlan.angular.declarations.types.services.cookie.cookie.CookieServiceTest.
-
-import type std.core.{Option, Unit}.
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-import type terlan.angular.declarations.types.services.cookie.cookie.CookieService.
-import type terlan.angular.ng.{CookieOptions}.
 
 pub get_typechecks(receiver: CookieService, key: JsString): Option[JsString] ->
     receiver.get(key).

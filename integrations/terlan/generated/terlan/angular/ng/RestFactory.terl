@@ -1,8 +1,10 @@
+import std.core.{Option}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,13 +14,11 @@
  */
 module terlan.angular.ng.RestFactory.
 
-import type std.core.{Option}.
-
 pub type RestFactory = terlan.angular.declarations.types.services.rest.rest.RestFactory.
 
+@compiler.intrinsic
 pub (receiver: RestFactory) call[T, ID](
     base_url: std.js.String.JsString,
     entity_class: Option[terlan.angular.declarations.types.services.rest.rest.EntityClass[T]],
     options: Option[terlan.angular.declarations.types.services.rest.rest.RestOptions],
-): terlan.angular.declarations.types.services.rest.rest.RestService[T, ID] ->
-    native.
+): terlan.angular.declarations.types.services.rest.rest.RestService[T, ID].

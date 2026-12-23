@@ -1,8 +1,18 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable}.
+import std.js.Dom.{Element, HTMLDocument, HTMLElement, Node}.
+import std.js.String.{JsString}.
+import std.js.{Array, Object}.
+import terlan.angular.declarations.types.core.di.ng_module.ng_module.{NgModule, RouterModule}.
+import terlan.angular.declarations.types.shared.interface.{ErrorFormattingConfig}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+import terlan.angular.ng.{InjectorService, Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,16 +21,6 @@
  * @source-interface AngularRuntime
  */
 module terlan.angular.declarations.types.angular_runtime.AngularRuntime.
-
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable}.
-import type std.js.Dom.{Element, HTMLDocument, HTMLElement, Node}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Object}.
-import type terlan.angular.declarations.types.core.di.ng_module.ng_module.{NgModule, RouterModule}.
-import type terlan.angular.declarations.types.shared.interface.{ErrorFormattingConfig}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
-import type terlan.angular.ng.{InjectorService, Scope}.
 
 /**
  * Main Angular runtime entry point.
@@ -33,92 +33,92 @@ pub opaque type AngularRuntime.
 /**
  * Sub-application instances created when multiple `ng-app` roots are initialized.
  */
-pub (receiver: AngularRuntime) subapps(): Array[terlan.angular.declarations.types.angular_runtime.AngularRuntime] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularRuntime) subapps(): Array[terlan.angular.declarations.types.angular_runtime.AngularRuntime].
 
 /**
  * Application-wide event bus, available after bootstrap providers are created.
  */
-pub (receiver: AngularRuntime) event_bus(): terlan.angular.ng.EventBusService ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularRuntime) event_bus(): terlan.angular.ng.EventBusService.
 
 /**
  * Application injector, available after `bootstrap()` or `injector()` completes.
  */
-pub (receiver: AngularRuntime) current_injector(): InjectorService[Object] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularRuntime) current_injector(): InjectorService[Object].
 
 /**
  * Root scope for the bootstrapped application.
  */
-pub (receiver: AngularRuntime) root_scope(): Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularRuntime) root_scope(): Scope.
 
 /**
  * AngularTS version string replaced at build time.
  */
-pub (receiver: AngularRuntime) version(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularRuntime) version(): JsString.
 
 /**
  * Retrieve the controller instance cached on a compiled DOM element.
  */
-pub (receiver: AngularRuntime) get_controller(element: Element, name: Option[JsString]): Option[Scope] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularRuntime) get_controller(element: Element, name: Option[JsString]): Option[Scope].
 
 /**
  * Retrieve the injector cached on a bootstrapped DOM element.
  */
-pub (receiver: AngularRuntime) get_injector(element: Element): InjectorService[Object] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularRuntime) get_injector(element: Element): InjectorService[Object].
 
 /**
  * Retrieve the scope cached on a compiled DOM element.
  */
-pub (receiver: AngularRuntime) get_scope(element: Element): Option[Scope] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularRuntime) get_scope(element: Element): Option[Scope].
 
 /**
  * Read an element attribute by normalized directive-style name.
  */
+@compiler.intrinsic
 pub (receiver: AngularRuntime) get_normalized_attr(
     element: Option[Element | Node],
     normalized_name: JsString,
-): Option[JsString] ->
-    native.
+): Option[JsString].
 
 /**
  * Return the actual DOM attribute name for a normalized directive-style name.
  */
+@compiler.intrinsic
 pub (receiver: AngularRuntime) get_normalized_attr_name(
     element: Option[Element | Node],
     normalized_name: JsString,
-): Option[JsString] ->
-    native.
+): Option[JsString].
 
 /**
  * Return whether an element has an attribute matching a normalized name.
  */
-pub (receiver: AngularRuntime) has_normalized_attr(element: Option[Element | Node], normalized_name: JsString): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularRuntime) has_normalized_attr(element: Option[Element | Node], normalized_name: JsString): Bool.
 
 /**
  * Configure how values embedded in framework error messages are formatted.
  */
-pub (receiver: AngularRuntime) error_formatting_config(config: Option[ErrorFormattingConfig]): ErrorFormattingConfig ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularRuntime) error_formatting_config(config: Option[ErrorFormattingConfig]): ErrorFormattingConfig.
 
 /**
  * Public injection token names keyed by token value.
  */
-pub (receiver: AngularRuntime) tokens(): terlan.angular.interfaces.PublicInjectionTokens ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularRuntime) tokens(): terlan.angular.interfaces.PublicInjectionTokens.
 
 /**
  * Registers the configured built-in `ng` module for this runtime instance.
  */
-pub (receiver: AngularRuntime) register_ng_module(): terlan.angular.ng.NgModule ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularRuntime) register_ng_module(): terlan.angular.ng.NgModule.
 
 /**
  * Creates or replaces an AngularTS module.
@@ -138,19 +138,19 @@ pub (receiver: AngularRuntime) register_ng_module(): terlan.angular.ng.NgModule 
  * passed to `NgModule.config()`.
  * @returns A newly registered module.
  */
+@compiler.intrinsic
 pub (receiver: AngularRuntime) create_module(
     name: JsString,
     requires: Option[Array[JsString]],
     config_fn: Option[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]],
-): NgModule ->
-    native.
+): NgModule.
 
+@compiler.intrinsic
 pub (receiver: AngularRuntime) create_module_overload_2[TRouteMap => terlan.angular.declarations.types.router.state.interface.RouteMap](
     name: JsString,
     requires: Option[Array[JsString]],
     config_fn: Option[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]],
-): RouterModule[TRouteMap] ->
-    native.
+): RouterModule[TRouteMap].
 
 /**
  * Retrieves an existing module.
@@ -158,13 +158,13 @@ pub (receiver: AngularRuntime) create_module_overload_2[TRouteMap => terlan.angu
  * @param name The name of the module to retrieve.
  * @returns The registered module.
  */
-pub (receiver: AngularRuntime) get_module(name: JsString): NgModule ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularRuntime) get_module(name: JsString): NgModule.
 
+@compiler.intrinsic
 pub (receiver: AngularRuntime) get_module_overload_2[TRouteMap => terlan.angular.declarations.types.router.state.interface.RouteMap](
     name: JsString,
-): RouterModule[TRouteMap] ->
-    native.
+): RouterModule[TRouteMap].
 
 /**
  * Retrieve a reactive model declared by a loaded application module.
@@ -185,10 +185,10 @@ pub (receiver: AngularRuntime) get_module_overload_2[TRouteMap => terlan.angular
  * @throws If the runtime is uninitialized or destroyed, the name is not a
  * loaded model, or its injectable registration no longer resolves to a model.
  */
-pub (receiver: AngularRuntime) get_model[T](
+@compiler.intrinsic
+pub (receiver: AngularRuntime) get_model[T: std.js.Record.StringKeyed[T]](
     name: JsString,
-)[std.js.Record.StringKeyed[T]]: terlan.angular.declarations.types.core.app_context.app_context.Model[T] ->
-    native.
+): terlan.angular.declarations.types.core.app_context.app_context.Model[T].
 
 /**
  * Dispatches an invocation event to either an injectable service or a named scope.
@@ -196,20 +196,20 @@ pub (receiver: AngularRuntime) get_model[T](
  * The event `type` identifies the target and the payload contains the expression
  * to evaluate against that target.
  */
-pub (receiver: AngularRuntime) dispatch_event(event: std.js.Dom.Event): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularRuntime) dispatch_event(event: std.js.Dom.Event): Bool.
 
 /**
  * Fire-and-forget. Accepts a single string: `"<target>.<expression>"`
  */
-pub (receiver: AngularRuntime) emit(input: JsString): std.core.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularRuntime) emit(input: JsString): std.core.Unit.
 
 /**
  * Await result. Accepts a single string: `"<target>.<expression>"`
  */
-pub (receiver: AngularRuntime) call(input: JsString): std.js.Promise[std.js.Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularRuntime) call(input: JsString): std.js.Promise[std.js.Unknown].
 
 /**
  * Use this function to manually start up AngularTS application.
@@ -251,11 +251,11 @@ pub (receiver: AngularRuntime) call(input: JsString): std.js.Promise[std.js.Unkn
  *     See `angular.createModule()` and `angular.getModule()`.
  * @returns The created injector instance for this application.
  */
+@compiler.intrinsic
 pub (receiver: AngularRuntime) bootstrap(
     element: HTMLDocument | HTMLElement | JsString,
     modules: Option[Array[VariadicCallable[AnyArguments] | JsString | AnnotatedFactory[VariadicCallable[AnyArguments]]]],
-): InjectorService[Object] ->
-    native.
+): InjectorService[Object].
 
 /**
  * Create a standalone injector without bootstrapping the DOM.
@@ -263,10 +263,10 @@ pub (receiver: AngularRuntime) bootstrap(
  * @param modules - Module names or config functions to load.
  * @returns The created injector.
  */
+@compiler.intrinsic
 pub (receiver: AngularRuntime) injector(
     modules: Array[VariadicCallable[AnyArguments] | JsString | AnnotatedFactory[VariadicCallable[AnyArguments]]],
-): InjectorService[Object] ->
-    native.
+): InjectorService[Object].
 
 /**
  * Find a scope by its registered `scopeName`.
@@ -274,20 +274,20 @@ pub (receiver: AngularRuntime) injector(
  * @param name - Scope name to search for.
  * @returns The matching scope proxy, or `undefined`.
  */
-pub (receiver: AngularRuntime) get_scope_by_name(name: JsString): Option[Scope] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularRuntime) get_scope_by_name(name: JsString): Option[Scope].
 
 /**
  * Retrieve the controller instance cached on a compiled DOM element.
  */
-pub (receiver: AngularRuntime) get_controller_without_name(element: Element): Option[Scope] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularRuntime) get_controller_without_name(element: Element): Option[Scope].
 
 /**
  * Configure how values embedded in framework error messages are formatted.
  */
-pub (receiver: AngularRuntime) error_formatting_config_without_config(): ErrorFormattingConfig ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularRuntime) error_formatting_config_without_config(): ErrorFormattingConfig.
 
 /**
  * Creates or replaces an AngularTS module.
@@ -307,8 +307,8 @@ pub (receiver: AngularRuntime) error_formatting_config_without_config(): ErrorFo
  * passed to `NgModule.config()`.
  * @returns A newly registered module.
  */
-pub (receiver: AngularRuntime) create_module_without_config_fn(name: JsString, requires: Option[Array[JsString]]): NgModule ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularRuntime) create_module_without_config_fn(name: JsString, requires: Option[Array[JsString]]): NgModule.
 
 /**
  * Creates or replaces an AngularTS module.
@@ -328,19 +328,19 @@ pub (receiver: AngularRuntime) create_module_without_config_fn(name: JsString, r
  * passed to `NgModule.config()`.
  * @returns A newly registered module.
  */
-pub (receiver: AngularRuntime) create_module_without_requires_and_config_fn(name: JsString): NgModule ->
-    native.
+@compiler.intrinsic
+pub (receiver: AngularRuntime) create_module_without_requires_and_config_fn(name: JsString): NgModule.
 
+@compiler.intrinsic
 pub (receiver: AngularRuntime) create_module_overload_2_without_config_fn[TRouteMap => terlan.angular.declarations.types.router.state.interface.RouteMap](
     name: JsString,
     requires: Option[Array[JsString]],
-): RouterModule[TRouteMap] ->
-    native.
+): RouterModule[TRouteMap].
 
+@compiler.intrinsic
 pub (receiver: AngularRuntime) create_module_overload_2_without_requires_and_config_fn[TRouteMap => terlan.angular.declarations.types.router.state.interface.RouteMap](
     name: JsString,
-): RouterModule[TRouteMap] ->
-    native.
+): RouterModule[TRouteMap].
 
 /**
  * Use this function to manually start up AngularTS application.
@@ -382,7 +382,7 @@ pub (receiver: AngularRuntime) create_module_overload_2_without_requires_and_con
  *     See `angular.createModule()` and `angular.getModule()`.
  * @returns The created injector instance for this application.
  */
+@compiler.intrinsic
 pub (receiver: AngularRuntime) bootstrap_without_modules(
     element: HTMLDocument | HTMLElement | JsString,
-): InjectorService[Object] ->
-    native.
+): InjectorService[Object].

@@ -1,8 +1,12 @@
+import std.js.String.{JsString}.
+import std.js.{Undefined, Unknown}.
+import terlan.angular.ng.ModelValidators.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface ModelValidators
  */
 module terlan.angular.ng.ModelValidatorsTest.
-
-import type std.js.String.{JsString}.
-import type std.js.{Undefined, Unknown}.
-import type terlan.angular.ng.ModelValidators.
 
 pub get_string_index_typechecks[TModel, TView](
     receiver: ModelValidators[TModel, TView],

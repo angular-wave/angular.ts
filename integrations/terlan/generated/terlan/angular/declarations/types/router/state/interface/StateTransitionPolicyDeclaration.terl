@@ -1,8 +1,15 @@
+import std.core.Unit.{Unit}.
+import std.core.{Option}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.router.state.interface.{RedirectToResult, StateDirtyPolicyDeclaration, StateTransitionErrorPolicyContext, StateTransitionFallbackTarget, StateTransitionLoadingPolicyContext, StateTransitionPolicyContext, StateTransitionRetryPolicyContext}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,40 +19,34 @@
  */
 module terlan.angular.declarations.types.router.state.interface.StateTransitionPolicyDeclaration.
 
-import type std.core.Unit.{Unit}.
-import type std.core.{Option}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.router.state.interface.{RedirectToResult, StateDirtyPolicyDeclaration, StateTransitionErrorPolicyContext, StateTransitionFallbackTarget, StateTransitionLoadingPolicyContext, StateTransitionPolicyContext, StateTransitionRetryPolicyContext}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
-
 pub opaque type StateTransitionPolicyDeclaration.
 
-pub (receiver: StateTransitionPolicyDeclaration) can_exit(): Option[((StateTransitionPolicyContext) -> (Bool | RedirectToResult)) | AnnotatedFactory[(StateTransitionPolicyContext) -> (Bool | RedirectToResult)]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateTransitionPolicyDeclaration) can_exit(): Option[((StateTransitionPolicyContext) -> (Bool | RedirectToResult)) | AnnotatedFactory[(StateTransitionPolicyContext) -> (Bool | RedirectToResult)]].
 
-pub (receiver: StateTransitionPolicyDeclaration) dirty(): Option[StateDirtyPolicyDeclaration] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateTransitionPolicyDeclaration) dirty(): Option[StateDirtyPolicyDeclaration].
 
-pub (receiver: StateTransitionPolicyDeclaration) retry(): Option[((StateTransitionRetryPolicyContext) -> (Bool | JsNumber)) | Bool | JsNumber | AnnotatedFactory[(StateTransitionRetryPolicyContext) -> (Bool | JsNumber)]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateTransitionPolicyDeclaration) retry(): Option[((StateTransitionRetryPolicyContext) -> (Bool | JsNumber)) | Bool | JsNumber | AnnotatedFactory[(StateTransitionRetryPolicyContext) -> (Bool | JsNumber)]].
 
-pub (receiver: StateTransitionPolicyDeclaration) fallback_to(): Option[StateTransitionFallbackTarget] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateTransitionPolicyDeclaration) fallback_to(): Option[StateTransitionFallbackTarget].
 
-pub (receiver: StateTransitionPolicyDeclaration) loading(): Option[((StateTransitionLoadingPolicyContext) -> (Bool | RedirectToResult)) | Bool | JsString | AnnotatedFactory[(StateTransitionLoadingPolicyContext) -> (Bool | RedirectToResult)]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateTransitionPolicyDeclaration) loading(): Option[((StateTransitionLoadingPolicyContext) -> (Bool | RedirectToResult)) | Bool | JsString | AnnotatedFactory[(StateTransitionLoadingPolicyContext) -> (Bool | RedirectToResult)]].
 
-pub (receiver: StateTransitionPolicyDeclaration) error_boundary(): Option[((StateTransitionErrorPolicyContext) -> RedirectToResult) | JsString | RedirectToResult | AnnotatedFactory[(StateTransitionErrorPolicyContext) -> RedirectToResult]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateTransitionPolicyDeclaration) error_boundary(): Option[((StateTransitionErrorPolicyContext) -> RedirectToResult) | JsString | RedirectToResult | AnnotatedFactory[(StateTransitionErrorPolicyContext) -> RedirectToResult]].
 
+@compiler.intrinsic
 pub construct(
     retry: Option[Bool | JsNumber],
     loading: Option[Bool | JsString],
     error_boundary: Option[JsString],
-): StateTransitionPolicyDeclaration ->
-    native.
+): StateTransitionPolicyDeclaration.
 
+@compiler.intrinsic
 pub construct_2(
     can_exit: Option[((StateTransitionPolicyContext) -> (Bool | RedirectToResult)) | AnnotatedFactory[(StateTransitionPolicyContext) -> (Bool | RedirectToResult)]],
     dirty: Option[StateDirtyPolicyDeclaration],
@@ -53,31 +54,30 @@ pub construct_2(
     fallback_to: Option[StateTransitionFallbackTarget],
     loading: Option[((StateTransitionLoadingPolicyContext) -> (Bool | RedirectToResult)) | Bool | JsString | AnnotatedFactory[(StateTransitionLoadingPolicyContext) -> (Bool | RedirectToResult)]],
     error_boundary: Option[((StateTransitionErrorPolicyContext) -> RedirectToResult) | JsString | RedirectToResult | AnnotatedFactory[(StateTransitionErrorPolicyContext) -> RedirectToResult]],
-): StateTransitionPolicyDeclaration ->
-    native.
+): StateTransitionPolicyDeclaration.
 
+@compiler.intrinsic
 pub (receiver: StateTransitionPolicyDeclaration) set_can_exit(
     value: Option[((StateTransitionPolicyContext) -> (Bool | RedirectToResult)) | AnnotatedFactory[(StateTransitionPolicyContext) -> (Bool | RedirectToResult)]],
-): Unit ->
-    native.
+): Unit.
 
-pub (receiver: StateTransitionPolicyDeclaration) set_dirty(value: Option[StateDirtyPolicyDeclaration]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateTransitionPolicyDeclaration) set_dirty(value: Option[StateDirtyPolicyDeclaration]): Unit.
 
+@compiler.intrinsic
 pub (receiver: StateTransitionPolicyDeclaration) set_retry(
     value: Option[((StateTransitionRetryPolicyContext) -> (Bool | JsNumber)) | Bool | JsNumber | AnnotatedFactory[(StateTransitionRetryPolicyContext) -> (Bool | JsNumber)]],
-): Unit ->
-    native.
+): Unit.
 
-pub (receiver: StateTransitionPolicyDeclaration) set_fallback_to(value: Option[StateTransitionFallbackTarget]): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateTransitionPolicyDeclaration) set_fallback_to(value: Option[StateTransitionFallbackTarget]): Unit.
 
+@compiler.intrinsic
 pub (receiver: StateTransitionPolicyDeclaration) set_loading(
     value: Option[((StateTransitionLoadingPolicyContext) -> (Bool | RedirectToResult)) | Bool | JsString | AnnotatedFactory[(StateTransitionLoadingPolicyContext) -> (Bool | RedirectToResult)]],
-): Unit ->
-    native.
+): Unit.
 
+@compiler.intrinsic
 pub (receiver: StateTransitionPolicyDeclaration) set_error_boundary(
     value: Option[((StateTransitionErrorPolicyContext) -> RedirectToResult) | JsString | RedirectToResult | AnnotatedFactory[(StateTransitionErrorPolicyContext) -> RedirectToResult]],
-): Unit ->
-    native.
+): Unit.

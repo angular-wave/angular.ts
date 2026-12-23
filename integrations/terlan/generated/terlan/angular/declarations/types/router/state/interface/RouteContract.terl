@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import std.js.{Record, Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface RouteContract
  */
 module terlan.angular.declarations.types.router.state.interface.RouteContract.
-
-import type std.core.{Option}.
-import type std.js.{Record, Unknown}.
 
 /**
  * Public route contract entry used by router helper types.
@@ -24,11 +24,11 @@ import type std.js.{Record, Unknown}.
  */
 pub opaque type RouteContract.
 
-pub (receiver: RouteContract) params(): Option[Record[Unknown]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouteContract) params(): Option[Record[Unknown]].
 
-pub (receiver: RouteContract) resolves(): Option[Record[Unknown]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RouteContract) resolves(): Option[Record[Unknown]].
 
-pub construct(params: Option[Record[Unknown]], resolves: Option[Record[Unknown]]): RouteContract ->
-    native.
+@compiler.intrinsic
+pub construct(params: Option[Record[Unknown]], resolves: Option[Record[Unknown]]): RouteContract.

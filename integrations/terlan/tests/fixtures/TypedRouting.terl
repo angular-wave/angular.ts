@@ -4,10 +4,10 @@ import probe.recipe.{ProbeComputedState, ProbeComputedStateProjectedRouteParams,
 import std.core.Option.{None, Some}.
 import std.js.Intersection.
 import terlan.angular.literals.ProbeTypedHomeHrefStateOrName.
-import type probe.recipe.{ProbeComputedState, ProbeRouteInjector, ProbeTypedState, ProjectedRouteId}.
-import type std.core.Option.{Option}.
-import type std.js.{Promise, Undefined}.
-import type terlan.angular.ng.{RouteContract, StateDeclaration, TransitionRouteContract}.
+import probe.recipe.{ProbeComputedState, ProbeRouteInjector, ProbeTypedState, ProjectedRouteId}.
+import std.core.Option.{Option}.
+import std.js.{Promise, Undefined}.
+import terlan.angular.ng.{RouteContract, StateDeclaration, TransitionRouteContract}.
 
 type TransitionRoutes = {typedHome: RouteContract, typedDetails: RouteContract}.
 

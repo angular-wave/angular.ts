@@ -1,8 +1,15 @@
+import std.core.{Option}.
+import std.js.Dom.{Keyframe, PropertyIndexedKeyframes}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{Array, Record}.
+import terlan.angular.declarations.types.animations.animate.{AnimationLifecycleCallback}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,50 +19,43 @@
  */
 module terlan.angular.declarations.types.animations.animate.AnimationOptions.
 
-import type std.core.{Option}.
-import type std.js.Dom.{Keyframe, PropertyIndexedKeyframes}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Record}.
-import type terlan.angular.declarations.types.animations.animate.{AnimationLifecycleCallback}.
-
 pub opaque type AnimationOptions.
 
-pub (receiver: AnimationOptions) animation(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationOptions) animation(): Option[JsString].
 
-pub (receiver: AnimationOptions) keyframes(): Option[Array[Keyframe] | PropertyIndexedKeyframes] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationOptions) keyframes(): Option[Array[Keyframe] | PropertyIndexedKeyframes].
 
-pub (receiver: AnimationOptions) enter(): Option[Array[Keyframe] | PropertyIndexedKeyframes] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationOptions) enter(): Option[Array[Keyframe] | PropertyIndexedKeyframes].
 
-pub (receiver: AnimationOptions) leave(): Option[Array[Keyframe] | PropertyIndexedKeyframes] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationOptions) leave(): Option[Array[Keyframe] | PropertyIndexedKeyframes].
 
-pub (receiver: AnimationOptions) move(): Option[Array[Keyframe] | PropertyIndexedKeyframes] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationOptions) move(): Option[Array[Keyframe] | PropertyIndexedKeyframes].
 
-pub (receiver: AnimationOptions) add_class(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationOptions) add_class(): Option[JsString].
 
-pub (receiver: AnimationOptions) remove_class(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationOptions) remove_class(): Option[JsString].
 
-pub (receiver: AnimationOptions) from_(): Option[Record[JsNumber | JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationOptions) from_(): Option[Record[JsNumber | JsString]].
 
-pub (receiver: AnimationOptions) to(): Option[Record[JsNumber | JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationOptions) to(): Option[Record[JsNumber | JsString]].
 
-pub (receiver: AnimationOptions) temp_classes(): Option[Array[JsString] | JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationOptions) temp_classes(): Option[Array[JsString] | JsString].
 
-pub (receiver: AnimationOptions) on_start(): Option[AnimationLifecycleCallback] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationOptions) on_start(): Option[AnimationLifecycleCallback].
 
-pub (receiver: AnimationOptions) on_done(): Option[AnimationLifecycleCallback] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationOptions) on_done(): Option[AnimationLifecycleCallback].
 
-pub (receiver: AnimationOptions) on_cancel(): Option[AnimationLifecycleCallback] ->
-    native.
+@compiler.intrinsic
+pub (receiver: AnimationOptions) on_cancel(): Option[AnimationLifecycleCallback].

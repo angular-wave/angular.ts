@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{PromiseLike, Unknown}.
+import terlan.angular.interfaces.InvocationDetail.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,11 +16,6 @@
  * @source-interface InvocationDetail
  */
 module terlan.angular.interfaces.InvocationDetailTest.
-
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{PromiseLike, Unknown}.
-import type terlan.angular.interfaces.InvocationDetail.
 
 pub expr_typechecks(receiver: InvocationDetail): JsString ->
     receiver.expr().

@@ -1,8 +1,11 @@
+import std.core.{Option}.
+import std.js.Callable.{NeverArguments, VariadicFunction}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface InjectableFn
  */
 module terlan.angular.declarations.types.core.di.internal_injector.InjectableFn.
-
-import type std.core.{Option}.
-import type std.js.Callable.{NeverArguments, VariadicFunction}.
 
 pub type InjectableFn[TResult] =
       std.js.Callable.VariadicConstructorOf[std.js.Callable.AnyArguments, TResult]
@@ -24,11 +24,11 @@ pub type InjectableFn[TResult] =
 /**
  * Calls a function that cannot be used as a JavaScript constructor.
  */
-pub (receiver: InjectableFn[TResult]) call(): Option[TResult] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InjectableFn[TResult]) call(): Option[TResult].
 
 /**
  * Constructs the instance when the value is a JavaScript class.
  */
-pub (receiver: InjectableFn[TResult]) new[RestValue](arguments: std.js.Array[RestValue]): Option[TResult] ->
-    native.
+@compiler.intrinsic
+pub (receiver: InjectableFn[TResult]) new[RestValue](arguments: std.js.Array[RestValue]): Option[TResult].

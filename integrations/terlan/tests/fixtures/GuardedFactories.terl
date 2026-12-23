@@ -1,10 +1,10 @@
 module probe.GuardedFactories.
 
 import terlan.angular.ng.{ControllerConstructor, ProviderDefinition}.
-import type std.core.Option.{Option}.
-import type std.js.Array.{Array}.
-import type std.js.Callable.{UndefinedOr}.
-import type std.js.Unknown.{Unknown}.
+import std.core.Option.{Option}.
+import std.js.Array.{Array}.
+import std.js.Callable.{UndefinedOr}.
+import std.js.Unknown.{Unknown}.
 
 type Result = {label: String}.
 

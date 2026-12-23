@@ -1,8 +1,11 @@
+import std.js.String.{JsString}.
+import std.js.{Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,68 +15,65 @@
  */
 module terlan.angular.declarations.types.router.params.param.Param.
 
-import type std.js.String.{JsString}.
-import type std.js.{Unknown}.
-
 pub opaque type Param.
 
-pub (receiver: Param) is_optional(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: Param) is_optional(): Bool.
 
-pub (receiver: Param) type_(): terlan.angular.declarations.types.router.params.param_type.ParamType ->
-    native.
+@compiler.intrinsic
+pub (receiver: Param) type_(): terlan.angular.declarations.types.router.params.param_type.ParamType.
 
-pub (receiver: Param) id(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: Param) id(): JsString.
 
-pub (receiver: Param) dynamic(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: Param) dynamic(): Bool.
 
-pub (receiver: Param) raw(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: Param) raw(): Bool.
 
-pub (receiver: Param) squash(): Bool | JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: Param) squash(): Bool | JsString.
 
-pub (receiver: Param) replace(): std.js.Array[terlan.angular.declarations.types.router.params.interface.Replace] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Param) replace(): std.js.Array[terlan.angular.declarations.types.router.params.interface.Replace].
 
-pub (receiver: Param) inherit(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: Param) inherit(): Bool.
 
-pub (receiver: Param) array(): Bool | terlan.angular.literals.ParamArray ->
-    native.
+@compiler.intrinsic
+pub (receiver: Param) array(): Bool | terlan.angular.literals.ParamArray.
 
-pub (receiver: Param) config(): terlan.angular.declarations.types.router.params.interface.ParamDeclaration ->
-    native.
+@compiler.intrinsic
+pub (receiver: Param) config(): terlan.angular.declarations.types.router.params.interface.ParamDeclaration.
 
 /**
  * @param {unknown} value
  */
-pub (receiver: Param) is_default_value(value: Unknown): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: Param) is_default_value(value: Unknown): Bool.
 
 /**
  * [Internal] Gets the decoded representation of a value if the value is defined, otherwise, returns the
  * default value, which may be the result of an injectable function.
  * @param {undefined} [value]
  */
-pub (receiver: Param) value(value: std.core.Option[Unknown]): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: Param) value(value: std.core.Option[Unknown]): Unknown.
 
 /**
  * @param {null} value
  */
-pub (receiver: Param) validates(value: Unknown): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: Param) validates(value: Unknown): Bool.
 
-pub (receiver: Param) to_string(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: Param) to_string(): JsString.
 
 /**
  * [Internal] Gets the decoded representation of a value if the value is defined, otherwise, returns the
  * default value, which may be the result of an injectable function.
  * @param {undefined} [value]
  */
-pub (receiver: Param) value_without_value(): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: Param) value_without_value(): Unknown.

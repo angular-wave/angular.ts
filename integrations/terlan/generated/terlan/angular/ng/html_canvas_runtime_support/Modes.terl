@@ -1,8 +1,10 @@
+import std.core.Unit.{Unit}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,30 +14,28 @@
  */
 module terlan.angular.ng.HtmlCanvasRuntimeSupport.Modes.
 
-import type std.core.Unit.{Unit}.
-
 /**
  * Supported rendering modes for the current runtime.
  */
 pub type Modes = terlan.angular.declarations.types.services.html_canvas.html_canvas.HtmlCanvasRuntimeSupport.Modes.
 
-pub (receiver: Modes) value_2d(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: Modes) value_2d(): Bool.
 
-pub (receiver: Modes) webgl(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: Modes) webgl(): Bool.
 
-pub (receiver: Modes) webgpu(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: Modes) webgpu(): Bool.
 
-pub construct(value_2d: Bool, webgl: Bool, webgpu: Bool): Modes ->
-    native.
+@compiler.intrinsic
+pub construct(value_2d: Bool, webgl: Bool, webgpu: Bool): Modes.
 
-pub (receiver: Modes) set_value_2d(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: Modes) set_value_2d(value: Bool): Unit.
 
-pub (receiver: Modes) set_webgl(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: Modes) set_webgl(value: Bool): Unit.
 
-pub (receiver: Modes) set_webgpu(value: Bool): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: Modes) set_webgpu(value: Bool): Unit.

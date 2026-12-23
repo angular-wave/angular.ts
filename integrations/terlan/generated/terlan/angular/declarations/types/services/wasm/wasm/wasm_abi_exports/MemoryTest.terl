@@ -1,8 +1,11 @@
+import std.js.{ArrayBuffer}.
+import terlan.angular.declarations.types.services.wasm.wasm.WasmAbiExports.Memory.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface Memory
  */
 module terlan.angular.declarations.types.services.wasm.wasm.WasmAbiExports.MemoryTest.
-
-import type std.js.{ArrayBuffer}.
-import type terlan.angular.declarations.types.services.wasm.wasm.WasmAbiExports.Memory.
 
 pub buffer_typechecks(receiver: Memory): ArrayBuffer ->
     receiver.buffer().

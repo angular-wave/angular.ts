@@ -1,8 +1,12 @@
+import std.core.Unit.{Unit}.
+import std.js.Record.{StringKey}.
+import std.js.{StringKeys}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,21 +16,17 @@
  */
 module terlan.angular.ng.TransitionRouteContract.
 
-import type std.core.Unit.{Unit}.
-import type std.js.Record.{StringKey}.
-import type std.js.{StringKeys}.
-
 pub type TransitionRouteContract[TRouteMap] =
       terlan.angular.declarations.types.router.transition.transition.TransitionRouteContract[TRouteMap].
 
-pub (receiver: TransitionRouteContract[TRouteMap]) from_(): StringKeys[TRouteMap] ->
-    native.
+@compiler.intrinsic
+pub (receiver: TransitionRouteContract[TRouteMap]) from_(): StringKeys[TRouteMap].
 
-pub (receiver: TransitionRouteContract[TRouteMap]) to(): StringKeys[TRouteMap] ->
-    native.
+@compiler.intrinsic
+pub (receiver: TransitionRouteContract[TRouteMap]) to(): StringKeys[TRouteMap].
 
-pub (receiver: TransitionRouteContract[TRouteMap]) set_from_[TKey](value: TKey)[StringKey[TRouteMap, TKey]]: Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: TransitionRouteContract[TRouteMap]) set_from_[TKey: StringKey[TRouteMap, TKey]](value: TKey): Unit.
 
-pub (receiver: TransitionRouteContract[TRouteMap]) set_to[TKey](value: TKey)[StringKey[TRouteMap, TKey]]: Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: TransitionRouteContract[TRouteMap]) set_to[TKey: StringKey[TRouteMap, TKey]](value: TKey): Unit.

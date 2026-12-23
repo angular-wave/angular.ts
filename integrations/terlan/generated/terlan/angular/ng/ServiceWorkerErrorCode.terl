@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -18,32 +18,32 @@ pub type ServiceWorkerErrorCode =
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: ServiceWorkerErrorCode) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerErrorCode) as_string(): std.js.String.JsString.
 
-pub no_controller(): ServiceWorkerErrorCode ->
-    native.
+@compiler.intrinsic
+pub no_controller(): ServiceWorkerErrorCode.
 
-pub no_registration(): ServiceWorkerErrorCode ->
-    native.
+@compiler.intrinsic
+pub no_registration(): ServiceWorkerErrorCode.
 
-pub ready_failed(): ServiceWorkerErrorCode ->
-    native.
+@compiler.intrinsic
+pub ready_failed(): ServiceWorkerErrorCode.
 
-pub register_failed(): ServiceWorkerErrorCode ->
-    native.
+@compiler.intrinsic
+pub register_failed(): ServiceWorkerErrorCode.
 
-pub request_failed(): ServiceWorkerErrorCode ->
-    native.
+@compiler.intrinsic
+pub request_failed(): ServiceWorkerErrorCode.
 
-pub request_timeout(): ServiceWorkerErrorCode ->
-    native.
+@compiler.intrinsic
+pub request_timeout(): ServiceWorkerErrorCode.
 
-pub unregister_failed(): ServiceWorkerErrorCode ->
-    native.
+@compiler.intrinsic
+pub unregister_failed(): ServiceWorkerErrorCode.
 
-pub unsupported(): ServiceWorkerErrorCode ->
-    native.
+@compiler.intrinsic
+pub unsupported(): ServiceWorkerErrorCode.
 
-pub update_failed(): ServiceWorkerErrorCode ->
-    native.
+@compiler.intrinsic
+pub update_failed(): ServiceWorkerErrorCode.

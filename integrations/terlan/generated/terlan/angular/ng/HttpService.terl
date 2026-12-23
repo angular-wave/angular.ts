@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{Promise, Unknown}.
+import terlan.angular.declarations.types.services.http.http.{HttpRequestConfig, HttpRequestOptions, HttpResponse}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,111 +17,106 @@
  */
 module terlan.angular.ng.HttpService.
 
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{Promise, Unknown}.
-import type terlan.angular.declarations.types.services.http.http.{HttpRequestConfig, HttpRequestOptions, HttpResponse}.
-
 pub type HttpService = terlan.angular.declarations.types.services.http.http.HttpService.
 
 /**
  * Send a request using the full configuration object.
  */
-pub (receiver: HttpService) call[T](config: HttpRequestConfig): Promise[HttpResponse[T]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpService) call[T](config: HttpRequestConfig): Promise[HttpResponse[T]].
 
 /**
  * Send a `GET` request.
  */
-pub (receiver: HttpService) get[T](url: JsString, config: Option[HttpRequestOptions]): Promise[HttpResponse[T]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpService) get[T](url: JsString, config: Option[HttpRequestOptions]): Promise[HttpResponse[T]].
 
 /**
  * Send a `DELETE` request.
  */
-pub (receiver: HttpService) delete[T](url: JsString, config: Option[HttpRequestOptions]): Promise[HttpResponse[T]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpService) delete[T](url: JsString, config: Option[HttpRequestOptions]): Promise[HttpResponse[T]].
 
 /**
  * Send a `HEAD` request.
  */
-pub (receiver: HttpService) head[T](url: JsString, config: Option[HttpRequestOptions]): Promise[HttpResponse[T]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpService) head[T](url: JsString, config: Option[HttpRequestOptions]): Promise[HttpResponse[T]].
 
 /**
  * Send a `POST` request with a request body.
  */
+@compiler.intrinsic
 pub (receiver: HttpService) post[T](
     url: JsString,
     data: Unknown,
     config: Option[HttpRequestOptions],
-): Promise[HttpResponse[T]] ->
-    native.
+): Promise[HttpResponse[T]].
 
 /**
  * Send a `PUT` request with a request body.
  */
+@compiler.intrinsic
 pub (receiver: HttpService) put[T](
     url: JsString,
     data: Unknown,
     config: Option[HttpRequestOptions],
-): Promise[HttpResponse[T]] ->
-    native.
+): Promise[HttpResponse[T]].
 
 /**
  * Send a `PATCH` request with a request body.
  */
+@compiler.intrinsic
 pub (receiver: HttpService) patch[T](
     url: JsString,
     data: Unknown,
     config: Option[HttpRequestOptions],
-): Promise[HttpResponse[T]] ->
-    native.
+): Promise[HttpResponse[T]].
 
 /**
  * Live runtime defaults initialized from app-level `$http` configuration.
  */
-pub (receiver: HttpService) defaults(): terlan.angular.declarations.types.services.http.http.HttpDefaults ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpService) defaults(): terlan.angular.declarations.types.services.http.http.HttpDefaults.
 
 /**
  * Requests currently in flight.
  */
-pub (receiver: HttpService) pending_requests(): std.js.Array[HttpRequestConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpService) pending_requests(): std.js.Array[HttpRequestConfig].
 
 /**
  * Send a `GET` request.
  */
-pub (receiver: HttpService) get_without_config[T](url: JsString): Promise[HttpResponse[T]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpService) get_without_config[T](url: JsString): Promise[HttpResponse[T]].
 
 /**
  * Send a `DELETE` request.
  */
-pub (receiver: HttpService) delete_without_config[T](url: JsString): Promise[HttpResponse[T]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpService) delete_without_config[T](url: JsString): Promise[HttpResponse[T]].
 
 /**
  * Send a `HEAD` request.
  */
-pub (receiver: HttpService) head_without_config[T](url: JsString): Promise[HttpResponse[T]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpService) head_without_config[T](url: JsString): Promise[HttpResponse[T]].
 
 /**
  * Send a `POST` request with a request body.
  */
-pub (receiver: HttpService) post_without_config[T](url: JsString, data: Unknown): Promise[HttpResponse[T]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpService) post_without_config[T](url: JsString, data: Unknown): Promise[HttpResponse[T]].
 
 /**
  * Send a `PUT` request with a request body.
  */
-pub (receiver: HttpService) put_without_config[T](url: JsString, data: Unknown): Promise[HttpResponse[T]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpService) put_without_config[T](url: JsString, data: Unknown): Promise[HttpResponse[T]].
 
 /**
  * Send a `PATCH` request with a request body.
  */
-pub (receiver: HttpService) patch_without_config[T](url: JsString, data: Unknown): Promise[HttpResponse[T]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpService) patch_without_config[T](url: JsString, data: Unknown): Promise[HttpResponse[T]].

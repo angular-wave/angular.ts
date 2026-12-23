@@ -1,8 +1,11 @@
+import std.js.{Unknown}.
+import terlan.angular.declarations.types.services.web_component.web_component.WebComponentInputType.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface WebComponentInputType
  */
 module terlan.angular.declarations.types.services.web_component.web_component.WebComponentInputTypeTest.
-
-import type std.js.{Unknown}.
-import type terlan.angular.declarations.types.services.web_component.web_component.WebComponentInputType.
 
 pub call_typechecks(receiver: WebComponentInputType, value: Unknown): Unknown ->
     receiver.call(value).

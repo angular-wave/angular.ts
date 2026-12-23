@@ -1,8 +1,12 @@
+import std.js.String.{JsString}.
+import std.js.{ReadonlyArray, Unknown}.
+import terlan.angular.declarations.types.services.log.log.{LogLevel}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,29 +16,25 @@
  */
 module terlan.angular.ng.LogEntry.
 
-import type std.js.String.{JsString}.
-import type std.js.{ReadonlyArray, Unknown}.
-import type terlan.angular.declarations.types.services.log.log.{LogLevel}.
-
 pub type LogEntry = terlan.angular.declarations.types.services.log.log.LogEntry.
 
 /**
  * Arguments originally passed to the logging method.
  */
-pub (receiver: LogEntry) args(): ReadonlyArray[Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogEntry) args(): ReadonlyArray[Unknown].
 
 /**
  * Logging method that produced this entry.
  */
-pub (receiver: LogEntry) level(): LogLevel ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogEntry) level(): LogLevel.
 
 /**
  * ISO-8601 timestamp captured when the logging method was called.
  */
-pub (receiver: LogEntry) timestamp(): JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogEntry) timestamp(): JsString.
 
-pub construct(args: ReadonlyArray[Unknown], level: LogLevel, timestamp: JsString): LogEntry ->
-    native.
+@compiler.intrinsic
+pub construct(args: ReadonlyArray[Unknown], level: LogLevel, timestamp: JsString): LogEntry.

@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,11 +17,11 @@ pub opaque type StateRegistryServiceOnStatesChangedListenerArgument1.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: StateRegistryServiceOnStatesChangedListenerArgument1) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRegistryServiceOnStatesChangedListenerArgument1) as_string(): std.js.String.JsString.
 
-pub deregistered(): StateRegistryServiceOnStatesChangedListenerArgument1 ->
-    native.
+@compiler.intrinsic
+pub deregistered(): StateRegistryServiceOnStatesChangedListenerArgument1.
 
-pub registered(): StateRegistryServiceOnStatesChangedListenerArgument1 ->
-    native.
+@compiler.intrinsic
+pub registered(): StateRegistryServiceOnStatesChangedListenerArgument1.

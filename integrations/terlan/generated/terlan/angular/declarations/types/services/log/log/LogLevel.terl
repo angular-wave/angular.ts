@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -20,20 +20,20 @@ pub opaque type LogLevel.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: LogLevel) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: LogLevel) as_string(): std.js.String.JsString.
 
-pub debug(): LogLevel ->
-    native.
+@compiler.intrinsic
+pub debug(): LogLevel.
 
-pub error(): LogLevel ->
-    native.
+@compiler.intrinsic
+pub error(): LogLevel.
 
-pub info(): LogLevel ->
-    native.
+@compiler.intrinsic
+pub info(): LogLevel.
 
-pub log(): LogLevel ->
-    native.
+@compiler.intrinsic
+pub log(): LogLevel.
 
-pub warn(): LogLevel ->
-    native.
+@compiler.intrinsic
+pub warn(): LogLevel.

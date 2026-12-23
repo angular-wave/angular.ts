@@ -1,8 +1,11 @@
+import terlan.angular.declarations.types.runtime.native_capability_contracts.{NativeWindowBounds, NativeWindowDisplayFeature}.
+import terlan.angular.literals.{NativeWindowDisplayFeatureOrientation, NativeWindowDisplayFeatureState, NativeWindowDisplayFeatureType}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,9 +14,6 @@
  * @source-interface NativeWindowDisplayFeature
  */
 module terlan.angular.declarations.types.runtime.native_capability_contracts.NativeWindowDisplayFeatureTest.
-
-import type terlan.angular.declarations.types.runtime.native_capability_contracts.{NativeWindowBounds, NativeWindowDisplayFeature}.
-import type terlan.angular.literals.{NativeWindowDisplayFeatureOrientation, NativeWindowDisplayFeatureState, NativeWindowDisplayFeatureType}.
 
 pub type__typechecks(receiver: NativeWindowDisplayFeature): NativeWindowDisplayFeatureType ->
     receiver.type_().

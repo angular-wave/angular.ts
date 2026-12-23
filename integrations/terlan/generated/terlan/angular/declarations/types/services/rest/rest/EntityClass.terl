@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -21,5 +21,5 @@ module terlan.angular.declarations.types.services.rest.rest.EntityClass.
  */
 pub opaque type EntityClass[T].
 
-pub (receiver: EntityClass[T]) new(data: std.js.Unknown): T ->
-    native.
+@compiler.intrinsic
+pub (receiver: EntityClass[T]) new(data: std.js.Unknown): T.

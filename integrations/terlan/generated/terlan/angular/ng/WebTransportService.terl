@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -14,8 +14,8 @@ module terlan.angular.ng.WebTransportService.
 
 pub type WebTransportService = terlan.angular.declarations.types.services.webtransport.webtransport.WebTransportService.
 
+@compiler.intrinsic
 pub (receiver: WebTransportService) call(
     url: std.js.String.JsString,
     config: std.core.Option[terlan.angular.declarations.types.services.webtransport.webtransport.WebTransportConfig],
-): terlan.angular.declarations.types.services.webtransport.webtransport.WebTransportConnection ->
-    native.
+): terlan.angular.declarations.types.services.webtransport.webtransport.WebTransportConnection.

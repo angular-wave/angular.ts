@@ -1,8 +1,11 @@
+import std.js.Number.{JsNumber}.
+import terlan.angular.declarations.types.router.state.interface.{StateTransitionRetryPolicyContext}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,9 +15,6 @@
  */
 module terlan.angular.declarations.types.router.state.interface.StateRetryPolicy.
 
-import type std.js.Number.{JsNumber}.
-import type terlan.angular.declarations.types.router.state.interface.{StateTransitionRetryPolicyContext}.
-
 pub type StateRetryPolicy =
       ((StateTransitionRetryPolicyContext) -> (Bool | JsNumber))
     | terlan.angular.interfaces.AnnotatedFactory[(StateTransitionRetryPolicyContext) -> (Bool | JsNumber)].
@@ -22,5 +22,5 @@ pub type StateRetryPolicy =
 /**
  * Invokes the value when it is the callable member of the union.
  */
-pub (receiver: StateRetryPolicy) call(argument1: StateTransitionRetryPolicyContext): std.core.Option[Bool | JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: StateRetryPolicy) call(argument1: StateTransitionRetryPolicyContext): std.core.Option[Bool | JsNumber].

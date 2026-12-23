@@ -1,8 +1,13 @@
+import std.js.Number.{JsNumber}.
+import std.js.Record.{ConditionalFieldType, FieldType, RawValue, StringKey}.
+import std.js.{Promise, ReadonlyArray}.
+import terlan.angular.declarations.types.services.workflow.workflow.{WorkflowResult}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,54 +17,49 @@
  */
 module terlan.angular.ng.Workflow.
 
-import type std.js.Number.{JsNumber}.
-import type std.js.Record.{ConditionalFieldType, FieldType, RawValue, StringKey}.
-import type std.js.{Promise, ReadonlyArray}.
-import type terlan.angular.declarations.types.services.workflow.workflow.{WorkflowResult}.
-
 pub type Workflow[TContract] = terlan.angular.declarations.types.services.workflow.workflow.Workflow[TContract].
 
-pub (receiver: Workflow[TContract]) id(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: Workflow[TContract]) id(): std.js.String.JsString.
 
-pub (receiver: Workflow[TContract]) state[TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}]()[FieldType[TContract, Atom["state"], TFieldValue]]: TFieldValue ->
-    native.
+@compiler.intrinsic
+pub (receiver: Workflow[TContract]) state[TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["state"], TFieldValue]](): TFieldValue.
 
-pub (receiver: Workflow[TContract]) data[TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}]()[FieldType[TContract, Atom["data"], TFieldValue]]: TFieldValue ->
-    native.
+@compiler.intrinsic
+pub (receiver: Workflow[TContract]) data[TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["data"], TFieldValue]](): TFieldValue.
 
-pub (receiver: Workflow[TContract]) diagnostics(): ReadonlyArray[terlan.angular.declarations.types.services.workflow.workflow.WorkflowDiagnostic] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Workflow[TContract]) diagnostics(): ReadonlyArray[terlan.angular.declarations.types.services.workflow.workflow.WorkflowDiagnostic].
 
-pub (receiver: Workflow[TContract]) history(): ReadonlyArray[terlan.angular.declarations.types.services.workflow.workflow.WorkflowHistoryEntry] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Workflow[TContract]) history(): ReadonlyArray[terlan.angular.declarations.types.services.workflow.workflow.WorkflowHistoryEntry].
 
-pub (receiver: Workflow[TContract]) can[TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}, TFieldValue, TRecordKey](
+@compiler.intrinsic
+pub (receiver: Workflow[TContract]) can[TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["commands"], TFieldValue], TFieldValue: StringKey[TFieldValue, TRecordKey], TRecordKey](
     command: TRecordKey,
-)[FieldType[TContract, Atom["commands"], TFieldValue], StringKey[TFieldValue, TRecordKey]]: Bool ->
-    native.
+): Bool.
 
-pub (receiver: Workflow[TContract]) run[TName, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}, TFieldValue, TEntry, TOutput, TPayload](
+@compiler.intrinsic
+pub (receiver: Workflow[TContract]) run[TName, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["commands"], TFieldValue], TFieldValue: FieldType[TFieldValue, TName, TEntry] + StringKey[TFieldValue, TName], TEntry: ConditionalFieldType[TEntry, {Atom["output"], Atom["input"]}, TOutput] + ConditionalFieldType[TEntry, {Atom["input"], Atom["output"]}, TPayload], TOutput: RawValue[TOutput], TPayload: RawValue[TPayload]](
     command: TName,
     input: TPayload,
-)[FieldType[TContract, Atom["commands"], TFieldValue], FieldType[TFieldValue, TName, TEntry], ConditionalFieldType[TEntry, {Atom["output"], Atom["input"]}, TOutput], ConditionalFieldType[TEntry, {Atom["input"], Atom["output"]}, TPayload], StringKey[TFieldValue, TName], RawValue[TOutput], RawValue[TPayload]]: Promise[WorkflowResult[TOutput]] ->
-    native.
+): Promise[WorkflowResult[TOutput]].
 
-pub (receiver: Workflow[TContract]) cancel(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: Workflow[TContract]) cancel(): JsNumber.
 
-pub (receiver: Workflow[TContract]) cancel_command[TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}, TFieldValue, TRecordKey](
+@compiler.intrinsic
+pub (receiver: Workflow[TContract]) cancel_command[TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["commands"], TFieldValue], TFieldValue: StringKey[TFieldValue, TRecordKey], TRecordKey](
     command: TRecordKey,
-)[FieldType[TContract, Atom["commands"], TFieldValue], StringKey[TFieldValue, TRecordKey]]: JsNumber ->
-    native.
+): JsNumber.
 
-pub (receiver: Workflow[TContract]) snapshot(): terlan.angular.declarations.types.services.workflow.workflow.WorkflowSnapshot[TContract] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Workflow[TContract]) snapshot(): terlan.angular.declarations.types.services.workflow.workflow.WorkflowSnapshot[TContract].
 
-pub (receiver: Workflow[TContract]) restore(snapshot: std.js.Unknown): std.core.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: Workflow[TContract]) restore(snapshot: std.js.Unknown): std.core.Unit.
 
-pub (receiver: Workflow[TContract]) run_without_input[TName, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}, TFieldValue, TEntry, TOutput, TPayload](
+@compiler.intrinsic
+pub (receiver: Workflow[TContract]) run_without_input[TName, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: FieldType[TContract, Atom["commands"], TFieldValue], TFieldValue: FieldType[TFieldValue, TName, TEntry] + StringKey[TFieldValue, TName], TEntry: ConditionalFieldType[TEntry, {Atom["output"], Atom["input"]}, TOutput] + ConditionalFieldType[TEntry, {Atom["input"], Atom["output"]}, TPayload], TOutput: RawValue[TOutput], TPayload: std.js.Record.Omittable[TPayload]](
     command: TName,
-)[FieldType[TContract, Atom["commands"], TFieldValue], FieldType[TFieldValue, TName, TEntry], ConditionalFieldType[TEntry, {Atom["output"], Atom["input"]}, TOutput], ConditionalFieldType[TEntry, {Atom["input"], Atom["output"]}, TPayload], StringKey[TFieldValue, TName], RawValue[TOutput], std.js.Record.Omittable[TPayload]]: Promise[WorkflowResult[TOutput]] ->
-    native.
+): Promise[WorkflowResult[TOutput]].

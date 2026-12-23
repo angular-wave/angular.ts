@@ -1,8 +1,16 @@
+import std.core.{Option, Unit}.
+import std.js.Dom.{CloseEvent, Event, MessageEvent}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{Array, Unknown}.
+import terlan.angular.declarations.types.services.connection.connection_manager.{ConnectionEvent}.
+import terlan.angular.ng.ConnectionConfig.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,14 +19,6 @@
  * @source-interface ConnectionConfig
  */
 module terlan.angular.ng.ConnectionConfigTest.
-
-import type std.core.{Option, Unit}.
-import type std.js.Dom.{CloseEvent, Event, MessageEvent}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Unknown}.
-import type terlan.angular.declarations.types.services.connection.connection_manager.{ConnectionEvent}.
-import type terlan.angular.ng.ConnectionConfig.
 
 pub on_open_typechecks(receiver: ConnectionConfig): Option[(Event) -> Unit] ->
     receiver.on_open().

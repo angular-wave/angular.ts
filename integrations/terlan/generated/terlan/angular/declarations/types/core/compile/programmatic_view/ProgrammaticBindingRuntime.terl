@@ -1,8 +1,12 @@
+import std.core.{Unit}.
+import std.js.Dom.{Node}.
+import std.js.{Unknown}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,23 +16,19 @@
  */
 module terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticBindingRuntime.
 
-import type std.core.{Unit}.
-import type std.js.Dom.{Node}.
-import type std.js.{Unknown}.
-
 pub opaque type ProgrammaticBindingRuntime.
 
-pub (receiver: ProgrammaticBindingRuntime) scope(): terlan.angular.ng.Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticBindingRuntime) scope(): terlan.angular.ng.Scope.
 
-pub (receiver: ProgrammaticBindingRuntime) sanitize_property(): ((std.js.Dom.Element, std.js.String.JsString, Unknown) -> Unknown) ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticBindingRuntime) sanitize_property(): ((std.js.Dom.Element, std.js.String.JsString, Unknown) -> Unknown).
 
-pub (receiver: ProgrammaticBindingRuntime) link_node(): ((Node, Node, Node | std.js.Null) -> std.js.Array[Node]) ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticBindingRuntime) link_node(): ((Node, Node, Node | std.js.Null) -> std.js.Array[Node]).
 
-pub (receiver: ProgrammaticBindingRuntime) exception_handler(): ((Unknown) -> Unit) ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticBindingRuntime) exception_handler(): ((Unknown) -> Unit).
 
-pub (receiver: ProgrammaticBindingRuntime) own_disposer(): ((() -> Unit) -> (() -> Unit)) ->
-    native.
+@compiler.intrinsic
+pub (receiver: ProgrammaticBindingRuntime) own_disposer(): ((() -> Unit) -> (() -> Unit)).

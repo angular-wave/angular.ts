@@ -1,8 +1,10 @@
+import terlan.angular.ng.NativeFileStatus.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface NativeFileStatus
  */
 module terlan.angular.ng.NativeFileStatusTest.
-
-import type terlan.angular.ng.NativeFileStatus.
 
 pub available_typechecks(receiver: NativeFileStatus): Bool ->
     receiver.available().

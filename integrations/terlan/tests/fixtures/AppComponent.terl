@@ -11,30 +11,30 @@ import terlan.angular.ng.NgModule.AngularConfigMap.
 import terlan.angular.runtime.Composition.{create_angular}.
 import terlan.angular.runtime.WebComponent.{create_angular_element, define_angular_element, web_component_module}.
 
-import type std.core.Option.{Option}.
-import type std.js.{Null, Record, Unknown}.
-import type std.js.Dom.{HTMLElement}.
-import type std.js.Object.{Object as JsObject}.
-import type std.js.ReadonlyArray.{ReadonlyArray}.
-import type std.js.String.{JsString}.
-import type terlan.angular.AngularComposition.{AngularComposition}.
-import type terlan.angular.AngularRuntime.{AngularRuntime}.
-import type terlan.angular.DirectiveRegistrations.{DirectiveRegistrations}.
-import type terlan.angular.FilterRegistrations.{FilterRegistrations}.
-import type terlan.angular.ProviderRegistration.{ProviderRegistration}.
-import type terlan.angular.RuntimeModule.{RuntimeModule}.
-import type terlan.angular.ServiceRegistrations.{ServiceRegistrations}.
-import type terlan.angular.ng.AngularElementOptions.{AngularElementOptions}.
-import type terlan.angular.ng.AngularElementDefinition.{AngularElementDefinition}.
-import type terlan.angular.ng.AppComponentOptions.{AppComponentOptions}.
-import type terlan.angular.ng.InjectorService.{InjectorService}.
-import type terlan.angular.ng.NgModule.{NgModule}.
-import type terlan.angular.ng.Scope.{Scope}.
-import type terlan.angular.ng.ScopeElement.{ScopeElement}.
-import type terlan.angular.ng.WebComponentConfig.{WebComponentConfig}.
-import type terlan.angular.ng.WebComponentContext.{WebComponentContext}.
-import type terlan.angular.ng.WebComponentInput.{WebComponentInput}.
-import type terlan.angular.ng.WebComponentInputConfig.{WebComponentInputConfig}.
+import std.core.Option.{Option}.
+import std.js.{Null, Record, Unknown}.
+import std.js.Dom.{HTMLElement}.
+import std.js.Object.{Object as JsObject}.
+import std.js.ReadonlyArray.{ReadonlyArray}.
+import std.js.String.{JsString}.
+import terlan.angular.AngularComposition.{AngularComposition}.
+import terlan.angular.AngularRuntime.{AngularRuntime}.
+import terlan.angular.DirectiveRegistrations.{DirectiveRegistrations}.
+import terlan.angular.FilterRegistrations.{FilterRegistrations}.
+import terlan.angular.ProviderRegistration.{ProviderRegistration}.
+import terlan.angular.RuntimeModule.{RuntimeModule}.
+import terlan.angular.ServiceRegistrations.{ServiceRegistrations}.
+import terlan.angular.ng.AngularElementOptions.{AngularElementOptions}.
+import terlan.angular.ng.AngularElementDefinition.{AngularElementDefinition}.
+import terlan.angular.ng.AppComponentOptions.{AppComponentOptions}.
+import terlan.angular.ng.InjectorService.{InjectorService}.
+import terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.Scope.{Scope}.
+import terlan.angular.ng.ScopeElement.{ScopeElement}.
+import terlan.angular.ng.WebComponentConfig.{WebComponentConfig}.
+import terlan.angular.ng.WebComponentContext.{WebComponentContext}.
+import terlan.angular.ng.WebComponentInput.{WebComponentInput}.
+import terlan.angular.ng.WebComponentInputConfig.{WebComponentInputConfig}.
 
 type State = {heading: String, enabled: Bool}.
 

@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -14,14 +14,14 @@ module terlan.angular.declarations.types.services.connection.connection_manager.
 
 pub opaque type ConnectionEvent[T].
 
-pub (receiver: ConnectionEvent[T]) type_(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: ConnectionEvent[T]) type_(): std.js.String.JsString.
 
-pub (receiver: ConnectionEvent[T]) data(): T ->
-    native.
+@compiler.intrinsic
+pub (receiver: ConnectionEvent[T]) data(): T.
 
-pub (receiver: ConnectionEvent[T]) raw_data(): std.js.Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: ConnectionEvent[T]) raw_data(): std.js.Unknown.
 
-pub (receiver: ConnectionEvent[T]) event(): std.js.Dom.Event | std.js.Dom.MessageEvent ->
-    native.
+@compiler.intrinsic
+pub (receiver: ConnectionEvent[T]) event(): std.js.Dom.Event | std.js.Dom.MessageEvent.

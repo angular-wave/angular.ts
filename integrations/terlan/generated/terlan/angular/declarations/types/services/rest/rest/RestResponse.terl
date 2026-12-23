@@ -1,8 +1,10 @@
+import std.core.{Option}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface RestResponse
  */
 module terlan.angular.declarations.types.services.rest.rest.RestResponse.
-
-import type std.core.{Option}.
 
 /**
  * Response shape returned by {@link RestBackend} implementations.
@@ -26,47 +26,47 @@ pub opaque type RestResponse[T].
 /**
  * Response payload.
  */
-pub (receiver: RestResponse[T]) data(): T ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestResponse[T]) data(): T.
 
 /**
  * Backend that produced the response.
  */
-pub (receiver: RestResponse[T]) source(): Option[terlan.angular.literals.RestResponseSource] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestResponse[T]) source(): Option[terlan.angular.literals.RestResponseSource].
 
 /**
  * Whether the returned cached value may be older than the remote source.
  */
-pub (receiver: RestResponse[T]) stale(): Option[Bool] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestResponse[T]) stale(): Option[Bool].
 
 /**
  * Numeric HTTP status code, or a non-positive value when no HTTP response exists.
  */
-pub (receiver: RestResponse[T]) status(): Option[std.js.Number.JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestResponse[T]) status(): Option[std.js.Number.JsNumber].
 
 /**
  * Lazy response header reader.
  */
-pub (receiver: RestResponse[T]) headers(): Option[terlan.angular.declarations.types.services.http.http.HttpHeadersGetter] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestResponse[T]) headers(): Option[terlan.angular.declarations.types.services.http.http.HttpHeadersGetter].
 
 /**
  * Request configuration that produced this response.
  */
-pub (receiver: RestResponse[T]) config(): Option[terlan.angular.declarations.types.services.http.http.HttpRequestConfig] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestResponse[T]) config(): Option[terlan.angular.declarations.types.services.http.http.HttpRequestConfig].
 
 /**
  * Native status text such as `OK` or `Not Found`.
  */
-pub (receiver: RestResponse[T]) status_text(): Option[std.js.String.JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestResponse[T]) status_text(): Option[std.js.String.JsString].
 
 /**
  * Transport completion status. Useful for distinguishing timeout, abort, and network errors.
  */
-pub (receiver: RestResponse[T]) transport_status(): Option[terlan.angular.declarations.types.services.http.http.HttpResponseStatus] ->
-    native.
+@compiler.intrinsic
+pub (receiver: RestResponse[T]) transport_status(): Option[terlan.angular.declarations.types.services.http.http.HttpResponseStatus].

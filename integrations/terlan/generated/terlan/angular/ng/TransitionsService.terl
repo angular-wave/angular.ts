@@ -1,8 +1,15 @@
+import std.core.{Option, Unit}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.router.state.interface.{RouteMap, StateDeclaration}.
+import terlan.angular.declarations.types.router.transition.interface.{HookResult}.
+import terlan.angular.declarations.types.router.transition.transition.{Transition}.
+import terlan.angular.ng.TransitionsService.{HookMatchCriteria, HookRegOptions}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,13 +18,6 @@
  * @source-interface TransitionsService
  */
 module terlan.angular.ng.TransitionsService.
-
-import type std.core.{Option, Unit}.
-import type std.js.String.{JsString}.
-import type terlan.angular.declarations.types.router.state.interface.{RouteMap, StateDeclaration}.
-import type terlan.angular.declarations.types.router.transition.interface.{HookResult}.
-import type terlan.angular.declarations.types.router.transition.transition.{Transition}.
-import type terlan.angular.ng.TransitionsService.{HookMatchCriteria, HookRegOptions}.
 
 pub type TransitionsService = terlan.angular.declarations.types.router.transition.interface.TransitionService.
 
@@ -118,12 +118,12 @@ pub type TransitionsService = terlan.angular.declarations.types.router.transitio
  * @param callback the hook function which will be invoked.
  * @returns a function which deregisters the hook.
  */
+@compiler.intrinsic
 pub (receiver: TransitionsService) on_before(
     match_criteria: HookMatchCriteria,
     callback: (Transition[RouteMap, {from: JsString, to: JsString}]) -> HookResult,
     options: Option[HookRegOptions],
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
 /**
  * Registers a [[TransitionHookFn]], called when a transition starts.
@@ -172,12 +172,12 @@ pub (receiver: TransitionsService) on_before(
  * @param callback the hook function which will be injected and invoked.
  * @returns a function which deregisters the hook.
  */
+@compiler.intrinsic
 pub (receiver: TransitionsService) on_start(
     match_criteria: HookMatchCriteria,
     callback: (Transition[RouteMap, {from: JsString, to: JsString}]) -> HookResult,
     options: Option[HookRegOptions],
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
 /**
  * Registers a [[TransitionStateHookFn]], called when a specific state is entered.
@@ -247,12 +247,12 @@ pub (receiver: TransitionsService) on_start(
  * @param callback the hook function which will be injected and invoked.
  * @returns a function which deregisters the hook.
  */
+@compiler.intrinsic
 pub (receiver: TransitionsService) on_enter(
     match_criteria: HookMatchCriteria,
     callback: (Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult,
     options: Option[HookRegOptions],
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
 /**
  * Registers a [[TransitionStateHookFn]], called when a specific state is retained/kept.
@@ -288,12 +288,12 @@ pub (receiver: TransitionsService) on_enter(
  * @param callback the hook function which will be injected and invoked.
  * @returns a function which deregisters the hook.
  */
+@compiler.intrinsic
 pub (receiver: TransitionsService) on_retain(
     match_criteria: HookMatchCriteria,
     callback: (Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult,
     options: Option[HookRegOptions],
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
 /**
  * Registers a [[TransitionStateHookFn]], called when a specific state is exited.
@@ -331,12 +331,12 @@ pub (receiver: TransitionsService) on_retain(
  * @param callback the hook function which will be injected and invoked.
  * @returns a function which deregisters the hook.
  */
+@compiler.intrinsic
 pub (receiver: TransitionsService) on_exit(
     match_criteria: HookMatchCriteria,
     callback: (Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult,
     options: Option[HookRegOptions],
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
 /**
  * Registers a [[TransitionHookFn]], called *just before a transition finishes*.
@@ -364,12 +364,12 @@ pub (receiver: TransitionsService) on_exit(
  * @param callback the hook function which will be injected and invoked.
  * @returns a function which deregisters the hook.
  */
+@compiler.intrinsic
 pub (receiver: TransitionsService) on_finish(
     match_criteria: HookMatchCriteria,
     callback: (Transition[RouteMap, {from: JsString, to: JsString}]) -> HookResult,
     options: Option[HookRegOptions],
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
 /**
  * Registers a [[TransitionHookFn]], called after a successful transition completed.
@@ -396,12 +396,12 @@ pub (receiver: TransitionsService) on_finish(
  * @param callback the hook function which will be injected and invoked.
  * @returns a function which deregisters the hook.
  */
+@compiler.intrinsic
 pub (receiver: TransitionsService) on_success(
     match_criteria: HookMatchCriteria,
     callback: (Transition[RouteMap, {from: JsString, to: JsString}]) -> HookResult,
     options: Option[HookRegOptions],
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
 /**
  * Registers a [[TransitionHookFn]], called after a transition has errored.
@@ -444,12 +444,12 @@ pub (receiver: TransitionsService) on_success(
  * @param callback the hook function which will be injected and invoked.
  * @returns a function which deregisters the hook.
  */
+@compiler.intrinsic
 pub (receiver: TransitionsService) on_error(
     match_criteria: HookMatchCriteria,
     callback: (Transition[RouteMap, {from: JsString, to: JsString}]) -> HookResult,
     options: Option[HookRegOptions],
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
 /**
  * Registers a [[TransitionHookFn]], called *before a transition starts*.
@@ -548,11 +548,11 @@ pub (receiver: TransitionsService) on_error(
  * @param callback the hook function which will be invoked.
  * @returns a function which deregisters the hook.
  */
+@compiler.intrinsic
 pub (receiver: TransitionsService) on_before_without_options(
     match_criteria: HookMatchCriteria,
     callback: (Transition[RouteMap, {from: JsString, to: JsString}]) -> HookResult,
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
 /**
  * Registers a [[TransitionHookFn]], called when a transition starts.
@@ -601,11 +601,11 @@ pub (receiver: TransitionsService) on_before_without_options(
  * @param callback the hook function which will be injected and invoked.
  * @returns a function which deregisters the hook.
  */
+@compiler.intrinsic
 pub (receiver: TransitionsService) on_start_without_options(
     match_criteria: HookMatchCriteria,
     callback: (Transition[RouteMap, {from: JsString, to: JsString}]) -> HookResult,
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
 /**
  * Registers a [[TransitionStateHookFn]], called when a specific state is entered.
@@ -675,11 +675,11 @@ pub (receiver: TransitionsService) on_start_without_options(
  * @param callback the hook function which will be injected and invoked.
  * @returns a function which deregisters the hook.
  */
+@compiler.intrinsic
 pub (receiver: TransitionsService) on_enter_without_options(
     match_criteria: HookMatchCriteria,
     callback: (Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult,
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
 /**
  * Registers a [[TransitionStateHookFn]], called when a specific state is retained/kept.
@@ -715,11 +715,11 @@ pub (receiver: TransitionsService) on_enter_without_options(
  * @param callback the hook function which will be injected and invoked.
  * @returns a function which deregisters the hook.
  */
+@compiler.intrinsic
 pub (receiver: TransitionsService) on_retain_without_options(
     match_criteria: HookMatchCriteria,
     callback: (Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult,
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
 /**
  * Registers a [[TransitionStateHookFn]], called when a specific state is exited.
@@ -757,11 +757,11 @@ pub (receiver: TransitionsService) on_retain_without_options(
  * @param callback the hook function which will be injected and invoked.
  * @returns a function which deregisters the hook.
  */
+@compiler.intrinsic
 pub (receiver: TransitionsService) on_exit_without_options(
     match_criteria: HookMatchCriteria,
     callback: (Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult,
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
 /**
  * Registers a [[TransitionHookFn]], called *just before a transition finishes*.
@@ -789,11 +789,11 @@ pub (receiver: TransitionsService) on_exit_without_options(
  * @param callback the hook function which will be injected and invoked.
  * @returns a function which deregisters the hook.
  */
+@compiler.intrinsic
 pub (receiver: TransitionsService) on_finish_without_options(
     match_criteria: HookMatchCriteria,
     callback: (Transition[RouteMap, {from: JsString, to: JsString}]) -> HookResult,
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
 /**
  * Registers a [[TransitionHookFn]], called after a successful transition completed.
@@ -820,11 +820,11 @@ pub (receiver: TransitionsService) on_finish_without_options(
  * @param callback the hook function which will be injected and invoked.
  * @returns a function which deregisters the hook.
  */
+@compiler.intrinsic
 pub (receiver: TransitionsService) on_success_without_options(
     match_criteria: HookMatchCriteria,
     callback: (Transition[RouteMap, {from: JsString, to: JsString}]) -> HookResult,
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
 /**
  * Registers a [[TransitionHookFn]], called after a transition has errored.
@@ -867,8 +867,8 @@ pub (receiver: TransitionsService) on_success_without_options(
  * @param callback the hook function which will be injected and invoked.
  * @returns a function which deregisters the hook.
  */
+@compiler.intrinsic
 pub (receiver: TransitionsService) on_error_without_options(
     match_criteria: HookMatchCriteria,
     callback: (Transition[RouteMap, {from: JsString, to: JsString}]) -> HookResult,
-): (() -> Unit) ->
-    native.
+): (() -> Unit).

@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -20,23 +20,23 @@ pub opaque type HttpResponseType.
 /**
  * Returns the underlying JavaScript primitive.
  */
-pub (receiver: HttpResponseType) as_string(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: HttpResponseType) as_string(): std.js.String.JsString.
 
-pub arraybuffer(): HttpResponseType ->
-    native.
+@compiler.intrinsic
+pub arraybuffer(): HttpResponseType.
 
-pub blob(): HttpResponseType ->
-    native.
+@compiler.intrinsic
+pub blob(): HttpResponseType.
 
-pub document(): HttpResponseType ->
-    native.
+@compiler.intrinsic
+pub document(): HttpResponseType.
 
-pub json(): HttpResponseType ->
-    native.
+@compiler.intrinsic
+pub json(): HttpResponseType.
 
-pub stream(): HttpResponseType ->
-    native.
+@compiler.intrinsic
+pub stream(): HttpResponseType.
 
-pub text(): HttpResponseType ->
-    native.
+@compiler.intrinsic
+pub text(): HttpResponseType.

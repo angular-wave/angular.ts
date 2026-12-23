@@ -1,8 +1,10 @@
+import std.js.Number.{JsNumber}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,16 +14,14 @@
  */
 module terlan.angular.NativeFileUploadProgress.
 
-import type std.js.Number.{JsNumber}.
-
 pub type NativeFileUploadProgress =
       terlan.angular.declarations.types.runtime.native_capability_contracts.NativeFileUploadProgress.
 
-pub (receiver: NativeFileUploadProgress) upload_id(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeFileUploadProgress) upload_id(): std.js.String.JsString.
 
-pub (receiver: NativeFileUploadProgress) sent(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeFileUploadProgress) sent(): JsNumber.
 
-pub (receiver: NativeFileUploadProgress) total(): std.core.Option[JsNumber] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeFileUploadProgress) total(): std.core.Option[JsNumber].

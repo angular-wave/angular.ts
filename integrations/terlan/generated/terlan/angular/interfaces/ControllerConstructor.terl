@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, UndefinedOr}.
+import std.js.{Array}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -11,10 +15,6 @@
  * @source-interface ControllerConstructor
  */
 module terlan.angular.interfaces.ControllerConstructor.
-
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, UndefinedOr}.
-import type std.js.{Array}.
 
 /**
  * A controller constructor function used in AngularTS.
@@ -26,11 +26,11 @@ pub type ControllerConstructor[TController] =
 /**
  * Calls a function that cannot be used as a JavaScript constructor.
  */
-pub (receiver: ControllerConstructor[TController]) call[RestValue](arguments: Array[RestValue]): Option[UndefinedOr[TController]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ControllerConstructor[TController]) call[RestValue](arguments: Array[RestValue]): Option[UndefinedOr[TController]].
 
 /**
  * Constructs the instance when the value is a JavaScript class.
  */
-pub (receiver: ControllerConstructor[TController]) new[RestValue](arguments: Array[RestValue]): Option[TController] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ControllerConstructor[TController]) new[RestValue](arguments: Array[RestValue]): Option[TController].

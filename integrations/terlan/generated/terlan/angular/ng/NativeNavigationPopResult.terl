@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{Null}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,42 +16,38 @@
  */
 module terlan.angular.ng.NativeNavigationPopResult.
 
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{Null}.
-
 pub type NativeNavigationPopResult =
       terlan.angular.declarations.types.runtime.native_capability_contracts.NativeNavigationPopResult.
 
-pub (receiver: NativeNavigationPopResult) routed(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationPopResult) routed(): Bool.
 
-pub (receiver: NativeNavigationPopResult) method(): terlan.angular.literals.NativeNavigationPopResultMethod ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationPopResult) method(): terlan.angular.literals.NativeNavigationPopResultMethod.
 
 /**
  * Returns the original record when it matches the `false` case.
  */
-pub (receiver: NativeNavigationPopResult) as_routed_false(): Option[terlan.angular.ng.NativeNavigationPopResult.RoutedFalse] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationPopResult) as_routed_false(): Option[terlan.angular.ng.NativeNavigationPopResult.RoutedFalse].
 
 /**
  * Returns the original record when it matches the `true` case.
  */
-pub (receiver: NativeNavigationPopResult) as_routed_true(): Option[terlan.angular.ng.NativeNavigationPopResult.RoutedTrue] ->
-    native.
+@compiler.intrinsic
+pub (receiver: NativeNavigationPopResult) as_routed_true(): Option[terlan.angular.ng.NativeNavigationPopResult.RoutedTrue].
 
+@compiler.intrinsic
 pub from_routed_false(
     location: Null | JsString,
     previous_location: Null | JsString,
     can_pop: Bool,
     modal: Bool,
-): NativeNavigationPopResult ->
-    native.
+): NativeNavigationPopResult.
 
+@compiler.intrinsic
 pub from_routed_true(
     transaction: std.js.Number.JsNumber,
     from_: Null | JsString,
     url: Null | JsString,
-): NativeNavigationPopResult ->
-    native.
+): NativeNavigationPopResult.

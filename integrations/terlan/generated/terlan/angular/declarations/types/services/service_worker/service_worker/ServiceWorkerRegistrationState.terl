@@ -1,8 +1,12 @@
+import std.core.{Option}.
+import std.js.Dom.{ServiceWorkerState, ServiceWorkerUpdateViaCache}.
+import std.js.String.{JsString}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,10 +16,6 @@
  */
 module terlan.angular.declarations.types.services.service_worker.service_worker.ServiceWorkerRegistrationState.
 
-import type std.core.{Option}.
-import type std.js.Dom.{ServiceWorkerState, ServiceWorkerUpdateViaCache}.
-import type std.js.String.{JsString}.
-
 /**
  * Template-friendly snapshot of the current registration.
  */
@@ -24,39 +24,40 @@ pub opaque type ServiceWorkerRegistrationState.
 /**
  * True when a registration is currently known by the service.
  */
-pub (receiver: ServiceWorkerRegistrationState) registered(): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerRegistrationState) registered(): Bool.
 
 /**
  * Registration scope, when available.
  */
-pub (receiver: ServiceWorkerRegistrationState) scope(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerRegistrationState) scope(): Option[JsString].
 
 /**
  * Update cache policy reported by the browser registration.
  */
-pub (receiver: ServiceWorkerRegistrationState) update_via_cache(): Option[ServiceWorkerUpdateViaCache] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerRegistrationState) update_via_cache(): Option[ServiceWorkerUpdateViaCache].
 
 /**
  * State of the installing worker, when present.
  */
-pub (receiver: ServiceWorkerRegistrationState) installing(): Option[ServiceWorkerState] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerRegistrationState) installing(): Option[ServiceWorkerState].
 
 /**
  * State of the waiting worker, when present.
  */
-pub (receiver: ServiceWorkerRegistrationState) waiting(): Option[ServiceWorkerState] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerRegistrationState) waiting(): Option[ServiceWorkerState].
 
 /**
  * State of the active worker, when present.
  */
-pub (receiver: ServiceWorkerRegistrationState) active(): Option[ServiceWorkerState] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ServiceWorkerRegistrationState) active(): Option[ServiceWorkerState].
 
+@compiler.intrinsic
 pub construct(
     registered: Bool,
     scope: Option[JsString],
@@ -64,5 +65,4 @@ pub construct(
     installing: Option[ServiceWorkerState],
     waiting: Option[ServiceWorkerState],
     active: Option[ServiceWorkerState],
-): ServiceWorkerRegistrationState ->
-    native.
+): ServiceWorkerRegistrationState.

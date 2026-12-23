@@ -2,9 +2,8 @@ module probe.StateChanges.
 
 import terlan.angular.literals.StateRegistryServiceOnStatesChangedListenerArgument1 as Change.
 import terlan.angular.ng.{StateDeclaration, StateRegistryService}.
-import type std.js.{Array}.
-import type terlan.angular.literals.{StateRegistryServiceOnStatesChangedListenerArgument1 as Change}.
-import type terlan.angular.ng.{StateDeclaration, StateRegistryService}.
+import std.js.{Array}.
+import terlan.angular.literals.{StateRegistryServiceOnStatesChangedListenerArgument1 as Change}.
 
 pub watch(registry: StateRegistryService, changed: (String, Array[StateDeclaration]) -> Unit): (() -> Unit) ->
     registry.on_states_changed((event: Change, states: Array[StateDeclaration]) ->

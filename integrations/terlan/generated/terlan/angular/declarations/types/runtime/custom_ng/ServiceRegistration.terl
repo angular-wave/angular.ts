@@ -1,8 +1,12 @@
+import std.js.Callable.{NeverArguments, VariadicCallable}.
+import std.js.String.{JsString}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,20 +16,16 @@
  */
 module terlan.angular.declarations.types.runtime.custom_ng.ServiceRegistration.
 
-import type std.js.Callable.{NeverArguments, VariadicCallable}.
-import type std.js.String.{JsString}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
-
 pub type ServiceRegistration =
       std.js.Record[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]].
 
+@compiler.intrinsic
 pub (receiver: ServiceRegistration) get_string_index(
     key: JsString,
-): VariadicCallable[NeverArguments] | std.js.Undefined | AnnotatedFactory[VariadicCallable[NeverArguments]] ->
-    native.
+): VariadicCallable[NeverArguments] | std.js.Undefined | AnnotatedFactory[VariadicCallable[NeverArguments]].
 
+@compiler.intrinsic
 pub (receiver: ServiceRegistration) set_string_index(
     key: JsString,
     value: VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]],
-): std.core.Unit ->
-    native.
+): std.core.Unit.

@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.String.{JsString}.
+import std.js.{ReadonlyArray, Unknown}.
+import terlan.angular.records.{ReadonlyDictionary}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,11 +17,6 @@
  */
 module terlan.angular.declarations.types.services.wasm.wasm.WasmScopeTransaction.
 
-import type std.core.{Option}.
-import type std.js.String.{JsString}.
-import type std.js.{ReadonlyArray, Unknown}.
-import type terlan.angular.records.{ReadonlyDictionary}.
-
 /**
  * Atomic set/delete patch applied to one AngularTS reactive target.
  */
@@ -25,23 +25,23 @@ pub opaque type WasmScopeTransaction.
 /**
  * Dot-separated paths and their replacement values.
  */
-pub (receiver: WasmScopeTransaction) set(): Option[ReadonlyDictionary[Unknown]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeTransaction) set(): Option[ReadonlyDictionary[Unknown]].
 
 /**
  * Dot-separated paths removed by the transaction.
  */
-pub (receiver: WasmScopeTransaction) delete(): Option[ReadonlyArray[JsString]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeTransaction) delete(): Option[ReadonlyArray[JsString]].
 
-pub construct(delete: Option[ReadonlyArray[JsString]]): WasmScopeTransaction ->
-    native.
+@compiler.intrinsic
+pub construct(delete: Option[ReadonlyArray[JsString]]): WasmScopeTransaction.
 
+@compiler.intrinsic
 pub construct_2(
     set: Option[ReadonlyDictionary[Unknown]],
     delete: Option[ReadonlyArray[JsString]],
-): WasmScopeTransaction ->
-    native.
+): WasmScopeTransaction.
 
-pub (receiver: WasmScopeTransaction) set_delete(value: Option[ReadonlyArray[JsString]]): std.core.Unit.Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmScopeTransaction) set_delete(value: Option[ReadonlyArray[JsString]]): std.core.Unit.Unit.

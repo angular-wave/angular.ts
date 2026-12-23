@@ -15,57 +15,57 @@ import terlan.angular.ng.{Angular, InjectorService, LocationService, NgModule, R
 import terlan.angular.ng.{HttpMethod, HttpRequestConfig, HttpResponse, HttpResponseStatus, HttpService}.
 import terlan.angular.ng.{RouteContract, RouteMap}.
 
-import type probe.recipe.NestedProbeRouteRegistered.{NestedProbeRouteRegistered}.
-import type probe.recipe.PredeclaredRoutes.{PredeclaredRoutes}.
-import type probe.recipe.ProbeClassValueHost.{ProbeClassValueHost}.
-import type probe.recipe.ProbeFieldLookup.{ProbeFieldLookup}.
-import type probe.recipe.ProbeGenericFieldLookup.{ProbeGenericFieldLookup}.
-import type probe.recipe.ProbeForest.{ProbeForest}.
-import type probe.recipe.ProbeInjector.{ProbeInjector}.
-import type probe.recipe.ProbeRouteEnabled.{ProbeRouteEnabled}.
-import type probe.recipe.ProbeRouteHighlight.{ProbeRouteHighlight}.
-import type probe.recipe.ProbeRouteId.{ProbeRouteId}.
-import type probe.recipe.ProbeRouteLabel.{ProbeRouteLabel}.
-import type probe.recipe.ProbeRouteRegistered.{ProbeRouteRegistered}.
-import type probe.recipe.ProbeRouteScore.{ProbeRouteScore}.
-import type probe.recipe.ProbeRouterConfig.{ProbeRouterConfig}.
-import type probe.recipe.ProjectedRouteId.{ProjectedRouteId}.
-import type probe.recipe.RegisteredRoutes.{RegisteredRoutes}.
-import type probe.recipe.State.{State}.
-import type std.core.Option.{Option}.
-import type std.js.Array.{Array}.
-import type std.js.Callable.{UndefinedOr}.
-import type std.js.Null.{Null}.
-import type std.js.Number.{JsNumber}.
-import type std.js.Object.{Object as JsObject}.
-import type std.js.Promise.{Promise}.
-import type std.js.Record.{Record}.
-import type std.js.RegExp.{RegExp}.
-import type std.js.String.{JsString}.
-import type std.js.Symbol.{Symbol}.
-import type std.js.Undefined.{Undefined}.
-import type std.js.Unknown.{Unknown}.
-import type terlan.angular.ng.RouterModuleDeclaration.{RouterModuleDeclaration}.
-import type terlan.angular.di.ModuleLike.{ModuleLike}.
-import type terlan.angular.ng.Angular.{Angular}.
-import type terlan.angular.ng.ClassMap.{ClassMap}.
-import type terlan.angular.ng.ClassValue.{ClassValue}.
-import type terlan.angular.ng.HttpResponse.{HttpResponse}.
-import type terlan.angular.ng.InjectorService.{InjectorService}.
-import type terlan.angular.ng.ListenerFn.{ListenerFn}.
-import type terlan.angular.ng.ModelParser.{ModelParser}.
-import type terlan.angular.ng.NgModelController.{NgModelController}.
-import type terlan.angular.ng.NgModule.{NgModule}.
-import type terlan.angular.ng.RouterModule.{RouterModule}.
-import type terlan.angular.ng.RouteContract.{RouteContract}.
-import type terlan.angular.ng.RouteMap.{RouteMap}.
-import type terlan.angular.ng.Scope.{Scope}.
-import type terlan.angular.ng.ScopeEvent.{ScopeEvent}.
-import type terlan.angular.ng.SseConnection.{SseConnection}.
-import type terlan.angular.ng.SseService.{SseService}.
-import type terlan.angular.ng.StateRegistryService.{StateRegistryService}.
-import type terlan.angular.ng.TemplateCacheService.{TemplateCacheService}.
-import type terlan.angular.ng.Validator.{Validator}.
+import probe.recipe.NestedProbeRouteRegistered.{NestedProbeRouteRegistered}.
+import probe.recipe.PredeclaredRoutes.{PredeclaredRoutes}.
+import probe.recipe.ProbeClassValueHost.{ProbeClassValueHost}.
+import probe.recipe.ProbeFieldLookup.{ProbeFieldLookup}.
+import probe.recipe.ProbeGenericFieldLookup.{ProbeGenericFieldLookup}.
+import probe.recipe.ProbeForest.{ProbeForest}.
+import probe.recipe.ProbeInjector.{ProbeInjector}.
+import probe.recipe.ProbeRouteEnabled.{ProbeRouteEnabled}.
+import probe.recipe.ProbeRouteHighlight.{ProbeRouteHighlight}.
+import probe.recipe.ProbeRouteId.{ProbeRouteId}.
+import probe.recipe.ProbeRouteLabel.{ProbeRouteLabel}.
+import probe.recipe.ProbeRouteRegistered.{ProbeRouteRegistered}.
+import probe.recipe.ProbeRouteScore.{ProbeRouteScore}.
+import probe.recipe.ProbeRouterConfig.{ProbeRouterConfig}.
+import probe.recipe.ProjectedRouteId.{ProjectedRouteId}.
+import probe.recipe.RegisteredRoutes.{RegisteredRoutes}.
+import probe.recipe.State.{State}.
+import std.core.Option.{Option}.
+import std.js.Array.{Array}.
+import std.js.Callable.{UndefinedOr}.
+import std.js.Null.{Null}.
+import std.js.Number.{JsNumber}.
+import std.js.Object.{Object as JsObject}.
+import std.js.Promise.{Promise}.
+import std.js.Record.{Record}.
+import std.js.RegExp.{RegExp}.
+import std.js.String.{JsString}.
+import std.js.Symbol.{Symbol}.
+import std.js.Undefined.{Undefined}.
+import std.js.Unknown.{Unknown}.
+import terlan.angular.ng.RouterModuleDeclaration.{RouterModuleDeclaration}.
+import terlan.angular.di.ModuleLike.{ModuleLike}.
+import terlan.angular.ng.Angular.{Angular}.
+import terlan.angular.ng.ClassMap.{ClassMap}.
+import terlan.angular.ng.ClassValue.{ClassValue}.
+import terlan.angular.ng.HttpResponse.{HttpResponse}.
+import terlan.angular.ng.InjectorService.{InjectorService}.
+import terlan.angular.ng.ListenerFn.{ListenerFn}.
+import terlan.angular.ng.ModelParser.{ModelParser}.
+import terlan.angular.ng.NgModelController.{NgModelController}.
+import terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.RouterModule.{RouterModule}.
+import terlan.angular.ng.RouteContract.{RouteContract}.
+import terlan.angular.ng.RouteMap.{RouteMap}.
+import terlan.angular.ng.Scope.{Scope}.
+import terlan.angular.ng.ScopeEvent.{ScopeEvent}.
+import terlan.angular.ng.SseConnection.{SseConnection}.
+import terlan.angular.ng.SseService.{SseService}.
+import terlan.angular.ng.StateRegistryService.{StateRegistryService}.
+import terlan.angular.ng.TemplateCacheService.{TemplateCacheService}.
+import terlan.angular.ng.Validator.{Validator}.
 
 pub struct LocalServices { probeState: State, probeRegisteredSse: SseConnection }.
 pub struct LocalLookupFields { label: String, enabled: Bool }.

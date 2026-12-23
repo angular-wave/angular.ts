@@ -2,7 +2,7 @@
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -17,14 +17,14 @@ module terlan.angular.declarations.types.services.workflow.workflow.WorkflowSucc
  */
 pub opaque type WorkflowSuccessContext[TContract, TInput, TOutput].
 
-pub (receiver: WorkflowSuccessContext[TContract, TInput, TOutput]) output(): TOutput ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSuccessContext[TContract, TInput, TOutput]) output(): TOutput.
 
-pub (receiver: WorkflowSuccessContext[TContract, TInput, TOutput]) command(): std.js.String.JsString ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSuccessContext[TContract, TInput, TOutput]) command(): std.js.String.JsString.
 
-pub (receiver: WorkflowSuccessContext[TContract, TInput, TOutput]) input(): TInput ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSuccessContext[TContract, TInput, TOutput]) input(): TInput.
 
-pub (receiver: WorkflowSuccessContext[TContract, TInput, TOutput]) data[TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}]()[std.js.Record.FieldType[TContract, Atom["data"], TFieldValue]]: TFieldValue ->
-    native.
+@compiler.intrinsic
+pub (receiver: WorkflowSuccessContext[TContract, TInput, TOutput]) data[TFieldValue, TContract => {data: std.js.Object, commands: std.js.Object, state: std.js.String.JsString}: std.js.Record.FieldType[TContract, Atom["data"], TFieldValue]](): TFieldValue.

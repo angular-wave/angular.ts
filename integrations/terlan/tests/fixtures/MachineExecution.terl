@@ -13,19 +13,19 @@ import probe.recipe.bindings.{ProbeMachineConfigStatesDoneOnFinishGuardArgument1
 import terlan.angular.literals.{MachineTransitionPolicyResult, ProbeMachinePolicyResult, SendProbeStateInferredFinishType}.
 import terlan.angular.records.{ProbeMachineConfigStates, ProbeMachineConfigStatesDone, ProbeMachineConfigStatesIdle}.
 import terlan.angular.records.{ProbeMachineConfigStatesIdleOn, ProbeMachineConfigStatesIdleOnFinish}.
-import type std.core.Option.{Option}.
-import type std.js.{Record, Undefined}.
-import type std.js.Number.{JsNumber}.
-import type std.js.Object.{Object as JsObject}.
-import type terlan.angular.ng.{MachineConfig, MachineSendStatus, NgModule}.
-import type terlan.angular.ng.InjectorService.{InjectorService}.
-import type terlan.angular.ng.Machine.{Machine}.
-import type terlan.angular.ng.MachineConfig.{MachineTransitionPolicy}.
-import type terlan.angular.ng.MachineConfig.MachineTransitionPolicy.{Context as MachinePolicyContext}.
-import type probe.recipe.{ProbeMachine, ProbeMachineConfig, ProbeMachineResult, ProbeMachineState, ProbeMachineUpdateContext, ProbeStateInferredMachine}.
-import type probe.recipe.{ProbeKeylessMachineContract, ProbeMachineContract, ProbeMachineData, ProbeMachinePolicy, ProbeMachinePolicyArgument1}.
-import type probe.recipe.RegisterProbeStateInferredMachineConfig.{RegisterProbeStateInferredMachineConfig}.
-import type probe.recipe.bindings.{ProbeMachineConfigStatesDoneOnFinishGuardArgument1 as GuardContext}.
+import std.core.Option.{Option}.
+import std.js.{Record, Undefined}.
+import std.js.Number.{JsNumber}.
+import std.js.Object.{Object as JsObject}.
+import terlan.angular.ng.{MachineConfig, MachineSendStatus, NgModule}.
+import terlan.angular.ng.InjectorService.{InjectorService}.
+import terlan.angular.ng.Machine.{Machine}.
+import terlan.angular.ng.MachineConfig.{MachineTransitionPolicy}.
+import terlan.angular.ng.MachineConfig.MachineTransitionPolicy.{Context as MachinePolicyContext}.
+import probe.recipe.{ProbeMachine, ProbeMachineConfig, ProbeMachineResult, ProbeMachineState, ProbeMachineUpdateContext, ProbeStateInferredMachine}.
+import probe.recipe.{ProbeKeylessMachineContract, ProbeMachineContract, ProbeMachineData, ProbeMachinePolicy, ProbeMachinePolicyArgument1}.
+import probe.recipe.RegisterProbeStateInferredMachineConfig.{RegisterProbeStateInferredMachineConfig}.
+import probe.recipe.bindings.{ProbeMachineConfigStatesDoneOnFinishGuardArgument1 as GuardContext}.
 
 guard(context: GuardContext): Bool ->
     if {

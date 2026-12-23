@@ -1,8 +1,14 @@
+import std.core.{Option, Unit}.
+import std.js.Dom.{HTMLElement}.
+import std.js.{Undefined, Unknown}.
+import terlan.angular.interfaces.{DirectivePrePost, TController}.
+import terlan.angular.ng.{Scope, TranscludeFn}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,12 +17,6 @@
  * @source-interface DirectivePrePost
  */
 module terlan.angular.interfaces.DirectivePrePostTest.
-
-import type std.core.{Option, Unit}.
-import type std.js.Dom.{HTMLElement}.
-import type std.js.{Undefined, Unknown}.
-import type terlan.angular.interfaces.{DirectivePrePost, TController}.
-import type terlan.angular.ng.{Scope, TranscludeFn}.
 
 pub pre_typechecks(
     receiver: DirectivePrePost,

@@ -1,8 +1,19 @@
+import std.core.{Option, Unit}.
+import std.js.Callable.{NeverArguments, VariadicFunction}.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import std.js.{Array, Object, Symbol, Undefined, Unknown}.
+import terlan.angular.declarations.types.core.app_context.app_context.{ModelSyncTarget}.
+import terlan.angular.declarations.types.core.scope.scope.{ScopeEvent, ScopeProxy}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+import terlan.angular.ng.Model.{ScopeTarget}.
+import terlan.angular.ng.{Scope}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,63 +23,52 @@
  */
 module terlan.angular.ng.Model.
 
-import type std.core.{Option, Unit}.
-import type std.js.Callable.{NeverArguments, VariadicFunction}.
-import type std.js.Number.{JsNumber}.
-import type std.js.String.{JsString}.
-import type std.js.{Array, Object, Symbol, Undefined, Unknown}.
-import type terlan.angular.declarations.types.core.app_context.app_context.{ModelSyncTarget}.
-import type terlan.angular.declarations.types.core.scope.scope.{ScopeEvent, ScopeProxy}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
-import type terlan.angular.ng.Model.{ScopeTarget}.
-import type terlan.angular.ng.{Scope}.
-
 pub type Model[T] = terlan.angular.declarations.types.core.app_context.app_context.Model[T].
 
-pub (receiver: Model[T]) snapshot(): T ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) snapshot(): T.
 
+@compiler.intrinsic
 pub (receiver: Model[T]) restore(
     snapshot: T,
     options: Option[terlan.angular.declarations.types.core.app_context.app_context.ModelRestoreOptions],
-): Unit ->
-    native.
+): Unit.
 
+@compiler.intrinsic
 pub (receiver: Model[T]) sync(
     target_: VariadicFunction[NeverArguments, ModelSyncTarget[T]] | ModelSyncTarget[T] | AnnotatedFactory[VariadicFunction[NeverArguments, ModelSyncTarget[T]]],
     options: Option[terlan.angular.declarations.types.core.app_context.app_context.ModelSyncOptions],
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
-pub (receiver: Model[T]) get_string_index(key: JsString): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) get_string_index(key: JsString): Unknown.
 
-pub (receiver: Model[T]) set_string_index(key: JsString, value: Unknown): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) set_string_index(key: JsString, value: Unknown): Unit.
 
-pub (receiver: Model[T]) get_number_index(key: JsNumber): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) get_number_index(key: JsNumber): Unknown.
 
-pub (receiver: Model[T]) set_number_index(key: JsNumber, value: Unknown): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) set_number_index(key: JsNumber, value: Unknown): Unit.
 
-pub (receiver: Model[T]) get_symbol_index(key: Symbol): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) get_symbol_index(key: Symbol): Unknown.
 
-pub (receiver: Model[T]) set_symbol_index(key: Symbol, value: Unknown): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) set_symbol_index(key: Symbol, value: Unknown): Unit.
 
-pub (receiver: Model[T]) id(): JsNumber ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) id(): JsNumber.
 
-pub (receiver: Model[T]) root(): Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) root(): Scope.
 
-pub (receiver: Model[T]) parent(): Option[Scope] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) parent(): Option[Scope].
 
-pub (receiver: Model[T]) scope_name(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) scope_name(): Option[JsString].
 
 /**
  * Intercepts and handles property assignments on the target object. Scopeable
@@ -80,8 +80,8 @@ pub (receiver: Model[T]) scope_name(): Option[JsString] ->
  * @param proxy - The proxy intercepting property access.
  * @returns Returns true to indicate success of the operation.
  */
-pub (receiver: Model[T]) set(target_: ScopeTarget, property: JsString, value: Unknown, proxy: ScopeProxy): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) set(target_: ScopeTarget, property: JsString, value: Unknown, proxy: ScopeProxy): Bool.
 
 /**
  * Intercepts property access on the target object. It checks for specific
@@ -93,23 +93,23 @@ pub (receiver: Model[T]) set(target_: ScopeTarget, property: JsString, value: Un
  * @param proxy - The proxy object being invoked.
  * @returns The value of the property or a method if accessing `watch` or `sync`.
  */
-pub (receiver: Model[T]) get(target_: ScopeTarget, property: JsNumber | JsString | Symbol, proxy: ScopeProxy): Unknown ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) get(target_: ScopeTarget, property: JsNumber | JsString | Symbol, proxy: ScopeProxy): Unknown.
 
 /**
  * @param target - The target object.
  * @param property - The name of the property being deleted.
  */
-pub (receiver: Model[T]) delete_property(target_: ScopeTarget, property: JsNumber | JsString | Symbol): Bool ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) delete_property(target_: ScopeTarget, property: JsNumber | JsString | Symbol): Bool.
 
 /**
  * Runs synchronous scope mutations as one batch. Listener notifications are
  * queued while the callback runs and flushed once after the outermost batch
  * exits. Mutations are not rolled back if the callback throws.
  */
-pub (receiver: Model[T]) batch[T](fn: () -> T): T ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) batch[T](fn: () -> T): T.
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -121,6 +121,7 @@ pub (receiver: Model[T]) batch[T](fn: () -> T): T ->
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: Model[T]) watch(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
@@ -131,81 +132,80 @@ pub (receiver: Model[T]) watch(
     resolved_value: Option[Unknown],
     has_resolved_value: Option[Bool],
     listener_context: Option[Unknown],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Creates a prototypically inherited child scope.
  */
-pub (receiver: Model[T]) new(child_instance: Option[Scope]): Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) new(child_instance: Option[Scope]): Scope.
 
 /**
  * Creates an isolate child scope that does not inherit watchable properties directly.
  */
-pub (receiver: Model[T]) new_isolate(instance: Option[Scope]): Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) new_isolate(instance: Option[Scope]): Scope.
 
 /**
  * Creates a transcluded child scope linked to this scope and an optional parent instance.
  */
-pub (receiver: Model[T]) transcluded(parent_instance: Option[Scope]): Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) transcluded(parent_instance: Option[Scope]): Scope.
 
 /**
  * Merges enumerable properties from the provided object into the current scope target.
  */
-pub (receiver: Model[T]) merge(new_target: Object): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) merge(new_target: Object): Unit.
 
 /**
  * Registers an event listener on this scope and returns a deregistration function.
  */
+@compiler.intrinsic
 pub (receiver: Model[T]) on(
     name: JsString,
     listener: std.js.Callable.VariadicCallable[std.js.Callable.UnknownArguments],
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
 /**
  * Emits an event upward through the scope hierarchy.
  */
-pub (receiver: Model[T]) emit(name: JsString, args: Array[Unknown]): ScopeEvent ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) emit(name: JsString, args: Array[Unknown]): ScopeEvent.
 
 /**
  * Broadcasts an event downward through the scope hierarchy.
  */
-pub (receiver: Model[T]) broadcast(name: JsString, args: Array[Unknown]): ScopeEvent ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) broadcast(name: JsString, args: Array[Unknown]): ScopeEvent.
 
 /**
  * Destroys this scope and its descendants.
  */
-pub (receiver: Model[T]) destroy(): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) destroy(): Unit.
 
 /**
  * Searches this scope tree for a scope with the given id.
  */
+@compiler.intrinsic
 pub (receiver: Model[T]) get_by_id(
     id: JsNumber | JsString,
-): Option[terlan.angular.declarations.types.core.scope.scope.Scope] ->
-    native.
+): Option[terlan.angular.declarations.types.core.scope.scope.Scope].
 
 /**
  * Searches the scope tree for a scope registered under the provided name.
  */
-pub (receiver: Model[T]) search_by_name(name: JsString): Option[Scope] ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) search_by_name(name: JsString): Option[Scope].
 
-pub (receiver: Model[T]) restore_without_options(snapshot: T): Unit ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) restore_without_options(snapshot: T): Unit.
 
+@compiler.intrinsic
 pub (receiver: Model[T]) sync_without_options(
     target_: VariadicFunction[NeverArguments, ModelSyncTarget[T]] | ModelSyncTarget[T] | AnnotatedFactory[VariadicFunction[NeverArguments, ModelSyncTarget[T]]],
-): (() -> Unit) ->
-    native.
+): (() -> Unit).
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -217,6 +217,7 @@ pub (receiver: Model[T]) sync_without_options(
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: Model[T]) watch_without_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
@@ -226,8 +227,7 @@ pub (receiver: Model[T]) watch_without_listener_context(
     synchronous_initial: Option[Bool],
     resolved_value: Option[Unknown],
     has_resolved_value: Option[Bool],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -239,6 +239,7 @@ pub (receiver: Model[T]) watch_without_listener_context(
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: Model[T]) watch_without_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
@@ -247,8 +248,7 @@ pub (receiver: Model[T]) watch_without_has_resolved_value_and_listener_context(
     return_deregister: Option[Bool],
     synchronous_initial: Option[Bool],
     resolved_value: Option[Unknown],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -260,6 +260,7 @@ pub (receiver: Model[T]) watch_without_has_resolved_value_and_listener_context(
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: Model[T]) watch_without_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
@@ -267,8 +268,7 @@ pub (receiver: Model[T]) watch_without_resolved_value_and_has_resolved_value_and
     direct_leaf: Option[Bool],
     return_deregister: Option[Bool],
     synchronous_initial: Option[Bool],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -280,14 +280,14 @@ pub (receiver: Model[T]) watch_without_resolved_value_and_has_resolved_value_and
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: Model[T]) watch_without_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
     lazy: Option[Bool],
     direct_leaf: Option[Bool],
     return_deregister: Option[Bool],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -299,13 +299,13 @@ pub (receiver: Model[T]) watch_without_synchronous_initial_and_resolved_value_an
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: Model[T]) watch_without_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
     lazy: Option[Bool],
     direct_leaf: Option[Bool],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -317,12 +317,12 @@ pub (receiver: Model[T]) watch_without_return_deregister_and_synchronous_initial
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: Model[T]) watch_without_direct_leaf_and_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
     lazy: Option[Bool],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -334,11 +334,11 @@ pub (receiver: Model[T]) watch_without_direct_leaf_and_return_deregister_and_syn
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: Model[T]) watch_without_lazy_and_direct_leaf_and_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
     listener_fn: Option[(Unknown, Object | Undefined) -> Unit],
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Registers a watcher for a property along with a listener function. The listener
@@ -350,25 +350,25 @@ pub (receiver: Model[T]) watch_without_lazy_and_direct_leaf_and_return_deregiste
  * @returns A function to deregister the watcher, or undefined if no listener function is provided.
  * @throws Error when `watchProp` is not a string expression.
  */
+@compiler.intrinsic
 pub (receiver: Model[T]) watch_without_listener_fn_and_lazy_and_direct_leaf_and_return_deregister_and_synchronous_initial_and_resolved_value_and_has_resolved_value_and_listener_context(
     watch_prop: JsString,
-): Option[() -> Unit] ->
-    native.
+): Option[() -> Unit].
 
 /**
  * Creates a prototypically inherited child scope.
  */
-pub (receiver: Model[T]) new_without_child_instance(): Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) new_without_child_instance(): Scope.
 
 /**
  * Creates an isolate child scope that does not inherit watchable properties directly.
  */
-pub (receiver: Model[T]) new_isolate_without_instance(): Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) new_isolate_without_instance(): Scope.
 
 /**
  * Creates a transcluded child scope linked to this scope and an optional parent instance.
  */
-pub (receiver: Model[T]) transcluded_without_parent_instance(): Scope ->
-    native.
+@compiler.intrinsic
+pub (receiver: Model[T]) transcluded_without_parent_instance(): Scope.

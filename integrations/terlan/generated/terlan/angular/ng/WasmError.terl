@@ -1,8 +1,10 @@
+import std.core.{Option}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,15 +14,13 @@
  */
 module terlan.angular.ng.WasmError.
 
-import type std.core.{Option}.
-
 pub type WasmError = terlan.angular.declarations.types.services.wasm.wasm.WasmError.
 
-pub (receiver: WasmError) code(): terlan.angular.declarations.types.services.wasm.wasm.WasmErrorCode ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmError) code(): terlan.angular.declarations.types.services.wasm.wasm.WasmErrorCode.
 
-pub (receiver: WasmError) source(): Option[terlan.angular.declarations.types.services.wasm.wasm.WasmSource] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmError) source(): Option[terlan.angular.declarations.types.services.wasm.wasm.WasmSource].
 
-pub (receiver: WasmError) stage(): Option[terlan.angular.declarations.types.services.wasm.wasm.WasmErrorStage] ->
-    native.
+@compiler.intrinsic
+pub (receiver: WasmError) stage(): Option[terlan.angular.declarations.types.services.wasm.wasm.WasmErrorStage].

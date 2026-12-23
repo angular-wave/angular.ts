@@ -1,8 +1,10 @@
+import terlan.angular.declarations.types.router.params.interface.ParamDefaultValueFactory.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface ParamDefaultValueFactory
  */
 module terlan.angular.declarations.types.router.params.interface.ParamDefaultValueFactoryTest.
-
-import type terlan.angular.declarations.types.router.params.interface.ParamDefaultValueFactory.
 
 pub call_typechecks(receiver: ParamDefaultValueFactory): std.js.Unknown ->
     receiver.call().

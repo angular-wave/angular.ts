@@ -5,10 +5,10 @@ import std.js.{Array, Record}.
 import terlan.angular.interfaces.AnnotatedFactory.
 import terlan.angular.ng.{NgModule, RouterModule}.
 
-import type std.js.String.{JsString}.
-import type std.js.Object.{Object}.
-import type terlan.angular.ng.NgModule.{NgModule}.
-import type terlan.angular.ng.RouterModule.{RouterModule}.
+import std.js.String.{JsString}.
+import std.js.Object.{Object}.
+import terlan.angular.ng.NgModule.{NgModule}.
+import terlan.angular.ng.RouterModule.{RouterModule}.
 
 pub register(app: NgModule): NgModule ->
     let finish = {from: "idle", pending: "running", success: "done", failure: "failed", execute: execute};

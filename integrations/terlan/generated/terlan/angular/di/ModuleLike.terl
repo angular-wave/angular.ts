@@ -1,8 +1,13 @@
+import std.core.{Option}.
+import std.js.Callable.{AnyArguments, VariadicCallable}.
+import std.js.String.{JsString}.
+import terlan.angular.interfaces.{AnnotatedFactory}.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
@@ -12,11 +17,6 @@
  */
 module terlan.angular.di.ModuleLike.
 
-import type std.core.{Option}.
-import type std.js.Callable.{AnyArguments, VariadicCallable}.
-import type std.js.String.{JsString}.
-import type terlan.angular.interfaces.{AnnotatedFactory}.
-
 pub type ModuleLike =
       VariadicCallable[AnyArguments]
     | JsString
@@ -25,17 +25,17 @@ pub type ModuleLike =
 /**
  * Invokes the value when it is the callable member of the union.
  */
-pub (receiver: ModuleLike) call[RestValue](arguments: std.js.Array[RestValue]): Option[std.js.Unknown] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ModuleLike) call[RestValue](arguments: std.js.Array[RestValue]): Option[std.js.Unknown].
 
 /**
  * Returns the original JavaScript array when the value is the array member of the union.
  */
-pub (receiver: ModuleLike) as_array(): Option[AnnotatedFactory[VariadicCallable[AnyArguments]]] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ModuleLike) as_array(): Option[AnnotatedFactory[VariadicCallable[AnyArguments]]].
 
 /**
  * Returns the JavaScript primitive when the value has this type.
  */
-pub (receiver: ModuleLike) as_string(): Option[JsString] ->
-    native.
+@compiler.intrinsic
+pub (receiver: ModuleLike) as_string(): Option[JsString].

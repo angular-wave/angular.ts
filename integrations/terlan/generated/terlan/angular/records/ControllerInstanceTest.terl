@@ -1,8 +1,10 @@
+import terlan.angular.records.ControllerInstance.
+
 /**
  * @generated true
  * @do-not-edit true
  * @generator terlc
- * @generator-version 0.0.10
+ * @generator-version 0.0.11
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
@@ -11,8 +13,6 @@
  * @source-interface ControllerInstance
  */
 module terlan.angular.records.ControllerInstanceTest.
-
-import type terlan.angular.records.ControllerInstance.
 
 pub get_string_index_typechecks(
     receiver: ControllerInstance,
