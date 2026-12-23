@@ -115,10 +115,10 @@ multi-paradigm and battle-tested JS framework."
 
 ## Next steps
 
-#### [Installation]({{< relref "/docs/get-started/installation" >}})
+#### [Installation](/docs/get-started/installation/)
 
 Add AngularTS to your project via CDN or npm.
 
-#### [Quickstart]({{< relref "/docs/get-started/quickstart" >}})
+#### [Quickstart](/docs/get-started/quickstart/)
 
 Build a working counter and todo list in minutes.

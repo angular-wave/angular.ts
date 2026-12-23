@@ -31,8 +31,8 @@ enters an element.
 
 #### Demo
 
-{{< showhtml src="examples/ng-mouseenter/ng-mouseenter.html" >}}
+[Source](/examples/ng-mouseenter/ng-mouseenter.html)
 
-{{< showraw src="examples/ng-mouseenter/ng-mouseenter.html" >}}
+[Live demo](/examples/ng-mouseenter/ng-mouseenter.html)
 
 ---

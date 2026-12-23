@@ -232,7 +232,7 @@ const { data } = await $http.get('/api/catalog', {
 });
 ```
 
-See [Cache REST reads]({{< relref "/docs/cookbook/caching" >}}) for reusable
+See [Cache REST reads](/docs/cookbook/caching/) for reusable
 resource caching and invalidation.
 
 ## Interceptors
@@ -339,9 +339,9 @@ lifecycle events remain available.
 
 ## Next Steps
 
-- [$http behavior reference]({{< relref "/docs/service/http" >}}) for response
+- [$http behavior reference](/docs/service/http/) for response
   semantics, headers, and transport status values.
-- [HTTP directives]({{< relref "/docs/directives/http" >}}) for declarative
+- [HTTP directives](/docs/directives/http/) for declarative
   request attributes in HTML.
-- [`$rest` service]({{< relref "/docs/service/rest" >}}) for typed CRUD
+- [`$rest` service](/docs/service/rest/) for typed CRUD
   resources built on `$http`.

@@ -31,8 +31,8 @@ keys, regardless of whether they produce a character value.
 
 #### Demo
 
-{{< showhtml src="examples/ng-keydown/ng-keydown.html" >}}
+[Source](/examples/ng-keydown/ng-keydown.html)
 
-{{< showraw src="examples/ng-keydown/ng-keydown.html" >}}
+[Live demo](/examples/ng-keydown/ng-keydown.html)
 
 ---

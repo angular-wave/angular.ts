@@ -31,8 +31,8 @@ copied.
 
 ### Demo
 
-{{< showhtml src="examples/ng-copy/ng-copy.html" >}}
+[Source](/examples/ng-copy/ng-copy.html)
 
-{{< showraw src="examples/ng-copy/ng-copy.html" >}}
+[Live demo](/examples/ng-copy/ng-copy.html)
 
 ---

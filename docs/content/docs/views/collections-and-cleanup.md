@@ -13,7 +13,7 @@ component is removed.
 
 ## Before you start
 
-Complete [typed views]({{< relref "/docs/views/typed" >}}).
+Complete [typed views](/docs/views/typed/).
 
 ```ts
 import { each, li, ul } from '@angular-wave/angular.ts';
@@ -44,4 +44,4 @@ channels, timers, observers, and other application-owned resources with
 ## Next step
 
 Use the complete [typed component view
-reference]({{< relref "/docs/concepts/programmatic-views" >}}).
+reference](/docs/concepts/programmatic-views/).

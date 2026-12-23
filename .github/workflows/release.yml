@@ -826,16 +826,13 @@ jobs:
           make release-build
           make -f integrations/closure/Makefile clojurescript-format-check
           make docs-requirement
-          make version-check
 
       - name: Verify committed generated artifacts
         run: |
           git diff --exit-code -- \
             @types \
             dist \
-            docs/static/typedoc \
-            docs/layouts/partials/hooks/head-end.html \
-            docs/layouts/shortcodes/version.html
+            docs/static/typedoc
 
       - name: Pack exact release artifact
         id: package

@@ -46,3 +46,32 @@ test("reports missing, malformed, escaping, and fragment targets", async (contex
   assert.match(result.errors.join("\n"), /escapes the site root/u);
   assert.match(result.errors.join("\n"), /invalid URL encoding/u);
 });
+
+test("respects per-document base paths alongside standalone TypeDoc pages", async (context) => {
+  const root = await mkdtemp(resolve(tmpdir(), "documentation-base-"));
+  context.after(() => rm(root, { recursive: true, force: true }));
+  await mkdir(resolve(root, "api/types"), { recursive: true });
+  await mkdir(resolve(root, "docs"));
+  await writeFile(
+    resolve(root, "index.html"),
+    '<base href="/angular.ts/"><a href="docs/">Docs</a>',
+  );
+  await writeFile(
+    resolve(root, "docs/index.html"),
+    '<base href="/angular.ts/"><a href="api/types/Scope.html">Scope</a>',
+  );
+  await writeFile(
+    resolve(root, "api/types/Scope.html"),
+    '<a href="../index.html#api">API</a>',
+  );
+  await writeFile(resolve(root, "api/index.html"), '<h1 id="api">API</h1>');
+  assert.deepEqual((await checkLinks(root)).errors, []);
+  await writeFile(
+    resolve(root, "docs/index.html"),
+    '<base href="/angular.ts/"><a href="/api/">API</a>',
+  );
+  assert.match(
+    (await checkLinks(root)).errors.join("\n"),
+    /outside site prefix/,
+  );
+});

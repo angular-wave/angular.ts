@@ -6,5 +6,5 @@ description:
 ---
 
 Service names beginning with `$` are framework-provided injection tokens. Read
-the [service guides]({{< relref "/docs/services" >}}) first if services or
+the [service guides](/docs/services/) first if services or
 dependency injection are new to you.

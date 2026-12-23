@@ -73,5 +73,5 @@ the same template URL.
 including direct `$templateRequest` calls. The `$http` security policy also
 applies to network requests.
 
-See the [$http guide]({{< relref "/docs/services/http" >}}) for cancellation,
+See the [$http guide](/docs/services/http/) for cancellation,
 credentials, and errors.

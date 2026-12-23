@@ -31,7 +31,7 @@ machine:
 - [Git](http://git-scm.com/): The [Github Guide to
   Installing Git][git-setup] is a good source of information.
 
-- [Node.js v8.x (LTS)](http://nodejs.org): We use Node to generate the documentation, run a
+- [Node.js 24](http://nodejs.org): We use Node to generate the documentation, run a
   development web server, run tests, and generate distributable files. Depending on your system,
   you can install Node either from source or as a pre-packaged bundle.
 
@@ -95,32 +95,11 @@ directories:
 
 - `angular-*.js` / `angular-*.min.js` — All other AngularTS module script files.
 
-- `docs/` — A directory that contains a standalone version of the docs
-  (same as served in `docs.angularjs.org`).
-
 ### <a name="local-server"></a> Running a Local Development Web Server
 
-To debug code, run end-to-end tests, and serve the docs, it is often useful to have a local
-HTTP server. For this purpose, we have made available a local web server based on Node.js.
-
-1. To start the web server, run:
-
-   ```shell
-   yarn grunt webserver
-   ```
-
-2. To access the local server, enter the following URL into your web browser:
-
-   ```text
-   http://localhost:8000/
-   ```
-
-   By default, it serves the contents of the AngularTS project directory.
-
-3. To access the locally served docs, visit this URL:
-   ```text
-   http://localhost:8000/build/docs/
-   ```
+Use `make serve` to start the framework development and test servers.
+Use `make docs-serve` for a standalone preview of the documentation at
+[localhost:4173](http://localhost:4173/).
 
 ## <a name="tests"> Running Tests
 
@@ -195,9 +174,8 @@ This will start the webserver and run the tests on Chrome.
 To ensure consistency throughout the source code, keep these rules in mind as you are working:
 
 - All features or bug fixes **must be tested** by one or more [specs][unit-testing].
-- All public API methods **must be documented** with ngdoc, an extended version of jsdoc (we added
-  support for markdown and templating via @ngdoc tag). To see how we document our APIs, please check
-  out the existing source code and see the section about [writing documentation](#documentation)
+- Document public APIs in the TypeScript source and follow the
+  [documentation guide](#documentation) for examples and tutorials.
 - With the exceptions listed below, we follow the rules contained in
   [Google's JavaScript Style Guide][js-style-guide]:
   - **Do not use namespaces**: Instead, wrap the entire AngularTS code base in an anonymous
@@ -313,38 +291,10 @@ A detailed explanation can be found in this [document][commit-message-format].
 
 ## <a name="documentation"></a> Writing Documentation
 
-The AngularTS project uses a form of [jsdoc](http://usejsdoc.org/) called ngdoc for all of its code
-documentation.
+Terlan builds the documentation from Markdown in `docs/content/`.
+TypeDoc generates the API reference from TypeScript. Follow the
+[documentation guide](docs/README.md) to install the tools, add a page,
+embed a live example and preview the site.
 
-This means that all the docs are stored inline in the source code and so are kept in sync as it
-changes.
-
-There is also extra content (the developer guide, error pages, the tutorial,
-and misceallenous pages) that live inside the AngularTS repository as markdown files.
-
-This means that since we generate the documentation from the source code, we can easily provide
-version-specific documentation by simply checking out a version of AngularTS and running the build.
-
-Extracting the source code documentation, processing and building the docs is handled by the
-documentation generation tool [Dgeni][dgeni].
-
-### Building and viewing the docs locally
-
-The docs can be built from scratch using grunt:
-
-```shell
-yarn grunt docs
-```
-
-This defers the doc-building task to `gulp`.
-
-Note that the docs app is using the local build files to run. This means you might first have to run
-the build:
-
-```shell
-yarn grunt build
-```
-
-(This is also necessary if you are making changes to minErrors).
-
-To view the docs, see [Running a Local Development Web Server](#local-server).
+Run `make docs-requirement` after public API changes. Run `make docs-check`
+to build the static site and validate its local links.

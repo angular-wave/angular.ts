@@ -36,19 +36,15 @@ destroyed
 
 #### Example
 
-{{< showhtml src="examples/eventbus/eventbus.html" >}}
+[Source](/examples/eventbus/eventbus.html)
 
-{{< showjs src="examples/eventbus/eventbus.js" >}}
+[Source](/examples/eventbus/eventbus.js)
 
 ---
 
 #### Demo
 
-{{< showraw src="examples/eventbus/eventbus.html" >}}
-
-<script>
-{{< showraw src="examples/eventbus/eventbus.js" >}}
-</script>
+[Live demo](/examples/eventbus/eventbus.html)
 
 ---
 

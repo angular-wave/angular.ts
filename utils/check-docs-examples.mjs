@@ -86,13 +86,10 @@ function lineNumberAt(text, index) {
 function collectMarkdownExamples(filePath, examples) {
   const text = fs.readFileSync(filePath, "utf8");
 
-  // Markdown docs contain examples in three forms:
+  // Markdown docs contain examples in two forms:
   // - fenced source blocks, such as ```ts
-  // - Docsy/Hugo codecard shortcodes
   // - short inline API examples, such as `$scope.watch(...)`
   const fencePattern = /^```([^\n`]*)\n([\s\S]*?)^```/gm;
-  const codecardPattern =
-    /{{<\s*codecard\b[^>]*>}}([\s\S]*?){{<\s*\/codecard\s*>}}/gm;
   const inlinePattern = /`([^`\n]*(?:\$[A-Za-z_][\w$]*|angular)\.[^`\n]+)`/g;
   let match;
 
@@ -105,13 +102,6 @@ function collectMarkdownExamples(filePath, examples) {
         source: `${path.relative(root, filePath)}:${lineNumberAt(text, match.index)}`,
       });
     }
-  }
-
-  while ((match = codecardPattern.exec(text))) {
-    examples.push({
-      code: match[1],
-      source: `${path.relative(root, filePath)}:${lineNumberAt(text, match.index)}`,
-    });
   }
 
   while ((match = inlinePattern.exec(text))) {

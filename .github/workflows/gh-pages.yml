@@ -1,73 +1,56 @@
-# Sample workflow for building and deploying a Hugo site to GitHub Pages
-name: Deploy Hugo site to Pages
+name: Deploy AngularTS documentation
 
 on:
-  # Runs on pushes targeting the default branch
   push:
     branches: ["master"]
-
-  # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
-# Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
   contents: read
   pages: write
   id-token: write
 
-# Allow only one concurrent deployment, skipping runs queued between the run in-progress and latest queued.
-# However, do NOT cancel in-progress runs as we want to allow these production deployments to complete.
 concurrency:
-  group: "pages"
+  group: pages
   cancel-in-progress: false
 
-# Default to bash
-defaults:
-  run:
-    shell: bash
-
 jobs:
-  # Build job
   build:
     runs-on: ubuntu-latest
-    env:
-      HUGO_VERSION: 0.146.0
     steps:
-      - name: Install Hugo CLI
-        run: |
-          wget -O ${{ runner.temp }}/hugo.deb https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb \
-          && sudo dpkg -i ${{ runner.temp }}/hugo.deb
-      - name: Install Dart Sass
-        run: sudo snap install dart-sass
-      - name: Checkout
-        uses: actions/checkout@v5
-        with:
-          submodules: recursive
-      - name: Setup Pages
+      - uses: actions/checkout@v5
+      - uses: actions/configure-pages@v5
         id: pages
-        uses: actions/configure-pages@v5
       - uses: actions/setup-node@v5
         with:
           node-version: "24"
-          package-manager-cache: false
-      - name: Install Node.js dependencies
-        run: npm ci
-        working-directory: docs
-      - name: Build with Hugo
-        env:
-          HUGO_CACHEDIR: ${{ runner.temp }}/hugo_cache
-          HUGO_ENVIRONMENT: production
+          cache: npm
+          cache-dependency-path: docs/package-lock.json
+      - name: Install Terlan
+        working-directory: ${{ runner.temp }}
         run: |
-          hugo \
-            --source docs \
-            --minify \
-            --baseURL "${{ steps.pages.outputs.base_url }}/"
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+          curl --fail --location --retry 3 --output terlan.tar.gz \
+            https://github.com/terlan-lang/terlan/releases/download/v0.0.10/terlc-linux-x86_64.tar.gz
+          echo 'f251afd1ffdb7aa6704df6786a9c4800daec6ac2c6485e7e7342defc286e3547  terlan.tar.gz' | sha256sum --check -
+          mkdir terlan
+          tar -xzf terlan.tar.gz -C terlan
+          echo "$RUNNER_TEMP/terlan" >> "$GITHUB_PATH"
+      - name: Install documentation dependencies
+        working-directory: docs
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+      - name: Build and verify the site
+        working-directory: docs
+        env:
+          DOCS_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          npm test
+          npm run test:browser
+      - uses: actions/upload-pages-artifact@v3
         with:
           path: ./docs/public
 
-  # Deployment job
   deploy:
     environment:
       name: github-pages
@@ -75,6 +58,5 @@ jobs:
     runs-on: ubuntu-latest
     needs: build
     steps:
-      - name: Deploy to GitHub Pages
+      - uses: actions/deploy-pages@v4
         id: deployment
-        uses: actions/deploy-pages@v4

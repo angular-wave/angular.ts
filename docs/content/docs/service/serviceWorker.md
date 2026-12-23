@@ -149,6 +149,6 @@ without special provider wiring.
 
 ## Related
 
-- [`$worker`]({{< relref "/docs/directives/advanced" >}})
-- [`$rest`]({{< relref "/docs/service/rest" >}})
-- [`$workflow`]({{< relref "/docs/service/workflow" >}})
+- [`$worker`](/docs/directives/advanced/)
+- [`$rest`](/docs/service/rest/)
+- [`$workflow`](/docs/service/workflow/)

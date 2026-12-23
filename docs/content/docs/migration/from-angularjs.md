@@ -35,6 +35,6 @@ for DOM-wrapper assumptions and code that manually starts digest work.
 
 ## Next step
 
-Continue with [application structure]({{< relref "/docs/guides/application-structure" >}})
-and the [server-first guide]({{< relref "/docs/guides/server-first" >}}). Use
+Continue with [application structure](/docs/guides/application-structure/)
+and the [server-first guide](/docs/guides/server-first/). Use
 the current service and module references for exact APIs.

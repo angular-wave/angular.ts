@@ -24,14 +24,14 @@ Start from the result your application needs, not from a directive name.
 
 | Needed result                                           | Start with                                                                                    |
 | ------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
-| The server already knows the final HTML                 | [Swap server-rendered HTML]({{< relref "/docs/cookbook/swap-server-html" >}})                 |
-| One interaction needs JSON and local template state     | [Build and submit forms]({{< relref "/docs/cookbook/forms" >}})                               |
-| Several features share records and write operations     | [Read, write, and prefetch REST data]({{< relref "/docs/cookbook/rest" >}})                   |
-| The browser must own URLs, history, and nested views    | [Add browser-owned routes]({{< relref "/docs/cookbook/routing" >}})                           |
-| The server pushes one-way updates                       | [Receive live server events]({{< relref "/docs/cookbook/advanced-sse" >}})                    |
-| The browser and server both send live messages          | [Exchange WebSocket messages]({{< relref "/docs/cookbook/advanced-websocket" >}})             |
-| Existing computation blocks rendering after measurement | [Move measured CPU work to a worker]({{< relref "/docs/cookbook/advanced-worker" >}})         |
-| The measured runtime contains unused features           | [Build a smaller production runtime]({{< relref "/docs/cookbook/optimized-runtime-build" >}}) |
+| The server already knows the final HTML                 | [Swap server-rendered HTML](/docs/cookbook/swap-server-html/)                 |
+| One interaction needs JSON and local template state     | [Build and submit forms](/docs/cookbook/forms/)                               |
+| Several features share records and write operations     | [Read, write, and prefetch REST data](/docs/cookbook/rest/)                   |
+| The browser must own URLs, history, and nested views    | [Add browser-owned routes](/docs/cookbook/routing/)                           |
+| The server pushes one-way updates                       | [Receive live server events](/docs/cookbook/advanced-sse/)                    |
+| The browser and server both send live messages          | [Exchange WebSocket messages](/docs/cookbook/advanced-websocket/)             |
+| Existing computation blocks rendering after measurement | [Move measured CPU work to a worker](/docs/cookbook/advanced-worker/)         |
+| The measured runtime contains unused features           | [Build a smaller production runtime](/docs/cookbook/optimized-runtime-build/) |
 
 Prefer the first applicable row. Do not introduce a client route or shared data
 service when one server response and one declarative interaction solve the
@@ -40,21 +40,21 @@ problem.
 ## Start here
 
 1. [Debug a running
-   application]({{< relref "/docs/cookbook/inspect-running-application" >}})
+   application](/docs/cookbook/inspect-running-application/)
 2. [Select an element with
-   ng-el]({{< relref "/docs/cookbook/select-elements" >}})
+   ng-el](/docs/cookbook/select-elements/)
 3. [Pass server data without another
-   request]({{< relref "/docs/cookbook/server-data" >}})
-4. [Update existing DOM from state]({{< relref "/docs/cookbook/update-dom" >}})
-5. [Replace DOM from state]({{< relref "/docs/cookbook/replace-dom" >}})
-6. [Swap server-rendered HTML]({{< relref "/docs/cookbook/swap-server-html" >}})
-7. [Run effects outside the DOM]({{< relref "/docs/cookbook/effects" >}})
-8. [Handle events]({{< relref "/docs/cookbook/event-handling" >}})
-9. [Build and submit forms]({{< relref "/docs/cookbook/forms" >}})
-10. [Read, write, and prefetch REST data]({{< relref "/docs/cookbook/rest" >}})
-11. [Authenticate requests]({{< relref "/docs/cookbook/authentication" >}})
-12. [Cache REST reads]({{< relref "/docs/cookbook/caching" >}})
-13. [Add browser-owned routes]({{< relref "/docs/cookbook/routing" >}})
+   request](/docs/cookbook/server-data/)
+4. [Update existing DOM from state](/docs/cookbook/update-dom/)
+5. [Replace DOM from state](/docs/cookbook/replace-dom/)
+6. [Swap server-rendered HTML](/docs/cookbook/swap-server-html/)
+7. [Run effects outside the DOM](/docs/cookbook/effects/)
+8. [Handle events](/docs/cookbook/event-handling/)
+9. [Build and submit forms](/docs/cookbook/forms/)
+10. [Read, write, and prefetch REST data](/docs/cookbook/rest/)
+11. [Authenticate requests](/docs/cookbook/authentication/)
+12. [Cache REST reads](/docs/cookbook/caching/)
+13. [Add browser-owned routes](/docs/cookbook/routing/)
 
 ## Change server data
 
@@ -105,41 +105,41 @@ and failure branches.
 
 | Problem                                    | Recipe                                                                                |
 | ------------------------------------------ | ------------------------------------------------------------------------------------- |
-| Edit one record without leaving the page   | [Edit a server record in place]({{< relref "/docs/cookbook/inline-edit" >}})          |
-| Delete one row without rebuilding its list | [Delete a row after server confirmation]({{< relref "/docs/cookbook/delete-row" >}})  |
-| Search without stale responses winning     | [Search while the user types]({{< relref "/docs/cookbook/active-search" >}})          |
-| Load choices from another field            | [Load one select from another]({{< relref "/docs/cookbook/dependent-selects" >}})     |
-| Show a reversible change immediately       | [Update immediately and roll back]({{< relref "/docs/cookbook/optimistic-update" >}}) |
-| Upload a file and allow cancellation       | [Cancel a file upload]({{< relref "/docs/cookbook/upload-cancel" >}})                 |
-| Choose status, content type, and body      | [Design an HTTP response]({{< relref "/docs/cookbook/http-response-contracts" >}})    |
+| Edit one record without leaving the page   | [Edit a server record in place](/docs/cookbook/inline-edit/)          |
+| Delete one row without rebuilding its list | [Delete a row after server confirmation](/docs/cookbook/delete-row/)  |
+| Search without stale responses winning     | [Search while the user types](/docs/cookbook/active-search/)          |
+| Load choices from another field            | [Load one select from another](/docs/cookbook/dependent-selects/)     |
+| Show a reversible change immediately       | [Update immediately and roll back](/docs/cookbook/optimistic-update/) |
+| Upload a file and allow cancellation       | [Cancel a file upload](/docs/cookbook/upload-cancel/)                 |
+| Choose status, content type, and body      | [Design an HTTP response](/docs/cookbook/http-response-contracts/)    |
 
 ## Load and navigate faster
 
 | Problem                                    | Recipe                                                                                                            |
 | ------------------------------------------ | ----------------------------------------------------------------------------------------------------------------- |
-| Data should be ready before click          | [Prefetch data before the user clicks]({{< relref "/docs/cookbook/rest#prefetch-data-before-the-user-clicks" >}}) |
-| More rows should load near the viewport    | [Load the next page near the viewport]({{< relref "/docs/cookbook/infinite-scroll" >}})                           |
-| Stable lookup lists repeat                 | [Cache reference data safely]({{< relref "/docs/cookbook/cached-reference-data" >}})                              |
-| A private request finds an expired session | [Return users to login]({{< relref "/docs/cookbook/session-expiration" >}})                                       |
-| A dialog needs current server content      | [Load a dialog from the server]({{< relref "/docs/cookbook/server-dialog" >}})                                    |
+| Data should be ready before click          | [Prefetch data before the user clicks](/docs/cookbook/rest/#prefetch-data-before-the-user-clicks) |
+| More rows should load near the viewport    | [Load the next page near the viewport](/docs/cookbook/infinite-scroll/)                           |
+| Stable lookup lists repeat                 | [Cache reference data safely](/docs/cookbook/cached-reference-data/)                              |
+| A private request finds an expired session | [Return users to login](/docs/cookbook/session-expiration/)                                       |
+| A dialog needs current server content      | [Load a dialog from the server](/docs/cookbook/server-dialog/)                                    |
 
 ## Add specialized browser behavior
 
 - [Make a server-driven interaction
-  accessible]({{< relref "/docs/cookbook/accessible-requests" >}})
+  accessible](/docs/cookbook/accessible-requests/)
 - [Load content near the
-  viewport]({{< relref "/docs/cookbook/advanced-viewport" >}})
-- [Receive live server events]({{< relref "/docs/cookbook/advanced-sse" >}})
+  viewport](/docs/cookbook/advanced-viewport/)
+- [Receive live server events](/docs/cookbook/advanced-sse/)
 - [Exchange live messages with
-  WebSocket]({{< relref "/docs/cookbook/advanced-websocket" >}})
+  WebSocket](/docs/cookbook/advanced-websocket/)
 - [Move measured CPU work to a
-  worker]({{< relref "/docs/cookbook/advanced-worker" >}})
+  worker](/docs/cookbook/advanced-worker/)
 - [Call an existing WebAssembly
-  module]({{< relref "/docs/cookbook/advanced-wasm" >}})
+  module](/docs/cookbook/advanced-wasm/)
 - [Build a smaller production
-  runtime]({{< relref "/docs/cookbook/optimized-runtime-build" >}})
+  runtime](/docs/cookbook/optimized-runtime-build/)
 - [Understand the similarity to
-  HTMX]({{< relref "/docs/cookbook/htmx-patterns" >}})
+  HTMX](/docs/cookbook/htmx-patterns/)
 
 ## Integrate another framework
 
@@ -168,11 +168,11 @@ them. Before shipping,
 
 | Problem                                    | Recipe                                                                              |
 | ------------------------------------------ | ----------------------------------------------------------------------------------- |
-| A server page needs one interactive widget | [Add behavior without making an SPA]({{< relref "/docs/cookbook/style-guide" >}})   |
-| A component changed state but DOM did not  | [Make a component view reactive]({{< relref "/docs/cookbook/reactive-state" >}})    |
-| Refreshed rows lose focus                  | [Keep repeated rows stable]({{< relref "/docs/cookbook/collections" >}})            |
-| Hidden UI keeps doing work                 | [Stop hidden UI work]({{< relref "/docs/cookbook/rendering" >}})                    |
-| An older request wins                      | [Ignore stale request results]({{< relref "/docs/cookbook/network-and-routing" >}}) |
-| A listener survives its UI                 | [Clean up browser resources]({{< relref "/docs/cookbook/lifecycle" >}})             |
-| An interaction feels slow                  | [Find the slow part]({{< relref "/docs/cookbook/measure-before-optimizing" >}})     |
-| Request states are incomplete              | [Render every request state]({{< relref "/docs/cookbook/best-practices" >}})        |
+| A server page needs one interactive widget | [Add behavior without making an SPA](/docs/cookbook/style-guide/)   |
+| A component changed state but DOM did not  | [Make a component view reactive](/docs/cookbook/reactive-state/)    |
+| Refreshed rows lose focus                  | [Keep repeated rows stable](/docs/cookbook/collections/)            |
+| Hidden UI keeps doing work                 | [Stop hidden UI work](/docs/cookbook/rendering/)                    |
+| An older request wins                      | [Ignore stale request results](/docs/cookbook/network-and-routing/) |
+| A listener survives its UI                 | [Clean up browser resources](/docs/cookbook/lifecycle/)             |
+| An interaction feels slow                  | [Find the slow part](/docs/cookbook/measure-before-optimizing/)     |
+| Request states are incomplete              | [Render every request state](/docs/cookbook/best-practices/)        |

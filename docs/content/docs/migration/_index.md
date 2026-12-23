@@ -6,7 +6,7 @@ description:
   runtime through explicit, testable steps.'
 ---
 
-Start with [Migrate from AngularJS]({{< relref "/docs/migration/from-angularjs" >}}).
+Start with [Migrate from AngularJS](/docs/migration/from-angularjs/).
 Use the current API documentation as the source of truth rather than carrying
 removed providers or aliases into new code.
 

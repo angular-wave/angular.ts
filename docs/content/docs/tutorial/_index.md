@@ -11,8 +11,7 @@ routing, server data, tests, and a production checklist.
 
 This application deliberately uses AngularTS's optional typed programmatic
 views because its model and rendering live in TypeScript. If your server renders
-the HTML, follow the [first application guide]({{< relref
-"/docs/get-started/first-application" >}}) instead and keep the HTML you already
+the HTML, follow the [first application guide](/docs/get-started/first-application/) instead and keep the HTML you already
 have.
 
 ## What you will build

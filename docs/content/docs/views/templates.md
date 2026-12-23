@@ -13,7 +13,7 @@ Render the task count as a small template component.
 
 ## Before you start
 
-Read [components]({{< relref "/docs/concepts/components" >}}).
+Read [components](/docs/concepts/components/).
 
 ```js
 angular.getModule('todoApp').component('todoSummary', {
@@ -41,5 +41,5 @@ and teams that want structure visible without reading JavaScript.
 ## Next step
 
 Learn [template
-expressions]({{< relref "/docs/concepts/templates-interpolation" >}}) or compare
-[typed views]({{< relref "/docs/views/typed" >}}).
+expressions](/docs/concepts/templates-interpolation/) or compare
+[typed views](/docs/views/typed/).

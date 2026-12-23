@@ -52,6 +52,8 @@ and
 
 #### Demo
 
-{{< showdemo src="examples/ng-window/ng-window.html" >}}
+[Source](/examples/ng-window/ng-window.html)
+
+[Live demo](/examples/ng-window/ng-window.html)
 
 ---

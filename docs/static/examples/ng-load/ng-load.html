@@ -1,8 +1,9 @@
-<section ng-app>
+<section ng-app ng-init="logo = '../../images/logo.svg'">
   <img
-    ng-load="res = 'Large image loaded'"
-    width="150px"
-    src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Centroamerica_prehispanica_siglo_XVI.svg/1920px-Centroamerica_prehispanica_siglo_XVI.svg.png"
+    ng-load="res = 'Image loaded'"
+    width="150"
+    alt="AngularTS"
+    ng-src="{{ logo }}"
   />
   {{ res }}
 </section>

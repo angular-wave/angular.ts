@@ -17,7 +17,7 @@
   }
 </style>
 <section ng-app>
-  <p ng-class="{strike: deleted, bold: important, 'has-error': error}">
+  <p ng-class="{strike: deleted, bold: important, 'has-error': invalid}">
     Map Syntax Example
   </p>
   <label>
@@ -29,7 +29,7 @@
   </label>
   <br />
   <label>
-    <input type="checkbox" ng-model="error" />error (apply "has-error" class)
+    <input type="checkbox" ng-model="invalid" />invalid (apply "has-error" class)
   </label>
   <hr />
   <p ng-class="style">Using String Syntax</p>

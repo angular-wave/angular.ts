@@ -1,7 +1,6 @@
 ---
 title: Documentation
 linkTitle: Docs
-menu: { main: { weight: 20 } }
 ---
 
 AngularTS is a browser framework for building interactive web pages and
@@ -10,25 +9,25 @@ framework knowledge.
 
 ## Start here
 
-1. [Introduction]({{< relref "/docs/get-started/introduction" >}}) explains the
+1. [Introduction](/docs/get-started/introduction/) explains the
    framework's HTML-first model and what it adds to AngularJS.
-2. [Install AngularTS]({{< relref "/docs/get-started/installation" >}}) adds the
+2. [Install AngularTS](/docs/get-started/installation/) adds the
    framework with one script tag or an npm package.
 3. [Build your first
-   application]({{< relref "/docs/get-started/first-application" >}}) creates a
+   application](/docs/get-started/first-application/) creates a
    task list one small step at a time.
 4. [Keep the application on the
-   server]({{< relref "/docs/guides/server-first" >}}) explains when to enhance
+   server](/docs/guides/server-first/) explains when to enhance
    HTML and when a module should own a browser model.
 
 If you already know the basics, use the [task
-guides]({{< relref "/docs/guides" >}}) to add a feature or the
-[reference]({{< relref "/docs/reference" >}}) to look up an API.
+guides](/docs/guides/) to add a feature or the
+[reference](/docs/reference/) to look up an API.
 
 If a complex browser-owned screen needs stronger model-to-view type checking,
-[compare the optional view styles]({{< relref "/docs/views/choose" >}}).
+[compare the optional view styles](/docs/views/choose/).
 
-Use the [cookbook]({{< relref "/docs/cookbook" >}}) when you have a concrete
+Use the [cookbook](/docs/cookbook/) when you have a concrete
 problem and need a tested implementation pattern.
 
 ## What AngularTS provides
@@ -41,7 +40,7 @@ problem and need a tested implementation pattern.
 - Language integrations for JVM, JavaScript-targeting, and native ecosystems.
 
 New terms are defined in the
-[glossary]({{< relref "/docs/concepts/glossary" >}}).
+[glossary](/docs/concepts/glossary/).
 
 ---
 
@@ -56,11 +55,11 @@ little bit of HTML. Below is a canonical example of a counter:
 
 #### Example
 
-{{< showhtml src="examples/counter/counter.html" >}}
+[Source](/examples/counter/counter.html)
 
 #### Result
 
-{{< showraw src="examples/counter/counter.html" >}}
+[Live demo](/examples/counter/counter.html)
 
 ---
 

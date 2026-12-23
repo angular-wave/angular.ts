@@ -218,7 +218,7 @@ with interpolation.
 The optional `canvasModule` adds `ng-canvas` for native Canvas 2D and WebGL
 renderers. It owns backing-store sizing, redraw scheduling, view retention, and
 teardown. Application adapters provide the drawing behavior. See
-[ng-canvas]({{< relref "/docs/directive/canvas" >}}) for installation and
+[ng-canvas](/docs/directive/canvas/) for installation and
 examples.
 
 ## Web Workers and WebAssembly

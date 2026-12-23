@@ -6,6 +6,6 @@ description:
   them.'
 ---
 
-Start with the [animation overview]({{< relref "/docs/animations/overview" >}}).
+Start with the [animation overview](/docs/animations/overview/).
 Use CSS animations for ordinary transitions and JavaScript animations only when
 the browser animation lifecycle must be controlled directly.

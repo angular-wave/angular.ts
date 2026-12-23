@@ -31,8 +31,8 @@ is pressed over an element.
 
 #### Demo
 
-{{< showhtml src="examples/ng-mousedown/ng-mousedown.html" >}}
+[Source](/examples/ng-mousedown/ng-mousedown.html)
 
-{{< showraw src="examples/ng-mousedown/ng-mousedown.html" >}}
+[Live demo](/examples/ng-mousedown/ng-mousedown.html)
 
 ---

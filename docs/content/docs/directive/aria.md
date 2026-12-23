@@ -49,14 +49,14 @@ value already exists.
 
 ### Executable examples
 
-{{< showhtml src="examples/aria/ng-click-non-native.html" >}}
+[Source](/examples/aria/ng-click-non-native.html)
 
-{{< showraw src="examples/aria/ng-click-non-native.html" >}}
+[Live demo](/examples/aria/ng-click-non-native.html)
 
-{{< showhtml src="examples/aria/form-validation.html" >}}
+[Source](/examples/aria/form-validation.html)
 
-{{< showraw src="examples/aria/form-validation.html" >}}
+[Live demo](/examples/aria/form-validation.html)
 
-{{< showhtml src="examples/aria/ng-messages-live.html" >}}
+[Source](/examples/aria/ng-messages-live.html)
 
-{{< showraw src="examples/aria/ng-messages-live.html" >}}
+[Live demo](/examples/aria/ng-messages-live.html)

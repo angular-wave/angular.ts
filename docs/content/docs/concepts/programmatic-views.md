@@ -198,7 +198,7 @@ HTML destinations such as `innerHTML` and `srcdoc` pass through the compiler's
 `htmlPolicy`. Configure that policy to sanitize or validate HTML strings; the
 default rejects nonempty strings. Native `TrustedHTML` is supported at HTML
 destinations. See [binding
-policies]({{< relref "/docs/service/binding-policies" >}}).
+policies](/docs/service/binding-policies/).
 
 ## Handle events
 

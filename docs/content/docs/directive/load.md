@@ -38,8 +38,8 @@ itself.
 
 #### Demo
 
-{{< showhtml src="examples/ng-load/ng-load.html" >}}
+[Source](/examples/ng-load/ng-load.html)
 
-{{< showraw src="examples/ng-load/ng-load.html" >}}
+[Live demo](/examples/ng-load/ng-load.html)
 
 ---

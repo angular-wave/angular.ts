@@ -46,8 +46,8 @@ is clicked.
 
 #### Demo
 
-{{< showhtml src="examples/ng-click/ng-click.html" >}}
+[Source](/examples/ng-click/ng-click.html)
 
-{{< showraw src="examples/ng-click/ng-click.html" >}}
+[Live demo](/examples/ng-click/ng-click.html)
 
 ---

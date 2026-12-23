@@ -34,7 +34,8 @@ cut.
 
 ### Demo
 
-{{< showhtml src="examples/ng-cut/ng-cut.html" >}}
-{{< showraw src="examples/ng-cut/ng-cut.html" >}}
+[Source](/examples/ng-cut/ng-cut.html)
+
+[Live demo](/examples/ng-cut/ng-cut.html)
 
 ---

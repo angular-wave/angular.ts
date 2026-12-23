@@ -67,7 +67,7 @@ The selected target:
 3. Leaves a new empty `Unreleased` section.
 4. Synchronizes npm, Maven, Scala.js, Dart, Gleam, HarmonyOS, integration docs,
    and tested consumer examples.
-5. Regenerates versioned website and distribution files.
+5. Regenerates the distribution and API documentation.
 6. Runs the complete local release gate.
 
 The update is transactional. Missing notes or stale integration metadata stop

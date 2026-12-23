@@ -67,8 +67,7 @@ Once the browser owns the model, it also owns model consistency and view
 compilation. Do not keep a complex client model on one side and loosely typed
 HTML template bindings on the other.
 
-For a client-owned screen, optional [typed programmatic views]({{< relref
-"/docs/views/typed" >}}) can keep model access, DOM properties, events, and
+For a client-owned screen, optional [typed programmatic views](/docs/views/typed/) can keep model access, DOM properties, events, and
 generated structure in the same checked TypeScript code. HTML templates remain
 available for client-owned screens and are the default for server-owned pages,
 server-rendered fragments, and small enhancements.

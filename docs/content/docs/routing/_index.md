@@ -7,5 +7,5 @@ description:
 ---
 
 Routing connects a browser URL to a screen in your application. Begin with the
-[routing overview]({{< relref "/docs/routing/overview" >}}), then learn states,
+[routing overview](/docs/routing/overview/), then learn states,
 URLs, transitions, and route maps in that order.

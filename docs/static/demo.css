@@ -1,0 +1,32 @@
+body {
+  margin: 16px;
+  color: #172842;
+  font:
+    16px/1.5 system-ui,
+    sans-serif;
+}
+button,
+input,
+select,
+textarea,
+[contenteditable] {
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid #b1c2d8;
+  border-radius: 0.4rem;
+  font: inherit;
+}
+button {
+  background: #175cad;
+  color: white;
+  border-color: transparent;
+  cursor: pointer;
+}
+button:hover {
+  background: #124989;
+}
+[ng-cloak],
+.ng-hide {
+  display: none !important;
+}

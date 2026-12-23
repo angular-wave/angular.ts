@@ -40,7 +40,7 @@ The HTTP backend uses `$http`'s Fetch options: `credentials` selects a Fetch
 credential mode, `timeout` is numeric, and `signal` accepts a native
 `AbortSignal`. Resource options are reused for every operation on the resource;
 use a fresh controller and resource after aborting a shared signal. The [$http
-guide]({{< relref "/docs/services/http" >}}) explains cancellation and
+guide](/docs/services/http/) explains cancellation and
 `transportStatus` on failures.
 
 ## Create a resource at runtime
@@ -241,5 +241,5 @@ includes a cache strategy toggle for `network-first`, `cache-first`, and
 
 ## Related
 
-- [$http service]({{< relref "/docs/services/http" >}})
-- [Routing]({{< relref "/docs/services/routing" >}})
+- [$http service](/docs/services/http/)
+- [Routing](/docs/services/routing/)

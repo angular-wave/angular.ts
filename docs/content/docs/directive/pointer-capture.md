@@ -43,8 +43,8 @@ application directive for drag behavior.
 
 ### Demo
 
-{{< showhtml src="examples/ng-pointer-capture/ng-pointer-capture.html" >}}
+[Source](/examples/ng-pointer-capture/ng-pointer-capture.html)
 
-{{< showraw src="examples/ng-pointer-capture/ng-pointer-capture.html" >}}
+[Live demo](/examples/ng-pointer-capture/ng-pointer-capture.html)
 
 ---

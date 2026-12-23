@@ -36,13 +36,13 @@ driver is checked first; if it returns a handler, the CSS driver is skipped for
 that element. If no JS handler matches, the CSS driver reads the element's
 computed styles to detect transitions or keyframe animations.
 
-#### [CSS driver]({{< relref "/docs/animations/css-animations" >}})
+#### [CSS driver](/docs/animations/css-animations/)
 
 Reads `transitionDuration`, `animationDuration`, and related computed style
 properties after applying preparation classes. Handles staggering, delays, and
 both CSS transitions and `@keyframes` animations with no JavaScript required.
 
-#### [JS driver]({{< relref "/docs/animations/js-animations" >}})
+#### [JS driver](/docs/animations/js-animations/)
 
 Invokes factory functions registered via `module.animation()`. Each factory
 returns an object with lifecycle hooks (`enter`, `leave`, `move`, `addClass`,

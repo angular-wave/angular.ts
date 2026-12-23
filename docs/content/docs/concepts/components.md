@@ -96,5 +96,5 @@ A component can render an HTML `template`, load a `templateUrl`, or provide a
 typed `view` function. These options share component registration, dependency
 injection, directives, child compilation, and cleanup.
 
-Read [choose a view style]({{< relref "/docs/views/choose" >}}) before selecting
+Read [choose a view style](/docs/views/choose/) before selecting
 one for a new component.

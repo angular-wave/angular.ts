@@ -14,7 +14,7 @@ observing the machine.
 Use ordinary services for IO, persistence, and shared domain logic. Use
 `$machine` when the important part is the allowed flow between states.
 
-Use [`$workflow`]({{< relref "/docs/service/workflow" >}}) when the flow also
+Use [`$workflow`](/docs/service/workflow/) when the flow also
 needs command boundaries, diagnostics, snapshots, restore, retry, or repeat.
 
 Machine naming, inference, and public-type placement follow the
@@ -416,7 +416,7 @@ session.send('join', { roomId: 'abc' }); // runs update when guard passes
 ```
 
 Guards and updates are synchronous. Put async work, retries, diagnostics, and
-command recovery in [`$workflow`]({{< relref "/docs/service/workflow" >}}), then
+command recovery in [`$workflow`](/docs/service/workflow/), then
 use a machine transition to project the resulting state/data into the UI.
 
 ## Example: Session Wizard

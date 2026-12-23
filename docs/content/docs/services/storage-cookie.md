@@ -197,5 +197,5 @@ class AuthService {
 
 ## Related
 
-- [$http service]({{< relref "/docs/services/http" >}})
-- [EventBus messaging]({{< relref "/docs/services/event-bus" >}})
+- [$http service](/docs/services/http/)
+- [EventBus messaging](/docs/services/event-bus/)

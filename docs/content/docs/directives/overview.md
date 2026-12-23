@@ -45,12 +45,12 @@ Keep these groups in mind when choosing where to look in the docs.
 
 | Group                                                          | Purpose                                                  | Examples                                                    |
 | -------------------------------------------------------------- | -------------------------------------------------------- | ----------------------------------------------------------- |
-| [Data binding]({{< relref "/docs/directives/data-binding" >}}) | Synchronize scope data with the view                     | `ng-bind`, `ng-model`, `ng-class`, `ng-style`               |
-| [Structural]({{< relref "/docs/directives/structural" >}})     | Add, remove, repeat, or switch DOM                       | `ng-if`, `ng-repeat`, `ng-show`, `ng-hide`, `ng-switch`     |
-| [Forms]({{< relref "/docs/directives/forms" >}})               | Track validity, dirty state, messages, and model options | `form`, `ng-model`, `ng-messages`, validators               |
-| [HTTP]({{< relref "/docs/directives/http" >}})                 | Trigger declarative network work from the DOM            | `ng-get`, `ng-post`, `ng-put`, `ng-delete`, `ng-sse`        |
-| [Animations]({{< relref "/docs/directives/animations" >}})     | Coordinate directive-driven animation hooks              | `animate`, `$animate`, CSS hooks                            |
-| [Advanced]({{< relref "/docs/directives/advanced" >}})         | Connect browser APIs and integrations                    | `ng-worker`, `ng-wasm`, `ng-viewport`, `ng-pointer-capture` |
+| [Data binding](/docs/directives/data-binding/) | Synchronize scope data with the view                     | `ng-bind`, `ng-model`, `ng-class`, `ng-style`               |
+| [Structural](/docs/directives/structural/)     | Add, remove, repeat, or switch DOM                       | `ng-if`, `ng-repeat`, `ng-show`, `ng-hide`, `ng-switch`     |
+| [Forms](/docs/directives/forms/)               | Track validity, dirty state, messages, and model options | `form`, `ng-model`, `ng-messages`, validators               |
+| [HTTP](/docs/directives/http/)                 | Trigger declarative network work from the DOM            | `ng-get`, `ng-post`, `ng-put`, `ng-delete`, `ng-sse`        |
+| [Animations](/docs/directives/animations/)     | Coordinate directive-driven animation hooks              | `animate`, `$animate`, CSS hooks                            |
+| [Advanced](/docs/directives/advanced/)         | Connect browser APIs and integrations                    | `ng-worker`, `ng-wasm`, `ng-viewport`, `ng-pointer-capture` |
 
 ## Create A Custom Directive
 
@@ -190,7 +190,7 @@ expressions keep their existing runtime evaluation.
 
 ## Next Steps
 
-- [Data binding]({{< relref "/docs/directives/data-binding" >}})
-- [Structural directives]({{< relref "/docs/directives/structural" >}})
-- [Form directives]({{< relref "/docs/directives/forms" >}})
-- [HTTP directives]({{< relref "/docs/directives/http" >}})
+- [Data binding](/docs/directives/data-binding/)
+- [Structural directives](/docs/directives/structural/)
+- [Form directives](/docs/directives/forms/)
+- [HTTP directives](/docs/directives/http/)

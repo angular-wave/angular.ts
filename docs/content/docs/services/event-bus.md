@@ -180,5 +180,5 @@ scope events for local component coordination.
 
 ## Related
 
-- [Real-time services]({{< relref "/docs/services/realtime" >}})
-- [$http service]({{< relref "/docs/services/http" >}})
+- [Real-time services](/docs/services/realtime/)
+- [$http service](/docs/services/http/)

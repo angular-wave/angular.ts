@@ -62,7 +62,7 @@ HTTP requests use the Fetch-based `$http` service and inherit its defaults and
 interceptors. The directive supplies an `AbortSignal` and aborts requests and
 stream consumption when its scope is destroyed. Use `$http` directly for
 per-request numeric timeouts, credential modes, or independent cancellation. See
-the [$http guide]({{< relref "/docs/services/http" >}}) for those options.
+the [$http guide](/docs/services/http/) for those options.
 
 ---
 
@@ -146,7 +146,7 @@ URL-encoded using `Content-Type: application/x-www-form-urlencoded`. Without
 For file uploads, send native `FormData` through `$http` and clear its default
 JSON content-type header. The declarative form directives convert entries to an
 object and do not build multipart bodies. See [Cancel a file
-upload]({{< relref "/docs/cookbook/upload-cancel" >}}). Fetch does not expose
+upload](/docs/cookbook/upload-cancel/). Fetch does not expose
 upload progress events.
 
 ---

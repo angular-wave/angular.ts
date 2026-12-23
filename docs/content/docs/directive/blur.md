@@ -31,8 +31,8 @@ loses focus.
 
 #### Demo
 
-{{< showhtml src="examples/ng-blur/ng-blur.html" >}}
+[Source](/examples/ng-blur/ng-blur.html)
 
-{{< showraw src="examples/ng-blur/ng-blur.html" >}}
+[Live demo](/examples/ng-blur/ng-blur.html)
 
 ---

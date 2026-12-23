@@ -170,5 +170,5 @@ class OrderController {
 
 ## Related
 
-- [Routing overview]({{< relref "/docs/routing/overview" >}})
-- [Transitions]({{< relref "/docs/routing/transitions" >}})
+- [Routing overview](/docs/routing/overview/)
+- [Transitions](/docs/routing/transitions/)

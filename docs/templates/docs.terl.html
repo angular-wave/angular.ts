@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>${title} · AngularTS</title>
+    <link rel="stylesheet" href="site.css" />
+    <link rel="stylesheet" href="highlight.css" />
+    <script type="module" src="assets/terl-docs/search.js"></script>
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./"><img src="images/logo.svg" alt="" width="25" height="26" /><span class="wordmark">Angular<span>TS</span></span></a>
+      <span class="version">v@package-version@</span>
+      <nav aria-label="Main">
+        <a href="docs/">Docs</a>
+        <a href="typedoc/index.html">API</a>
+        <a href="https://github.com/angular-wave/angular.ts">GitHub</a>
+      </nav>
+      <form role="search" data-terl-docs-search>
+        <input type="search" placeholder="Search docs" aria-label="Search docs" autocomplete="off" data-terl-docs-search-input />
+        <ul data-terl-docs-search-results aria-live="polite"></ul>
+      </form>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <button type="button" aria-controls="navigation" aria-expanded="false">Browse documentation</button>
+        <div id="navigation">${navigation}</div>
+      </aside>
+      <main>
+        ${breadcrumbs}
+        <article>
+          <h1>${title}</h1>
+          ${children}
+        </article>
+        ${pagination}
+      </main>
+      <aside class="outline">${toc}</aside>
+    </div>
+  </body>
+</html>

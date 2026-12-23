@@ -17,8 +17,8 @@ Use the same version as `@angular-wave/angular.ts`:
 
 ```text
 dependencies {
-    implementation("io.github.angular-wave:angular-native-core:{{< version >}}")
-    implementation("io.github.angular-wave:angular-native-navigation:{{< version >}}")
+    implementation("io.github.angular-wave:angular-native-core:@package-version@")
+    implementation("io.github.angular-wave:angular-native-navigation:@package-version@")
 }
 ```
 
@@ -27,7 +27,7 @@ Android Custom Tabs:
 
 ```text
 dependencies {
-    implementation("io.github.angular-wave:angular-native-browser:{{< version >}}")
+    implementation("io.github.angular-wave:angular-native-browser:@package-version@")
 }
 ```
 
@@ -39,7 +39,7 @@ Paging 3:
 
 ```text
 dependencies {
-    implementation("io.github.angular-wave:angular-native-paging:{{< version >}}")
+    implementation("io.github.angular-wave:angular-native-paging:@package-version@")
 }
 ```
 
@@ -47,9 +47,9 @@ Install optional platform SDKs only when a screen uses them:
 
 ```text
 dependencies {
-    implementation("io.github.angular-wave:angular-native-credentials:{{< version >}}")
-    implementation("io.github.angular-wave:angular-native-maps:{{< version >}}")
-    implementation("io.github.angular-wave:angular-native-media:{{< version >}}")
+    implementation("io.github.angular-wave:angular-native-credentials:@package-version@")
+    implementation("io.github.angular-wave:angular-native-maps:@package-version@")
+    implementation("io.github.angular-wave:angular-native-media:@package-version@")
 }
 ```
 
@@ -288,8 +288,8 @@ plugins {
 }
 
 dependencies {
-    implementation("io.github.angular-wave:angular-native-navigation:{{< version >}}")
-    kapt("io.github.angular-wave:angular-native-elements-compiler:{{< version >}}")
+    implementation("io.github.angular-wave:angular-native-navigation:@package-version@")
+    kapt("io.github.angular-wave:angular-native-elements-compiler:@package-version@")
 }
 ```
 

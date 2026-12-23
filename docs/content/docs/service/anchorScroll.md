@@ -48,15 +48,11 @@ This is useful when the application has sticky headers.
 
 #### Example
 
-{{< showhtml src="examples/anchorscroll/anchor-scroll2.html" >}}
+[Source](/examples/anchorscroll/anchor-scroll2.html)
 
-{{< showjs src="examples/anchorscroll/anchor-scroll2.js" >}}
+[Source](/examples/anchorscroll/anchor-scroll2.js)
 
-{{< showraw src="examples/anchorscroll/anchor-scroll2.html" >}}
-
-<script>
-{{< showraw src="examples/anchorscroll/anchor-scroll2.js" >}}
-</script>
+[Live demo](/examples/anchorscroll/anchor-scroll2.html)
 
 ---
 

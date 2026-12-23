@@ -31,8 +31,8 @@ leaves any part of the element or its children.
 
 #### Demo
 
-{{< showhtml src="examples/ng-mouseout/ng-mouseout.html" >}}
+[Source](/examples/ng-mouseout/ng-mouseout.html)
 
-{{< showraw src="examples/ng-mouseout/ng-mouseout.html" >}}
+[Live demo](/examples/ng-mouseout/ng-mouseout.html)
 
 ---

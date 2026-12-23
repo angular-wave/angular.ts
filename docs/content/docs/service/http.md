@@ -154,7 +154,7 @@ response transforms. Explicit transforms still run.
 
 Request and response transform options accept a function or an array. A
 request-level transform replaces the default pipeline. See the [HTTP workflow
-guide]({{< relref "/docs/services/http" >}}) for examples.
+guide](/docs/services/http/) for examples.
 
 ## Defaults
 
@@ -251,7 +251,7 @@ setting does not enable CORS or change `credentials`.
 
 ## Related
 
-- [HTTP workflow and migration guide]({{< relref "/docs/services/http" >}})
-- [HTTP directive guide]({{< relref "/docs/directives/http" >}})
-- [REST service guide]({{< relref "/docs/services/rest" >}})
-- [`$rest` service]({{< relref "/docs/service/rest" >}})
+- [HTTP workflow and migration guide](/docs/services/http/)
+- [HTTP directive guide](/docs/directives/http/)
+- [REST service guide](/docs/services/rest/)
+- [`$rest` service](/docs/service/rest/)

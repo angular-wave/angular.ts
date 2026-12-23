@@ -13,8 +13,8 @@ default. View style follows that decision.
 
 ## Before you start
 
-Read the short [template]({{< relref "/docs/views/templates" >}}) and
-[typed-view]({{< relref "/docs/views/typed" >}}) examples.
+Read the short [template](/docs/views/templates/) and
+[typed-view](/docs/views/typed/) examples.
 
 | Prefer HTML templates when                      | Prefer typed programmatic views when               |
 | ----------------------------------------------- | -------------------------------------------------- |
@@ -44,5 +44,5 @@ preferred view style. Do not convert one merely to make it match the other.
 ## Next step
 
 Read [Keep the application on the
-server]({{< relref "/docs/guides/server-first" >}}), then follow the selected
+server](/docs/guides/server-first/), then follow the selected
 authoring guide.

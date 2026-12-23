@@ -68,7 +68,6 @@ CSS styles are available in npm distribution:
 
 ### Demo
 
-<style>@charset "UTF-8";.ng-cloak,.ng-hide:not(.ng-hide-animate),[data-ng-cloak],[ng-cloak]{display:none!important}.ng-animate-shim{visibility:hidden}.ng-anchor{position:absolute}</style>
-<section ng-app ng-cloak> These tags are invisible {{ hello }} </section>
+[Live demo](/examples/ng-cloak/ng-cloak.html)
 
 ---

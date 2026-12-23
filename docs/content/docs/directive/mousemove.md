@@ -31,8 +31,8 @@ mouse is moved over an element.
 
 #### Demo
 
-{{< showhtml src="examples/ng-mousemove/ng-mousemove.html" >}}
+[Source](/examples/ng-mousemove/ng-mousemove.html)
 
-{{< showraw src="examples/ng-mousemove/ng-mousemove.html" >}}
+[Live demo](/examples/ng-mousemove/ng-mousemove.html)
 
 ---

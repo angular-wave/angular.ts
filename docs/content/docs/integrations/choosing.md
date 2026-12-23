@@ -30,6 +30,6 @@ once and keep its version equal to the language binding version.
 ## Start from a complete project
 
 Open the guide for your language, install its required compiler, and begin with
-the linked [todo project]({{< relref "/docs/integrations/examples" >}}). The
+the linked [todo project](/docs/integrations/examples/). The
 example shows the dependency, entry point, page, build output, and AngularTS
 startup together.

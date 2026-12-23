@@ -173,10 +173,10 @@ It returns the `$injector` instance for the bootstrapped application.
 
 ## Next steps
 
-#### [Quickstart]({{< relref "/docs/get-started/quickstart" >}})
+#### [Quickstart](/docs/get-started/quickstart/)
 
 Build a working app with a counter and todo list.
 
-#### [Modules]({{< relref "/docs/concepts/modules" >}})
+#### [Modules](/docs/concepts/modules/)
 
 Learn how the AngularTS module system organizes your application.

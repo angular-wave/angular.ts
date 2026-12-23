@@ -76,7 +76,8 @@ For simple DOM element references, `ng-el` is the clearer API.
 
 ### Demo
 
-{{< showhtml src="examples/ng-el/ng-el.html" >}}
-{{< showraw src="examples/ng-el/ng-el.html" >}}
+[Source](/examples/ng-el/ng-el.html)
+
+[Live demo](/examples/ng-el/ng-el.html)
 
 ---

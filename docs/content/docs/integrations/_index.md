@@ -10,8 +10,7 @@ AngularTS modules, injection, components, directives, and scopes are available
 from several languages. Choose the language that already builds the part of your
 application that runs on the page.
 
-Begin with the [integration model]({{< relref
-"/docs/integrations/choosing" >}}), then open the setup guide for your language.
+Begin with the [integration model](/docs/integrations/choosing/), then open the setup guide for your language.
 
 Java, ClojureScript, and Scala.js are available from Maven Central. Dart is on
 pub.dev, Gleam is on Hex, and Closure externs ship in the npm package. Kotlin
@@ -20,25 +19,25 @@ examples.
 
 ## Native platforms
 
-- [Android]({{< relref "/docs/integrations/android" >}})
-- [HarmonyOS]({{< relref "/docs/integrations/harmonyos" >}})
+- [Android](/docs/integrations/android/)
+- [HarmonyOS](/docs/integrations/harmonyos/)
 
 ## JavaScript and JVM languages
 
-- [ClojureScript]({{< relref "/docs/integrations/clojurescript" >}})
-- [Closure Compiler]({{< relref "/docs/integrations/closure" >}})
-- [Dart]({{< relref "/docs/integrations/dart" >}})
-- [Gleam]({{< relref "/docs/integrations/gleam" >}})
-- [Java and J2CL]({{< relref "/docs/integrations/java-j2cl" >}})
-- [Kotlin/JS]({{< relref "/docs/integrations/kotlin" >}})
-- [Scala.js]({{< relref "/docs/integrations/scala" >}})
+- [ClojureScript](/docs/integrations/clojurescript/)
+- [Closure Compiler](/docs/integrations/closure/)
+- [Dart](/docs/integrations/dart/)
+- [Gleam](/docs/integrations/gleam/)
+- [Java and J2CL](/docs/integrations/java-j2cl/)
+- [Kotlin/JS](/docs/integrations/kotlin/)
+- [Scala.js](/docs/integrations/scala/)
 
 ## WebAssembly languages
 
-- [AssemblyScript]({{< relref "/docs/integrations/wasm-assemblyscript" >}})
-- [C]({{< relref "/docs/integrations/wasm-c" >}})
-- [C++]({{< relref "/docs/integrations/wasm-cpp" >}})
-- [C# and .NET]({{< relref "/docs/integrations/wasm-csharp" >}})
-- [Go]({{< relref "/docs/integrations/wasm-go" >}})
-- [Rust]({{< relref "/docs/integrations/wasm-rust" >}})
-- [Zig]({{< relref "/docs/integrations/wasm-zig" >}})
+- [AssemblyScript](/docs/integrations/wasm-assemblyscript/)
+- [C](/docs/integrations/wasm-c/)
+- [C++](/docs/integrations/wasm-cpp/)
+- [C# and .NET](/docs/integrations/wasm-csharp/)
+- [Go](/docs/integrations/wasm-go/)
+- [Rust](/docs/integrations/wasm-rust/)
+- [Zig](/docs/integrations/wasm-zig/)

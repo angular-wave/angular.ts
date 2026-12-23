@@ -31,8 +31,8 @@ is focused.
 
 #### Demo
 
-{{< showhtml src="examples/ng-focus/ng-focus.html" >}}
+[Source](/examples/ng-focus/ng-focus.html)
 
-{{< showraw src="examples/ng-focus/ng-focus.html" >}}
+[Live demo](/examples/ng-focus/ng-focus.html)
 
 ---

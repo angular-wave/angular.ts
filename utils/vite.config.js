@@ -70,6 +70,10 @@ const jasmineCoreAssets = {
   },
 };
 export default defineConfig({
+  optimizeDeps: {
+    // The standalone docs site resolves modules against its own base URL.
+    entries: ["**/*.html", "!docs/**", "!**/__tests__/**", "!**/coverage/**"],
+  },
   define: {
     __PW_API_URL__: JSON.stringify(apiUrl),
   },

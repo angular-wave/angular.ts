@@ -36,8 +36,8 @@ under its corresponding name.
 
 ### Demo
 
-{{< showhtml src="examples/ng-inject/ng-inject.html" >}}
+[Source](/examples/ng-inject/ng-inject.html)
 
-{{< showraw src="examples/ng-inject/ng-inject.html" >}}
+[Live demo](/examples/ng-inject/ng-inject.html)
 
 ---

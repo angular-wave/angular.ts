@@ -90,7 +90,8 @@ Reference pages should answer these questions in order:
 
 Run `make docs-requirement`. It checks examples against the package exports and
 runtime, TypeDoc links, snippet size, snippet test coverage, learning-page
-structure, generated API docs, and the Hugo build.
+structure, and generated API docs. Run `make docs-check` to build the Terlan site
+and check the published links.
 
 ## Make examples immediately useful
 

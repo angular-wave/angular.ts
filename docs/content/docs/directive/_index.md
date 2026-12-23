@@ -8,5 +8,5 @@ description:
 
 A directive is an HTML attribute or element that adds framework behavior. If you
 do not yet know which directive you need, begin with the [directive
-guides]({{< relref "/docs/directives" >}}). This section is an alphabetical
+guides](/docs/directives/). This section is an alphabetical
 lookup reference.

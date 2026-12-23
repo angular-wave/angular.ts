@@ -20,9 +20,9 @@ the same subtree twice.
 
 | What crosses the boundary                     | Use                                                                  |
 | --------------------------------------------- | -------------------------------------------------------------------- |
-| A transient message that something happened   | [The event bus]({{< relref "/docs/cookbook/framework-event-bus" >}}) |
-| State reflected by a custom element attribute | [`ng-observe`]({{< relref "/docs/cookbook/framework-observe" >}})    |
-| Current domain state needed by both sides     | [A shared model]({{< relref "/docs/cookbook/framework-model" >}})    |
+| A transient message that something happened   | [The event bus](/docs/cookbook/framework-event-bus/) |
+| State reflected by a custom element attribute | [`ng-observe`](/docs/cookbook/framework-observe/)    |
+| Current domain state needed by both sides     | [A shared model](/docs/cookbook/framework-model/)    |
 
 Use browser custom events directly when one element and its immediate owner are
 the only participants. Use the event bus when producers and consumers should not

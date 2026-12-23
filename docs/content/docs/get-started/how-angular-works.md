@@ -14,7 +14,7 @@ You will trace the first application from page load to a reactive DOM update.
 ## Before you start
 
 Complete the [first
-application]({{< relref "/docs/get-started/first-application" >}}).
+application](/docs/get-started/first-application/).
 
 ## Startup in six steps
 
@@ -48,4 +48,4 @@ global variables.
 
 ## Next step
 
-Choose a [learning path]({{< relref "/docs/get-started/learning-paths" >}}).
+Choose a [learning path](/docs/get-started/learning-paths/).

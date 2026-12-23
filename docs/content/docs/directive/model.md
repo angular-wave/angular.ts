@@ -93,5 +93,5 @@ Callbacks that accept only the first two arguments still work. A resolved
 promise passes validation; a rejected promise fails it. Obsolete runs cannot
 change validity, including when their callbacks ignore cancellation.
 
-See the [forms guide]({{< relref "/docs/guides/forms" >}}) for typed parser,
+See the [forms guide](/docs/guides/forms/) for typed parser,
 formatter, and cancellable validation examples.

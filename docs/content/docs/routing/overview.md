@@ -242,20 +242,20 @@ current-link state directly.
 
 ## Explore further
 
-#### [States]({{< relref "/docs/routing/states" >}})
+#### [States](/docs/routing/states/)
 
 Define state hierarchies, configure resolves, and navigate with `$state.go()`.
 
-#### [Transitions]({{< relref "/docs/routing/transitions" >}})
+#### [Transitions](/docs/routing/transitions/)
 
 Intercept the transition lifecycle with hooks for auth guards, analytics, and
 more.
 
-#### [URL matching]({{< relref "/docs/routing/url-matching" >}})
+#### [URL matching](/docs/routing/url-matching/)
 
 Configure parameterized URLs, typed parameters, hash mode, and base href.
 
-#### [Resolve]({{< relref "/docs/routing/states#resolves" >}})
+#### [Resolve](/docs/routing/states/#resolve-data)
 
 Fetch data asynchronously before a state is entered, with eager and lazy
 policies.

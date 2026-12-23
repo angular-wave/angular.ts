@@ -21,8 +21,8 @@ instance.
 - **Element:** ANY
 - **Example:**
 
-  {{< showhtml src="examples/ng-non-bindable/ng-non-bindable.html" >}}
+  [Source](/examples/ng-non-bindable/ng-non-bindable.html)
 
   ***
 
-  {{< showraw src="examples/ng-non-bindable/ng-non-bindable.html" >}}
+  [Live demo](/examples/ng-non-bindable/ng-non-bindable.html)

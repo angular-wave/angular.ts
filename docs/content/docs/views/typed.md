@@ -15,7 +15,7 @@ TypeScript.
 ## Before you start
 
 Install the npm package, enable TypeScript, and read
-[components]({{< relref "/docs/concepts/components" >}}).
+[components](/docs/concepts/components/).
 
 ```ts
 import { angular, button, form, input } from '@angular-wave/angular.ts';
@@ -58,4 +58,4 @@ construction, native DOM properties, or direct browser API integration matter.
 ## Next step
 
 Learn [collections and
-cleanup]({{< relref "/docs/views/collections-and-cleanup" >}}).
+cleanup](/docs/views/collections-and-cleanup/).

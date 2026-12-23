@@ -23,18 +23,14 @@ By default, it rethrows exceptions that occur during AngularTS-managed
 execution. This fail-fast behavior ensures errors are visible immediately in
 development and in unit tests.
 
-<div class="alert alert-danger" role="alert">
-
-**IMPORTANT**: In AngularJS, `$exceptionHandler` only caught errors in
-expressions and logged them to the console, using a type signature of
-`$exceptionHandler(exception, [cause])`.
-
-AngularTS treats `$exceptionHandler` as a single error sink and fails eagerly.
-It preserves the thrown value unchanged. Applications should throw
-[Error](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error)
-objects with a `cause` when reporting requires structured context.
-
-</div>
+> **IMPORTANT**: In AngularJS, `$exceptionHandler` only caught errors in
+> expressions and logged them to the console, using a type signature of
+> `$exceptionHandler(exception, [cause])`.
+>
+> AngularTS treats `$exceptionHandler` as a single error sink and fails eagerly.
+> It preserves the thrown value unchanged. Applications should throw
+> [Error](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error)
+> objects with a `cause` when reporting requires structured context.
 
 For type description, see
 [ng.ExceptionHandler](../../../typedoc/types/ExceptionHandler.html).

@@ -31,8 +31,8 @@ mouse is released over an element.
 
 #### Demo
 
-{{< showhtml src="examples/ng-mouseup/ng-mouseup.html" >}}
+[Source](/examples/ng-mouseup/ng-mouseup.html)
 
-{{< showraw src="examples/ng-mouseup/ng-mouseup.html" >}}
+[Live demo](/examples/ng-mouseup/ng-mouseup.html)
 
 ---

@@ -34,8 +34,8 @@ element is double clicked.
 
 #### Demo
 
-{{< showhtml src="examples/ng-dblclick/ng-dblclick.html" >}}
+[Source](/examples/ng-dblclick/ng-dblclick.html)
 
-{{< showraw src="examples/ng-dblclick/ng-dblclick.html" >}}
+[Live demo](/examples/ng-dblclick/ng-dblclick.html)
 
 ---

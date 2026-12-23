@@ -22,8 +22,8 @@ directly accessible in the template scope.
 
 #### Demo
 
-{{< showhtml src="examples/window/window.html" >}}
+[Source](/examples/window/window.html)
 
-{{< showraw src="examples/window/window.html" >}}
+[Live demo](/examples/window/window.html)
 
 ---

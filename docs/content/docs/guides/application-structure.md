@@ -8,7 +8,7 @@ description:
 
 ## Start with server rendering
 
-Follow the [server-first guideline]({{< relref "/docs/guides/server-first" >}}).
+Follow the [server-first guideline](/docs/guides/server-first/).
 Keep domain models, validation, authorization, navigation, and HTML rendering
 together on the server. Render the useful document and initial state before
 AngularTS starts.

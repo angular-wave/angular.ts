@@ -30,8 +30,8 @@ is destroyed.
 
 ### Demo
 
-{{< showhtml src="examples/ng-channel/ng-channel.html" >}}
+[Source](/examples/ng-channel/ng-channel.html)
 
-{{< showraw src="examples/ng-channel/ng-channel.html" >}}
+[Live demo](/examples/ng-channel/ng-channel.html)
 
 ---

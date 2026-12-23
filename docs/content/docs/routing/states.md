@@ -419,7 +419,7 @@ Executable examples:
 
 ## Related
 
-- [Routing overview]({{< relref "/docs/routing/overview" >}})
-- [Route maps]({{< relref "/docs/routing/route-maps" >}})
-- [Transitions]({{< relref "/docs/routing/transitions" >}})
-- [URL matching]({{< relref "/docs/routing/url-matching" >}})
+- [Routing overview](/docs/routing/overview/)
+- [Route maps](/docs/routing/route-maps/)
+- [Transitions](/docs/routing/transitions/)
+- [URL matching](/docs/routing/url-matching/)

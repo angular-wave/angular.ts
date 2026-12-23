@@ -1,0 +1,9 @@
+module angular_docs.Site.
+import std.template.Template.
+template DocsLayout from "../../templates/docs.terl.html" {
+    title: String,
+    navigation: Template.Html,
+    breadcrumbs: Template.Html,
+    pagination: Template.Html,
+    toc: Template.Html,
+}.

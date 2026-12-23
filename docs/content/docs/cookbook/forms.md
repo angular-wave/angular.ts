@@ -113,7 +113,7 @@ either as a CSS hook for progress feedback.
 Use `on-success` and `on-error` when the server returns JSON. If the server
 returns HTML, `data-target` and `swap` can replace or append server-rendered
 content. See [Swap server-rendered HTML into the
-page]({{< relref "/docs/cookbook/swap-server-html" >}}).
+page](/docs/cookbook/swap-server-html/).
 
 ### Route after a successful form
 
@@ -215,7 +215,7 @@ multipart content type and boundary.
 
 The fetch transport supports cancellation through a native `AbortSignal`, but it
 does not currently expose upload progress. Use [Cancel a file upload and handle
-server rejection]({{< relref "/docs/cookbook/upload-cancel" >}}) for the
+server rejection](/docs/cookbook/upload-cancel/) for the
 complete controller, cancellation, abort, retry, and server-validation pattern.
 
 ## Failure path

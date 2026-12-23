@@ -80,8 +80,8 @@ to the element:
 
 ### Demo
 
-{{< showhtml src="examples/ng-class/ng-class.html" >}}
+[Source](/examples/ng-class/ng-class.html)
 
-{{< showraw src="examples/ng-class/ng-class.html" >}}
+[Live demo](/examples/ng-class/ng-class.html)
 
 ---

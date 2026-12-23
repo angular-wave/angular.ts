@@ -31,8 +31,8 @@ element a mouse leaves entire element.
 
 #### Demo
 
-{{< showhtml src="examples/ng-mouseleave/ng-mouseleave.html" >}}
+[Source](/examples/ng-mouseleave/ng-mouseleave.html)
 
-{{< showraw src="examples/ng-mouseleave/ng-mouseleave.html" >}}
+[Live demo](/examples/ng-mouseleave/ng-mouseleave.html)
 
 ---

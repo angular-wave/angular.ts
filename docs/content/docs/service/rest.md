@@ -79,7 +79,7 @@ uses `signal`, aborting it cancels its in-flight HTTP requests and prevents
 later requests from starting with that same signal. Create a new controller and
 resource for a new cancellation lifetime. HTTP backend failures preserve
 `$http`'s `status` and `transportStatus`; see the [$http
-guide]({{< relref "/docs/services/http" >}}).
+guide](/docs/services/http/).
 
 Pass `backend` when a resource should use a custom backend. The backend receives
 a normalized [`RestRequest`](../../../typedoc/interfaces/RestRequest.html) with
@@ -160,5 +160,5 @@ operations, and a cache strategy toggle for `network-first`, `cache-first`, and
 
 ## Related
 
-- [`$http` service]({{< relref "/docs/service/http" >}})
-- [REST service guide]({{< relref "/docs/services/rest" >}})
+- [`$http` service](/docs/service/http/)
+- [REST service guide](/docs/services/rest/)

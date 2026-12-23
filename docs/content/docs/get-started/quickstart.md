@@ -225,18 +225,18 @@ angular.createModule('todoApp', []).controller('TodoController', [
 
 ## Next steps
 
-#### [Core concepts]({{< relref "/docs/concepts/modules" >}})
+#### [Core concepts](/docs/concepts/modules/)
 
 Understand how modules, dependency injection, and scopes work together.
 
-#### [Directives reference]({{< relref "/docs/directives/overview" >}})
+#### [Directives reference](/docs/directives/overview/)
 
 Browse all 50+ built-in directives with examples.
 
-#### [Routing]({{< relref "/docs/routing/overview" >}})
+#### [Routing](/docs/routing/overview/)
 
 Add state-based routing with nested views and URL matching.
 
-#### [Services]({{< relref "/docs/services/http" >}})
+#### [Services](/docs/services/http/)
 
 Use built-in services for HTTP, WebSockets, REST, and more.

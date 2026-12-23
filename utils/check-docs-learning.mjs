@@ -47,7 +47,6 @@ const tutorialPages = new Set([
 ]);
 const failures = [];
 let learningPageCount = 0;
-let checkedLinkCount = 0;
 const sectionNavigation = [
   ["get-started", "Get started", 10],
   ["tutorial", "Tutorial", 20],
@@ -88,9 +87,12 @@ for (const [section, expectedTitle, expectedWeight] of sectionNavigation) {
   }
 }
 
-const hugoConfig = readFileSync(join("docs", "hugo.yaml"), "utf8");
-if (!hugoConfig.includes("name: 'API'")) {
-  failures.push("docs/hugo.yaml: main API menu must be named 'API'");
+const layout = readFileSync(
+  join("docs", "templates", "docs.terl.html"),
+  "utf8",
+);
+if (!layout.includes('<a href="typedoc/index.html">API</a>')) {
+  failures.push("The docs menu must include the API link");
 }
 
 const alphabeticalMenuSections = new Set(["directive", "service", "values"]);
@@ -166,13 +168,6 @@ for (const root of learningRoots) {
       if (!/^## Next step$/mu.test(text))
         failures.push(`${page}: tutorial must end with a next step`);
     }
-
-    for (const match of text.matchAll(/\{\{< relref "([^"]+)" >\}\}/gu)) {
-      checkedLinkCount++;
-      const target = match[1].replace(/^\//u, "").replace(/#.*$/u, "");
-      if (!pageExists(target))
-        failures.push(`${page}: relref target '${match[1]}' does not exist`);
-    }
   }
 }
 
@@ -207,7 +202,7 @@ if (failures.length) {
 }
 
 console.log(
-  `${learningPageCount} learning pages and ${checkedLinkCount} internal links satisfy the beginner documentation contract.`,
+  `${learningPageCount} learning pages satisfy the beginner documentation contract.`,
 );
 console.log(
   `${sectionNavigation.length} documentation sections follow the canonical menu order.`,
@@ -219,11 +214,6 @@ console.log(
 function frontMatterValue(frontMatter, key) {
   const value = frontMatter.match(new RegExp(`^${key}:\\s*(.+)$`, "mu"))?.[1];
   return value?.trim().replace(/^(['"])(.*)\1$/u, "$2");
-}
-
-function pageExists(target) {
-  const base = join(contentRoot, target);
-  return existsSync(`${base}.md`) || existsSync(join(base, "_index.md"));
 }
 
 function walkFiles(root) {

@@ -224,24 +224,24 @@ snapshot's keys.
 
 ## Executable Sample
 
-{{< showdemo src="examples/model/user-model.html" >}}
+[Live demo](/examples/model/user-model.html)
 
 HTML:
 
-{{< showhtml src="examples/model/user-model.html" >}}
+[Source](/examples/model/user-model.html)
 
 JavaScript:
 
-{{< showjs src="examples/model/user-model.js" >}}
+[Source](/examples/model/user-model.js)
 
 ## Sync Sample
 
-{{< showdemo src="examples/model/settings-sync.html" >}}
+[Live demo](/examples/model/settings-sync.html)
 
 HTML:
 
-{{< showhtml src="examples/model/settings-sync.html" >}}
+[Source](/examples/model/settings-sync.html)
 
 JavaScript:
 
-{{< showjs src="examples/model/settings-sync.js" >}}
+[Source](/examples/model/settings-sync.js)

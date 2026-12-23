@@ -88,4 +88,4 @@ the same view style.
 Do not fetch the initial page through AngularTS only to reproduce HTML the
 server can already send. Use a client-owned route only when the interaction
 truly needs long-lived browser state. See [Keep the application on the
-server]({{< relref "/docs/guides/server-first" >}}).
+server](/docs/guides/server-first/).

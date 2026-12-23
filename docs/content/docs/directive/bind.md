@@ -65,8 +65,8 @@ dynamic. In other frameworks, this technieque is known as
 
 ### Demo
 
-{{< showhtml src="examples/ng-bind/ng-bind.html" >}}
+[Source](/examples/ng-bind/ng-bind.html)
 
-{{< showraw src="examples/ng-bind/ng-bind.html" >}}
+[Live demo](/examples/ng-bind/ng-bind.html)
 
 ---

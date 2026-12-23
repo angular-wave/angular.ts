@@ -76,8 +76,8 @@ uses continuous frames, a reactive session machine, and an injectable game
 service. `concepts/canvas/` provides a second redraw-on-change example with
 position and color controls.
 
-{{< showdemo src="examples/canvas/chart.html" >}}
+[Live demo](/examples/canvas/chart.html)
 
-{{< showhtml src="examples/canvas/chart.html" >}}
+[Source](/examples/canvas/chart.html)
 
-{{< showjs src="examples/canvas/chart.js" >}}
+[Source](/examples/canvas/chart.js)

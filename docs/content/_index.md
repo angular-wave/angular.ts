@@ -1,10 +1,13 @@
 ---
 title: AngularTS
+description: Build reactive web applications with HTML, JavaScript, and TypeScript.
 ---
 
-{{< blocks/cover color="white" height="full" >}}
+A modern, reactive, type-safe evolution of AngularJS.
 
-{{< hero-home >}}
+[Get started](/docs/get-started/introduction/)
+[Read the docs](/docs/)
 
-
-{{< /blocks/cover >}}
+```bash
+npm i @angular-wave/angular.ts
+```

@@ -1,0 +1,6 @@
+[package]
+name = "angular-docs"
+version = "0.0.1"
+[build]
+source_roots = ["src"]
+artifact = "terlan-vm"

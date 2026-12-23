@@ -31,8 +31,8 @@ is placed over an element.
 
 #### Demo
 
-{{< showhtml src="examples/ng-mouseover/ng-mouseover.html" >}}
+[Source](/examples/ng-mouseover/ng-mouseover.html)
 
-{{< showraw src="examples/ng-mouseover/ng-mouseover.html" >}}
+[Live demo](/examples/ng-mouseover/ng-mouseover.html)
 
 ---

@@ -14,7 +14,7 @@ and shows the remaining count. The whole application fits in one HTML file.
 
 ## Before you start
 
-Complete [installation]({{< relref "/docs/get-started/installation" >}}) or use
+Complete [installation](/docs/get-started/installation/) or use
 the CDN script shown below. Create `index.html`.
 
 ## Create the application
@@ -81,5 +81,5 @@ browser console and resolve any reported error before continuing.
 
 ## Next step
 
-Read [how AngularTS works]({{< relref "/docs/get-started/how-angular-works" >}})
+Read [how AngularTS works](/docs/get-started/how-angular-works/)
 to connect the code to the framework lifecycle.
