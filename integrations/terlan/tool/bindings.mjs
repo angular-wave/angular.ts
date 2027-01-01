@@ -1,3 +1,4 @@
+import { nameBindingKeys } from "./literal-keys.mjs";
 import { createHash } from "node:crypto";
 import {
   existsSync,
@@ -113,6 +114,7 @@ export function generateBindings({
       runtimeRoot,
       timeout,
     );
+    nameBindingKeys(output);
     return manifest;
   } finally {
     rmSync(staging, { recursive: true, force: true });

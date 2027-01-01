@@ -8,9 +8,14 @@ import terlan.angular.ng.NgModule.{router as register_route}.
 import terlan.angular.ng.{NgModule, RouterModule, StateService}.
 import terlan.angular.routing.RoutesOfDefault.{RoutesOfDefault}.
 
+const BindingKey_terlanOwnRoute = "terlanOwnRoute".
+const BindingKey__2f_own_2f__7b_id_3a_int_7d_ = "/own/{id:int}".
+const BindingKey_true = "true".
+
+
 type Declaration = {
-    name: Literal[Atom["terlanOwnRoute"]],
-    url: Literal[Atom["/own/{id:int}"]],
+    name: Literal[BindingKey_terlanOwnRoute],
+    url: Literal[BindingKey__2f_own_2f__7b_id_3a_int_7d_],
     template: String
 }.
 
@@ -43,6 +48,6 @@ pub route_url(state: StateService[Routes], id: JsNumber): Option[String] ->
 pub register_known(app: RouterModule[Routes], route: Declaration): RouterModule[Routes] ->
     app.router(route).
 
-pub quoted_flag(): Literal[Atom["true"]] -> "true".
+pub quoted_flag(): Literal[BindingKey_true] -> "true".
 
 pub flag_text(): String -> quoted_flag().

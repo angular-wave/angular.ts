@@ -1,13 +1,15 @@
-import std.core.{Option}.
+import std.core.{Option, Unit}.
 import std.js.Callable.{AnyArguments, NeverArguments, VariadicCallable}.
-import std.js.Dom.{Element, HTMLDocument, HTMLElement, Node}.
+import std.js.Dom.{Element, Event, HTMLDocument, HTMLElement, Node}.
+import std.js.Record.{StringKeyed}.
 import std.js.String.{JsString}.
-import std.js.{Array, Object}.
+import std.js.{Array, Object, Promise, Unknown}.
 import terlan.angular.AngularRuntime.
-import terlan.angular.declarations.types.core.di.ng_module.ng_module.{NgModule, RouterModule}.
-import terlan.angular.declarations.types.shared.interface.{ErrorFormattingConfig}.
-import terlan.angular.interfaces.{AnnotatedFactory}.
-import terlan.angular.ng.{InjectorService, Scope}.
+import terlan.angular.declarations.types.core.app_context.app_context.Model.
+import terlan.angular.declarations.types.core.di.ng_module.ng_module.RouterModule.
+import terlan.angular.declarations.types.shared.interface.ErrorFormattingConfig.
+import terlan.angular.interfaces.{AnnotatedFactory, PublicInjectionTokens}.
+import terlan.angular.ng.{EventBusService, InjectorService, Scope}.
 
 /**
  * @generated true
@@ -17,182 +19,102 @@ import terlan.angular.ng.{InjectorService, Scope}.
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
- * @source-package @angular-wave/angular.ts@0.37.0
- * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
  * @source-interface AngularRuntime
  */
 module terlan.angular.AngularRuntimeTest.
 
-pub subapps_typechecks(
-    receiver: AngularRuntime,
-): Array[terlan.angular.declarations.types.angular_runtime.AngularRuntime] ->
-    receiver.subapps().
+pub subapps_typechecks(receiver: AngularRuntime): Array[terlan.angular.declarations.types.angular_runtime.AngularRuntime] ->
+    AngularRuntime.subapps(receiver).
 
-pub event_bus_typechecks(receiver: AngularRuntime): terlan.angular.ng.EventBusService ->
-    receiver.event_bus().
+pub event_bus_typechecks(receiver: AngularRuntime): EventBusService ->
+    AngularRuntime.event_bus(receiver).
 
 pub current_injector_typechecks(receiver: AngularRuntime): InjectorService[Object] ->
-    receiver.current_injector().
+    AngularRuntime.current_injector(receiver).
 
 pub root_scope_typechecks(receiver: AngularRuntime): Scope ->
-    receiver.root_scope().
+    AngularRuntime.root_scope(receiver).
 
 pub version_typechecks(receiver: AngularRuntime): JsString ->
-    receiver.version().
+    AngularRuntime.version(receiver).
 
-pub get_controller_typechecks(
-    receiver: AngularRuntime,
-    element: Element,
-    name: Option[JsString],
-): Option[Scope] ->
-    receiver.get_controller(element, name).
+pub get_controller_typechecks(receiver: AngularRuntime, element: Element, name: Option[JsString]): Option[Scope] ->
+    AngularRuntime.get_controller(receiver, element, name).
 
 pub get_injector_typechecks(receiver: AngularRuntime, element: Element): InjectorService[Object] ->
-    receiver.get_injector(element).
+    AngularRuntime.get_injector(receiver, element).
 
 pub get_scope_typechecks(receiver: AngularRuntime, element: Element): Option[Scope] ->
-    receiver.get_scope(element).
+    AngularRuntime.get_scope(receiver, element).
 
-pub get_normalized_attr_typechecks(
-    receiver: AngularRuntime,
-    element: Option[Element | Node],
-    normalized_name: JsString,
-): Option[JsString] ->
-    receiver.get_normalized_attr(element, normalized_name).
+pub get_normalized_attr_typechecks(receiver: AngularRuntime, element: Option[Element | Node], normalized_name: JsString): Option[JsString] ->
+    AngularRuntime.get_normalized_attr(receiver, element, normalized_name).
 
-pub get_normalized_attr_name_typechecks(
-    receiver: AngularRuntime,
-    element: Option[Element | Node],
-    normalized_name: JsString,
-): Option[JsString] ->
-    receiver.get_normalized_attr_name(element, normalized_name).
+pub get_normalized_attr_name_typechecks(receiver: AngularRuntime, element: Option[Element | Node], normalized_name: JsString): Option[JsString] ->
+    AngularRuntime.get_normalized_attr_name(receiver, element, normalized_name).
 
-pub has_normalized_attr_typechecks(
-    receiver: AngularRuntime,
-    element: Option[Element | Node],
-    normalized_name: JsString,
-): Bool ->
-    receiver.has_normalized_attr(element, normalized_name).
+pub has_normalized_attr_typechecks(receiver: AngularRuntime, element: Option[Element | Node], normalized_name: JsString): Bool ->
+    AngularRuntime.has_normalized_attr(receiver, element, normalized_name).
 
-pub error_formatting_config_typechecks(
-    receiver: AngularRuntime,
-    config: Option[ErrorFormattingConfig],
-): ErrorFormattingConfig ->
-    receiver.error_formatting_config(config).
+pub error_formatting_config_typechecks(receiver: AngularRuntime, config: Option[ErrorFormattingConfig]): ErrorFormattingConfig ->
+    AngularRuntime.error_formatting_config(receiver, config).
 
-pub tokens_typechecks(receiver: AngularRuntime): terlan.angular.interfaces.PublicInjectionTokens ->
-    receiver.tokens().
+pub tokens_typechecks(receiver: AngularRuntime): PublicInjectionTokens ->
+    AngularRuntime.tokens(receiver).
 
 pub register_ng_module_typechecks(receiver: AngularRuntime): terlan.angular.ng.NgModule ->
-    receiver.register_ng_module().
+    AngularRuntime.register_ng_module(receiver).
 
-pub create_module_typechecks(
-    receiver: AngularRuntime,
-    name: JsString,
-    requires: Option[Array[JsString]],
-    config_fn: Option[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]],
-): NgModule ->
-    receiver.create_module(name, requires, config_fn).
+pub create_module_typechecks(receiver: AngularRuntime, name: JsString, requires: Option[Array[JsString]], config_fn: Option[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    AngularRuntime.create_module(receiver, name, requires, config_fn).
 
-pub create_module_overload_2_typechecks[TRouteMap => terlan.angular.declarations.types.router.state.interface.RouteMap](
-    receiver: AngularRuntime,
-    name: JsString,
-    requires: Option[Array[JsString]],
-    config_fn: Option[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]],
-): RouterModule[TRouteMap] ->
-    terlan.angular.AngularRuntime.create_module_overload_2[TRouteMap](
-        receiver,
-        name,
-        requires,
-        config_fn,
-    ).
+pub create_module_overload_2_typechecks[TRouteMap => terlan.angular.declarations.types.router.state.interface.RouteMap](receiver: AngularRuntime, name: JsString, requires: Option[Array[JsString]], config_fn: Option[VariadicCallable[NeverArguments] | AnnotatedFactory[VariadicCallable[NeverArguments]]]): RouterModule[TRouteMap] ->
+    AngularRuntime.create_module_overload_2(receiver, name, requires, config_fn).
 
-pub get_module_typechecks(receiver: AngularRuntime, name: JsString): NgModule ->
-    receiver.get_module(name).
+pub get_module_typechecks(receiver: AngularRuntime, name: JsString): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    AngularRuntime.get_module(receiver, name).
 
-pub get_module_overload_2_typechecks[TRouteMap => terlan.angular.declarations.types.router.state.interface.RouteMap](
-    receiver: AngularRuntime,
-    name: JsString,
-): RouterModule[TRouteMap] ->
-    terlan.angular.AngularRuntime.get_module_overload_2[TRouteMap](receiver, name).
+pub get_module_overload_2_typechecks[TRouteMap => terlan.angular.declarations.types.router.state.interface.RouteMap](receiver: AngularRuntime, name: JsString): RouterModule[TRouteMap] ->
+    AngularRuntime.get_module_overload_2(receiver, name).
 
-pub get_model_typechecks[T: std.js.Record.StringKeyed[T]](
-    receiver: AngularRuntime,
-    name: JsString,
-): terlan.angular.declarations.types.core.app_context.app_context.Model[T] ->
-    terlan.angular.AngularRuntime.get_model[T](receiver, name).
+pub get_model_typechecks[T: StringKeyed[T]](receiver: AngularRuntime, name: JsString): Model[T] ->
+    AngularRuntime.get_model(receiver, name).
 
-pub dispatch_event_typechecks(receiver: AngularRuntime, event: std.js.Dom.Event): Bool ->
-    receiver.dispatch_event(event).
+pub dispatch_event_typechecks(receiver: AngularRuntime, event: Event): Bool ->
+    AngularRuntime.dispatch_event(receiver, event).
 
-pub emit_typechecks(receiver: AngularRuntime, input: JsString): std.core.Unit ->
-    receiver.emit(input).
+pub emit_typechecks(receiver: AngularRuntime, input: JsString): Unit ->
+    AngularRuntime.emit(receiver, input).
 
-pub call_typechecks(receiver: AngularRuntime, input: JsString): std.js.Promise[std.js.Unknown] ->
-    receiver.call(input).
+pub call_typechecks(receiver: AngularRuntime, input: JsString): Promise[Unknown] ->
+    AngularRuntime.call(receiver, input).
 
-pub bootstrap_typechecks(
-    receiver: AngularRuntime,
-    element: HTMLDocument | HTMLElement | JsString,
-    modules: Option[Array[VariadicCallable[AnyArguments] | JsString | AnnotatedFactory[VariadicCallable[AnyArguments]]]],
-): InjectorService[Object] ->
-    receiver.bootstrap(element, modules).
+pub bootstrap_typechecks(receiver: AngularRuntime, element: HTMLDocument | HTMLElement | JsString, modules: Option[Array[VariadicCallable[AnyArguments] | JsString | AnnotatedFactory[VariadicCallable[AnyArguments]]]]): InjectorService[Object] ->
+    AngularRuntime.bootstrap(receiver, element, modules).
 
-pub injector_typechecks(
-    receiver: AngularRuntime,
-    modules: Array[VariadicCallable[AnyArguments] | JsString | AnnotatedFactory[VariadicCallable[AnyArguments]]],
-): InjectorService[Object] ->
-    receiver.injector(modules).
+pub injector_typechecks(receiver: AngularRuntime, modules: Array[VariadicCallable[AnyArguments] | JsString | AnnotatedFactory[VariadicCallable[AnyArguments]]]): InjectorService[Object] ->
+    AngularRuntime.injector(receiver, modules).
 
 pub get_scope_by_name_typechecks(receiver: AngularRuntime, name: JsString): Option[Scope] ->
-    receiver.get_scope_by_name(name).
+    AngularRuntime.get_scope_by_name(receiver, name).
 
-pub get_controller_without_name_typechecks(
-    receiver: AngularRuntime,
-    element: Element,
-): Option[Scope] ->
-    receiver.get_controller_without_name(element).
+pub get_controller_without_name_typechecks(receiver: AngularRuntime, element: Element): Option[Scope] ->
+    AngularRuntime.get_controller_without_name(receiver, element).
 
-pub error_formatting_config_without_config_typechecks(
-    receiver: AngularRuntime,
-): ErrorFormattingConfig ->
-    receiver.error_formatting_config_without_config().
+pub error_formatting_config_without_config_typechecks(receiver: AngularRuntime): ErrorFormattingConfig ->
+    AngularRuntime.error_formatting_config_without_config(receiver).
 
-pub create_module_without_config_fn_typechecks(
-    receiver: AngularRuntime,
-    name: JsString,
-    requires: Option[Array[JsString]],
-): NgModule ->
-    receiver.create_module_without_config_fn(name, requires).
+pub create_module_without_config_fn_typechecks(receiver: AngularRuntime, name: JsString, requires: Option[Array[JsString]]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    AngularRuntime.create_module_without_config_fn(receiver, name, requires).
 
-pub create_module_without_requires_and_config_fn_typechecks(
-    receiver: AngularRuntime,
-    name: JsString,
-): NgModule ->
-    receiver.create_module_without_requires_and_config_fn(name).
+pub create_module_without_requires_and_config_fn_typechecks(receiver: AngularRuntime, name: JsString): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+    AngularRuntime.create_module_without_requires_and_config_fn(receiver, name).
 
-pub create_module_overload_2_without_config_fn_typechecks[TRouteMap => terlan.angular.declarations.types.router.state.interface.RouteMap](
-    receiver: AngularRuntime,
-    name: JsString,
-    requires: Option[Array[JsString]],
-): RouterModule[TRouteMap] ->
-    terlan.angular.AngularRuntime.create_module_overload_2_without_config_fn[TRouteMap](
-        receiver,
-        name,
-        requires,
-    ).
+pub create_module_overload_2_without_config_fn_typechecks[TRouteMap => terlan.angular.declarations.types.router.state.interface.RouteMap](receiver: AngularRuntime, name: JsString, requires: Option[Array[JsString]]): RouterModule[TRouteMap] ->
+    AngularRuntime.create_module_overload_2_without_config_fn(receiver, name, requires).
 
-pub create_module_overload_2_without_requires_and_config_fn_typechecks[TRouteMap => terlan.angular.declarations.types.router.state.interface.RouteMap](
-    receiver: AngularRuntime,
-    name: JsString,
-): RouterModule[TRouteMap] ->
-    terlan.angular.AngularRuntime.create_module_overload_2_without_requires_and_config_fn[TRouteMap](
-        receiver,
-        name,
-    ).
+pub create_module_overload_2_without_requires_and_config_fn_typechecks[TRouteMap => terlan.angular.declarations.types.router.state.interface.RouteMap](receiver: AngularRuntime, name: JsString): RouterModule[TRouteMap] ->
+    AngularRuntime.create_module_overload_2_without_requires_and_config_fn(receiver, name).
 
-pub bootstrap_without_modules_typechecks(
-    receiver: AngularRuntime,
-    element: HTMLDocument | HTMLElement | JsString,
-): InjectorService[Object] ->
-    receiver.bootstrap_without_modules(element).
+pub bootstrap_without_modules_typechecks(receiver: AngularRuntime, element: HTMLDocument | HTMLElement | JsString): InjectorService[Object] ->
+    AngularRuntime.bootstrap_without_modules(receiver, element).

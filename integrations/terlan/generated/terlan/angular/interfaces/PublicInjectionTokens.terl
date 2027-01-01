@@ -1,3 +1,5 @@
+import terlan.angular.literals.{PublicInjectionTokensAnchorScroll, PublicInjectionTokensAngular, PublicInjectionTokensAnimate, PublicInjectionTokensAria, PublicInjectionTokensCompile, PublicInjectionTokensController, PublicInjectionTokensCookie, PublicInjectionTokensDocument, PublicInjectionTokensElement, PublicInjectionTokensEventBus, PublicInjectionTokensExceptionHandler, PublicInjectionTokensFilter, PublicInjectionTokensHtmlCanvas, PublicInjectionTokensHttp, PublicInjectionTokensHttpParamSerializer, PublicInjectionTokensInjector, PublicInjectionTokensInterpolate, PublicInjectionTokensLocation, PublicInjectionTokensLog, PublicInjectionTokensMachine, PublicInjectionTokensNative, PublicInjectionTokensParse, PublicInjectionTokensRest, PublicInjectionTokensRootElement, PublicInjectionTokensRootScope, PublicInjectionTokensScope, PublicInjectionTokensSecurity, PublicInjectionTokensServiceWorker, PublicInjectionTokensSse, PublicInjectionTokensState, PublicInjectionTokensStateRegistry, PublicInjectionTokensStorage, PublicInjectionTokensStream, PublicInjectionTokensTemplateCache, PublicInjectionTokensTemplateRequest, PublicInjectionTokensTransitions, PublicInjectionTokensWasm, PublicInjectionTokensWebComponent, PublicInjectionTokensWebTransport, PublicInjectionTokensWebsocket, PublicInjectionTokensWindow, PublicInjectionTokensWorker, PublicInjectionTokensWorkflow, PublicInjectionTokensWorkflowSupervisor}.
+
 /**
  * @generated true
  * @do-not-edit true
@@ -6,142 +8,142 @@
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
- * @source-package @angular-wave/angular.ts@0.37.0
- * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
  * @source-interface PublicInjectionTokens
  */
 module terlan.angular.interfaces.PublicInjectionTokens.
 
-pub opaque type PublicInjectionTokens.
+pub opaque type PublicInjectionTokens {
+    impl {
+        @compiler.intrinsic
+        pub angular(): PublicInjectionTokensAngular.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) angular(): terlan.angular.literals.PublicInjectionTokensAngular.
+        @compiler.intrinsic
+        pub scope(): PublicInjectionTokensScope.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) scope(): terlan.angular.literals.PublicInjectionTokensScope.
+        @compiler.intrinsic
+        pub element(): PublicInjectionTokensElement.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) element(): terlan.angular.literals.PublicInjectionTokensElement.
+        @compiler.intrinsic
+        pub anchor_scroll(): PublicInjectionTokensAnchorScroll.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) anchor_scroll(): terlan.angular.literals.PublicInjectionTokensAnchorScroll.
+        @compiler.intrinsic
+        pub animate(): PublicInjectionTokensAnimate.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) animate(): terlan.angular.literals.PublicInjectionTokensAnimate.
+        @compiler.intrinsic
+        pub aria(): PublicInjectionTokensAria.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) aria(): terlan.angular.literals.PublicInjectionTokensAria.
+        @compiler.intrinsic
+        pub compile(): PublicInjectionTokensCompile.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) compile(): terlan.angular.literals.PublicInjectionTokensCompile.
+        @compiler.intrinsic
+        pub cookie(): PublicInjectionTokensCookie.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) cookie(): terlan.angular.literals.PublicInjectionTokensCookie.
+        @compiler.intrinsic
+        pub controller(): PublicInjectionTokensController.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) controller(): terlan.angular.literals.PublicInjectionTokensController.
+        @compiler.intrinsic
+        pub document(): PublicInjectionTokensDocument.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) document(): terlan.angular.literals.PublicInjectionTokensDocument.
+        @compiler.intrinsic
+        pub event_bus(): PublicInjectionTokensEventBus.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) event_bus(): terlan.angular.literals.PublicInjectionTokensEventBus.
+        @compiler.intrinsic
+        pub exception_handler(): PublicInjectionTokensExceptionHandler.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) exception_handler(): terlan.angular.literals.PublicInjectionTokensExceptionHandler.
+        @compiler.intrinsic
+        pub filter(): PublicInjectionTokensFilter.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) filter(): terlan.angular.literals.PublicInjectionTokensFilter.
+        @compiler.intrinsic
+        pub html_canvas(): PublicInjectionTokensHtmlCanvas.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) html_canvas(): terlan.angular.literals.PublicInjectionTokensHtmlCanvas.
+        @compiler.intrinsic
+        pub http(): PublicInjectionTokensHttp.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) http(): terlan.angular.literals.PublicInjectionTokensHttp.
+        @compiler.intrinsic
+        pub http_param_serializer(): PublicInjectionTokensHttpParamSerializer.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) http_param_serializer(): terlan.angular.literals.PublicInjectionTokensHttpParamSerializer.
+        @compiler.intrinsic
+        pub interpolate(): PublicInjectionTokensInterpolate.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) interpolate(): terlan.angular.literals.PublicInjectionTokensInterpolate.
+        @compiler.intrinsic
+        pub location(): PublicInjectionTokensLocation.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) location(): terlan.angular.literals.PublicInjectionTokensLocation.
+        @compiler.intrinsic
+        pub log(): PublicInjectionTokensLog.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) log(): terlan.angular.literals.PublicInjectionTokensLog.
+        @compiler.intrinsic
+        pub machine_(): PublicInjectionTokensMachine.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) machine_(): terlan.angular.literals.PublicInjectionTokensMachine.
+        @compiler.intrinsic
+        pub native_(): PublicInjectionTokensNative.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) native_(): terlan.angular.literals.PublicInjectionTokensNative.
+        @compiler.intrinsic
+        pub parse(): PublicInjectionTokensParse.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) parse(): terlan.angular.literals.PublicInjectionTokensParse.
+        @compiler.intrinsic
+        pub rest(): PublicInjectionTokensRest.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) rest(): terlan.angular.literals.PublicInjectionTokensRest.
+        @compiler.intrinsic
+        pub root_scope(): PublicInjectionTokensRootScope.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) root_scope(): terlan.angular.literals.PublicInjectionTokensRootScope.
+        @compiler.intrinsic
+        pub root_element(): PublicInjectionTokensRootElement.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) root_element(): terlan.angular.literals.PublicInjectionTokensRootElement.
+        @compiler.intrinsic
+        pub security(): PublicInjectionTokensSecurity.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) security(): terlan.angular.literals.PublicInjectionTokensSecurity.
+        @compiler.intrinsic
+        pub service_worker(): PublicInjectionTokensServiceWorker.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) service_worker(): terlan.angular.literals.PublicInjectionTokensServiceWorker.
+        @compiler.intrinsic
+        pub state(): PublicInjectionTokensState.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) state(): terlan.angular.literals.PublicInjectionTokensState.
+        @compiler.intrinsic
+        pub state_registry(): PublicInjectionTokensStateRegistry.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) state_registry(): terlan.angular.literals.PublicInjectionTokensStateRegistry.
+        @compiler.intrinsic
+        pub storage(): PublicInjectionTokensStorage.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) storage(): terlan.angular.literals.PublicInjectionTokensStorage.
+        @compiler.intrinsic
+        pub stream(): PublicInjectionTokensStream.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) stream(): terlan.angular.literals.PublicInjectionTokensStream.
+        @compiler.intrinsic
+        pub sse(): PublicInjectionTokensSse.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) sse(): terlan.angular.literals.PublicInjectionTokensSse.
+        @compiler.intrinsic
+        pub template_cache(): PublicInjectionTokensTemplateCache.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) template_cache(): terlan.angular.literals.PublicInjectionTokensTemplateCache.
+        @compiler.intrinsic
+        pub template_request(): PublicInjectionTokensTemplateRequest.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) template_request(): terlan.angular.literals.PublicInjectionTokensTemplateRequest.
+        @compiler.intrinsic
+        pub transitions(): PublicInjectionTokensTransitions.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) transitions(): terlan.angular.literals.PublicInjectionTokensTransitions.
+        @compiler.intrinsic
+        pub window(): PublicInjectionTokensWindow.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) window(): terlan.angular.literals.PublicInjectionTokensWindow.
+        @compiler.intrinsic
+        pub web_component(): PublicInjectionTokensWebComponent.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) web_component(): terlan.angular.literals.PublicInjectionTokensWebComponent.
+        @compiler.intrinsic
+        pub web_transport(): PublicInjectionTokensWebTransport.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) web_transport(): terlan.angular.literals.PublicInjectionTokensWebTransport.
+        @compiler.intrinsic
+        pub websocket(): PublicInjectionTokensWebsocket.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) websocket(): terlan.angular.literals.PublicInjectionTokensWebsocket.
+        @compiler.intrinsic
+        pub worker(): PublicInjectionTokensWorker.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) worker(): terlan.angular.literals.PublicInjectionTokensWorker.
+        @compiler.intrinsic
+        pub wasm(): PublicInjectionTokensWasm.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) wasm(): terlan.angular.literals.PublicInjectionTokensWasm.
+        @compiler.intrinsic
+        pub workflow(): PublicInjectionTokensWorkflow.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) workflow(): terlan.angular.literals.PublicInjectionTokensWorkflow.
+        @compiler.intrinsic
+        pub workflow_supervisor(): PublicInjectionTokensWorkflowSupervisor.
 
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) workflow_supervisor(): terlan.angular.literals.PublicInjectionTokensWorkflowSupervisor.
-
-@compiler.intrinsic
-pub (receiver: PublicInjectionTokens) injector(): terlan.angular.literals.PublicInjectionTokensInjector.
+        @compiler.intrinsic
+        pub injector(): PublicInjectionTokensInjector.
+    }
+}.

@@ -2,6 +2,7 @@ const assert = require("node:assert/strict");
 const { test } = require("node:test");
 const {
   assertReleaseBaseVersion,
+  integrationVersionUpdates,
   latestReleaseVersion,
   nextVersion,
   promoteChangelog,
@@ -26,6 +27,37 @@ test("calculates semantic release versions", () => {
     () => nextVersion("0.35.0", "preview"),
     /major, minor, or patch/u,
   );
+});
+
+test("updates both Terlan packages and the documented test baseline", () => {
+  const current = require("../package.json").version;
+  const version = nextVersion(current, "minor");
+  const updates = integrationVersionUpdates(current, version);
+  for (const file of ["terlan.toml", "browser/terlan.toml"]) {
+    const manifest = updates.get(`integrations/terlan/${file}`);
+    assert.equal(/^version = "([^"]+)"$/m.exec(manifest)?.[1], version);
+  }
+  assert.ok(
+    updates
+      .get("integrations/terlan/README.md")
+      .includes(`AngularTS ${version}`),
+  );
+  assert.ok(!updates.has("integrations/terlan/examples/basic_app/terlan.toml"));
+});
+
+test("rejects a stale Terlan package even when another field mentions the current version", () => {
+  for (const file of ["terlan.toml", "browser/terlan.toml"]) {
+    const stale = `integrations/terlan/${file}`;
+    assert.throws(
+      () =>
+        integrationVersionUpdates("0.37.0", "0.38.0", (name) =>
+          name === stale
+            ? '[package]\nversion = "0.36.0"\n# AngularTS 0.37.0\n'
+            : '[package]\nversion = "0.37.0"\n',
+        ),
+      { message: `${stale} must declare version 0.37.0.` },
+    );
+  }
 });
 
 test("requires release preparation to start from the latest release tag", () => {

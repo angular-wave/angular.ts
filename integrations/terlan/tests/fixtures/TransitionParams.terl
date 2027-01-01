@@ -6,12 +6,18 @@ import std.js.Unknown.{Unknown}.
 import std.js.String.{Literal}.
 import terlan.angular.ng.Transition.{Transition}.
 
+const BindingKey_terlanOwnRoute = "terlanOwnRoute".
+const BindingKey_west = "west".
+const BindingKey_from = "from".
+const BindingKey_to = "to".
+
+
 type FromParams = {id: JsNumber}.
 type ToParams = {flag: Bool}.
 type Routes = {terlanOwnRoute: {params: FromParams}, west: {params: ToParams}}.
 type Names = {
-    from: Literal[Atom["terlanOwnRoute"]],
-    to: Literal[Atom["west"]]
+    from: Literal[BindingKey_terlanOwnRoute],
+    to: Literal[BindingKey_west]
 }.
 
 pub from_params(transition: Transition[Routes, Names]): FromParams ->
@@ -26,8 +32,8 @@ pub default_params(transition: Transition[Routes, Names]): ToParams ->
 pub broad_params(transition: Transition[Routes, Names], path: String): Record[Unknown] ->
     transition.params(path).
 
-type FromKey = Literal[Atom["from"]].
-type ToKey = Literal[Atom["to"]].
+type FromKey = Literal[BindingKey_from].
+type ToKey = Literal[BindingKey_to].
 
 pub from_key(transition: Transition[Routes, Names], key: FromKey): FromParams ->
     transition.params(key).

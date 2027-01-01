@@ -13,19 +13,27 @@ import std.js.String.{Literal}.
 import std.js.Undefined.{Undefined}.
 import terlan.angular.ng.{HttpService, InjectorService, NgModule, StorageType}.
 
+const BindingKey_probeLabel = "probeLabel".
+const BindingKey__24_http = "$http".
+const BindingKey_probeExplicitEnabled = "probeExplicitEnabled".
+const BindingKey_probeDictionaryModule = "probeDictionaryModule".
+const BindingKey_probeMaybe = "probeMaybe".
+const BindingKey_probeOptionalFlag = "probeOptionalFlag".
+
+
 type Services = {probeLabel: String}.
-type CustomKey = Literal[Atom["probeLabel"]].
-type StandardKey = Literal[Atom["$http"]].
+type CustomKey = Literal[BindingKey_probeLabel].
+type StandardKey = Literal[BindingKey__24_http].
 type KnownKey = CustomKey | StandardKey.
 type StorageServices = {local: String, session: String, cookie: String, custom: String}.
 type HttpExtension = {probeTag: String}.
 type RefinedServices = {"$http": HttpExtension}.
-type ExplicitKey = Literal[Atom["probeExplicitEnabled"]].
+type ExplicitKey = Literal[BindingKey_probeExplicitEnabled].
 type ExplicitChoice = StandardKey | ExplicitKey.
 type ExplicitServices = {probeExplicitEnabled: Bool}.
-type ModuleKey = Literal[Atom["probeDictionaryModule"]].
+type ModuleKey = Literal[BindingKey_probeDictionaryModule].
 type ModuleServices = {probeDictionaryModule: NgModule}.
-type OptionalChoice = Literal[Atom["probeMaybe"]] | Literal[Atom["probeOptionalFlag"]].
+type OptionalChoice = Literal[BindingKey_probeMaybe] | Literal[BindingKey_probeOptionalFlag].
 type TaggedHttp = Intersection[HttpService, ProbeBuiltinTag].
 type FlaggedHttp = Intersection[HttpService, ProbeBuiltinFlag].
 

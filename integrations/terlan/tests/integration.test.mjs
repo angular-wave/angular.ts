@@ -1469,7 +1469,10 @@ pub invalid(injector: InjectorService[Record[String]], key: String): Bool ->
       source: `module probe.WrongExplicitInjectorResult.
 import std.js.String.{Literal}.
 import terlan.angular.ng.{InjectorService}.
-type HttpKey = Literal[Atom["$http"]].
+
+const BindingKey__24_http = "$http".
+
+type HttpKey = Literal[BindingKey__24_http].
 
 pub wrong(injector: InjectorService[{flag: Bool}]): HttpKey ->
     injector.get[HttpKey]("$http").
@@ -1557,10 +1560,14 @@ pub invalid(supervisor: WorkflowSupervisor[ProbeOptionalWorkflowSlot]): Workflow
 import std.js.String.{Literal}.
 import terlan.angular.ng.{Workflow, WorkflowSupervisor}.
 
+const BindingKey_primary = "primary".
+const BindingKey_alternate = "alternate".
+
+
 type Primary = {data: {label: String}, commands: {}, state: String}.
 type Alternate = {data: {count: Bool}, commands: {}, state: String}.
 type Workflows = {primary: Workflow[Primary], alternate: Workflow[Alternate]}.
-type Either = Literal[Atom["primary"]] | Literal[Atom["alternate"]].
+type Either = Literal[BindingKey_primary] | Literal[BindingKey_alternate].
 
 pub invalid(supervisor: WorkflowSupervisor[Workflows]): Workflow[Primary] ->
     supervisor.workflow[Either]("primary").
@@ -1575,10 +1582,14 @@ import terlan.angular.ng.WorkflowSupervisor.
 import std.js.String.{Literal}.
 import terlan.angular.ng.{Workflow, WorkflowSupervisor}.
 
+const BindingKey_primary = "primary".
+const BindingKey_absent = "absent".
+
+
 type Contract = {data: {label: String}, commands: {}, state: String}.
 type Workflows = {primary: Workflow[Contract], alternate: Workflow[Contract]}.
-type PrimaryKey = Literal[Atom["primary"]].
-type MissingKey = PrimaryKey | Literal[Atom["absent"]].
+type PrimaryKey = Literal[BindingKey_primary].
+type MissingKey = PrimaryKey | Literal[BindingKey_absent].
 
 pub wrong_argument(supervisor: WorkflowSupervisor[Workflows]): Workflow[Contract] ->
     supervisor.workflow[PrimaryKey]("alternate").
@@ -1823,9 +1834,13 @@ import std.js.String.{Literal}.
 import std.js.Unknown.{Unknown}.
 import terlan.angular.ng.{Workflow, WorkflowSupervisor}.
 
+const BindingKey_primary = "primary".
+const BindingKey_alternate = "alternate".
+
+
 type KnownContract = {data: {label: String}, commands: {}, state: String}.
 type Mixed = {primary: Workflow[KnownContract], alternate: Unknown}.
-type Key = Literal[Atom["primary"]] | Literal[Atom["alternate"]].
+type Key = Literal[BindingKey_primary] | Literal[BindingKey_alternate].
 
 pub invalid(supervisor: WorkflowSupervisor[Mixed], key: Key): Workflow[KnownContract] ->
     supervisor.workflow(key).
@@ -2255,13 +2270,18 @@ import std.js.{Promise, Undefined}.
 import std.js.String.{Literal}.
 import terlan.angular.ng.{Workflow, WorkflowResult}.
 
+const BindingKey_finish = "finish".
+const BindingKey_notify = "notify".
+const BindingKey_missing = "missing".
+
+
 type Contract = {
     data: {label: String},
     commands: {finish: {input: Bool | Undefined, output: String}, notify: {input: String, output: Bool}},
     state: String
 }.
-type Command = Literal[Atom["finish"]] | Literal[Atom["notify"]].
-type InvalidCommand = Literal[Atom["finish"]] | Literal[Atom["missing"]].
+type Command = Literal[BindingKey_finish] | Literal[BindingKey_notify].
+type InvalidCommand = Literal[BindingKey_finish] | Literal[BindingKey_missing].
 
 pub unknown(workflow: Workflow[Contract], command: InvalidCommand, input: Bool): Promise[WorkflowResult[String | Bool]] ->
     workflow.run(command, input).
@@ -2565,7 +2585,12 @@ pub invalid(table: NativeCapabilityMethodMap): Bool ->
       command: "check",
       source: `module probe.InvalidSharedNativeMethod.
 import terlan.angular.ng.{NativeCapabilityResult}.
-type Invalid = NativeCapabilityResult[Atom["files"] | Atom["media"], Atom["upload"]].
+
+const BindingKey_files = "files".
+const BindingKey_media = "media".
+const BindingKey_upload = "upload".
+
+type Invalid = NativeCapabilityResult[BindingKey_files | BindingKey_media, BindingKey_upload].
 `,
       diagnostic: /unproven_implication: `NativeCapabilityResult` requires upload => std\.js\.StringKeys/,
       errorCode: "type_error",
@@ -2575,7 +2600,11 @@ type Invalid = NativeCapabilityResult[Atom["files"] | Atom["media"], Atom["uploa
       command: "check",
       source: `module probe.InvalidNativeEvent.
 import terlan.angular.ng.{NativeCapabilityEventPayload}.
-type Invalid = NativeCapabilityEventPayload[Atom["media"], Atom["progress"]].
+
+const BindingKey_media = "media".
+const BindingKey_progress = "progress".
+
+type Invalid = NativeCapabilityEventPayload[BindingKey_media, BindingKey_progress].
 `,
       diagnostic: /unproven_implication: `NativeCapabilityEventPayload` requires progress => std\.js\.StringKeys/,
       errorCode: "type_error",
@@ -3001,7 +3030,10 @@ pub invalid(app: NgModule, route: {name: Bool, template: String}): RouterModule[
       command: "check",
       source: `module probe.InvalidOwnRouteName.
 import terlan.angular.ng.{NgModule, RouterModule}.
-pub invalid(app: NgModule, route: {name: Atom["true"], template: String}): RouterModule[{}] ->
+
+const BindingKey_true = "true".
+
+pub invalid(app: NgModule, route: {name: BindingKey_true, template: String}): RouterModule[{}] ->
     app.router(route).
 `,
       diagnostic: /no receiver method `router` \/ 1|no checked TypeScript method application/,
@@ -3012,7 +3044,10 @@ pub invalid(app: NgModule, route: {name: Atom["true"], template: String}): Route
       command: "check",
       source: `module probe.InvalidRouteLiteral.
 import std.js.String.{Literal}.
-pub invalid(): {name: Literal[Atom["expected"]]} ->
+
+const BindingKey_expected = "expected".
+
+pub invalid(): {name: Literal[BindingKey_expected]} ->
     {name: "different"}.
 `,
       diagnostic: /expected:[^\n]*Literal\[expected\]/,
@@ -3041,8 +3076,12 @@ import std.js.String.{Literal}.
 import terlan.angular.ng.{
     NativeClipboardContent, NativeClipboardWriteParameters, NativeClipboardWriteResult, NativeService
 }.
-type Clipboard = Literal[Atom["clipboard"]].
-type Read = Literal[Atom["read"]].
+
+const BindingKey_clipboard = "clipboard".
+const BindingKey_read = "read".
+
+type Clipboard = Literal[BindingKey_clipboard].
+type Read = Literal[BindingKey_read].
 pub invalid_read(service: NativeService): Promise[NativeClipboardWriteResult] ->
     service.call("clipboard", "read").
 pub invalid_write(service: NativeService, payload: NativeClipboardWriteParameters): Promise[NativeClipboardContent] ->
@@ -3072,7 +3111,11 @@ pub invalid(service: NativeService, collect: (Option[NativeFileUploadProgress]) 
 import std.js.Promise.{Promise}.
 import std.js.String.{Literal}.
 import terlan.angular.ng.{NativeService, NativeWindowStatus}.
-type Target = Literal[Atom["connectivity"]] | Literal[Atom["window"]].
+
+const BindingKey_connectivity = "connectivity".
+const BindingKey_window = "window".
+
+type Target = Literal[BindingKey_connectivity] | Literal[BindingKey_window].
 pub invalid(service: NativeService, target: Target): Promise[NativeWindowStatus] ->
     service.call(target, "status").
 `,
@@ -3211,9 +3254,14 @@ pub invalid(app: NgModule): NgModule ->
 import std.js.Promise.{Promise}.
 import std.js.String.{Literal}.
 import terlan.angular.ng.{NativeConnectivityStatus, NativeService}.
-type Connectivity = Literal[Atom["connectivity"]].
-type Status = Literal[Atom["status"]].
-type Read = Literal[Atom["read"]].
+
+const BindingKey_connectivity = "connectivity".
+const BindingKey_status = "status".
+const BindingKey_read = "read".
+
+type Connectivity = Literal[BindingKey_connectivity].
+type Status = Literal[BindingKey_status].
+type Read = Literal[BindingKey_read].
 pub wrong_target(service: NativeService): Promise[NativeConnectivityStatus] ->
     service.call[Connectivity, Status]("window", "status").
 pub wrong_method(service: NativeService): Promise[NativeConnectivityStatus] ->
@@ -3229,8 +3277,13 @@ pub wrong_method(service: NativeService): Promise[NativeConnectivityStatus] ->
 import std.js.Promise.{Promise}.
 import std.js.String.{Literal}.
 import terlan.angular.ng.{NativeConnectivityStatus, NativeService}.
-type Target = Literal[Atom["connectivity"]] | Literal[Atom["window"]].
-type Status = Literal[Atom["status"]].
+
+const BindingKey_connectivity = "connectivity".
+const BindingKey_window = "window".
+const BindingKey_status = "status".
+
+type Target = Literal[BindingKey_connectivity] | Literal[BindingKey_window].
+type Status = Literal[BindingKey_status].
 pub invalid(service: NativeService): Promise[NativeConnectivityStatus] ->
     service.call[Target, Status]("connectivity", "status").
 `,
@@ -3244,8 +3297,12 @@ pub invalid(service: NativeService): Promise[NativeConnectivityStatus] ->
 import std.core.Option.{Option}.
 import std.js.String.{Literal}.
 import terlan.angular.ng.{NativeNavigationChange, NativeService}.
-type Window = Literal[Atom["window"]].
-type Change = Literal[Atom["change"]].
+
+const BindingKey_window = "window".
+const BindingKey_change = "change".
+
+type Window = Literal[BindingKey_window].
+type Change = Literal[BindingKey_change].
 pub invalid(service: NativeService, collect: (Option[NativeNavigationChange]) -> Unit): () -> Unit ->
     service.on[Window, Change]("window", "change", (event) -> collect(event.data())).
 `,
@@ -3260,7 +3317,11 @@ import std.core.Option.{Some}.
 import std.js.Promise.{Promise}.
 import std.js.String.{Literal}.
 import terlan.angular.ng.{NativeNavigationRouteResult, NativeService, NativeWindowStatus}.
-type Method = Literal[Atom["push"]] | Literal[Atom["replace"]].
+
+const BindingKey_push = "push".
+const BindingKey_replace = "replace".
+
+type Method = Literal[BindingKey_push] | Literal[BindingKey_replace].
 pub invalid(service: NativeService, method: Method, payload: NativeWindowStatus): Promise[NativeNavigationRouteResult] ->
     service.call("navigation", method, Some(payload)).
 `,
@@ -3274,7 +3335,11 @@ pub invalid(service: NativeService, method: Method, payload: NativeWindowStatus)
 import std.core.Option.{Option}.
 import std.js.String.{Literal}.
 import terlan.angular.ng.{NativeNavigationChange, NativeService}.
-type EventTarget = Literal[Atom["navigation"]] | Literal[Atom["window"]].
+
+const BindingKey_navigation = "navigation".
+const BindingKey_window = "window".
+
+type EventTarget = Literal[BindingKey_navigation] | Literal[BindingKey_window].
 pub invalid(service: NativeService, target: EventTarget, collect: (Option[NativeNavigationChange]) -> Unit): () -> Unit ->
     service.on(target, "change", (event) -> collect(event.data())).
 `,
@@ -3292,16 +3357,22 @@ import std.js.Unknown.{Unknown}.
 import std.js.String.{Literal}.
 import terlan.angular.ng.Transition.{Transition}.
 
+const BindingKey_terlanOwnRoute = "terlanOwnRoute".
+const BindingKey_west = "west".
+const BindingKey_from = "from".
+const BindingKey_to = "to".
+
+
 type FromParams = {id: JsNumber}.
 type ToParams = {flag: Bool}.
 type Routes = {terlanOwnRoute: {params: FromParams}, west: {params: ToParams}}.
 type Names = {
-    from: Literal[Atom["terlanOwnRoute"]],
-    to: Literal[Atom["west"]]
+    from: Literal[BindingKey_terlanOwnRoute],
+    to: Literal[BindingKey_west]
 }.
 
-type FromKey = Literal[Atom["from"]].
-type ToKey = Literal[Atom["to"]].
+type FromKey = Literal[BindingKey_from].
+type ToKey = Literal[BindingKey_to].
 
 pub invalid(transition: Transition[Routes, Names], key: FromKey): ToParams ->
     transition.params(key).
@@ -3321,9 +3392,13 @@ import std.js.Number.{JsNumber}.
 import std.js.String.{Literal}.
 import terlan.angular.ng.{HttpService, InjectorService}.
 
+const BindingKey_probeLabel = "probeLabel".
+const BindingKey__24_http = "$http".
+
+
 type Services = {probeLabel: String}.
-type CustomKey = Literal[Atom["probeLabel"]].
-type StandardKey = Literal[Atom["$http"]].
+type CustomKey = Literal[BindingKey_probeLabel].
+type StandardKey = Literal[BindingKey__24_http].
 
 pub invalid(injector: InjectorService[Services], key: CustomKey): JsNumber ->
     injector.get(key).
@@ -3659,9 +3734,13 @@ pub invalid(state: StateService[Routes]): Option[String] ->
       command: "check",
       source: `module probe.UnknownProjectedRouteParam.
 import terlan.angular.ng.ParamsOf.
+
+const BindingKey_product = "product".
+const BindingKey_unavailable = "unavailable".
+
 type Routes = {product: {params: {id: String}}}.
-pub invalid(params: ParamsOf[Routes, Atom["product"]]): String ->
-    ParamsOf.get_string_index[Routes, Atom["product"], Atom["unavailable"]](params, "unavailable").
+pub invalid(params: ParamsOf[Routes, BindingKey_product]): String ->
+    ParamsOf.get_string_index[Routes, BindingKey_product, BindingKey_unavailable](params, "unavailable").
 `,
       diagnostic: /unproven record key: .*ParamsOf\.get_string_index.*unavailable/,
       errorCode: "type_error",
@@ -3673,11 +3752,18 @@ pub invalid(params: ParamsOf[Routes, Atom["product"]]): String ->
 import terlan.angular.ng.RoutesOfDefault.
 import std.js.Number.{JsNumber}.
 import std.js.Record.{Record}.
-type Tree = {name: Atom["product"], url: Atom["/products/{id:int}"],
-    children: {{name: Atom["reviews"], url: Atom["/reviews/{verified:bool}"]}}}.
+
+const BindingKey_product = "product".
+const BindingKey__2f_products_2f__7b_id_3a_int_7d_ = "/products/{id:int}".
+const BindingKey_reviews = "reviews".
+const BindingKey__2f_reviews_2f__7b_verified_3a_bool_7d_ = "/reviews/{verified:bool}".
+const BindingKey_product_2e_reviews = "product.reviews".
+
+type Tree = {name: BindingKey_product, url: BindingKey__2f_products_2f__7b_id_3a_int_7d_,
+    children: {{name: BindingKey_reviews, url: BindingKey__2f_reviews_2f__7b_verified_3a_bool_7d_}}}.
 type Routes = RoutesOfDefault[Tree].
 type Entry = {params: {id: JsNumber}, resolves: Record[Never]}.
-type RouteName = Atom["product"] | Atom["product.reviews"].
+type RouteName = BindingKey_product | BindingKey_product_2e_reviews.
 pub invalid(routes: Routes, key: RouteName, entry: Entry): Unit ->
     RoutesOfDefault.set_string_index[Tree, RouteName](routes, key, entry).
 `,
@@ -3690,9 +3776,13 @@ pub invalid(routes: Routes, key: RouteName, entry: Entry): Unit ->
       source: `module probe.ReadonlyProjectedRouteParam.
 import terlan.angular.ng.ParamsOf.
 import probe.recipe.{ProbeReadonlyParams}.
+
+const BindingKey_edit = "edit".
+const BindingKey_locked = "locked".
+
 type Routes = {edit: {params: ProbeReadonlyParams}}.
-pub invalid(params: ParamsOf[Routes, Atom["edit"]]): Unit ->
-    ParamsOf.set_string_index[Routes, Atom["edit"], Atom["locked"]](params, "locked", "updated").
+pub invalid(params: ParamsOf[Routes, BindingKey_edit]): Unit ->
+    ParamsOf.set_string_index[Routes, BindingKey_edit, BindingKey_locked](params, "locked", "updated").
 `,
       diagnostic: /expected: std\.js\.Record\.WriteIndex/,
       errorCode: "type_mismatch",
@@ -3703,10 +3793,14 @@ pub invalid(params: ParamsOf[Routes, Atom["edit"]]): Unit ->
       source: `module probe.WidenedReadonlyProjectedRouteParam.
 import terlan.angular.ng.ParamsOf.
 import probe.recipe.{ProbeReadonlyParams}.
+
+const BindingKey_edit = "edit".
+const BindingKey_locked = "locked".
+
 type Routes = {edit: {params: ProbeReadonlyParams}}.
 type WritableRoutes = {edit: {params: {locked: String, edit: String}}}.
-pub invalid(params: ParamsOf[Routes, Atom["edit"]]): Unit ->
-    ParamsOf.set_string_index[WritableRoutes, Atom["edit"], Atom["locked"]](params, "locked", "updated").
+pub invalid(params: ParamsOf[Routes, BindingKey_edit]): Unit ->
+    ParamsOf.set_string_index[WritableRoutes, BindingKey_edit, BindingKey_locked](params, "locked", "updated").
 `,
       diagnostic: /locked is not a writable key/,
       errorCode: "type_error",
@@ -3717,9 +3811,12 @@ pub invalid(params: ParamsOf[Routes, Atom["edit"]]): Unit ->
       source: `module probe.ReadonlyProjectedRouteResolve.
 import terlan.angular.ng.ResolvesOf.
 import probe.recipe.{ProbeReadonlyResolves}.
+
+const BindingKey_read = "read".
+
 type Routes = {read: {resolves: ProbeReadonlyResolves}}.
-pub invalid(resolves: ResolvesOf[Routes, Atom["read"]], key: String): Unit ->
-    ResolvesOf.set_string_index[Routes, Atom["read"], String](resolves, key, "updated").
+pub invalid(resolves: ResolvesOf[Routes, BindingKey_read], key: String): Unit ->
+    ResolvesOf.set_string_index[Routes, BindingKey_read, String](resolves, key, "updated").
 `,
       diagnostic: /expected: std\.js\.Record\.WriteIndex/,
       errorCode: "type_mismatch",
@@ -3807,8 +3904,12 @@ pub invalid(state: ProbeTypedState): Option[String] ->
       command: "check",
       source: `module probe.UnknownProjectedParamsKey.
 import terlan.angular.ng.{ParamsOf}.
+
+const BindingKey_home = "home".
+const BindingKey_unknown = "unknown".
+
 type Routes = {home: {}}.
-type Invalid = ParamsOf[Routes, Atom["home"] | Atom["unknown"]].
+type Invalid = ParamsOf[Routes, BindingKey_home | BindingKey_unknown].
 `,
       diagnostic: /unproven_implication: `ParamsOf` requires [^\n]*unknown[^\n]* => std\.js\.StringKeys/,
       errorCode: "type_error",
@@ -3828,7 +3929,10 @@ type Invalid = RoutesOfDefault[{name: Bool}].
       command: "check",
       source: `module probe.InvalidProjectedParamsMap.
 import terlan.angular.ng.{ParamsOf}.
-type Invalid = ParamsOf[{home: {params: Bool}}, Atom["home"]].
+
+const BindingKey_home = "home".
+
+type Invalid = ParamsOf[{home: {params: Bool}}, BindingKey_home].
 `,
       diagnostic: /unproven_implication: `ParamsOf` requires [^\n]*params: Bool[^\n]* => std\.js\.Record/,
       errorCode: "type_error",
@@ -3838,8 +3942,11 @@ type Invalid = ParamsOf[{home: {params: Bool}}, Atom["home"]].
       command: "check",
       source: `module probe.WrongProjectedParamsPayload.
 import terlan.angular.ng.{ParamsOf}.
+
+const BindingKey_details = "details".
+
 type Routes = {details: {params: {itemId: String}}}.
-pub invalid(): ParamsOf[Routes, Atom["details"]] ->
+pub invalid(): ParamsOf[Routes, BindingKey_details] ->
     {itemId: false}.
 `,
       diagnostic: /found:\s+#\{itemId: Bool\}/,

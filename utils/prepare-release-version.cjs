@@ -9,6 +9,7 @@ const releaseFiles = [
   "integrations/dart/pubspec.yaml",
   "integrations/gleam/examples/basic_app/manifest.toml",
   "integrations/gleam/gleam.toml",
+  "integrations/terlan/README.md",
   "integrations/closure/clojurescript/pom.xml",
   "integrations/closure/clojurescript/README.md",
   "integrations/closure/clojurescript/bin/pom.xml",
@@ -116,6 +117,32 @@ function read(relativePath) {
   return fs.readFileSync(path.join(root, relativePath), "utf8");
 }
 
+function integrationVersionUpdates(current, version, readFile = read) {
+  const updates = new Map();
+  for (const relativePath of releaseFiles) {
+    const source = readFile(relativePath);
+    if (!source.includes(current)) {
+      throw new Error(
+        `${relativePath} does not contain current version ${current}.`,
+      );
+    }
+    updates.set(relativePath, source.replaceAll(current, version));
+  }
+
+  for (const relativePath of [
+    "integrations/terlan/terlan.toml",
+    "integrations/terlan/browser/terlan.toml",
+  ]) {
+    const source = readFile(relativePath);
+    const field = /^version = "([^"]+)"$/m;
+    if (field.exec(source)?.[1] !== current) {
+      throw new Error(`${relativePath} must declare version ${current}.`);
+    }
+    updates.set(relativePath, source.replace(field, `version = "${version}"`));
+  }
+  return updates;
+}
+
 function prepare(release) {
   const packageJson = JSON.parse(read("package.json"));
   const packageLock = JSON.parse(read("package-lock.json"));
@@ -124,7 +151,7 @@ function prepare(release) {
   assertReleaseBaseVersion(current, remoteTags);
   const version = nextVersion(current, release);
   const date = new Date().toISOString().slice(0, 10);
-  const updates = new Map();
+  const updates = integrationVersionUpdates(current, version);
 
   packageJson.version = version;
   packageLock.version = version;
@@ -148,16 +175,6 @@ function prepare(release) {
     );
   }
 
-  for (const relativePath of releaseFiles) {
-    const source = read(relativePath);
-    if (!source.includes(current)) {
-      throw new Error(
-        `${relativePath} does not contain current version ${current}.`,
-      );
-    }
-    updates.set(relativePath, source.replaceAll(current, version));
-  }
-
   for (const [relativePath, source] of updates) {
     fs.writeFileSync(path.join(root, relativePath), source);
   }
@@ -169,6 +186,7 @@ function prepare(release) {
 
 module.exports = {
   assertReleaseBaseVersion,
+  integrationVersionUpdates,
   latestReleaseVersion,
   nextVersion,
   promoteChangelog,

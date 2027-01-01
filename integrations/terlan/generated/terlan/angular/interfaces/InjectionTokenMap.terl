@@ -1,5 +1,9 @@
+import std.js.Dom.{ChildNode, Element, Node, NodeList}.
+import std.js.Number.{JsNumber}.
 import std.js.String.{JsString}.
-import std.js.{Null, Undefined}.
+import std.js.{Null, Object, Record, Undefined}.
+import terlan.angular.declarations.types.core.compile.compile.{ChildTranscludeOrLinkFn, LinkFn, PreviousCompileContext}.
+import terlan.angular.ng.{AnchorScrollService, AngularService, AnimateService, AriaService, ControllerService, CookieService, DocumentService, ElementService, EventBusService, ExceptionHandlerService, FilterService, HtmlCanvasService, HttpParamSerializerService, HttpService, InjectorService, InterpolateService, LocationService, LogService, MachineService, NativeService, ParseService, RestFactory, RootElementService, RootScopeService, ScopeService, SecurityPolicy, ServiceWorkerService, SseService, StateRegistryService, StateService, StorageService, StreamService, TemplateCacheService, TemplateRequestService, TransitionsService, WasmService, WebComponentService, WebSocketService, WebTransportService, WindowService, WorkerService, WorkflowService, WorkflowSupervisorService}.
 
 /**
  * @generated true
@@ -9,149 +13,149 @@ import std.js.{Null, Undefined}.
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
- * @source-package @angular-wave/angular.ts@0.37.0
- * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
  * @source-interface InjectionTokenMap
  */
 module terlan.angular.interfaces.InjectionTokenMap.
 
 /**
  * Public injectable contracts keyed by their canonical runtime token.
- *
+ * 
  * Every single-dollar token exposed by [[PublicInjectionTokens]] must map to a
  * named, documented contract here. Double-dollar framework internals are
  * intentionally excluded.
  */
-pub opaque type InjectionTokenMap.
+pub opaque type InjectionTokenMap {
+    impl {
+        @compiler.intrinsic
+        pub angular(): AngularService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) angular(): terlan.angular.ng.AngularService.
+        @compiler.intrinsic
+        pub scope(): ScopeService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) scope(): terlan.angular.ng.ScopeService.
+        @compiler.intrinsic
+        pub element(): ElementService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) element(): terlan.angular.ng.ElementService.
+        @compiler.intrinsic
+        pub anchor_scroll(): AnchorScrollService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) anchor_scroll(): terlan.angular.ng.AnchorScrollService.
+        @compiler.intrinsic
+        pub animate(): AnimateService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) animate(): terlan.angular.ng.AnimateService.
+        @compiler.intrinsic
+        pub aria(): AriaService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) aria(): terlan.angular.ng.AriaService.
+        @compiler.intrinsic
+        pub compile(): ((ChildNode | Element | Node | NodeList | Null | JsString, Null | Undefined | ChildTranscludeOrLinkFn, JsNumber | Undefined, JsString | Undefined, Null | Undefined | PreviousCompileContext) -> LinkFn).
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) compile(): ((std.js.Dom.ChildNode | std.js.Dom.Element | std.js.Dom.Node | std.js.Dom.NodeList | Null | JsString, Null | Undefined | terlan.angular.declarations.types.core.compile.compile.ChildTranscludeOrLinkFn, std.js.Number.JsNumber | Undefined, JsString | Undefined, Null | Undefined | terlan.angular.declarations.types.core.compile.compile.PreviousCompileContext) -> terlan.angular.declarations.types.core.compile.compile.LinkFn).
+        @compiler.intrinsic
+        pub controller(): ControllerService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) controller(): terlan.angular.ng.ControllerService.
+        @compiler.intrinsic
+        pub cookie(): CookieService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) cookie(): terlan.angular.ng.CookieService.
+        @compiler.intrinsic
+        pub document(): DocumentService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) document(): terlan.angular.ng.DocumentService.
+        @compiler.intrinsic
+        pub event_bus(): EventBusService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) event_bus(): terlan.angular.ng.EventBusService.
+        @compiler.intrinsic
+        pub exception_handler(): ExceptionHandlerService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) exception_handler(): terlan.angular.ng.ExceptionHandlerService.
+        @compiler.intrinsic
+        pub filter(): FilterService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) filter(): terlan.angular.ng.FilterService.
+        @compiler.intrinsic
+        pub html_canvas(): HtmlCanvasService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) html_canvas(): terlan.angular.ng.HtmlCanvasService.
+        @compiler.intrinsic
+        pub http(): HttpService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) http(): terlan.angular.ng.HttpService.
+        @compiler.intrinsic
+        pub http_param_serializer(): HttpParamSerializerService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) http_param_serializer(): terlan.angular.ng.HttpParamSerializerService.
+        @compiler.intrinsic
+        pub injector(): InjectorService[Object].
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) injector(): terlan.angular.ng.InjectorService[std.js.Object].
+        @compiler.intrinsic
+        pub interpolate(): InterpolateService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) interpolate(): terlan.angular.ng.InterpolateService.
+        @compiler.intrinsic
+        pub location(): LocationService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) location(): terlan.angular.ng.LocationService.
+        @compiler.intrinsic
+        pub log(): LogService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) log(): terlan.angular.ng.LogService.
+        @compiler.intrinsic
+        pub machine_(): MachineService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) machine_(): terlan.angular.ng.MachineService.
+        @compiler.intrinsic
+        pub native_(): NativeService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) native_(): terlan.angular.ng.NativeService.
+        @compiler.intrinsic
+        pub parse(): ParseService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) parse(): terlan.angular.ng.ParseService.
+        @compiler.intrinsic
+        pub rest(): RestFactory.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) rest(): terlan.angular.ng.RestFactory.
+        @compiler.intrinsic
+        pub root_element(): RootElementService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) root_element(): terlan.angular.ng.RootElementService.
+        @compiler.intrinsic
+        pub root_scope(): RootScopeService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) root_scope(): terlan.angular.ng.RootScopeService.
+        @compiler.intrinsic
+        pub security(): SecurityPolicy.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) security(): terlan.angular.ng.SecurityPolicy.
+        @compiler.intrinsic
+        pub service_worker(): ServiceWorkerService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) service_worker(): terlan.angular.ng.ServiceWorkerService.
+        @compiler.intrinsic
+        pub sse(): SseService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) sse(): terlan.angular.ng.SseService.
+        @compiler.intrinsic
+        pub state(): StateService[Record[Never]].
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) state(): terlan.angular.ng.StateService[std.js.Record[Never]].
+        @compiler.intrinsic
+        pub state_registry(): StateRegistryService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) state_registry(): terlan.angular.ng.StateRegistryService.
+        @compiler.intrinsic
+        pub storage(): StorageService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) storage(): terlan.angular.ng.StorageService.
+        @compiler.intrinsic
+        pub stream(): StreamService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) stream(): terlan.angular.ng.StreamService.
+        @compiler.intrinsic
+        pub template_cache(): TemplateCacheService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) template_cache(): terlan.angular.ng.TemplateCacheService.
+        @compiler.intrinsic
+        pub template_request(): TemplateRequestService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) template_request(): terlan.angular.ng.TemplateRequestService.
+        @compiler.intrinsic
+        pub transitions(): TransitionsService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) transitions(): terlan.angular.ng.TransitionsService.
+        @compiler.intrinsic
+        pub wasm(): WasmService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) wasm(): terlan.angular.ng.WasmService.
+        @compiler.intrinsic
+        pub web_component(): WebComponentService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) web_component(): terlan.angular.ng.WebComponentService.
+        @compiler.intrinsic
+        pub websocket(): WebSocketService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) websocket(): terlan.angular.ng.WebSocketService.
+        @compiler.intrinsic
+        pub web_transport(): WebTransportService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) web_transport(): terlan.angular.ng.WebTransportService.
+        @compiler.intrinsic
+        pub window(): WindowService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) window(): terlan.angular.ng.WindowService.
+        @compiler.intrinsic
+        pub workflow(): WorkflowService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) workflow(): terlan.angular.ng.WorkflowService.
+        @compiler.intrinsic
+        pub workflow_supervisor(): WorkflowSupervisorService.
 
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) workflow_supervisor(): terlan.angular.ng.WorkflowSupervisorService.
-
-@compiler.intrinsic
-pub (receiver: InjectionTokenMap) worker(): terlan.angular.ng.WorkerService.
+        @compiler.intrinsic
+        pub worker(): WorkerService.
+    }
+}.

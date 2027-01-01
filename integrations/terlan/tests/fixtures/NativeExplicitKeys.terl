@@ -5,10 +5,16 @@ import std.js.Promise.{Promise}.
 import std.js.String.{Literal}.
 import terlan.angular.ng.{NativeConnectivityStatus, NativeService, NativeWindowStatus}.
 
-type Connectivity = Literal[Atom["connectivity"]].
-type Status = Literal[Atom["status"]].
-type Window = Literal[Atom["window"]].
-type Change = Literal[Atom["change"]].
+const BindingKey_connectivity = "connectivity".
+const BindingKey_status = "status".
+const BindingKey_window = "window".
+const BindingKey_change = "change".
+
+
+type Connectivity = Literal[BindingKey_connectivity].
+type Status = Literal[BindingKey_status].
+type Window = Literal[BindingKey_window].
+type Change = Literal[BindingKey_change].
 type Target = Connectivity | Window.
 type Reply = NativeConnectivityStatus | NativeWindowStatus.
 

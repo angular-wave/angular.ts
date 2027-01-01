@@ -1,4 +1,5 @@
-import terlan.angular.declarations.types.core.compile.programmatic_view.{ProgrammaticViewTag}.
+import std.js.Dom.{SVGAElement, SVGAnimateElement, SVGAnimateMotionElement, SVGAnimateTransformElement, SVGCircleElement, SVGClipPathElement, SVGDefsElement, SVGDescElement, SVGEllipseElement, SVGFEBlendElement, SVGFEColorMatrixElement, SVGFEComponentTransferElement, SVGFECompositeElement, SVGFEConvolveMatrixElement, SVGFEDiffuseLightingElement, SVGFEDisplacementMapElement, SVGFEDistantLightElement, SVGFEDropShadowElement, SVGFEFloodElement, SVGFEFuncAElement, SVGFEFuncBElement, SVGFEFuncGElement, SVGFEFuncRElement, SVGFEGaussianBlurElement, SVGFEImageElement, SVGFEMergeElement, SVGFEMergeNodeElement, SVGFEMorphologyElement, SVGFEOffsetElement, SVGFEPointLightElement, SVGFESpecularLightingElement, SVGFESpotLightElement, SVGFETileElement, SVGFETurbulenceElement, SVGFilterElement, SVGForeignObjectElement, SVGGElement, SVGImageElement, SVGLineElement, SVGLinearGradientElement, SVGMPathElement, SVGMarkerElement, SVGMaskElement, SVGMetadataElement, SVGPathElement, SVGPatternElement, SVGPolygonElement, SVGPolylineElement, SVGRadialGradientElement, SVGRectElement, SVGSVGElement, SVGScriptElement, SVGSetElement, SVGStopElement, SVGStyleElement, SVGSwitchElement, SVGSymbolElement, SVGTSpanElement, SVGTextElement, SVGTextPathElement, SVGTitleElement, SVGUseElement, SVGViewElement}.
+import terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTag.
 
 /**
  * @generated true
@@ -8,199 +9,199 @@ import terlan.angular.declarations.types.core.compile.programmatic_view.{Program
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
- * @source-package @angular-wave/angular.ts@0.37.0
- * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
  * @source-interface ProgrammaticViewTagsCallResult1
  */
 module terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTagsCallResult1.
 
-pub opaque type ProgrammaticViewTagsCallResult1.
+pub opaque type ProgrammaticViewTagsCallResult1 {
+    impl {
+        @compiler.intrinsic
+        pub a(): ProgrammaticViewTag[SVGAElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) a(): ProgrammaticViewTag[std.js.Dom.SVGAElement].
+        @compiler.intrinsic
+        pub animate(): ProgrammaticViewTag[SVGAnimateElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) animate(): ProgrammaticViewTag[std.js.Dom.SVGAnimateElement].
+        @compiler.intrinsic
+        pub animate_motion(): ProgrammaticViewTag[SVGAnimateMotionElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) animate_motion(): ProgrammaticViewTag[std.js.Dom.SVGAnimateMotionElement].
+        @compiler.intrinsic
+        pub animate_transform(): ProgrammaticViewTag[SVGAnimateTransformElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) animate_transform(): ProgrammaticViewTag[std.js.Dom.SVGAnimateTransformElement].
+        @compiler.intrinsic
+        pub circle(): ProgrammaticViewTag[SVGCircleElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) circle(): ProgrammaticViewTag[std.js.Dom.SVGCircleElement].
+        @compiler.intrinsic
+        pub clip_path(): ProgrammaticViewTag[SVGClipPathElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) clip_path(): ProgrammaticViewTag[std.js.Dom.SVGClipPathElement].
+        @compiler.intrinsic
+        pub defs(): ProgrammaticViewTag[SVGDefsElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) defs(): ProgrammaticViewTag[std.js.Dom.SVGDefsElement].
+        @compiler.intrinsic
+        pub desc(): ProgrammaticViewTag[SVGDescElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) desc(): ProgrammaticViewTag[std.js.Dom.SVGDescElement].
+        @compiler.intrinsic
+        pub ellipse(): ProgrammaticViewTag[SVGEllipseElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) ellipse(): ProgrammaticViewTag[std.js.Dom.SVGEllipseElement].
+        @compiler.intrinsic
+        pub fe_blend(): ProgrammaticViewTag[SVGFEBlendElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_blend(): ProgrammaticViewTag[std.js.Dom.SVGFEBlendElement].
+        @compiler.intrinsic
+        pub fe_color_matrix(): ProgrammaticViewTag[SVGFEColorMatrixElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_color_matrix(): ProgrammaticViewTag[std.js.Dom.SVGFEColorMatrixElement].
+        @compiler.intrinsic
+        pub fe_component_transfer(): ProgrammaticViewTag[SVGFEComponentTransferElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_component_transfer(): ProgrammaticViewTag[std.js.Dom.SVGFEComponentTransferElement].
+        @compiler.intrinsic
+        pub fe_composite(): ProgrammaticViewTag[SVGFECompositeElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_composite(): ProgrammaticViewTag[std.js.Dom.SVGFECompositeElement].
+        @compiler.intrinsic
+        pub fe_convolve_matrix(): ProgrammaticViewTag[SVGFEConvolveMatrixElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_convolve_matrix(): ProgrammaticViewTag[std.js.Dom.SVGFEConvolveMatrixElement].
+        @compiler.intrinsic
+        pub fe_diffuse_lighting(): ProgrammaticViewTag[SVGFEDiffuseLightingElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_diffuse_lighting(): ProgrammaticViewTag[std.js.Dom.SVGFEDiffuseLightingElement].
+        @compiler.intrinsic
+        pub fe_displacement_map(): ProgrammaticViewTag[SVGFEDisplacementMapElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_displacement_map(): ProgrammaticViewTag[std.js.Dom.SVGFEDisplacementMapElement].
+        @compiler.intrinsic
+        pub fe_distant_light(): ProgrammaticViewTag[SVGFEDistantLightElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_distant_light(): ProgrammaticViewTag[std.js.Dom.SVGFEDistantLightElement].
+        @compiler.intrinsic
+        pub fe_drop_shadow(): ProgrammaticViewTag[SVGFEDropShadowElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_drop_shadow(): ProgrammaticViewTag[std.js.Dom.SVGFEDropShadowElement].
+        @compiler.intrinsic
+        pub fe_flood(): ProgrammaticViewTag[SVGFEFloodElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_flood(): ProgrammaticViewTag[std.js.Dom.SVGFEFloodElement].
+        @compiler.intrinsic
+        pub fe_func_a(): ProgrammaticViewTag[SVGFEFuncAElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_func_a(): ProgrammaticViewTag[std.js.Dom.SVGFEFuncAElement].
+        @compiler.intrinsic
+        pub fe_func_b(): ProgrammaticViewTag[SVGFEFuncBElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_func_b(): ProgrammaticViewTag[std.js.Dom.SVGFEFuncBElement].
+        @compiler.intrinsic
+        pub fe_func_g(): ProgrammaticViewTag[SVGFEFuncGElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_func_g(): ProgrammaticViewTag[std.js.Dom.SVGFEFuncGElement].
+        @compiler.intrinsic
+        pub fe_func_r(): ProgrammaticViewTag[SVGFEFuncRElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_func_r(): ProgrammaticViewTag[std.js.Dom.SVGFEFuncRElement].
+        @compiler.intrinsic
+        pub fe_gaussian_blur(): ProgrammaticViewTag[SVGFEGaussianBlurElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_gaussian_blur(): ProgrammaticViewTag[std.js.Dom.SVGFEGaussianBlurElement].
+        @compiler.intrinsic
+        pub fe_image(): ProgrammaticViewTag[SVGFEImageElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_image(): ProgrammaticViewTag[std.js.Dom.SVGFEImageElement].
+        @compiler.intrinsic
+        pub fe_merge(): ProgrammaticViewTag[SVGFEMergeElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_merge(): ProgrammaticViewTag[std.js.Dom.SVGFEMergeElement].
+        @compiler.intrinsic
+        pub fe_merge_node(): ProgrammaticViewTag[SVGFEMergeNodeElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_merge_node(): ProgrammaticViewTag[std.js.Dom.SVGFEMergeNodeElement].
+        @compiler.intrinsic
+        pub fe_morphology(): ProgrammaticViewTag[SVGFEMorphologyElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_morphology(): ProgrammaticViewTag[std.js.Dom.SVGFEMorphologyElement].
+        @compiler.intrinsic
+        pub fe_offset(): ProgrammaticViewTag[SVGFEOffsetElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_offset(): ProgrammaticViewTag[std.js.Dom.SVGFEOffsetElement].
+        @compiler.intrinsic
+        pub fe_point_light(): ProgrammaticViewTag[SVGFEPointLightElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_point_light(): ProgrammaticViewTag[std.js.Dom.SVGFEPointLightElement].
+        @compiler.intrinsic
+        pub fe_specular_lighting(): ProgrammaticViewTag[SVGFESpecularLightingElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_specular_lighting(): ProgrammaticViewTag[std.js.Dom.SVGFESpecularLightingElement].
+        @compiler.intrinsic
+        pub fe_spot_light(): ProgrammaticViewTag[SVGFESpotLightElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_spot_light(): ProgrammaticViewTag[std.js.Dom.SVGFESpotLightElement].
+        @compiler.intrinsic
+        pub fe_tile(): ProgrammaticViewTag[SVGFETileElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_tile(): ProgrammaticViewTag[std.js.Dom.SVGFETileElement].
+        @compiler.intrinsic
+        pub fe_turbulence(): ProgrammaticViewTag[SVGFETurbulenceElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) fe_turbulence(): ProgrammaticViewTag[std.js.Dom.SVGFETurbulenceElement].
+        @compiler.intrinsic
+        pub filter(): ProgrammaticViewTag[SVGFilterElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) filter(): ProgrammaticViewTag[std.js.Dom.SVGFilterElement].
+        @compiler.intrinsic
+        pub foreign_object(): ProgrammaticViewTag[SVGForeignObjectElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) foreign_object(): ProgrammaticViewTag[std.js.Dom.SVGForeignObjectElement].
+        @compiler.intrinsic
+        pub g(): ProgrammaticViewTag[SVGGElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) g(): ProgrammaticViewTag[std.js.Dom.SVGGElement].
+        @compiler.intrinsic
+        pub image(): ProgrammaticViewTag[SVGImageElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) image(): ProgrammaticViewTag[std.js.Dom.SVGImageElement].
+        @compiler.intrinsic
+        pub line(): ProgrammaticViewTag[SVGLineElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) line(): ProgrammaticViewTag[std.js.Dom.SVGLineElement].
+        @compiler.intrinsic
+        pub linear_gradient(): ProgrammaticViewTag[SVGLinearGradientElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) linear_gradient(): ProgrammaticViewTag[std.js.Dom.SVGLinearGradientElement].
+        @compiler.intrinsic
+        pub marker(): ProgrammaticViewTag[SVGMarkerElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) marker(): ProgrammaticViewTag[std.js.Dom.SVGMarkerElement].
+        @compiler.intrinsic
+        pub mask(): ProgrammaticViewTag[SVGMaskElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) mask(): ProgrammaticViewTag[std.js.Dom.SVGMaskElement].
+        @compiler.intrinsic
+        pub metadata(): ProgrammaticViewTag[SVGMetadataElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) metadata(): ProgrammaticViewTag[std.js.Dom.SVGMetadataElement].
+        @compiler.intrinsic
+        pub mpath(): ProgrammaticViewTag[SVGMPathElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) mpath(): ProgrammaticViewTag[std.js.Dom.SVGMPathElement].
+        @compiler.intrinsic
+        pub path(): ProgrammaticViewTag[SVGPathElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) path(): ProgrammaticViewTag[std.js.Dom.SVGPathElement].
+        @compiler.intrinsic
+        pub pattern(): ProgrammaticViewTag[SVGPatternElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) pattern(): ProgrammaticViewTag[std.js.Dom.SVGPatternElement].
+        @compiler.intrinsic
+        pub polygon(): ProgrammaticViewTag[SVGPolygonElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) polygon(): ProgrammaticViewTag[std.js.Dom.SVGPolygonElement].
+        @compiler.intrinsic
+        pub polyline(): ProgrammaticViewTag[SVGPolylineElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) polyline(): ProgrammaticViewTag[std.js.Dom.SVGPolylineElement].
+        @compiler.intrinsic
+        pub radial_gradient(): ProgrammaticViewTag[SVGRadialGradientElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) radial_gradient(): ProgrammaticViewTag[std.js.Dom.SVGRadialGradientElement].
+        @compiler.intrinsic
+        pub rect(): ProgrammaticViewTag[SVGRectElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) rect(): ProgrammaticViewTag[std.js.Dom.SVGRectElement].
+        @compiler.intrinsic
+        pub script(): ProgrammaticViewTag[SVGScriptElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) script(): ProgrammaticViewTag[std.js.Dom.SVGScriptElement].
+        @compiler.intrinsic
+        pub set(): ProgrammaticViewTag[SVGSetElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) set(): ProgrammaticViewTag[std.js.Dom.SVGSetElement].
+        @compiler.intrinsic
+        pub stop(): ProgrammaticViewTag[SVGStopElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) stop(): ProgrammaticViewTag[std.js.Dom.SVGStopElement].
+        @compiler.intrinsic
+        pub style(): ProgrammaticViewTag[SVGStyleElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) style(): ProgrammaticViewTag[std.js.Dom.SVGStyleElement].
+        @compiler.intrinsic
+        pub svg(): ProgrammaticViewTag[SVGSVGElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) svg(): ProgrammaticViewTag[std.js.Dom.SVGSVGElement].
+        @compiler.intrinsic
+        pub switch(): ProgrammaticViewTag[SVGSwitchElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) switch(): ProgrammaticViewTag[std.js.Dom.SVGSwitchElement].
+        @compiler.intrinsic
+        pub symbol(): ProgrammaticViewTag[SVGSymbolElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) symbol(): ProgrammaticViewTag[std.js.Dom.SVGSymbolElement].
+        @compiler.intrinsic
+        pub text(): ProgrammaticViewTag[SVGTextElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) text(): ProgrammaticViewTag[std.js.Dom.SVGTextElement].
+        @compiler.intrinsic
+        pub text_path(): ProgrammaticViewTag[SVGTextPathElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) text_path(): ProgrammaticViewTag[std.js.Dom.SVGTextPathElement].
+        @compiler.intrinsic
+        pub title(): ProgrammaticViewTag[SVGTitleElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) title(): ProgrammaticViewTag[std.js.Dom.SVGTitleElement].
+        @compiler.intrinsic
+        pub tspan(): ProgrammaticViewTag[SVGTSpanElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) tspan(): ProgrammaticViewTag[std.js.Dom.SVGTSpanElement].
+        @compiler.intrinsic
+        pub use(): ProgrammaticViewTag[SVGUseElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) use(): ProgrammaticViewTag[std.js.Dom.SVGUseElement].
-
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTagsCallResult1) view(): ProgrammaticViewTag[std.js.Dom.SVGViewElement].
+        @compiler.intrinsic
+        pub view(): ProgrammaticViewTag[SVGViewElement].
+    }
+}.

@@ -1,5 +1,6 @@
-import std.js.Dom.{HTMLElement, HTMLHeadingElement, HTMLModElement, HTMLQuoteElement, HTMLTableCellElement, HTMLTableColElement, HTMLTableSectionElement}.
-import terlan.angular.declarations.types.core.compile.programmatic_view.{ProgrammaticViewTag}.
+import std.js.Dom.{HTMLAnchorElement, HTMLAreaElement, HTMLAudioElement, HTMLBRElement, HTMLBaseElement, HTMLBodyElement, HTMLButtonElement, HTMLCanvasElement, HTMLDListElement, HTMLDataElement, HTMLDataListElement, HTMLDetailsElement, HTMLDialogElement, HTMLDivElement, HTMLElement, HTMLEmbedElement, HTMLFieldSetElement, HTMLFormElement, HTMLHRElement, HTMLHeadElement, HTMLHeadingElement, HTMLHtmlElement, HTMLIFrameElement, HTMLImageElement, HTMLInputElement, HTMLLIElement, HTMLLabelElement, HTMLLegendElement, HTMLLinkElement, HTMLMapElement, HTMLMenuElement, HTMLMetaElement, HTMLMeterElement, HTMLModElement, HTMLOListElement, HTMLObjectElement, HTMLOptGroupElement, HTMLOptionElement, HTMLOutputElement, HTMLParagraphElement, HTMLPictureElement, HTMLPreElement, HTMLProgressElement, HTMLQuoteElement, HTMLScriptElement, HTMLSelectElement, HTMLSlotElement, HTMLSourceElement, HTMLSpanElement, HTMLStyleElement, HTMLTableCaptionElement, HTMLTableCellElement, HTMLTableColElement, HTMLTableElement, HTMLTableRowElement, HTMLTableSectionElement, HTMLTemplateElement, HTMLTextAreaElement, HTMLTimeElement, HTMLTitleElement, HTMLTrackElement, HTMLUListElement, HTMLVideoElement}.
+import std.js.String.{JsString}.
+import terlan.angular.declarations.types.core.compile.programmatic_view.{ProgrammaticViewTag, ProgrammaticViewTagsCallResult1, ProgrammaticViewTagsCallResult2, ProgrammaticViewTagsCallResult3}.
 
 /**
  * @generated true
@@ -9,8 +10,6 @@ import terlan.angular.declarations.types.core.compile.programmatic_view.{Program
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
- * @source-package @angular-wave/angular.ts@0.37.0
- * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
  * @source-interface ProgrammaticViewTags
  */
 module terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTags.
@@ -19,351 +18,351 @@ module terlan.angular.declarations.types.core.compile.programmatic_view.Programm
  * Typed HTML tag factories. Calling the object with a namespace URI returns
  * factories for namespaced elements such as SVG and MathML.
  */
-pub opaque type ProgrammaticViewTags.
+pub opaque type ProgrammaticViewTags {
+    impl {
+        @compiler.intrinsic
+        pub a(): ProgrammaticViewTag[HTMLAnchorElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) a(): ProgrammaticViewTag[std.js.Dom.HTMLAnchorElement].
+        @compiler.intrinsic
+        pub abbr(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) abbr(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub address(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) address(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub area(): ProgrammaticViewTag[HTMLAreaElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) area(): ProgrammaticViewTag[std.js.Dom.HTMLAreaElement].
+        @compiler.intrinsic
+        pub article(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) article(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub aside(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) aside(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub audio(): ProgrammaticViewTag[HTMLAudioElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) audio(): ProgrammaticViewTag[std.js.Dom.HTMLAudioElement].
+        @compiler.intrinsic
+        pub b(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) b(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub base(): ProgrammaticViewTag[HTMLBaseElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) base(): ProgrammaticViewTag[std.js.Dom.HTMLBaseElement].
+        @compiler.intrinsic
+        pub bdi(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) bdi(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub bdo(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) bdo(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub blockquote(): ProgrammaticViewTag[HTMLQuoteElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) blockquote(): ProgrammaticViewTag[HTMLQuoteElement].
+        @compiler.intrinsic
+        pub body(): ProgrammaticViewTag[HTMLBodyElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) body(): ProgrammaticViewTag[std.js.Dom.HTMLBodyElement].
+        @compiler.intrinsic
+        pub br(): ProgrammaticViewTag[HTMLBRElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) br(): ProgrammaticViewTag[std.js.Dom.HTMLBRElement].
+        @compiler.intrinsic
+        pub button(): ProgrammaticViewTag[HTMLButtonElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) button(): ProgrammaticViewTag[std.js.Dom.HTMLButtonElement].
+        @compiler.intrinsic
+        pub canvas(): ProgrammaticViewTag[HTMLCanvasElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) canvas(): ProgrammaticViewTag[std.js.Dom.HTMLCanvasElement].
+        @compiler.intrinsic
+        pub caption(): ProgrammaticViewTag[HTMLTableCaptionElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) caption(): ProgrammaticViewTag[std.js.Dom.HTMLTableCaptionElement].
+        @compiler.intrinsic
+        pub cite(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) cite(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub code(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) code(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub col(): ProgrammaticViewTag[HTMLTableColElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) col(): ProgrammaticViewTag[HTMLTableColElement].
+        @compiler.intrinsic
+        pub colgroup(): ProgrammaticViewTag[HTMLTableColElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) colgroup(): ProgrammaticViewTag[HTMLTableColElement].
+        @compiler.intrinsic
+        pub data(): ProgrammaticViewTag[HTMLDataElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) data(): ProgrammaticViewTag[std.js.Dom.HTMLDataElement].
+        @compiler.intrinsic
+        pub datalist(): ProgrammaticViewTag[HTMLDataListElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) datalist(): ProgrammaticViewTag[std.js.Dom.HTMLDataListElement].
+        @compiler.intrinsic
+        pub dd(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) dd(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub del(): ProgrammaticViewTag[HTMLModElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) del(): ProgrammaticViewTag[HTMLModElement].
+        @compiler.intrinsic
+        pub details(): ProgrammaticViewTag[HTMLDetailsElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) details(): ProgrammaticViewTag[std.js.Dom.HTMLDetailsElement].
+        @compiler.intrinsic
+        pub dfn(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) dfn(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub dialog(): ProgrammaticViewTag[HTMLDialogElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) dialog(): ProgrammaticViewTag[std.js.Dom.HTMLDialogElement].
+        @compiler.intrinsic
+        pub div_(): ProgrammaticViewTag[HTMLDivElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) div_(): ProgrammaticViewTag[std.js.Dom.HTMLDivElement].
+        @compiler.intrinsic
+        pub dl(): ProgrammaticViewTag[HTMLDListElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) dl(): ProgrammaticViewTag[std.js.Dom.HTMLDListElement].
+        @compiler.intrinsic
+        pub dt(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) dt(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub em(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) em(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub embed(): ProgrammaticViewTag[HTMLEmbedElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) embed(): ProgrammaticViewTag[std.js.Dom.HTMLEmbedElement].
+        @compiler.intrinsic
+        pub fieldset(): ProgrammaticViewTag[HTMLFieldSetElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) fieldset(): ProgrammaticViewTag[std.js.Dom.HTMLFieldSetElement].
+        @compiler.intrinsic
+        pub figcaption(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) figcaption(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub figure(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) figure(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub footer(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) footer(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub form(): ProgrammaticViewTag[HTMLFormElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) form(): ProgrammaticViewTag[std.js.Dom.HTMLFormElement].
+        @compiler.intrinsic
+        pub h1(): ProgrammaticViewTag[HTMLHeadingElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) h1(): ProgrammaticViewTag[HTMLHeadingElement].
+        @compiler.intrinsic
+        pub h2(): ProgrammaticViewTag[HTMLHeadingElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) h2(): ProgrammaticViewTag[HTMLHeadingElement].
+        @compiler.intrinsic
+        pub h3(): ProgrammaticViewTag[HTMLHeadingElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) h3(): ProgrammaticViewTag[HTMLHeadingElement].
+        @compiler.intrinsic
+        pub h4(): ProgrammaticViewTag[HTMLHeadingElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) h4(): ProgrammaticViewTag[HTMLHeadingElement].
+        @compiler.intrinsic
+        pub h5(): ProgrammaticViewTag[HTMLHeadingElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) h5(): ProgrammaticViewTag[HTMLHeadingElement].
+        @compiler.intrinsic
+        pub h6(): ProgrammaticViewTag[HTMLHeadingElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) h6(): ProgrammaticViewTag[HTMLHeadingElement].
+        @compiler.intrinsic
+        pub head(): ProgrammaticViewTag[HTMLHeadElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) head(): ProgrammaticViewTag[std.js.Dom.HTMLHeadElement].
+        @compiler.intrinsic
+        pub header(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) header(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub hgroup(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) hgroup(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub hr(): ProgrammaticViewTag[HTMLHRElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) hr(): ProgrammaticViewTag[std.js.Dom.HTMLHRElement].
+        @compiler.intrinsic
+        pub html_(): ProgrammaticViewTag[HTMLHtmlElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) html_(): ProgrammaticViewTag[std.js.Dom.HTMLHtmlElement].
+        @compiler.intrinsic
+        pub i(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) i(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub iframe(): ProgrammaticViewTag[HTMLIFrameElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) iframe(): ProgrammaticViewTag[std.js.Dom.HTMLIFrameElement].
+        @compiler.intrinsic
+        pub img(): ProgrammaticViewTag[HTMLImageElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) img(): ProgrammaticViewTag[std.js.Dom.HTMLImageElement].
+        @compiler.intrinsic
+        pub input(): ProgrammaticViewTag[HTMLInputElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) input(): ProgrammaticViewTag[std.js.Dom.HTMLInputElement].
+        @compiler.intrinsic
+        pub ins(): ProgrammaticViewTag[HTMLModElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) ins(): ProgrammaticViewTag[HTMLModElement].
+        @compiler.intrinsic
+        pub kbd(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) kbd(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub label(): ProgrammaticViewTag[HTMLLabelElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) label(): ProgrammaticViewTag[std.js.Dom.HTMLLabelElement].
+        @compiler.intrinsic
+        pub legend(): ProgrammaticViewTag[HTMLLegendElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) legend(): ProgrammaticViewTag[std.js.Dom.HTMLLegendElement].
+        @compiler.intrinsic
+        pub li(): ProgrammaticViewTag[HTMLLIElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) li(): ProgrammaticViewTag[std.js.Dom.HTMLLIElement].
+        @compiler.intrinsic
+        pub link(): ProgrammaticViewTag[HTMLLinkElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) link(): ProgrammaticViewTag[std.js.Dom.HTMLLinkElement].
+        @compiler.intrinsic
+        pub main(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) main(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub map(): ProgrammaticViewTag[HTMLMapElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) map(): ProgrammaticViewTag[std.js.Dom.HTMLMapElement].
+        @compiler.intrinsic
+        pub mark(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) mark(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub menu(): ProgrammaticViewTag[HTMLMenuElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) menu(): ProgrammaticViewTag[std.js.Dom.HTMLMenuElement].
+        @compiler.intrinsic
+        pub meta(): ProgrammaticViewTag[HTMLMetaElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) meta(): ProgrammaticViewTag[std.js.Dom.HTMLMetaElement].
+        @compiler.intrinsic
+        pub meter(): ProgrammaticViewTag[HTMLMeterElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) meter(): ProgrammaticViewTag[std.js.Dom.HTMLMeterElement].
+        @compiler.intrinsic
+        pub nav(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) nav(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub noscript(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) noscript(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub object(): ProgrammaticViewTag[HTMLObjectElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) object(): ProgrammaticViewTag[std.js.Dom.HTMLObjectElement].
+        @compiler.intrinsic
+        pub ol(): ProgrammaticViewTag[HTMLOListElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) ol(): ProgrammaticViewTag[std.js.Dom.HTMLOListElement].
+        @compiler.intrinsic
+        pub optgroup(): ProgrammaticViewTag[HTMLOptGroupElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) optgroup(): ProgrammaticViewTag[std.js.Dom.HTMLOptGroupElement].
+        @compiler.intrinsic
+        pub option(): ProgrammaticViewTag[HTMLOptionElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) option(): ProgrammaticViewTag[std.js.Dom.HTMLOptionElement].
+        @compiler.intrinsic
+        pub output(): ProgrammaticViewTag[HTMLOutputElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) output(): ProgrammaticViewTag[std.js.Dom.HTMLOutputElement].
+        @compiler.intrinsic
+        pub p(): ProgrammaticViewTag[HTMLParagraphElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) p(): ProgrammaticViewTag[std.js.Dom.HTMLParagraphElement].
+        @compiler.intrinsic
+        pub picture(): ProgrammaticViewTag[HTMLPictureElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) picture(): ProgrammaticViewTag[std.js.Dom.HTMLPictureElement].
+        @compiler.intrinsic
+        pub pre(): ProgrammaticViewTag[HTMLPreElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) pre(): ProgrammaticViewTag[std.js.Dom.HTMLPreElement].
+        @compiler.intrinsic
+        pub progress(): ProgrammaticViewTag[HTMLProgressElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) progress(): ProgrammaticViewTag[std.js.Dom.HTMLProgressElement].
+        @compiler.intrinsic
+        pub q(): ProgrammaticViewTag[HTMLQuoteElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) q(): ProgrammaticViewTag[HTMLQuoteElement].
+        @compiler.intrinsic
+        pub rp(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) rp(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub rt(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) rt(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub ruby(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) ruby(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub s(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) s(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub samp(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) samp(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub script(): ProgrammaticViewTag[HTMLScriptElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) script(): ProgrammaticViewTag[std.js.Dom.HTMLScriptElement].
+        @compiler.intrinsic
+        pub search(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) search(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub section(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) section(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub select(): ProgrammaticViewTag[HTMLSelectElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) select(): ProgrammaticViewTag[std.js.Dom.HTMLSelectElement].
+        @compiler.intrinsic
+        pub slot(): ProgrammaticViewTag[HTMLSlotElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) slot(): ProgrammaticViewTag[std.js.Dom.HTMLSlotElement].
+        @compiler.intrinsic
+        pub small(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) small(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub source(): ProgrammaticViewTag[HTMLSourceElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) source(): ProgrammaticViewTag[std.js.Dom.HTMLSourceElement].
+        @compiler.intrinsic
+        pub span(): ProgrammaticViewTag[HTMLSpanElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) span(): ProgrammaticViewTag[std.js.Dom.HTMLSpanElement].
+        @compiler.intrinsic
+        pub strong(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) strong(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub style(): ProgrammaticViewTag[HTMLStyleElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) style(): ProgrammaticViewTag[std.js.Dom.HTMLStyleElement].
+        @compiler.intrinsic
+        pub sub(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) sub(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub summary(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) summary(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub sup(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) sup(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub table(): ProgrammaticViewTag[HTMLTableElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) table(): ProgrammaticViewTag[std.js.Dom.HTMLTableElement].
+        @compiler.intrinsic
+        pub tbody(): ProgrammaticViewTag[HTMLTableSectionElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) tbody(): ProgrammaticViewTag[HTMLTableSectionElement].
+        @compiler.intrinsic
+        pub td(): ProgrammaticViewTag[HTMLTableCellElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) td(): ProgrammaticViewTag[HTMLTableCellElement].
+        @compiler.intrinsic
+        pub template_(): ProgrammaticViewTag[HTMLTemplateElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) template_(): ProgrammaticViewTag[std.js.Dom.HTMLTemplateElement].
+        @compiler.intrinsic
+        pub textarea(): ProgrammaticViewTag[HTMLTextAreaElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) textarea(): ProgrammaticViewTag[std.js.Dom.HTMLTextAreaElement].
+        @compiler.intrinsic
+        pub tfoot(): ProgrammaticViewTag[HTMLTableSectionElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) tfoot(): ProgrammaticViewTag[HTMLTableSectionElement].
+        @compiler.intrinsic
+        pub th(): ProgrammaticViewTag[HTMLTableCellElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) th(): ProgrammaticViewTag[HTMLTableCellElement].
+        @compiler.intrinsic
+        pub thead(): ProgrammaticViewTag[HTMLTableSectionElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) thead(): ProgrammaticViewTag[HTMLTableSectionElement].
+        @compiler.intrinsic
+        pub time(): ProgrammaticViewTag[HTMLTimeElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) time(): ProgrammaticViewTag[std.js.Dom.HTMLTimeElement].
+        @compiler.intrinsic
+        pub title(): ProgrammaticViewTag[HTMLTitleElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) title(): ProgrammaticViewTag[std.js.Dom.HTMLTitleElement].
+        @compiler.intrinsic
+        pub tr(): ProgrammaticViewTag[HTMLTableRowElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) tr(): ProgrammaticViewTag[std.js.Dom.HTMLTableRowElement].
+        @compiler.intrinsic
+        pub track(): ProgrammaticViewTag[HTMLTrackElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) track(): ProgrammaticViewTag[std.js.Dom.HTMLTrackElement].
+        @compiler.intrinsic
+        pub u(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) u(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub ul(): ProgrammaticViewTag[HTMLUListElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) ul(): ProgrammaticViewTag[std.js.Dom.HTMLUListElement].
+        @compiler.intrinsic
+        pub var(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) var(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub video(): ProgrammaticViewTag[HTMLVideoElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) video(): ProgrammaticViewTag[std.js.Dom.HTMLVideoElement].
+        @compiler.intrinsic
+        pub wbr(): ProgrammaticViewTag[HTMLElement].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) wbr(): ProgrammaticViewTag[HTMLElement].
+        @compiler.intrinsic
+        pub call(): ProgrammaticViewTagsCallResult1.
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) call(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTagsCallResult1.
+        @compiler.intrinsic
+        pub call_overload_2(): ProgrammaticViewTagsCallResult2.
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) call_overload_2(): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTagsCallResult2.
-
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewTags) call_overload_3(
-    argument_1: std.js.String.JsString,
-): terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewTagsCallResult3.
+        @compiler.intrinsic
+        pub call_overload_3(argument_1: JsString): ProgrammaticViewTagsCallResult3.
+    }
+}.

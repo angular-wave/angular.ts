@@ -1,6 +1,9 @@
+import std.js.Dom.{ChildNode, Element, Node, NodeList}.
+import std.js.Number.{JsNumber}.
 import std.js.String.{JsString}.
-import std.js.{Null, Undefined}.
-import terlan.angular.ng.InjectionTokenMap.
+import std.js.{Null, Object, Record, Undefined}.
+import terlan.angular.declarations.types.core.compile.compile.{ChildTranscludeOrLinkFn, LinkFn, PreviousCompileContext}.
+import terlan.angular.ng.{AnchorScrollService, AngularService, AnimateService, AriaService, ControllerService, CookieService, DocumentService, ElementService, EventBusService, ExceptionHandlerService, FilterService, HtmlCanvasService, HttpParamSerializerService, HttpService, InjectionTokenMap, InjectorService, InterpolateService, LocationService, LogService, MachineService, NativeService, ParseService, RestFactory, RootElementService, RootScopeService, ScopeService, SecurityPolicy, ServiceWorkerService, SseService, StateRegistryService, StateService, StorageService, StreamService, TemplateCacheService, TemplateRequestService, TransitionsService, WasmService, WebComponentService, WebSocketService, WebTransportService, WindowService, WorkerService, WorkflowService, WorkflowSupervisorService}.
 
 /**
  * @generated true
@@ -10,154 +13,138 @@ import terlan.angular.ng.InjectionTokenMap.
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
- * @source-package @angular-wave/angular.ts@0.37.0
- * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
  * @source-interface InjectionTokenMap
  */
 module terlan.angular.ng.InjectionTokenMapTest.
 
-pub angular_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.AngularService ->
-    receiver.angular().
+pub angular_typechecks(receiver: InjectionTokenMap): AngularService ->
+    InjectionTokenMap.angular(receiver).
 
-pub scope_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.ScopeService ->
-    receiver.scope().
+pub scope_typechecks(receiver: InjectionTokenMap): ScopeService ->
+    InjectionTokenMap.scope(receiver).
 
-pub element_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.ElementService ->
-    receiver.element().
+pub element_typechecks(receiver: InjectionTokenMap): ElementService ->
+    InjectionTokenMap.element(receiver).
 
-pub anchor_scroll_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.AnchorScrollService ->
-    receiver.anchor_scroll().
+pub anchor_scroll_typechecks(receiver: InjectionTokenMap): AnchorScrollService ->
+    InjectionTokenMap.anchor_scroll(receiver).
 
-pub animate_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.AnimateService ->
-    receiver.animate().
+pub animate_typechecks(receiver: InjectionTokenMap): AnimateService ->
+    InjectionTokenMap.animate(receiver).
 
-pub aria_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.AriaService ->
-    receiver.aria().
+pub aria_typechecks(receiver: InjectionTokenMap): AriaService ->
+    InjectionTokenMap.aria(receiver).
 
-pub compile_typechecks(
-    receiver: InjectionTokenMap,
-): ((std.js.Dom.ChildNode | std.js.Dom.Element | std.js.Dom.Node | std.js.Dom.NodeList | Null | JsString, Null | Undefined | terlan.angular.declarations.types.core.compile.compile.ChildTranscludeOrLinkFn, std.js.Number.JsNumber | Undefined, JsString | Undefined, Null | Undefined | terlan.angular.declarations.types.core.compile.compile.PreviousCompileContext) -> terlan.angular.declarations.types.core.compile.compile.LinkFn) ->
-    receiver.compile().
+pub compile_typechecks(receiver: InjectionTokenMap): ((ChildNode | Element | Node | NodeList | Null | JsString, Null | Undefined | ChildTranscludeOrLinkFn, JsNumber | Undefined, JsString | Undefined, Null | Undefined | PreviousCompileContext) -> LinkFn) ->
+    InjectionTokenMap.compile(receiver).
 
-pub controller_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.ControllerService ->
-    receiver.controller().
+pub controller_typechecks(receiver: InjectionTokenMap): ControllerService ->
+    InjectionTokenMap.controller(receiver).
 
-pub cookie_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.CookieService ->
-    receiver.cookie().
+pub cookie_typechecks(receiver: InjectionTokenMap): CookieService ->
+    InjectionTokenMap.cookie(receiver).
 
-pub document_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.DocumentService ->
-    receiver.document().
+pub document_typechecks(receiver: InjectionTokenMap): DocumentService ->
+    InjectionTokenMap.document(receiver).
 
-pub event_bus_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.EventBusService ->
-    receiver.event_bus().
+pub event_bus_typechecks(receiver: InjectionTokenMap): EventBusService ->
+    InjectionTokenMap.event_bus(receiver).
 
-pub exception_handler_typechecks(
-    receiver: InjectionTokenMap,
-): terlan.angular.ng.ExceptionHandlerService ->
-    receiver.exception_handler().
+pub exception_handler_typechecks(receiver: InjectionTokenMap): ExceptionHandlerService ->
+    InjectionTokenMap.exception_handler(receiver).
 
-pub filter_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.FilterService ->
-    receiver.filter().
+pub filter_typechecks(receiver: InjectionTokenMap): FilterService ->
+    InjectionTokenMap.filter(receiver).
 
-pub html_canvas_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.HtmlCanvasService ->
-    receiver.html_canvas().
+pub html_canvas_typechecks(receiver: InjectionTokenMap): HtmlCanvasService ->
+    InjectionTokenMap.html_canvas(receiver).
 
-pub http_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.HttpService ->
-    receiver.http().
+pub http_typechecks(receiver: InjectionTokenMap): HttpService ->
+    InjectionTokenMap.http(receiver).
 
-pub http_param_serializer_typechecks(
-    receiver: InjectionTokenMap,
-): terlan.angular.ng.HttpParamSerializerService ->
-    receiver.http_param_serializer().
+pub http_param_serializer_typechecks(receiver: InjectionTokenMap): HttpParamSerializerService ->
+    InjectionTokenMap.http_param_serializer(receiver).
 
-pub injector_typechecks(
-    receiver: InjectionTokenMap,
-): terlan.angular.ng.InjectorService[std.js.Object] ->
-    receiver.injector().
+pub injector_typechecks(receiver: InjectionTokenMap): InjectorService[Object] ->
+    InjectionTokenMap.injector(receiver).
 
-pub interpolate_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.InterpolateService ->
-    receiver.interpolate().
+pub interpolate_typechecks(receiver: InjectionTokenMap): InterpolateService ->
+    InjectionTokenMap.interpolate(receiver).
 
-pub location_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.LocationService ->
-    receiver.location().
+pub location_typechecks(receiver: InjectionTokenMap): LocationService ->
+    InjectionTokenMap.location(receiver).
 
-pub log_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.LogService ->
-    receiver.log().
+pub log_typechecks(receiver: InjectionTokenMap): LogService ->
+    InjectionTokenMap.log(receiver).
 
-pub machine__typechecks(receiver: InjectionTokenMap): terlan.angular.ng.MachineService ->
-    receiver.machine_().
+pub machine__typechecks(receiver: InjectionTokenMap): MachineService ->
+    InjectionTokenMap.machine_(receiver).
 
-pub native__typechecks(receiver: InjectionTokenMap): terlan.angular.ng.NativeService ->
-    receiver.native_().
+pub native__typechecks(receiver: InjectionTokenMap): NativeService ->
+    InjectionTokenMap.native_(receiver).
 
-pub parse_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.ParseService ->
-    receiver.parse().
+pub parse_typechecks(receiver: InjectionTokenMap): ParseService ->
+    InjectionTokenMap.parse(receiver).
 
-pub rest_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.RestFactory ->
-    receiver.rest().
+pub rest_typechecks(receiver: InjectionTokenMap): RestFactory ->
+    InjectionTokenMap.rest(receiver).
 
-pub root_element_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.RootElementService ->
-    receiver.root_element().
+pub root_element_typechecks(receiver: InjectionTokenMap): RootElementService ->
+    InjectionTokenMap.root_element(receiver).
 
-pub root_scope_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.RootScopeService ->
-    receiver.root_scope().
+pub root_scope_typechecks(receiver: InjectionTokenMap): RootScopeService ->
+    InjectionTokenMap.root_scope(receiver).
 
-pub security_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.SecurityPolicy ->
-    receiver.security().
+pub security_typechecks(receiver: InjectionTokenMap): SecurityPolicy ->
+    InjectionTokenMap.security(receiver).
 
-pub service_worker_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.ServiceWorkerService ->
-    receiver.service_worker().
+pub service_worker_typechecks(receiver: InjectionTokenMap): ServiceWorkerService ->
+    InjectionTokenMap.service_worker(receiver).
 
-pub sse_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.SseService ->
-    receiver.sse().
+pub sse_typechecks(receiver: InjectionTokenMap): SseService ->
+    InjectionTokenMap.sse(receiver).
 
-pub state_typechecks(
-    receiver: InjectionTokenMap,
-): terlan.angular.ng.StateService[std.js.Record[Never]] ->
-    receiver.state().
+pub state_typechecks(receiver: InjectionTokenMap): StateService[Record[Never]] ->
+    InjectionTokenMap.state(receiver).
 
-pub state_registry_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.StateRegistryService ->
-    receiver.state_registry().
+pub state_registry_typechecks(receiver: InjectionTokenMap): StateRegistryService ->
+    InjectionTokenMap.state_registry(receiver).
 
-pub storage_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.StorageService ->
-    receiver.storage().
+pub storage_typechecks(receiver: InjectionTokenMap): StorageService ->
+    InjectionTokenMap.storage(receiver).
 
-pub stream_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.StreamService ->
-    receiver.stream().
+pub stream_typechecks(receiver: InjectionTokenMap): StreamService ->
+    InjectionTokenMap.stream(receiver).
 
-pub template_cache_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.TemplateCacheService ->
-    receiver.template_cache().
+pub template_cache_typechecks(receiver: InjectionTokenMap): TemplateCacheService ->
+    InjectionTokenMap.template_cache(receiver).
 
-pub template_request_typechecks(
-    receiver: InjectionTokenMap,
-): terlan.angular.ng.TemplateRequestService ->
-    receiver.template_request().
+pub template_request_typechecks(receiver: InjectionTokenMap): TemplateRequestService ->
+    InjectionTokenMap.template_request(receiver).
 
-pub transitions_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.TransitionsService ->
-    receiver.transitions().
+pub transitions_typechecks(receiver: InjectionTokenMap): TransitionsService ->
+    InjectionTokenMap.transitions(receiver).
 
-pub wasm_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.WasmService ->
-    receiver.wasm().
+pub wasm_typechecks(receiver: InjectionTokenMap): WasmService ->
+    InjectionTokenMap.wasm(receiver).
 
-pub web_component_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.WebComponentService ->
-    receiver.web_component().
+pub web_component_typechecks(receiver: InjectionTokenMap): WebComponentService ->
+    InjectionTokenMap.web_component(receiver).
 
-pub websocket_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.WebSocketService ->
-    receiver.websocket().
+pub websocket_typechecks(receiver: InjectionTokenMap): WebSocketService ->
+    InjectionTokenMap.websocket(receiver).
 
-pub web_transport_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.WebTransportService ->
-    receiver.web_transport().
+pub web_transport_typechecks(receiver: InjectionTokenMap): WebTransportService ->
+    InjectionTokenMap.web_transport(receiver).
 
-pub window_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.WindowService ->
-    receiver.window().
+pub window_typechecks(receiver: InjectionTokenMap): WindowService ->
+    InjectionTokenMap.window(receiver).
 
-pub workflow_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.WorkflowService ->
-    receiver.workflow().
+pub workflow_typechecks(receiver: InjectionTokenMap): WorkflowService ->
+    InjectionTokenMap.workflow(receiver).
 
-pub workflow_supervisor_typechecks(
-    receiver: InjectionTokenMap,
-): terlan.angular.ng.WorkflowSupervisorService ->
-    receiver.workflow_supervisor().
+pub workflow_supervisor_typechecks(receiver: InjectionTokenMap): WorkflowSupervisorService ->
+    InjectionTokenMap.workflow_supervisor(receiver).
 
-pub worker_typechecks(receiver: InjectionTokenMap): terlan.angular.ng.WorkerService ->
-    receiver.worker().
+pub worker_typechecks(receiver: InjectionTokenMap): WorkerService ->
+    InjectionTokenMap.worker(receiver).

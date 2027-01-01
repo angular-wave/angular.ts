@@ -7,8 +7,16 @@ import std.js.String.{Literal}.
 import terlan.angular.ng.{NativeCallOptions, NativeConnectivityStatus, NativeService, NativeWindowStatus}.
 import terlan.angular.ng.{NativeNavigationRouteParameters, NativeNavigationRouteResult}.
 
-type Target = Literal[Atom["connectivity"]] | Literal[Atom["window"]].
-type Method = Literal[Atom["status"]] | Literal[Atom["watch"]].
+const BindingKey_connectivity = "connectivity".
+const BindingKey_window = "window".
+const BindingKey_status = "status".
+const BindingKey_watch = "watch".
+const BindingKey_push = "push".
+const BindingKey_replace = "replace".
+
+
+type Target = Literal[BindingKey_connectivity] | Literal[BindingKey_window].
+type Method = Literal[BindingKey_status] | Literal[BindingKey_watch].
 type Reply = NativeConnectivityStatus | NativeWindowStatus.
 
 pub status(service: NativeService, target: Target): Promise[Reply] ->
@@ -20,7 +28,7 @@ pub status_options(service: NativeService, target: Target, options: NativeCallOp
 pub selected_status(service: NativeService, target: Target, method: Method): Promise[Reply] ->
     service.call(target, method).
 
-type NavigationMethod = Literal[Atom["push"]] | Literal[Atom["replace"]].
+type NavigationMethod = Literal[BindingKey_push] | Literal[BindingKey_replace].
 
 pub route(service: NativeService, method: NavigationMethod, payload: NativeNavigationRouteParameters): Promise[NativeNavigationRouteResult] ->
     service.call("navigation", method, Some(payload)).

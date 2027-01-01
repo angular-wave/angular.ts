@@ -1,6 +1,7 @@
+import { literalKey, nameBindingKeys } from "../tool/literal-keys.mjs";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { test } from "node:test";
@@ -76,8 +77,8 @@ test("coverage measures published TypeScript members and identifies missing oper
   });
   const toProgram = 'fixture.sdk.Surface.direction["to"]';
   const fromProgram = 'fixture.sdk.Surface.direction["from"]';
-  const toResult = `std.js.TypeScript.Evaluate[Atom[${JSON.stringify(toProgram)}], {T}]`;
-  const fromResult = `std.js.TypeScript.Evaluate[Atom[${JSON.stringify(fromProgram)}], {T}]`;
+  const toResult = `std.js.TypeScript.Evaluate[${literalKey(toProgram)}, {T}]`;
+  const fromResult = `std.js.TypeScript.Evaluate[${literalKey(fromProgram)}, {T}]`;
   const manifest = {
     schema: "terlan.std.js.bindings.v1",
     inputs,
@@ -233,4 +234,21 @@ test("coverage measures published TypeScript members and identifies missing oper
     () => coverageReport(root, manifest),
     /declaration hash does not match @types\/api\.d\.ts/,
   );
+});
+
+test("binding keys preserve exact compiler literal bits", (t) => {
+  const root = mkdtempSync(path.join(tmpdir(), "binding-keys-"));
+  t.after(() => rmSync(root, { recursive: true, force: true }));
+  const dir = path.join(root, "std/js/manifests");
+  mkdirSync(dir, { recursive: true });
+  const file = path.join(dir, "std_js_bindings.json");
+  const input = '{"generated_files":[],"bits":4607182418800017408}';
+  writeFileSync(file, input);
+  nameBindingKeys(root);
+  assert.equal(readFileSync(file, "utf8"), input);
+  writeFileSync(file, input.slice(0, -1) + ',"key":' + JSON.stringify('Atom["a"]') + '}');
+  nameBindingKeys(root);
+  const updated = readFileSync(file, "utf8");
+  assert.match(updated, /4607182418800017408/);
+  assert.equal(JSON.parse(updated).key, "BindingKey_a");
 });

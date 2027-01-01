@@ -12,6 +12,12 @@ import std.js.Number.{JsNumber}.
 import std.js.Record.{Record}.
 import terlan.angular.ng.{Angular, ParamsOf, ResolvesOf, RouterModule, StateDeclaration, StateService}.
 
+const BindingKey_typedDetails = "typedDetails".
+const BindingKey_typedHome = "typedHome".
+const BindingKey_typedFilter = "typedFilter".
+const BindingKey_typedTree_2e_details = "typedTree.details".
+
+
 type Routes = {
     "typedDetails": {params: {itemId: String}},
     typedFilter: {params: {term: String}},
@@ -28,10 +34,10 @@ pub get_open_module(runtime: Angular, name: String): RouterModule[Routes] ->
 pub href_open_details(state: StateService[Routes], id: String): Option[String] ->
     href_details_params(state, {itemId: id}).
 
-href_details_params(state: StateService[Routes], params: ParamsOf[Routes, Atom["typedDetails"] | Atom["typedHome"]]): Option[String] ->
+href_details_params(state: StateService[Routes], params: ParamsOf[Routes, BindingKey_typedDetails | BindingKey_typedHome]): Option[String] ->
     state.href("typedDetails", params).
 
-type RoutePayload = ParamsOf[Routes, Atom["typedDetails"] | Atom["typedFilter"]].
+type RoutePayload = ParamsOf[Routes, BindingKey_typedDetails | BindingKey_typedFilter].
 
 pub detail_payload(id: String): RoutePayload ->
     route_payload({itemId: id}).
@@ -42,7 +48,7 @@ pub filter_payload(term: String): RoutePayload ->
 route_payload(params: RoutePayload): RoutePayload ->
     params.
 
-pub open_route_score(result: ResolvesOf[RegisteredRoutes, Atom["typedTree.details"]]): JsNumber ->
+pub open_route_score(result: ResolvesOf[RegisteredRoutes, BindingKey_typedTree_2e_details]): JsNumber ->
     result.score.
 
 pub href_open_details_with_option(state: StateService[Routes], id: String): Option[String] ->

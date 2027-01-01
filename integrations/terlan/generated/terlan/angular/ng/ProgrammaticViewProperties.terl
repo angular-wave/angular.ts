@@ -3,7 +3,7 @@ import std.js.Dom.{AnimationEvent, ChildNode, ClipboardEvent, CompositionEvent, 
 import std.js.Number.{JsNumber}.
 import std.js.String.{JsString}.
 import std.js.{BigInt, Null, ReadonlyArray, Undefined, Unknown}.
-import terlan.angular.callbacks.{ReceiverFunction1}.
+import terlan.angular.callbacks.ReceiverFunction1.
 import terlan.angular.literals.{Number1, Number10, Number11, Number12, Number16, Number2, Number3, Number32, Number4, Number5, Number6, Number7, Number8, Number9}.
 
 /**
@@ -14,1810 +14,1356 @@ import terlan.angular.literals.{Number1, Number10, Number11, Number12, Number16,
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
- * @source-package @angular-wave/angular.ts@0.37.0
- * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
  * @source-interface ProgrammaticViewProperties
  */
 module terlan.angular.ng.ProgrammaticViewProperties.
 
 pub type ProgrammaticViewProperties =
-      terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[Element].
+    terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewProperties[Element].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onabort(): Option[((UIEvent) -> Unknown) | EventListenerObject].
+pub onabort(receiver: ProgrammaticViewProperties): Option[((UIEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onanimationcancel(): Option[((AnimationEvent) -> Unknown) | EventListenerObject].
+pub onanimationcancel(receiver: ProgrammaticViewProperties): Option[((AnimationEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onanimationend(): Option[((AnimationEvent) -> Unknown) | EventListenerObject].
+pub onanimationend(receiver: ProgrammaticViewProperties): Option[((AnimationEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onanimationiteration(): Option[((AnimationEvent) -> Unknown) | EventListenerObject].
+pub onanimationiteration(receiver: ProgrammaticViewProperties): Option[((AnimationEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onanimationstart(): Option[((AnimationEvent) -> Unknown) | EventListenerObject].
+pub onanimationstart(receiver: ProgrammaticViewProperties): Option[((AnimationEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onauxclick(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+pub onauxclick(receiver: ProgrammaticViewProperties): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onbeforeinput(): Option[((InputEvent) -> Unknown) | EventListenerObject].
+pub onbeforeinput(receiver: ProgrammaticViewProperties): Option[((InputEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onbeforematch(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onbeforematch(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onbeforetoggle(): Option[((ToggleEvent) -> Unknown) | EventListenerObject].
+pub onbeforetoggle(receiver: ProgrammaticViewProperties): Option[((ToggleEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onblur(): Option[((FocusEvent) -> Unknown) | EventListenerObject].
+pub onblur(receiver: ProgrammaticViewProperties): Option[((FocusEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) oncancel(): Option[((Event) -> Unknown) | EventListenerObject].
+pub oncancel(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) oncanplay(): Option[((Event) -> Unknown) | EventListenerObject].
+pub oncanplay(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) oncanplaythrough(): Option[((Event) -> Unknown) | EventListenerObject].
+pub oncanplaythrough(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onchange(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onchange(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onclick(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+pub onclick(receiver: ProgrammaticViewProperties): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onclose(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onclose(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) oncompositionend(): Option[((CompositionEvent) -> Unknown) | EventListenerObject].
+pub oncompositionend(receiver: ProgrammaticViewProperties): Option[((CompositionEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) oncompositionstart(): Option[((CompositionEvent) -> Unknown) | EventListenerObject].
+pub oncompositionstart(receiver: ProgrammaticViewProperties): Option[((CompositionEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) oncompositionupdate(): Option[((CompositionEvent) -> Unknown) | EventListenerObject].
+pub oncompositionupdate(receiver: ProgrammaticViewProperties): Option[((CompositionEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) oncontextlost(): Option[((Event) -> Unknown) | EventListenerObject].
+pub oncontextlost(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) oncontextmenu(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+pub oncontextmenu(receiver: ProgrammaticViewProperties): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) oncontextrestored(): Option[((Event) -> Unknown) | EventListenerObject].
+pub oncontextrestored(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) oncopy(): Option[((ClipboardEvent) -> Unknown) | EventListenerObject].
+pub oncopy(receiver: ProgrammaticViewProperties): Option[((ClipboardEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) oncuechange(): Option[((Event) -> Unknown) | EventListenerObject].
+pub oncuechange(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) oncut(): Option[((ClipboardEvent) -> Unknown) | EventListenerObject].
+pub oncut(receiver: ProgrammaticViewProperties): Option[((ClipboardEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) ondblclick(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
+pub ondblclick(receiver: ProgrammaticViewProperties): Option[((MouseEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) ondrag(): Option[((DragEvent) -> Unknown) | EventListenerObject].
+pub ondrag(receiver: ProgrammaticViewProperties): Option[((DragEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) ondragend(): Option[((DragEvent) -> Unknown) | EventListenerObject].
+pub ondragend(receiver: ProgrammaticViewProperties): Option[((DragEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) ondragenter(): Option[((DragEvent) -> Unknown) | EventListenerObject].
+pub ondragenter(receiver: ProgrammaticViewProperties): Option[((DragEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) ondragleave(): Option[((DragEvent) -> Unknown) | EventListenerObject].
+pub ondragleave(receiver: ProgrammaticViewProperties): Option[((DragEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) ondragover(): Option[((DragEvent) -> Unknown) | EventListenerObject].
+pub ondragover(receiver: ProgrammaticViewProperties): Option[((DragEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) ondragstart(): Option[((DragEvent) -> Unknown) | EventListenerObject].
+pub ondragstart(receiver: ProgrammaticViewProperties): Option[((DragEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) ondrop(): Option[((DragEvent) -> Unknown) | EventListenerObject].
+pub ondrop(receiver: ProgrammaticViewProperties): Option[((DragEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) ondurationchange(): Option[((Event) -> Unknown) | EventListenerObject].
+pub ondurationchange(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onemptied(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onemptied(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onended(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onended(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onerror(): Option[((ErrorEvent) -> Unknown) | EventListenerObject].
+pub onerror(receiver: ProgrammaticViewProperties): Option[((ErrorEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onfocus(): Option[((FocusEvent) -> Unknown) | EventListenerObject].
+pub onfocus(receiver: ProgrammaticViewProperties): Option[((FocusEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onfocusin(): Option[((FocusEvent) -> Unknown) | EventListenerObject].
+pub onfocusin(receiver: ProgrammaticViewProperties): Option[((FocusEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onfocusout(): Option[((FocusEvent) -> Unknown) | EventListenerObject].
+pub onfocusout(receiver: ProgrammaticViewProperties): Option[((FocusEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onformdata(): Option[((FormDataEvent) -> Unknown) | EventListenerObject].
+pub onformdata(receiver: ProgrammaticViewProperties): Option[((FormDataEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) ongotpointercapture(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+pub ongotpointercapture(receiver: ProgrammaticViewProperties): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) oninput(): Option[((Event) -> Unknown) | EventListenerObject].
+pub oninput(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) oninvalid(): Option[((Event) -> Unknown) | EventListenerObject].
+pub oninvalid(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onkeydown(): Option[((KeyboardEvent) -> Unknown) | EventListenerObject].
+pub onkeydown(receiver: ProgrammaticViewProperties): Option[((KeyboardEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onkeypress(): Option[((KeyboardEvent) -> Unknown) | EventListenerObject].
+pub onkeypress(receiver: ProgrammaticViewProperties): Option[((KeyboardEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onkeyup(): Option[((KeyboardEvent) -> Unknown) | EventListenerObject].
+pub onkeyup(receiver: ProgrammaticViewProperties): Option[((KeyboardEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onload(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onload(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onloadeddata(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onloadeddata(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onloadedmetadata(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onloadedmetadata(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onloadstart(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onloadstart(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onlostpointercapture(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+pub onlostpointercapture(receiver: ProgrammaticViewProperties): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onmousedown(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
+pub onmousedown(receiver: ProgrammaticViewProperties): Option[((MouseEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onmouseenter(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
+pub onmouseenter(receiver: ProgrammaticViewProperties): Option[((MouseEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onmouseleave(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
+pub onmouseleave(receiver: ProgrammaticViewProperties): Option[((MouseEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onmousemove(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
+pub onmousemove(receiver: ProgrammaticViewProperties): Option[((MouseEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onmouseout(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
+pub onmouseout(receiver: ProgrammaticViewProperties): Option[((MouseEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onmouseover(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
+pub onmouseover(receiver: ProgrammaticViewProperties): Option[((MouseEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onmouseup(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
+pub onmouseup(receiver: ProgrammaticViewProperties): Option[((MouseEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onpaste(): Option[((ClipboardEvent) -> Unknown) | EventListenerObject].
+pub onpaste(receiver: ProgrammaticViewProperties): Option[((ClipboardEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onpause(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onpause(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onplay(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onplay(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onplaying(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onplaying(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onpointercancel(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+pub onpointercancel(receiver: ProgrammaticViewProperties): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onpointerdown(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+pub onpointerdown(receiver: ProgrammaticViewProperties): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onpointerenter(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+pub onpointerenter(receiver: ProgrammaticViewProperties): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onpointerleave(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+pub onpointerleave(receiver: ProgrammaticViewProperties): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onpointermove(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+pub onpointermove(receiver: ProgrammaticViewProperties): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onpointerout(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+pub onpointerout(receiver: ProgrammaticViewProperties): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onpointerover(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+pub onpointerover(receiver: ProgrammaticViewProperties): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onpointerrawupdate(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onpointerrawupdate(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onpointerup(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+pub onpointerup(receiver: ProgrammaticViewProperties): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onprogress(): Option[((ProgressEvent) -> Unknown) | EventListenerObject].
+pub onprogress(receiver: ProgrammaticViewProperties): Option[((ProgressEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onratechange(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onratechange(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onreset(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onreset(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onresize(): Option[((UIEvent) -> Unknown) | EventListenerObject].
+pub onresize(receiver: ProgrammaticViewProperties): Option[((UIEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onscroll(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onscroll(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onscrollend(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onscrollend(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onsecuritypolicyviolation(): Option[((SecurityPolicyViolationEvent) -> Unknown) | EventListenerObject].
+pub onsecuritypolicyviolation(receiver: ProgrammaticViewProperties): Option[((SecurityPolicyViolationEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onseeked(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onseeked(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onseeking(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onseeking(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onselect(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onselect(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onselectionchange(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onselectionchange(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onselectstart(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onselectstart(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onslotchange(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onslotchange(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onstalled(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onstalled(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onsubmit(): Option[((SubmitEvent) -> Unknown) | EventListenerObject].
+pub onsubmit(receiver: ProgrammaticViewProperties): Option[((SubmitEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onsuspend(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onsuspend(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) ontimeupdate(): Option[((Event) -> Unknown) | EventListenerObject].
+pub ontimeupdate(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) ontoggle(): Option[((ToggleEvent) -> Unknown) | EventListenerObject].
+pub ontoggle(receiver: ProgrammaticViewProperties): Option[((ToggleEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) ontouchcancel(): Option[((TouchEvent) -> Unknown) | EventListenerObject].
+pub ontouchcancel(receiver: ProgrammaticViewProperties): Option[((TouchEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) ontouchend(): Option[((TouchEvent) -> Unknown) | EventListenerObject].
+pub ontouchend(receiver: ProgrammaticViewProperties): Option[((TouchEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) ontouchmove(): Option[((TouchEvent) -> Unknown) | EventListenerObject].
+pub ontouchmove(receiver: ProgrammaticViewProperties): Option[((TouchEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) ontouchstart(): Option[((TouchEvent) -> Unknown) | EventListenerObject].
+pub ontouchstart(receiver: ProgrammaticViewProperties): Option[((TouchEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) ontransitioncancel(): Option[((TransitionEvent) -> Unknown) | EventListenerObject].
+pub ontransitioncancel(receiver: ProgrammaticViewProperties): Option[((TransitionEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) ontransitionend(): Option[((TransitionEvent) -> Unknown) | EventListenerObject].
+pub ontransitionend(receiver: ProgrammaticViewProperties): Option[((TransitionEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) ontransitionrun(): Option[((TransitionEvent) -> Unknown) | EventListenerObject].
+pub ontransitionrun(receiver: ProgrammaticViewProperties): Option[((TransitionEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) ontransitionstart(): Option[((TransitionEvent) -> Unknown) | EventListenerObject].
+pub ontransitionstart(receiver: ProgrammaticViewProperties): Option[((TransitionEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onvolumechange(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onvolumechange(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onwaiting(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onwaiting(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onwebkitanimationend(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onwebkitanimationend(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onwebkitanimationiteration(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onwebkitanimationiteration(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onwebkitanimationstart(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onwebkitanimationstart(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onwebkittransitionend(): Option[((Event) -> Unknown) | EventListenerObject].
+pub onwebkittransitionend(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onwheel(): Option[((WheelEvent) -> Unknown) | EventListenerObject].
+pub onwheel(receiver: ProgrammaticViewProperties): Option[((WheelEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) attribute_node(): Option[(() -> (Null | Undefined | Number2)) | Null | Undefined | Number2].
+pub attribute_node(receiver: ProgrammaticViewProperties): Option[(() -> (Null | Undefined | Number2)) | Null | Undefined | Number2].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) cdata_section_node(): Option[(() -> (Null | Undefined | Number4)) | Null | Undefined | Number4].
+pub cdata_section_node(receiver: ProgrammaticViewProperties): Option[(() -> (Null | Undefined | Number4)) | Null | Undefined | Number4].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) comment_node(): Option[(() -> (Null | Undefined | Number8)) | Null | Undefined | Number8].
+pub comment_node(receiver: ProgrammaticViewProperties): Option[(() -> (Null | Undefined | Number8)) | Null | Undefined | Number8].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) document_fragment_node(): Option[(() -> (Null | Undefined | Number11)) | Null | Undefined | Number11].
+pub document_fragment_node(receiver: ProgrammaticViewProperties): Option[(() -> (Null | Undefined | Number11)) | Null | Undefined | Number11].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) document_node(): Option[(() -> (Null | Undefined | Number9)) | Null | Undefined | Number9].
+pub document_node(receiver: ProgrammaticViewProperties): Option[(() -> (Null | Undefined | Number9)) | Null | Undefined | Number9].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) document_position_contained_by(): Option[(() -> (Null | Undefined | Number16)) | Null | Undefined | Number16].
+pub document_position_contained_by(receiver: ProgrammaticViewProperties): Option[(() -> (Null | Undefined | Number16)) | Null | Undefined | Number16].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) document_position_contains(): Option[(() -> (Null | Undefined | Number8)) | Null | Undefined | Number8].
+pub document_position_contains(receiver: ProgrammaticViewProperties): Option[(() -> (Null | Undefined | Number8)) | Null | Undefined | Number8].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) document_position_disconnected(): Option[(() -> (Null | Undefined | Number1)) | Null | Undefined | Number1].
+pub document_position_disconnected(receiver: ProgrammaticViewProperties): Option[(() -> (Null | Undefined | Number1)) | Null | Undefined | Number1].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) document_position_following(): Option[(() -> (Null | Undefined | Number4)) | Null | Undefined | Number4].
+pub document_position_following(receiver: ProgrammaticViewProperties): Option[(() -> (Null | Undefined | Number4)) | Null | Undefined | Number4].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) document_position_implementation_specific(): Option[(() -> (Null | Undefined | Number32)) | Null | Undefined | Number32].
+pub document_position_implementation_specific(receiver: ProgrammaticViewProperties): Option[(() -> (Null | Undefined | Number32)) | Null | Undefined | Number32].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) document_position_preceding(): Option[(() -> (Null | Undefined | Number2)) | Null | Undefined | Number2].
+pub document_position_preceding(receiver: ProgrammaticViewProperties): Option[(() -> (Null | Undefined | Number2)) | Null | Undefined | Number2].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) document_type_node(): Option[(() -> (Null | Undefined | Number10)) | Null | Undefined | Number10].
+pub document_type_node(receiver: ProgrammaticViewProperties): Option[(() -> (Null | Undefined | Number10)) | Null | Undefined | Number10].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) element_node(): Option[(() -> (Null | Undefined | Number1)) | Null | Undefined | Number1].
+pub element_node(receiver: ProgrammaticViewProperties): Option[(() -> (Null | Undefined | Number1)) | Null | Undefined | Number1].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) entity_node(): Option[(() -> (Null | Undefined | Number6)) | Null | Undefined | Number6].
+pub entity_node(receiver: ProgrammaticViewProperties): Option[(() -> (Null | Undefined | Number6)) | Null | Undefined | Number6].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) entity_reference_node(): Option[(() -> (Null | Undefined | Number5)) | Null | Undefined | Number5].
+pub entity_reference_node(receiver: ProgrammaticViewProperties): Option[(() -> (Null | Undefined | Number5)) | Null | Undefined | Number5].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) notation_node(): Option[(() -> (Null | Undefined | Number12)) | Null | Undefined | Number12].
+pub notation_node(receiver: ProgrammaticViewProperties): Option[(() -> (Null | Undefined | Number12)) | Null | Undefined | Number12].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) processing_instruction_node(): Option[(() -> (Null | Undefined | Number7)) | Null | Undefined | Number7].
+pub processing_instruction_node(receiver: ProgrammaticViewProperties): Option[(() -> (Null | Undefined | Number7)) | Null | Undefined | Number7].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) text_node(): Option[(() -> (Null | Undefined | Number3)) | Null | Undefined | Number3].
+pub text_node(receiver: ProgrammaticViewProperties): Option[(() -> (Null | Undefined | Number3)) | Null | Undefined | Number3].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_active_descendant_element(): Option[(() -> (Element | Null | Undefined)) | Element | Null | Undefined].
+pub aria_active_descendant_element(receiver: ProgrammaticViewProperties): Option[(() -> (Element | Null | Undefined)) | Element | Null | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_atomic(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_atomic(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_auto_complete(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_auto_complete(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_braille_label(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_braille_label(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_braille_role_description(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_braille_role_description(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_busy(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_busy(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_checked(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_checked(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_col_count(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_col_count(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_col_index(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_col_index(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_col_index_text(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_col_index_text(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_col_span(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_col_span(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_controls_elements(): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined].
+pub aria_controls_elements(receiver: ProgrammaticViewProperties): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_current(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_current(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_described_by_elements(): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined].
+pub aria_described_by_elements(receiver: ProgrammaticViewProperties): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_description(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_description(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_details_elements(): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined].
+pub aria_details_elements(receiver: ProgrammaticViewProperties): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_disabled(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_disabled(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_error_message_elements(): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined].
+pub aria_error_message_elements(receiver: ProgrammaticViewProperties): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_expanded(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_expanded(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_flow_to_elements(): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined].
+pub aria_flow_to_elements(receiver: ProgrammaticViewProperties): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_has_popup(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_has_popup(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_hidden(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_hidden(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_invalid(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_invalid(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_key_shortcuts(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_key_shortcuts(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_label(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_label(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_labelled_by_elements(): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined].
+pub aria_labelled_by_elements(receiver: ProgrammaticViewProperties): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_level(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_level(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_live(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_live(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_modal(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_modal(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_multi_line(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_multi_line(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_multi_selectable(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_multi_selectable(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_orientation(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_orientation(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_owns_elements(): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined].
+pub aria_owns_elements(receiver: ProgrammaticViewProperties): Option[(() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_placeholder(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_placeholder(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_pos_in_set(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_pos_in_set(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_pressed(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_pressed(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_read_only(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_read_only(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_relevant(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_relevant(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_required(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_required(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_role_description(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_role_description(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_row_count(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_row_count(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_row_index(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_row_index(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_row_index_text(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_row_index_text(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_row_span(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_row_span(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_selected(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_selected(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_set_size(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_set_size(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_sort(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_sort(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_value_max(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_value_max(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_value_min(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_value_min(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_value_now(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_value_now(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) aria_value_text(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub aria_value_text(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) assigned_slot(): Option[(() -> (HTMLSlotElement | Null | Undefined)) | HTMLSlotElement | Null | Undefined].
+pub assigned_slot(receiver: ProgrammaticViewProperties): Option[(() -> (HTMLSlotElement | Null | Undefined)) | HTMLSlotElement | Null | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) attributes(): Option[(() -> (NamedNodeMap | Null | Undefined)) | NamedNodeMap | Null | Undefined].
+pub attributes(receiver: ProgrammaticViewProperties): Option[(() -> (NamedNodeMap | Null | Undefined)) | NamedNodeMap | Null | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) base_uri(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub base_uri(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) child_element_count(): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined].
+pub child_element_count(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) child_nodes(): Option[(() -> (NodeListOf[ChildNode] | Null | Undefined)) | NodeListOf[ChildNode] | Null | Undefined].
+pub child_nodes(receiver: ProgrammaticViewProperties): Option[(() -> (NodeListOf[ChildNode] | Null | Undefined)) | NodeListOf[ChildNode] | Null | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) children(): Option[(() -> (HTMLCollection | Null | Undefined)) | HTMLCollection | Null | Undefined].
+pub children(receiver: ProgrammaticViewProperties): Option[(() -> (HTMLCollection | Null | Undefined)) | HTMLCollection | Null | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) class(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub class(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) class_list(): Option[(() -> (DOMTokenList | Null | Undefined)) | DOMTokenList | Null | Undefined].
+pub class_list(receiver: ProgrammaticViewProperties): Option[(() -> (DOMTokenList | Null | Undefined)) | DOMTokenList | Null | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) class_name(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub class_name(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) client_height(): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined].
+pub client_height(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) client_left(): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined].
+pub client_left(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) client_top(): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined].
+pub client_top(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) client_width(): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined].
+pub client_width(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) current_css_zoom(): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined].
+pub current_css_zoom(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) first_child(): Option[(() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined].
+pub first_child(receiver: ProgrammaticViewProperties): Option[(() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) first_element_child(): Option[(() -> (Element | Null | Undefined)) | Element | Null | Undefined].
+pub first_element_child(receiver: ProgrammaticViewProperties): Option[(() -> (Element | Null | Undefined)) | Element | Null | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) id(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub id(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) inner_html(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub inner_html(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) is(): Option[JsString].
+pub is(receiver: ProgrammaticViewProperties): Option[JsString].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) is_connected(): Option[(() -> (Bool | Null | Undefined)) | Bool | Null | Undefined].
+pub is_connected(receiver: ProgrammaticViewProperties): Option[(() -> (Bool | Null | Undefined)) | Bool | Null | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) last_child(): Option[(() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined].
+pub last_child(receiver: ProgrammaticViewProperties): Option[(() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) last_element_child(): Option[(() -> (Element | Null | Undefined)) | Element | Null | Undefined].
+pub last_element_child(receiver: ProgrammaticViewProperties): Option[(() -> (Element | Null | Undefined)) | Element | Null | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) local_name(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub local_name(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) namespace_uri(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub namespace_uri(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) next_element_sibling(): Option[(() -> (Element | Null | Undefined)) | Element | Null | Undefined].
+pub next_element_sibling(receiver: ProgrammaticViewProperties): Option[(() -> (Element | Null | Undefined)) | Element | Null | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) next_sibling(): Option[(() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined].
+pub next_sibling(receiver: ProgrammaticViewProperties): Option[(() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) node_name(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub node_name(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) node_type(): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined].
+pub node_type(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) node_value(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub node_value(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onfullscreenchange(): Option[(() -> (Null | Undefined | ReceiverFunction1[Element, Event, Unknown])) | Null | Undefined | ReceiverFunction1[Element, Event, Unknown]].
+pub onfullscreenchange(receiver: ProgrammaticViewProperties): Option[(() -> (Null | Undefined | ReceiverFunction1[Element, Event, Unknown])) | Null | Undefined | ReceiverFunction1[Element, Event, Unknown]].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) onfullscreenerror(): Option[(() -> (Null | Undefined | ReceiverFunction1[Element, Event, Unknown])) | Null | Undefined | ReceiverFunction1[Element, Event, Unknown]].
+pub onfullscreenerror(receiver: ProgrammaticViewProperties): Option[(() -> (Null | Undefined | ReceiverFunction1[Element, Event, Unknown])) | Null | Undefined | ReceiverFunction1[Element, Event, Unknown]].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) outer_html(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub outer_html(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) owner_document(): Option[(() -> (Document | Null | Undefined)) | Document | Null | Undefined].
+pub owner_document(receiver: ProgrammaticViewProperties): Option[(() -> (Document | Null | Undefined)) | Document | Null | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) parent_element(): Option[(() -> (HTMLElement | Null | Undefined)) | HTMLElement | Null | Undefined].
+pub parent_element(receiver: ProgrammaticViewProperties): Option[(() -> (HTMLElement | Null | Undefined)) | HTMLElement | Null | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) parent_node(): Option[(() -> (ParentNode | Null | Undefined)) | ParentNode | Null | Undefined].
+pub parent_node(receiver: ProgrammaticViewProperties): Option[(() -> (ParentNode | Null | Undefined)) | ParentNode | Null | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) part(): Option[(() -> (DOMTokenList | Null | Undefined)) | DOMTokenList | Null | Undefined].
+pub part(receiver: ProgrammaticViewProperties): Option[(() -> (DOMTokenList | Null | Undefined)) | DOMTokenList | Null | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) prefix(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub prefix(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) previous_element_sibling(): Option[(() -> (Element | Null | Undefined)) | Element | Null | Undefined].
+pub previous_element_sibling(receiver: ProgrammaticViewProperties): Option[(() -> (Element | Null | Undefined)) | Element | Null | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) previous_sibling(): Option[(() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined].
+pub previous_sibling(receiver: ProgrammaticViewProperties): Option[(() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) role(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub role(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) scroll_height(): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined].
+pub scroll_height(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) scroll_left(): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined].
+pub scroll_left(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) scroll_top(): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined].
+pub scroll_top(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) scroll_width(): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined].
+pub scroll_width(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) shadow_root(): Option[(() -> (ShadowRoot | Null | Undefined)) | ShadowRoot | Null | Undefined].
+pub shadow_root(receiver: ProgrammaticViewProperties): Option[(() -> (ShadowRoot | Null | Undefined)) | ShadowRoot | Null | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) slot(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub slot(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) tag_name(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub tag_name(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) text_content(): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
+pub text_content(receiver: ProgrammaticViewProperties): Option[(() -> (Null | JsString | Undefined)) | Null | JsString | Undefined].
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) get_aria_index(
-    key_fragment: JsString,
-): ((() -> (Bool | BigInt | Null | JsNumber | JsString | Undefined)) | Bool | BigInt | Null | JsNumber | JsString | Undefined).
+pub get_aria_index(receiver: ProgrammaticViewProperties, key_fragment: JsString): ((() -> (Bool | BigInt | Null | JsNumber | JsString | Undefined)) | Bool | BigInt | Null | JsNumber | JsString | Undefined).
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) set_aria_index(
-    key_fragment: JsString,
-    value: (() -> (Bool | BigInt | Null | JsNumber | JsString | Undefined)) | Bool | BigInt | Null | JsNumber | JsString | Undefined,
-): Unit.
+pub set_aria_index(receiver: ProgrammaticViewProperties, key_fragment: JsString, value: (() -> (Bool | BigInt | Null | JsNumber | JsString | Undefined)) | Bool | BigInt | Null | JsNumber | JsString | Undefined): Unit.
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) get_data_index(
-    key_fragment: JsString,
-): ((() -> (Bool | BigInt | Null | JsNumber | JsString | Undefined)) | Bool | BigInt | Null | JsNumber | JsString | Undefined).
+pub get_data_index(receiver: ProgrammaticViewProperties, key_fragment: JsString): ((() -> (Bool | BigInt | Null | JsNumber | JsString | Undefined)) | Bool | BigInt | Null | JsNumber | JsString | Undefined).
 
 @compiler.intrinsic
-pub (receiver: ProgrammaticViewProperties) set_data_index(
-    key_fragment: JsString,
-    value: (() -> (Bool | BigInt | Null | JsNumber | JsString | Undefined)) | Bool | BigInt | Null | JsNumber | JsString | Undefined,
-): Unit.
+pub set_data_index(receiver: ProgrammaticViewProperties, key_fragment: JsString, value: (() -> (Bool | BigInt | Null | JsNumber | JsString | Undefined)) | Bool | BigInt | Null | JsNumber | JsString | Undefined): Unit.
 
 @compiler.intrinsic
-pub with_onabort(
-    value: ((UIEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onabort(value: ((UIEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onanimationcancel(
-    value: ((AnimationEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onanimationcancel(value: ((AnimationEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onanimationend(
-    value: ((AnimationEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onanimationend(value: ((AnimationEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onanimationiteration(
-    value: ((AnimationEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onanimationiteration(value: ((AnimationEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onanimationstart(
-    value: ((AnimationEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onanimationstart(value: ((AnimationEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onauxclick(
-    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onauxclick(value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onbeforeinput(
-    value: ((InputEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onbeforeinput(value: ((InputEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onbeforematch(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onbeforematch(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onbeforetoggle(
-    value: ((ToggleEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onbeforetoggle(value: ((ToggleEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onblur(
-    value: ((FocusEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onblur(value: ((FocusEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_oncancel(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_oncancel(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_oncanplay(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_oncanplay(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_oncanplaythrough(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_oncanplaythrough(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onchange(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onchange(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onclick(
-    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onclick(value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onclose(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onclose(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_oncompositionend(
-    value: ((CompositionEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_oncompositionend(value: ((CompositionEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_oncompositionstart(
-    value: ((CompositionEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_oncompositionstart(value: ((CompositionEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_oncompositionupdate(
-    value: ((CompositionEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_oncompositionupdate(value: ((CompositionEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_oncontextlost(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_oncontextlost(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_oncontextmenu(
-    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_oncontextmenu(value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_oncontextrestored(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_oncontextrestored(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_oncopy(
-    value: ((ClipboardEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_oncopy(value: ((ClipboardEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_oncuechange(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_oncuechange(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_oncut(
-    value: ((ClipboardEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_oncut(value: ((ClipboardEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_ondblclick(
-    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_ondblclick(value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_ondrag(
-    value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_ondrag(value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_ondragend(
-    value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_ondragend(value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_ondragenter(
-    value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_ondragenter(value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_ondragleave(
-    value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_ondragleave(value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_ondragover(
-    value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_ondragover(value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_ondragstart(
-    value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_ondragstart(value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_ondrop(
-    value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_ondrop(value: ((DragEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_ondurationchange(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_ondurationchange(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onemptied(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onemptied(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onended(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onended(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onerror(
-    value: ((ErrorEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onerror(value: ((ErrorEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onfocus(
-    value: ((FocusEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onfocus(value: ((FocusEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onfocusin(
-    value: ((FocusEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onfocusin(value: ((FocusEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onfocusout(
-    value: ((FocusEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onfocusout(value: ((FocusEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onformdata(
-    value: ((FormDataEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onformdata(value: ((FormDataEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_ongotpointercapture(
-    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_ongotpointercapture(value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_oninput(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_oninput(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_oninvalid(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_oninvalid(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onkeydown(
-    value: ((KeyboardEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onkeydown(value: ((KeyboardEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onkeypress(
-    value: ((KeyboardEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onkeypress(value: ((KeyboardEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onkeyup(
-    value: ((KeyboardEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onkeyup(value: ((KeyboardEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onload(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onload(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onloadeddata(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onloadeddata(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onloadedmetadata(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onloadedmetadata(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onloadstart(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onloadstart(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onlostpointercapture(
-    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onlostpointercapture(value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onmousedown(
-    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onmousedown(value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onmouseenter(
-    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onmouseenter(value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onmouseleave(
-    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onmouseleave(value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onmousemove(
-    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onmousemove(value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onmouseout(
-    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onmouseout(value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onmouseover(
-    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onmouseover(value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onmouseup(
-    value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onmouseup(value: ((MouseEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onpaste(
-    value: ((ClipboardEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onpaste(value: ((ClipboardEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onpause(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onpause(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onplay(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onplay(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onplaying(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onplaying(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onpointercancel(
-    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onpointercancel(value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onpointerdown(
-    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onpointerdown(value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onpointerenter(
-    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onpointerenter(value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onpointerleave(
-    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onpointerleave(value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onpointermove(
-    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onpointermove(value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onpointerout(
-    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onpointerout(value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onpointerover(
-    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onpointerover(value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onpointerrawupdate(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onpointerrawupdate(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onpointerup(
-    value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onpointerup(value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onprogress(
-    value: ((ProgressEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onprogress(value: ((ProgressEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onratechange(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onratechange(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onreset(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onreset(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onresize(
-    value: ((UIEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onresize(value: ((UIEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onscroll(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onscroll(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onscrollend(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onscrollend(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onsecuritypolicyviolation(
-    value: ((SecurityPolicyViolationEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onsecuritypolicyviolation(value: ((SecurityPolicyViolationEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onseeked(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onseeked(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onseeking(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onseeking(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onselect(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onselect(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onselectionchange(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onselectionchange(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onselectstart(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onselectstart(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onslotchange(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onslotchange(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onstalled(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onstalled(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onsubmit(
-    value: ((SubmitEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onsubmit(value: ((SubmitEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onsuspend(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onsuspend(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_ontimeupdate(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_ontimeupdate(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_ontoggle(
-    value: ((ToggleEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_ontoggle(value: ((ToggleEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_ontouchcancel(
-    value: ((TouchEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_ontouchcancel(value: ((TouchEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_ontouchend(
-    value: ((TouchEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_ontouchend(value: ((TouchEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_ontouchmove(
-    value: ((TouchEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_ontouchmove(value: ((TouchEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_ontouchstart(
-    value: ((TouchEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_ontouchstart(value: ((TouchEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_ontransitioncancel(
-    value: ((TransitionEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_ontransitioncancel(value: ((TransitionEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_ontransitionend(
-    value: ((TransitionEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_ontransitionend(value: ((TransitionEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_ontransitionrun(
-    value: ((TransitionEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_ontransitionrun(value: ((TransitionEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_ontransitionstart(
-    value: ((TransitionEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_ontransitionstart(value: ((TransitionEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onvolumechange(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onvolumechange(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onwaiting(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onwaiting(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onwebkitanimationend(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onwebkitanimationend(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onwebkitanimationiteration(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onwebkitanimationiteration(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onwebkitanimationstart(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onwebkitanimationstart(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onwebkittransitionend(
-    value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onwebkittransitionend(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onwheel(
-    value: ((WheelEvent) -> Unknown) | EventListenerObject | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_onwheel(value: ((WheelEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_attribute_node(
-    value: (() -> (Null | Undefined | Number2)) | Null | Undefined | Number2,
-): ProgrammaticViewProperties.
+pub with_attribute_node(value: (() -> (Null | Undefined | Number2)) | Null | Undefined | Number2): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_cdata_section_node(
-    value: (() -> (Null | Undefined | Number4)) | Null | Undefined | Number4,
-): ProgrammaticViewProperties.
+pub with_cdata_section_node(value: (() -> (Null | Undefined | Number4)) | Null | Undefined | Number4): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_comment_node(
-    value: (() -> (Null | Undefined | Number8)) | Null | Undefined | Number8,
-): ProgrammaticViewProperties.
+pub with_comment_node(value: (() -> (Null | Undefined | Number8)) | Null | Undefined | Number8): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_document_fragment_node(
-    value: (() -> (Null | Undefined | Number11)) | Null | Undefined | Number11,
-): ProgrammaticViewProperties.
+pub with_document_fragment_node(value: (() -> (Null | Undefined | Number11)) | Null | Undefined | Number11): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_document_node(
-    value: (() -> (Null | Undefined | Number9)) | Null | Undefined | Number9,
-): ProgrammaticViewProperties.
+pub with_document_node(value: (() -> (Null | Undefined | Number9)) | Null | Undefined | Number9): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_document_position_contained_by(
-    value: (() -> (Null | Undefined | Number16)) | Null | Undefined | Number16,
-): ProgrammaticViewProperties.
+pub with_document_position_contained_by(value: (() -> (Null | Undefined | Number16)) | Null | Undefined | Number16): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_document_position_contains(
-    value: (() -> (Null | Undefined | Number8)) | Null | Undefined | Number8,
-): ProgrammaticViewProperties.
+pub with_document_position_contains(value: (() -> (Null | Undefined | Number8)) | Null | Undefined | Number8): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_document_position_disconnected(
-    value: (() -> (Null | Undefined | Number1)) | Null | Undefined | Number1,
-): ProgrammaticViewProperties.
+pub with_document_position_disconnected(value: (() -> (Null | Undefined | Number1)) | Null | Undefined | Number1): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_document_position_following(
-    value: (() -> (Null | Undefined | Number4)) | Null | Undefined | Number4,
-): ProgrammaticViewProperties.
+pub with_document_position_following(value: (() -> (Null | Undefined | Number4)) | Null | Undefined | Number4): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_document_position_implementation_specific(
-    value: (() -> (Null | Undefined | Number32)) | Null | Undefined | Number32,
-): ProgrammaticViewProperties.
+pub with_document_position_implementation_specific(value: (() -> (Null | Undefined | Number32)) | Null | Undefined | Number32): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_document_position_preceding(
-    value: (() -> (Null | Undefined | Number2)) | Null | Undefined | Number2,
-): ProgrammaticViewProperties.
+pub with_document_position_preceding(value: (() -> (Null | Undefined | Number2)) | Null | Undefined | Number2): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_document_type_node(
-    value: (() -> (Null | Undefined | Number10)) | Null | Undefined | Number10,
-): ProgrammaticViewProperties.
+pub with_document_type_node(value: (() -> (Null | Undefined | Number10)) | Null | Undefined | Number10): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_element_node(
-    value: (() -> (Null | Undefined | Number1)) | Null | Undefined | Number1,
-): ProgrammaticViewProperties.
+pub with_element_node(value: (() -> (Null | Undefined | Number1)) | Null | Undefined | Number1): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_entity_node(
-    value: (() -> (Null | Undefined | Number6)) | Null | Undefined | Number6,
-): ProgrammaticViewProperties.
+pub with_entity_node(value: (() -> (Null | Undefined | Number6)) | Null | Undefined | Number6): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_entity_reference_node(
-    value: (() -> (Null | Undefined | Number5)) | Null | Undefined | Number5,
-): ProgrammaticViewProperties.
+pub with_entity_reference_node(value: (() -> (Null | Undefined | Number5)) | Null | Undefined | Number5): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_notation_node(
-    value: (() -> (Null | Undefined | Number12)) | Null | Undefined | Number12,
-): ProgrammaticViewProperties.
+pub with_notation_node(value: (() -> (Null | Undefined | Number12)) | Null | Undefined | Number12): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_processing_instruction_node(
-    value: (() -> (Null | Undefined | Number7)) | Null | Undefined | Number7,
-): ProgrammaticViewProperties.
+pub with_processing_instruction_node(value: (() -> (Null | Undefined | Number7)) | Null | Undefined | Number7): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_text_node(
-    value: (() -> (Null | Undefined | Number3)) | Null | Undefined | Number3,
-): ProgrammaticViewProperties.
+pub with_text_node(value: (() -> (Null | Undefined | Number3)) | Null | Undefined | Number3): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_active_descendant_element(
-    value: (() -> (Element | Null | Undefined)) | Element | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_active_descendant_element(value: (() -> (Element | Null | Undefined)) | Element | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_atomic(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_atomic(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_auto_complete(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_auto_complete(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_braille_label(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_braille_label(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_braille_role_description(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_braille_role_description(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_busy(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_busy(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_checked(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_checked(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_col_count(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_col_count(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_col_index(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_col_index(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_col_index_text(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_col_index_text(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_col_span(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_col_span(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_controls_elements(
-    value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_controls_elements(value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_current(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_current(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_described_by_elements(
-    value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_described_by_elements(value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_description(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_description(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_details_elements(
-    value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_details_elements(value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_disabled(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_disabled(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_error_message_elements(
-    value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_error_message_elements(value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_expanded(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_expanded(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_flow_to_elements(
-    value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_flow_to_elements(value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_has_popup(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_has_popup(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_hidden(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_hidden(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_invalid(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_invalid(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_key_shortcuts(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_key_shortcuts(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_label(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_label(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_labelled_by_elements(
-    value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_labelled_by_elements(value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_level(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_level(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_live(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_live(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_modal(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_modal(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_multi_line(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_multi_line(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_multi_selectable(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_multi_selectable(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_orientation(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_orientation(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_owns_elements(
-    value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_owns_elements(value: (() -> (Null | ReadonlyArray[Element] | Undefined)) | Null | ReadonlyArray[Element] | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_placeholder(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_placeholder(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_pos_in_set(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_pos_in_set(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_pressed(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_pressed(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_read_only(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_read_only(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_relevant(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_relevant(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_required(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_required(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_role_description(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_role_description(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_row_count(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_row_count(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_row_index(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_row_index(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_row_index_text(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_row_index_text(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_row_span(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_row_span(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_selected(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_selected(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_set_size(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_set_size(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_sort(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_sort(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_value_max(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_value_max(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_value_min(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_value_min(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_value_now(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_value_now(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_aria_value_text(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_aria_value_text(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_assigned_slot(
-    value: (() -> (HTMLSlotElement | Null | Undefined)) | HTMLSlotElement | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_assigned_slot(value: (() -> (HTMLSlotElement | Null | Undefined)) | HTMLSlotElement | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_attributes(
-    value: (() -> (NamedNodeMap | Null | Undefined)) | NamedNodeMap | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_attributes(value: (() -> (NamedNodeMap | Null | Undefined)) | NamedNodeMap | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_base_uri(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_base_uri(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_child_element_count(
-    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
-): ProgrammaticViewProperties.
+pub with_child_element_count(value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_child_nodes(
-    value: (() -> (NodeListOf[ChildNode] | Null | Undefined)) | NodeListOf[ChildNode] | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_child_nodes(value: (() -> (NodeListOf[ChildNode] | Null | Undefined)) | NodeListOf[ChildNode] | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_children(
-    value: (() -> (HTMLCollection | Null | Undefined)) | HTMLCollection | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_children(value: (() -> (HTMLCollection | Null | Undefined)) | HTMLCollection | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_class(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_class(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_class_list(
-    value: (() -> (DOMTokenList | Null | Undefined)) | DOMTokenList | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_class_list(value: (() -> (DOMTokenList | Null | Undefined)) | DOMTokenList | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_class_name(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_class_name(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_client_height(
-    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
-): ProgrammaticViewProperties.
+pub with_client_height(value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_client_left(
-    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
-): ProgrammaticViewProperties.
+pub with_client_left(value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_client_top(
-    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
-): ProgrammaticViewProperties.
+pub with_client_top(value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_client_width(
-    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
-): ProgrammaticViewProperties.
+pub with_client_width(value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_current_css_zoom(
-    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
-): ProgrammaticViewProperties.
+pub with_current_css_zoom(value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_first_child(
-    value: (() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_first_child(value: (() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_first_element_child(
-    value: (() -> (Element | Null | Undefined)) | Element | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_first_element_child(value: (() -> (Element | Null | Undefined)) | Element | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_id(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_id(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_inner_html(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_inner_html(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
 pub with_is(value: JsString): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_is_connected(
-    value: (() -> (Bool | Null | Undefined)) | Bool | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_is_connected(value: (() -> (Bool | Null | Undefined)) | Bool | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_last_child(
-    value: (() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_last_child(value: (() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_last_element_child(
-    value: (() -> (Element | Null | Undefined)) | Element | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_last_element_child(value: (() -> (Element | Null | Undefined)) | Element | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_local_name(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_local_name(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_namespace_uri(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_namespace_uri(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_next_element_sibling(
-    value: (() -> (Element | Null | Undefined)) | Element | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_next_element_sibling(value: (() -> (Element | Null | Undefined)) | Element | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_next_sibling(
-    value: (() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_next_sibling(value: (() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_node_name(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_node_name(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_node_type(
-    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
-): ProgrammaticViewProperties.
+pub with_node_type(value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_node_value(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_node_value(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onfullscreenchange(
-    value: (() -> (Null | Undefined | ReceiverFunction1[Element, Event, Unknown])) | Null | Undefined | ReceiverFunction1[Element, Event, Unknown],
-): ProgrammaticViewProperties.
+pub with_onfullscreenchange(value: (() -> (Null | Undefined | ReceiverFunction1[Element, Event, Unknown])) | Null | Undefined | ReceiverFunction1[Element, Event, Unknown]): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onfullscreenerror(
-    value: (() -> (Null | Undefined | ReceiverFunction1[Element, Event, Unknown])) | Null | Undefined | ReceiverFunction1[Element, Event, Unknown],
-): ProgrammaticViewProperties.
+pub with_onfullscreenerror(value: (() -> (Null | Undefined | ReceiverFunction1[Element, Event, Unknown])) | Null | Undefined | ReceiverFunction1[Element, Event, Unknown]): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_outer_html(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_outer_html(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_owner_document(
-    value: (() -> (Document | Null | Undefined)) | Document | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_owner_document(value: (() -> (Document | Null | Undefined)) | Document | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_parent_element(
-    value: (() -> (HTMLElement | Null | Undefined)) | HTMLElement | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_parent_element(value: (() -> (HTMLElement | Null | Undefined)) | HTMLElement | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_parent_node(
-    value: (() -> (ParentNode | Null | Undefined)) | ParentNode | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_parent_node(value: (() -> (ParentNode | Null | Undefined)) | ParentNode | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_part(
-    value: (() -> (DOMTokenList | Null | Undefined)) | DOMTokenList | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_part(value: (() -> (DOMTokenList | Null | Undefined)) | DOMTokenList | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_prefix(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_prefix(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_previous_element_sibling(
-    value: (() -> (Element | Null | Undefined)) | Element | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_previous_element_sibling(value: (() -> (Element | Null | Undefined)) | Element | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_previous_sibling(
-    value: (() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_previous_sibling(value: (() -> (ChildNode | Null | Undefined)) | ChildNode | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_role(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_role(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_scroll_height(
-    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
-): ProgrammaticViewProperties.
+pub with_scroll_height(value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_scroll_left(
-    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
-): ProgrammaticViewProperties.
+pub with_scroll_left(value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_scroll_top(
-    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
-): ProgrammaticViewProperties.
+pub with_scroll_top(value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_scroll_width(
-    value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined,
-): ProgrammaticViewProperties.
+pub with_scroll_width(value: (() -> (Null | JsNumber | Undefined)) | Null | JsNumber | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_shadow_root(
-    value: (() -> (ShadowRoot | Null | Undefined)) | ShadowRoot | Null | Undefined,
-): ProgrammaticViewProperties.
+pub with_shadow_root(value: (() -> (ShadowRoot | Null | Undefined)) | ShadowRoot | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_slot(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_slot(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_tag_name(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_tag_name(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_text_content(
-    value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined,
-): ProgrammaticViewProperties.
+pub with_text_content(value: (() -> (Null | JsString | Undefined)) | Null | JsString | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
 pub empty(): ProgrammaticViewProperties.

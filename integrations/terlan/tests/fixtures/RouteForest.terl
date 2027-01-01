@@ -7,15 +7,21 @@ import std.js.String.{Literal}.
 import terlan.angular.ng.{NgModule, RouterModule, StateService}.
 import terlan.angular.routing.RoutesOfDefault.{RoutesOfDefault}.
 
+const BindingKey_east = "east".
+const BindingKey__2f_east_2f__7b_id_3a_int_7d_ = "/east/{id:int}".
+const BindingKey_west = "west".
+const BindingKey__2f_west_2f__7b_flag_3a_bool_7d_ = "/west/{flag:bool}".
+
+
 type East = {
-    name: Literal[Atom["east"]],
-    url: Literal[Atom["/east/{id:int}"]],
+    name: Literal[BindingKey_east],
+    url: Literal[BindingKey__2f_east_2f__7b_id_3a_int_7d_],
     template: String
 }.
 
 type West = {
-    name: Literal[Atom["west"]],
-    url: Literal[Atom["/west/{flag:bool}"]],
+    name: Literal[BindingKey_west],
+    url: Literal[BindingKey__2f_west_2f__7b_flag_3a_bool_7d_],
     template: String
 }.
 

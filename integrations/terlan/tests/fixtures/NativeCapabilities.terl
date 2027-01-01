@@ -11,6 +11,12 @@ import terlan.angular.ng.{
     NativeNavigationChange, NativeNavigationPopResult, NativeService, NativeWindowStatus
 }.
 
+const BindingKey_navigation = "navigation".
+const BindingKey_window = "window".
+const BindingKey_clipboard = "clipboard".
+const BindingKey_read = "read".
+
+
 pub read(service: NativeService, options: NativeCallOptions): Promise[NativeClipboardContent] ->
     service.call("clipboard", "read", None, Some(options)).
 
@@ -26,8 +32,8 @@ pub watch_url(service: NativeService, collect: (Option[String]) -> Unit): () -> 
         None -> collect(None)
     }).
 
-type Navigation = Literal[Atom["navigation"]].
-type Window = Literal[Atom["window"]].
+type Navigation = Literal[BindingKey_navigation].
+type Window = Literal[BindingKey_window].
 type EventTarget = Navigation | Window.
 type EventPayload = NativeNavigationChange | NativeWindowStatus.
 
@@ -49,8 +55,8 @@ pub pop(service: NativeService): Promise[NativeNavigationPopResult] ->
 pub did_route(result: NativeNavigationPopResult): Bool ->
     result.routed().
 
-type Clipboard = Literal[Atom["clipboard"]].
-type Read = Literal[Atom["read"]].
+type Clipboard = Literal[BindingKey_clipboard].
+type Read = Literal[BindingKey_read].
 
 pub selected_read(
     select_service: () -> NativeService,

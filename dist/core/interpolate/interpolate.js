@@ -79,7 +79,6 @@ function createInterpolateService(state, $parse, policies) {
                 unescapedText = policies._apply(bindingContext, unescapedText);
             return constantInterp;
         }
-        allOrNothing = !!allOrNothing;
         let startIndex;
         let endIndex;
         let index = 0;

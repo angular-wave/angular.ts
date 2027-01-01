@@ -199,7 +199,6 @@ export function createInterpolateService(
       return constantInterp;
     }
 
-    allOrNothing = !!allOrNothing;
     let startIndex: number;
 
     let endIndex: number;

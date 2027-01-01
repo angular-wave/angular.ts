@@ -9,14 +9,20 @@ import std.js.String.{Literal}.
 import std.js.Unknown.{Unknown}.
 import terlan.angular.ng.{Workflow, WorkflowContract, WorkflowSnapshot, WorkflowSupervisor}.
 
+const BindingKey_primary = "primary".
+const BindingKey_alternate = "alternate".
+const BindingKey_entry = "entry".
+const BindingKey_idle = "idle".
+
+
 type DefaultContract = {data: JsObject, commands: {}, state: String}.
 type KnownContract = {data: {label: String}, commands: {}, state: String}.
 type MixedWorkflows = {primary: Workflow[KnownContract], alternate: Unknown}.
-type MixedKey = Literal[Atom["primary"]] | Literal[Atom["alternate"]].
+type MixedKey = Literal[BindingKey_primary] | Literal[BindingKey_alternate].
 type AlternateContract = {data: {count: JsNumber}, commands: {}, state: String}.
 type DistinctWorkflows = {primary: Workflow[KnownContract], alternate: Workflow[AlternateContract]}.
 type DistinctWorkflow = Workflow[KnownContract] | Workflow[AlternateContract].
-type EntryKey = Literal[Atom["entry"]].
+type EntryKey = Literal[BindingKey_entry].
 type OptionalEntryWorkflow = Workflow[ProbeOptionalWorkflowSlotContract] | Workflow[DefaultContract].
 
 pub default_by_name(supervisor: WorkflowSupervisor[Record[Unknown]], key: String): Workflow[DefaultContract] ->
@@ -81,7 +87,7 @@ pub structural_workflow_with_command(supervisor: WorkflowSupervisor[{entry: Comm
 pub structural_workflow_with_callback(supervisor: WorkflowSupervisor[{entry: CallbackDefinition}]): Workflow[WorkflowContract] ->
     supervisor.workflow("entry").
 
-type Idle = Literal[Atom["idle"]].
+type Idle = Literal[BindingKey_idle].
 type MigrationData = {label: String}.
 type MigrationContract = {data: MigrationData, commands: {}, state: Idle}.
 type MigrationDefinition = {

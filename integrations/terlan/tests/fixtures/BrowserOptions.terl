@@ -18,7 +18,11 @@ import terlan.angular.literals.{AriaConfigAriaCurrentToken, SecurityCredentialsC
 import terlan.angular.ng.{CookieOptions, HttpResponse, InjectorService, RouterConfig, SecurityCredentialsConfig}.
 import terlan.angular.ng.HtmlCanvasRuntimeSupport.{Modes}.
 
-type AriaKey = Atom["ariaHidden"] | Atom["ariaCurrentToken"].
+const BindingKey_ariaHidden = "ariaHidden".
+const BindingKey_ariaCurrentToken = "ariaCurrentToken".
+
+
+type AriaKey = BindingKey_ariaHidden | BindingKey_ariaCurrentToken.
 
 pub read_aria(injector: InjectorService[JsObject], key: AriaKey): Bool | AriaConfigAriaCurrentToken ->
     injector.get_aria().config(key).

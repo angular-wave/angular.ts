@@ -6,6 +6,11 @@ import std.js.String.{Literal}.
 import std.js.Unknown.{Unknown}.
 import terlan.angular.ng.{Workflow, WorkflowResult}.
 
+const BindingKey_finish = "finish".
+const BindingKey_notify = "notify".
+const BindingKey_typed = "typed".
+
+
 type Contract = {
     data: {label: String},
     commands: {
@@ -15,7 +20,7 @@ type Contract = {
     state: String
 }.
 
-type Command = Literal[Atom["finish"]] | Literal[Atom["notify"]].
+type Command = Literal[BindingKey_finish] | Literal[BindingKey_notify].
 
 pub run_flag(workflow: Workflow[Contract], command: Command, input: Bool): Promise[WorkflowResult[String | Bool]] ->
     workflow.run(command, input).
@@ -26,7 +31,7 @@ pub run_message(workflow: Workflow[Contract], command: Command, input: String): 
 pub run_omitted(workflow: Workflow[Contract], command: Command): Promise[WorkflowResult[String | Bool]] ->
     workflow.run(command).
 
-pub run_exact(workflow: Workflow[Contract], command: Literal[Atom["finish"]], input: Bool): Promise[WorkflowResult[String]] ->
+pub run_exact(workflow: Workflow[Contract], command: Literal[BindingKey_finish], input: Bool): Promise[WorkflowResult[String]] ->
     workflow.run(command, input).
 
 type FallbackContract = {
@@ -39,7 +44,7 @@ type FallbackContract = {
     state: String
 }.
 
-type FallbackCommand = Literal[Atom["finish"]] | Literal[Atom["typed"]].
+type FallbackCommand = Literal[BindingKey_finish] | Literal[BindingKey_typed].
 
 pub run_fallback_omitted(workflow: Workflow[FallbackContract]): Promise[WorkflowResult[Unknown]] ->
     workflow.run("finish").

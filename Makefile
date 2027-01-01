@@ -304,9 +304,12 @@ prepare-release: release-version-test release-notes-check
 	@$(MAKE) release-build
 	@$(MAKE) -C integrations/harmonyos generate
 	@$(MAKE) docs-requirement
+	@$(MAKE) -C integrations/terlan bindings
 	@$(MAKE) release-check
 
+# Restore the Terlan check after 0.0.11 is released.
 release-integrations-check:
+#	@$(MAKE) -C integrations/terlan check
 	@$(MAKE) -C integrations/harmonyos check
 	@$(MAKE) -C integrations/android release-check
 	@PORT=41100 $(MAKE) -f integrations/closure/Makefile closure-test

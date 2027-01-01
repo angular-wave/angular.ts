@@ -43,7 +43,11 @@ developers will see in errors, imports, or migration work.
 
 ## Choose the version
 
-Run exactly one preparation target:
+Release preparation regenerates the Terlan bindings. Use a Terlan 0.0.11
+development build with TypeScript binding support until 0.0.11 is published.
+Put `terlc` on `PATH` or set `TERLC` to its absolute path.
+
+Choose one preparation target.
 
 ```bash
 make prepare-patch-release
@@ -51,31 +55,28 @@ make prepare-minor-release
 make prepare-major-release
 ```
 
-Use:
-
 - `patch` for compatible fixes.
 - `minor` for new features and breaking changes while AngularTS is below
   version 1.0.
 - `major` when intentionally moving to the next major version.
 
-The selected target:
+Each target performs these steps.
 
 1. Confirms the current version matches the latest stable tag in the release
    repository declared by `package.json`, then calculates the next semantic
    version.
 2. Promotes `Unreleased` to a dated changelog entry.
 3. Leaves a new empty `Unreleased` section.
-4. Synchronizes npm, Maven, Scala.js, Dart, Gleam, HarmonyOS, integration docs,
-   and tested consumer examples.
-5. Regenerates the distribution and API documentation.
+4. Synchronizes npm, Maven, Scala.js, Dart, Gleam, HarmonyOS, both Terlan
+   packages, integration docs, and tested consumer examples.
+5. Regenerates the distribution and API documentation, then builds the
+   Terlan bindings from the new TypeScript declarations.
 6. Runs the complete local release gate.
 
-The update is transactional. Missing notes or stale integration metadata stop
-the command before it writes any files. A stale local release version also
-stops preparation; synchronize with the release repository and retry.
-
-If the version is already prepared, run this instead of selecting another
-bump:
+Missing notes, stale integration metadata, or a mismatch with the latest
+release tag stop the version update before it writes any files. If the version
+has already changed and a later step fails, fix the cause and resume without
+another version bump.
 
 ```bash
 make prepare-release
@@ -92,12 +93,12 @@ git commit -m "Release <version>"
 git push origin master
 ```
 
-The local release gate runs the pre-commit suite, npm package verification, and
-all maintained integration package and runtime tests. This includes Dart tests
-in Chrome, which otherwise run only after a release tag reaches GitHub
-Actions. Android release checks also exercise every signing task with a
-disposable test key; GitHub Actions uses the configured release key only after
-all portable checks pass.
+The local release gate runs the pre-commit suite, npm package verification,
+and integration tests, including Dart tests in Chrome before tagging.
+The automatic Terlan compiler checks are paused until Terlan 0.0.11 is
+published. Run `make -C integrations/terlan check` to try them manually.
+Android release checks exercise every signing task with a disposable test key.
+GitHub Actions uses the configured release key only after all portable checks pass.
 
 The pre-commit hook must pass. Do not bypass it. The release command rejects a
 dirty worktree or a local commit that does not match `origin/master`.

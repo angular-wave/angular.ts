@@ -1,9 +1,9 @@
 import std.core.{Option, Unit}.
-import std.js.Dom.{WebTransportCongestionControl}.
+import std.js.Dom.{WebTransportCongestionControl, WebTransportHash}.
 import std.js.Number.{JsNumber}.
-import std.js.{Unknown}.
-import terlan.angular.declarations.types.directive.realtime.protocol.{RealtimeProtocolMessage}.
-import terlan.angular.declarations.types.services.webtransport.webtransport.{WebTransportDatagramEvent}.
+import std.js.{Array, ArrayBuffer, Promise, Uint8Array, Unknown}.
+import terlan.angular.declarations.types.directive.realtime.protocol.RealtimeProtocolMessage.
+import terlan.angular.declarations.types.services.webtransport.webtransport.{WebTransportDatagramEvent, WebTransportReconnectEvent, WebTransportRetryDelay}.
 import terlan.angular.ng.WebTransportConfig.
 
 /**
@@ -14,83 +14,51 @@ import terlan.angular.ng.WebTransportConfig.
  * @generator-profile typescript-declarations
  * @artifact-kind test
  * @input-manifest typescript-inputs.json
- * @source-package @angular-wave/angular.ts@0.37.0
- * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
  * @source-interface WebTransportConfig
  */
 module terlan.angular.ng.WebTransportConfigTest.
 
 pub on_open_typechecks(receiver: WebTransportConfig): Option[() -> Unit] ->
-    receiver.on_open().
+    WebTransportConfig.on_open(receiver).
 
 pub on_close_typechecks(receiver: WebTransportConfig): Option[() -> Unit] ->
-    receiver.on_close().
+    WebTransportConfig.on_close(receiver).
 
 pub on_error_typechecks(receiver: WebTransportConfig): Option[(Unknown) -> Unit] ->
-    receiver.on_error().
+    WebTransportConfig.on_error(receiver).
 
-pub on_datagram_typechecks(
-    receiver: WebTransportConfig,
-): Option[(WebTransportDatagramEvent[Unknown]) -> Unit] ->
-    receiver.on_datagram().
+pub on_datagram_typechecks(receiver: WebTransportConfig): Option[(WebTransportDatagramEvent[Unknown]) -> Unit] ->
+    WebTransportConfig.on_datagram(receiver).
 
-pub on_protocol_message_typechecks(
-    receiver: WebTransportConfig,
-): Option[(RealtimeProtocolMessage, WebTransportDatagramEvent[RealtimeProtocolMessage]) -> Unit] ->
-    receiver.on_protocol_message().
+pub on_protocol_message_typechecks(receiver: WebTransportConfig): Option[(RealtimeProtocolMessage, WebTransportDatagramEvent[RealtimeProtocolMessage]) -> Unit] ->
+    WebTransportConfig.on_protocol_message(receiver).
 
-pub transform_datagram_typechecks(
-    receiver: WebTransportConfig,
-): Option[(std.js.Uint8Array[std.js.ArrayBuffer]) -> Unknown] ->
-    receiver.transform_datagram().
+pub transform_datagram_typechecks(receiver: WebTransportConfig): Option[(Uint8Array[ArrayBuffer]) -> Unknown] ->
+    WebTransportConfig.transform_datagram(receiver).
 
 pub reconnect_typechecks(receiver: WebTransportConfig): Option[Bool] ->
-    receiver.reconnect().
+    WebTransportConfig.reconnect(receiver).
 
-pub retry_delay_typechecks(
-    receiver: WebTransportConfig,
-): Option[terlan.angular.declarations.types.services.webtransport.webtransport.WebTransportRetryDelay] ->
-    receiver.retry_delay().
+pub retry_delay_typechecks(receiver: WebTransportConfig): Option[WebTransportRetryDelay] ->
+    WebTransportConfig.retry_delay(receiver).
 
 pub max_retries_typechecks(receiver: WebTransportConfig): Option[JsNumber] ->
-    receiver.max_retries().
+    WebTransportConfig.max_retries(receiver).
 
-pub on_reconnect_typechecks(
-    receiver: WebTransportConfig,
-): Option[(terlan.angular.declarations.types.services.webtransport.webtransport.WebTransportReconnectEvent) -> (Unit | std.js.Promise[Unit])] ->
-    receiver.on_reconnect().
+pub on_reconnect_typechecks(receiver: WebTransportConfig): Option[(WebTransportReconnectEvent) -> (Unit | Promise[Unit])] ->
+    WebTransportConfig.on_reconnect(receiver).
 
 pub allow_pooling_typechecks(receiver: WebTransportConfig): Option[Bool] ->
-    receiver.allow_pooling().
+    WebTransportConfig.allow_pooling(receiver).
 
-pub congestion_control_typechecks(
-    receiver: WebTransportConfig,
-): Option[WebTransportCongestionControl] ->
-    receiver.congestion_control().
+pub congestion_control_typechecks(receiver: WebTransportConfig): Option[WebTransportCongestionControl] ->
+    WebTransportConfig.congestion_control(receiver).
 
 pub require_unreliable_typechecks(receiver: WebTransportConfig): Option[Bool] ->
-    receiver.require_unreliable().
+    WebTransportConfig.require_unreliable(receiver).
 
-pub server_certificate_hashes_typechecks(
-    receiver: WebTransportConfig,
-): Option[std.js.Array[std.js.Dom.WebTransportHash]] ->
-    receiver.server_certificate_hashes().
+pub server_certificate_hashes_typechecks(receiver: WebTransportConfig): Option[Array[WebTransportHash]] ->
+    WebTransportConfig.server_certificate_hashes(receiver).
 
-pub construct_typechecks(
-    on_open: Option[() -> Unit],
-    on_close: Option[() -> Unit],
-    reconnect: Option[Bool],
-    max_retries: Option[JsNumber],
-    allow_pooling: Option[Bool],
-    congestion_control: Option[WebTransportCongestionControl],
-    require_unreliable: Option[Bool],
-): WebTransportConfig ->
-    terlan.angular.ng.WebTransportConfig.construct(
-        on_open,
-        on_close,
-        reconnect,
-        max_retries,
-        allow_pooling,
-        congestion_control,
-        require_unreliable,
-    ).
+pub construct_typechecks(on_open: Option[() -> Unit], on_close: Option[() -> Unit], reconnect: Option[Bool], max_retries: Option[JsNumber], allow_pooling: Option[Bool], congestion_control: Option[WebTransportCongestionControl], require_unreliable: Option[Bool]): WebTransportConfig ->
+    WebTransportConfig.construct(on_open, on_close, reconnect, max_retries, allow_pooling, congestion_control, require_unreliable).

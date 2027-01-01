@@ -1,6 +1,6 @@
-import std.core.{Option}.
-import std.js.Dom.{AnimationEvent, ClipboardEvent, CompositionEvent, DragEvent, Event, EventListenerObject, FocusEvent, KeyboardEvent, MouseEvent, PointerEvent, ToggleEvent, TouchEvent, TransitionEvent, UIEvent}.
-import std.js.{Unknown}.
+import std.core.Option.
+import std.js.Dom.{AnimationEvent, ClipboardEvent, CompositionEvent, DragEvent, ErrorEvent, Event, EventListenerObject, FocusEvent, FormDataEvent, InputEvent, KeyboardEvent, MouseEvent, PointerEvent, ProgressEvent, SecurityPolicyViolationEvent, SubmitEvent, ToggleEvent, TouchEvent, TransitionEvent, UIEvent, WheelEvent}.
+import std.js.Unknown.
 
 /**
  * @generated true
@@ -10,8 +10,6 @@ import std.js.{Unknown}.
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
- * @source-package @angular-wave/angular.ts@0.37.0
- * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
  * @source-interface ProgrammaticViewEventProperties
  */
 module terlan.angular.declarations.types.core.compile.programmatic_view.ProgrammaticViewEventProperties.
@@ -19,319 +17,321 @@ module terlan.angular.declarations.types.core.compile.programmatic_view.Programm
 /**
  * @inline
  */
-pub opaque type ProgrammaticViewEventProperties.
+pub opaque type ProgrammaticViewEventProperties {
+    impl {
+        @compiler.intrinsic
+        pub onabort(): Option[((UIEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onabort(): Option[((UIEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onanimationcancel(): Option[((AnimationEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onanimationcancel(): Option[((AnimationEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onanimationend(): Option[((AnimationEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onanimationend(): Option[((AnimationEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onanimationiteration(): Option[((AnimationEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onanimationiteration(): Option[((AnimationEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onanimationstart(): Option[((AnimationEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onanimationstart(): Option[((AnimationEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onauxclick(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onauxclick(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onbeforeinput(): Option[((InputEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onbeforeinput(): Option[((std.js.Dom.InputEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onbeforematch(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onbeforematch(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onbeforetoggle(): Option[((ToggleEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onbeforetoggle(): Option[((ToggleEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onblur(): Option[((FocusEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onblur(): Option[((FocusEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub oncancel(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) oncancel(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub oncanplay(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) oncanplay(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub oncanplaythrough(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) oncanplaythrough(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onchange(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onchange(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onclick(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onclick(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onclose(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onclose(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub oncompositionend(): Option[((CompositionEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) oncompositionend(): Option[((CompositionEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub oncompositionstart(): Option[((CompositionEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) oncompositionstart(): Option[((CompositionEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub oncompositionupdate(): Option[((CompositionEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) oncompositionupdate(): Option[((CompositionEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub oncontextlost(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) oncontextlost(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub oncontextmenu(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) oncontextmenu(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub oncontextrestored(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) oncontextrestored(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub oncopy(): Option[((ClipboardEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) oncopy(): Option[((ClipboardEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub oncuechange(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) oncuechange(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub oncut(): Option[((ClipboardEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) oncut(): Option[((ClipboardEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub ondblclick(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) ondblclick(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub ondrag(): Option[((DragEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) ondrag(): Option[((DragEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub ondragend(): Option[((DragEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) ondragend(): Option[((DragEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub ondragenter(): Option[((DragEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) ondragenter(): Option[((DragEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub ondragleave(): Option[((DragEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) ondragleave(): Option[((DragEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub ondragover(): Option[((DragEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) ondragover(): Option[((DragEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub ondragstart(): Option[((DragEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) ondragstart(): Option[((DragEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub ondrop(): Option[((DragEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) ondrop(): Option[((DragEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub ondurationchange(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) ondurationchange(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onemptied(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onemptied(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onended(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onended(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onerror(): Option[((ErrorEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onerror(): Option[((std.js.Dom.ErrorEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onfocus(): Option[((FocusEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onfocus(): Option[((FocusEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onfocusin(): Option[((FocusEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onfocusin(): Option[((FocusEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onfocusout(): Option[((FocusEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onfocusout(): Option[((FocusEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onformdata(): Option[((FormDataEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onformdata(): Option[((std.js.Dom.FormDataEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub ongotpointercapture(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) ongotpointercapture(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub oninput(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) oninput(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub oninvalid(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) oninvalid(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onkeydown(): Option[((KeyboardEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onkeydown(): Option[((KeyboardEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onkeypress(): Option[((KeyboardEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onkeypress(): Option[((KeyboardEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onkeyup(): Option[((KeyboardEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onkeyup(): Option[((KeyboardEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onload(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onload(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onloadeddata(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onloadeddata(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onloadedmetadata(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onloadedmetadata(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onloadstart(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onloadstart(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onlostpointercapture(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onlostpointercapture(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onmousedown(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onmousedown(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onmouseenter(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onmouseenter(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onmouseleave(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onmouseleave(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onmousemove(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onmousemove(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onmouseout(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onmouseout(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onmouseover(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onmouseover(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onmouseup(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onmouseup(): Option[((MouseEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onpaste(): Option[((ClipboardEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onpaste(): Option[((ClipboardEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onpause(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onpause(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onplay(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onplay(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onplaying(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onplaying(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onpointercancel(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onpointercancel(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onpointerdown(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onpointerdown(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onpointerenter(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onpointerenter(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onpointerleave(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onpointerleave(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onpointermove(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onpointermove(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onpointerout(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onpointerout(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onpointerover(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onpointerover(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onpointerrawupdate(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onpointerrawupdate(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onpointerup(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onpointerup(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onprogress(): Option[((ProgressEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onprogress(): Option[((std.js.Dom.ProgressEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onratechange(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onratechange(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onreset(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onreset(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onresize(): Option[((UIEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onresize(): Option[((UIEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onscroll(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onscroll(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onscrollend(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onscrollend(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onsecuritypolicyviolation(): Option[((SecurityPolicyViolationEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onsecuritypolicyviolation(): Option[((std.js.Dom.SecurityPolicyViolationEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onseeked(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onseeked(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onseeking(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onseeking(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onselect(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onselect(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onselectionchange(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onselectionchange(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onselectstart(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onselectstart(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onslotchange(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onslotchange(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onstalled(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onstalled(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onsubmit(): Option[((SubmitEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onsubmit(): Option[((std.js.Dom.SubmitEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onsuspend(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onsuspend(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub ontimeupdate(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) ontimeupdate(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub ontoggle(): Option[((ToggleEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) ontoggle(): Option[((ToggleEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub ontouchcancel(): Option[((TouchEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) ontouchcancel(): Option[((TouchEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub ontouchend(): Option[((TouchEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) ontouchend(): Option[((TouchEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub ontouchmove(): Option[((TouchEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) ontouchmove(): Option[((TouchEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub ontouchstart(): Option[((TouchEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) ontouchstart(): Option[((TouchEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub ontransitioncancel(): Option[((TransitionEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) ontransitioncancel(): Option[((TransitionEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub ontransitionend(): Option[((TransitionEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) ontransitionend(): Option[((TransitionEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub ontransitionrun(): Option[((TransitionEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) ontransitionrun(): Option[((TransitionEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub ontransitionstart(): Option[((TransitionEvent) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) ontransitionstart(): Option[((TransitionEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onvolumechange(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onvolumechange(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onwaiting(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onwaiting(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onwebkitanimationend(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onwebkitanimationend(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onwebkitanimationiteration(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onwebkitanimationiteration(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onwebkitanimationstart(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onwebkitanimationstart(): Option[((Event) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onwebkittransitionend(): Option[((Event) -> Unknown) | EventListenerObject].
 
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onwebkittransitionend(): Option[((Event) -> Unknown) | EventListenerObject].
-
-@compiler.intrinsic
-pub (receiver: ProgrammaticViewEventProperties) onwheel(): Option[((std.js.Dom.WheelEvent) -> Unknown) | EventListenerObject].
+        @compiler.intrinsic
+        pub onwheel(): Option[((WheelEvent) -> Unknown) | EventListenerObject].
+    }
+}.

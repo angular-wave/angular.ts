@@ -1,8 +1,9 @@
 import std.core.{Option, Unit}.
 import std.js.Dom.{RegistrationOptions, ServiceWorker, ServiceWorkerRegistration, URL}.
 import std.js.String.{JsString}.
-import std.js.{Promise, Unknown}.
-import terlan.angular.declarations.types.services.service_worker.service_worker.{ServiceWorkerUpdateState}.
+import std.js.{Null, Promise, Unknown}.
+import terlan.angular.declarations.types.services.service_worker.service_worker.{ServiceWorkerMessageEvent, ServiceWorkerPostOptions, ServiceWorkerRegistrationState, ServiceWorkerRequestOptions, ServiceWorkerUpdateState}.
+import terlan.angular.literals.ServiceWorkerServiceStatus.
 
 /**
  * @generated true
@@ -12,8 +13,6 @@ import terlan.angular.declarations.types.services.service_worker.service_worker.
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
- * @source-package @angular-wave/angular.ts@0.37.0
- * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
  * @source-interface ServiceWorkerService
  */
 module terlan.angular.declarations.types.services.service_worker.service_worker.ServiceWorkerService.
@@ -21,131 +20,120 @@ module terlan.angular.declarations.types.services.service_worker.service_worker.
 /**
  * Injectable service-worker lifecycle and messaging facade.
  */
-pub opaque type ServiceWorkerService.
+pub opaque type ServiceWorkerService {
+    impl {
+        /**
+         * Support flag for templates and guards.
+         */
+        @compiler.intrinsic
+        pub supported(): Bool.
 
-/**
- * Support flag for templates and guards.
- */
-@compiler.intrinsic
-pub (receiver: ServiceWorkerService) supported(): Bool.
+        /**
+         * Template-facing lifecycle status for the latest service-worker operation.
+         */
+        @compiler.intrinsic
+        pub status(): ServiceWorkerServiceStatus.
 
-/**
- * Template-facing lifecycle status for the latest service-worker operation.
- */
-@compiler.intrinsic
-pub (receiver: ServiceWorkerService) status(): terlan.angular.literals.ServiceWorkerServiceStatus.
+        /**
+         * Current native controller, if the page is controlled.
+         */
+        @compiler.intrinsic
+        pub controller(): Option[ServiceWorker].
 
-/**
- * Current native controller, if the page is controlled.
- */
-@compiler.intrinsic
-pub (receiver: ServiceWorkerService) controller(): Option[ServiceWorker].
+        /**
+         * Latest known native registration.
+         */
+        @compiler.intrinsic
+        pub registration(): Option[ServiceWorkerRegistration].
 
-/**
- * Latest known native registration.
- */
-@compiler.intrinsic
-pub (receiver: ServiceWorkerService) registration(): Option[ServiceWorkerRegistration].
+        /**
+         * Template-friendly registration snapshot.
+         */
+        @compiler.intrinsic
+        pub registration_state(): ServiceWorkerRegistrationState.
 
-/**
- * Template-friendly registration snapshot.
- */
-@compiler.intrinsic
-pub (receiver: ServiceWorkerService) registration_state(): terlan.angular.declarations.types.services.service_worker.service_worker.ServiceWorkerRegistrationState.
+        /**
+         * Template-friendly update snapshot.
+         */
+        @compiler.intrinsic
+        pub update_state(): ServiceWorkerUpdateState.
 
-/**
- * Template-friendly update snapshot.
- */
-@compiler.intrinsic
-pub (receiver: ServiceWorkerService) update_state(): ServiceWorkerUpdateState.
+        /**
+         * Register the configured script or an explicit script URL.
+         */
+        @compiler.intrinsic
+        pub register(script_or_options: Option[RegistrationOptions | URL | JsString], options: Option[RegistrationOptions]): Promise[ServiceWorkerRegistration].
 
-/**
- * Register the configured script or an explicit script URL.
- */
-@compiler.intrinsic
-pub (receiver: ServiceWorkerService) register(
-    script_or_options: Option[RegistrationOptions | URL | JsString],
-    options: Option[RegistrationOptions],
-): Promise[ServiceWorkerRegistration].
+        /**
+         * Resolve when the browser reports an active ready registration.
+         */
+        @compiler.intrinsic
+        pub ready(): Promise[ServiceWorkerRegistration].
 
-/**
- * Resolve when the browser reports an active ready registration.
- */
-@compiler.intrinsic
-pub (receiver: ServiceWorkerService) ready(): Promise[ServiceWorkerRegistration].
+        /**
+         * Ask the latest known registration to check for an updated worker.
+         */
+        @compiler.intrinsic
+        pub update(): Promise[ServiceWorkerRegistration].
 
-/**
- * Ask the latest known registration to check for an updated worker.
- */
-@compiler.intrinsic
-pub (receiver: ServiceWorkerService) update(): Promise[ServiceWorkerRegistration].
+        /**
+         * Unregister the latest known registration.
+         */
+        @compiler.intrinsic
+        pub unregister(): Promise[Bool].
 
-/**
- * Unregister the latest known registration.
- */
-@compiler.intrinsic
-pub (receiver: ServiceWorkerService) unregister(): Promise[Bool].
+        /**
+         * Send a message to the current controller or an explicit worker target.
+         */
+        @compiler.intrinsic
+        pub post(message: Unknown, options: Option[ServiceWorkerPostOptions]): Promise[Unit].
 
-/**
- * Send a message to the current controller or an explicit worker target.
- */
-@compiler.intrinsic
-pub (receiver: ServiceWorkerService) post(
-    message: Unknown,
-    options: Option[terlan.angular.declarations.types.services.service_worker.service_worker.ServiceWorkerPostOptions],
-): Promise[Unit].
+        /**
+         * Send a request through a dedicated `MessageChannel`.
+         */
+        @compiler.intrinsic
+        pub request[TResponse](message: Unknown, options: Option[ServiceWorkerRequestOptions]): Promise[TResponse].
 
-/**
- * Send a request through a dedicated `MessageChannel`.
- */
-@compiler.intrinsic
-pub (receiver: ServiceWorkerService) request[TResponse](
-    message: Unknown,
-    options: Option[terlan.angular.declarations.types.services.service_worker.service_worker.ServiceWorkerRequestOptions],
-): Promise[TResponse].
+        /**
+         * Subscribe to messages from the service worker container.
+         */
+        @compiler.intrinsic
+        pub on_message[TData](callback: (ServiceWorkerMessageEvent[TData]) -> Unit): (() -> Unit).
 
-/**
- * Subscribe to messages from the service worker container.
- */
-@compiler.intrinsic
-pub (receiver: ServiceWorkerService) on_message[TData](
-    callback: (terlan.angular.declarations.types.services.service_worker.service_worker.ServiceWorkerMessageEvent[TData]) -> Unit,
-): (() -> Unit).
+        /**
+         * Subscribe to controller-change notifications.
+         */
+        @compiler.intrinsic
+        pub on_controller_change(callback: (ServiceWorker | Null) -> Unit): (() -> Unit).
 
-/**
- * Subscribe to controller-change notifications.
- */
-@compiler.intrinsic
-pub (receiver: ServiceWorkerService) on_controller_change(callback: (ServiceWorker | std.js.Null) -> Unit): (() -> Unit).
+        /**
+         * Subscribe to update-state notifications.
+         */
+        @compiler.intrinsic
+        pub on_update(callback: (ServiceWorkerUpdateState) -> Unit): (() -> Unit).
 
-/**
- * Subscribe to update-state notifications.
- */
-@compiler.intrinsic
-pub (receiver: ServiceWorkerService) on_update(callback: (ServiceWorkerUpdateState) -> Unit): (() -> Unit).
+        /**
+         * Register the configured script or an explicit script URL.
+         */
+        @compiler.intrinsic
+        pub register_without_options(script_or_options: Option[RegistrationOptions | URL | JsString]): Promise[ServiceWorkerRegistration].
 
-/**
- * Register the configured script or an explicit script URL.
- */
-@compiler.intrinsic
-pub (receiver: ServiceWorkerService) register_without_options(
-    script_or_options: Option[RegistrationOptions | URL | JsString],
-): Promise[ServiceWorkerRegistration].
+        /**
+         * Register the configured script or an explicit script URL.
+         */
+        @compiler.intrinsic
+        pub register_without_script_or_options_and_options(): Promise[ServiceWorkerRegistration].
 
-/**
- * Register the configured script or an explicit script URL.
- */
-@compiler.intrinsic
-pub (receiver: ServiceWorkerService) register_without_script_or_options_and_options(): Promise[ServiceWorkerRegistration].
+        /**
+         * Send a message to the current controller or an explicit worker target.
+         */
+        @compiler.intrinsic
+        pub post_without_options(message: Unknown): Promise[Unit].
 
-/**
- * Send a message to the current controller or an explicit worker target.
- */
-@compiler.intrinsic
-pub (receiver: ServiceWorkerService) post_without_options(message: Unknown): Promise[Unit].
-
-/**
- * Send a request through a dedicated `MessageChannel`.
- */
-@compiler.intrinsic
-pub (receiver: ServiceWorkerService) request_without_options[TResponse](message: Unknown): Promise[TResponse].
+        /**
+         * Send a request through a dedicated `MessageChannel`.
+         */
+        @compiler.intrinsic
+        pub request_without_options[TResponse](message: Unknown): Promise[TResponse].
+    }
+}.

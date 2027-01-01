@@ -1,11 +1,12 @@
-import std.core.{Option}.
+import std.core.Option.
 import std.js.String.{JsString}.
-import std.js.{Array, Record}.
-import terlan.angular.declarations.types.router.params.param.{Param}.
+import std.js.{Array, Record, Unknown}.
+import terlan.angular.declarations.types.router.params.param.Param.
+import terlan.angular.declarations.types.router.resolve.resolvable.Resolvable.
 import terlan.angular.declarations.types.router.state.interface.{RouteMap, StateDeclaration}.
-import terlan.angular.declarations.types.router.state.state_object.{StateParamOptions}.
-import terlan.angular.declarations.types.router.transition.interface.{HookResult}.
-import terlan.angular.declarations.types.router.transition.transition.{Transition}.
+import terlan.angular.declarations.types.router.state.state_object.StateParamOptions.
+import terlan.angular.declarations.types.router.transition.interface.HookResult.
+import terlan.angular.declarations.types.router.transition.transition.Transition.
 
 /**
  * @generated true
@@ -15,142 +16,140 @@ import terlan.angular.declarations.types.router.transition.transition.{Transitio
  * @generator-profile typescript-declarations
  * @artifact-kind source
  * @input-manifest typescript-inputs.json
- * @source-package @angular-wave/angular.ts@0.37.0
- * @source-input @types/namespace.d.ts,@types/interface.d.ts,@types/core/di/injector.d.ts,@types/angular.d.ts,@types/angular-runtime.d.ts,@types/core/app-context/app-context.d.ts,@types/core/compile/compile.d.ts,@types/core/compile/binding-policy.d.ts,@types/core/compile/html-policy.d.ts,@types/core/compile/script-policy.d.ts,@types/core/compile/incremental-fragment.d.ts,@types/core/scope/scope.d.ts,@types/core/parse/parse.d.ts,@types/shared/utils.d.ts,@types/shared/interface.d.ts,@types/core/di/interface.d.ts,@types/core/di/internal-injector.d.ts,@types/core/di/ng-module/ng-module.d.ts,@types/core/interpolate/interpolate.d.ts,@types/directive/aria/aria.d.ts,@types/injection-tokens.d.ts,@types/router/router.d.ts,@types/router/params/interface.d.ts,@types/router/params/param-type.d.ts,@types/router/state/interface.d.ts,@types/router/params/param.d.ts,@types/router/params/param-factory.d.ts,@types/router/params/param-types.d.ts,@types/router/resolve/interface.d.ts,@types/router/resolve/resolvable.d.ts,@types/router/resolve/resolve-context.d.ts,@types/router/path/path-node.d.ts,@types/router/path/interface.d.ts,@types/router/state/state-object.d.ts,@types/router/transition/interface.d.ts,@types/router/state/target-state.d.ts,@types/router/transition/transition.d.ts,@types/services/cache/cache.d.ts,@types/services/location/location.d.ts,@types/services/anchor-scroll/anchor-scroll.d.ts,@types/services/cookie/cookie.d.ts,@types/services/event-bus/event-bus.d.ts,@types/core/policy/policy.d.ts,@types/services/exception/exception.d.ts,@types/services/html-canvas/html-canvas.d.ts,@types/services/http/http.d.ts,@types/services/log/log.d.ts,@types/services/machine/machine.d.ts,@types/services/native/native.d.ts,@types/runtime/native-capabilities.d.ts,@types/runtime/native-capability-contracts.d.ts,@types/services/rest/rest.d.ts,@types/services/rest/http-rest-backend.d.ts,@types/services/security/security.d.ts,@types/services/service-worker/service-worker.d.ts,@types/services/sse/sse.d.ts,@types/services/connection/connection-manager.d.ts,@types/services/storage/storage.d.ts,@types/services/template-cache/template-cache.d.ts,@types/services/template-request/template-request.d.ts,@types/services/wasm/wasm.d.ts,@types/services/web-component/web-component.d.ts,@types/services/websocket/websocket.d.ts,@types/directive/realtime/protocol.d.ts,@types/services/webtransport/webtransport.d.ts,@types/services/worker/worker.d.ts,@types/services/workflow/workflow.d.ts,@types/shared/dom.d.ts,@types/core/compile/programmatic-view.d.ts,@types/animations/animate.d.ts,@types/core/controller/controller.d.ts,@types/directive/canvas/canvas.d.ts,@types/directive/geolocation/geolocation.d.ts,@types/directive/model/model.d.ts,@types/directive/form/form.d.ts,@types/directive/model-options/model-options.d.ts,@types/filters/collection.d.ts,@types/filters/filter.d.ts,@types/filters/number.d.ts,@types/index.d.ts,@types/core/render/after-render.d.ts,@types/runtime/index.d.ts,@types/runtime/custom-ng.d.ts,@types/router/state/state-registry.d.ts,@types/router/state/state-service.d.ts,@types/runtime/web-component.d.ts,@types/services/stream/readable-stream.d.ts
  * @source-interface StateObject
  */
 module terlan.angular.declarations.types.router.state.state_object.StateObject.
 
 /**
  * Internal representation of a ng-router state.
- *
+ * 
  * Instances of this class are created when a [[StateDeclaration]] is registered with the [[StateRegistry]].
- *
+ * 
  * A registered declaration is internally augmented with a getter that returns
  * the corresponding [[StateObject]] object.
- *
+ * 
  * This class prototypally inherits from the corresponding [[StateDeclaration]].
  * Each of its own properties (i.e., `hasOwnProperty`) are built using builders from the [[StateBuilder]].
  * @extends {ng.StateDeclaration}
  */
-pub opaque type StateObject.
+pub opaque type StateObject {
+    impl {
+        @compiler.intrinsic
+        pub name(): JsString.
 
-@compiler.intrinsic
-pub (receiver: StateObject) name(): JsString.
+        @compiler.intrinsic
+        pub navigable(): Option[terlan.angular.declarations.types.router.state.state_object.StateObject].
 
-@compiler.intrinsic
-pub (receiver: StateObject) navigable(): Option[terlan.angular.declarations.types.router.state.state_object.StateObject].
+        @compiler.intrinsic
+        pub parent(): Option[terlan.angular.declarations.types.router.state.state_object.StateObject].
 
-@compiler.intrinsic
-pub (receiver: StateObject) parent(): Option[terlan.angular.declarations.types.router.state.state_object.StateObject].
+        @compiler.intrinsic
+        pub params(): Option[Record[Param]].
 
-@compiler.intrinsic
-pub (receiver: StateObject) params(): Option[Record[Param]].
+        @compiler.intrinsic
+        pub url(): Option[JsString].
 
-@compiler.intrinsic
-pub (receiver: StateObject) url(): Option[JsString].
+        @compiler.intrinsic
+        pub data(): Unknown.
 
-@compiler.intrinsic
-pub (receiver: StateObject) data(): std.js.Unknown.
+        @compiler.intrinsic
+        pub includes_(): Record[Bool].
 
-@compiler.intrinsic
-pub (receiver: StateObject) includes_(): Record[Bool].
+        @compiler.intrinsic
+        pub path(): Option[Array[terlan.angular.declarations.types.router.state.state_object.StateObject]].
 
-@compiler.intrinsic
-pub (receiver: StateObject) path(): Option[Array[terlan.angular.declarations.types.router.state.state_object.StateObject]].
+        @compiler.intrinsic
+        pub resolvables(): Option[Array[Resolvable]].
 
-@compiler.intrinsic
-pub (receiver: StateObject) resolvables(): Option[Array[terlan.angular.declarations.types.router.resolve.resolvable.Resolvable]].
+        @compiler.intrinsic
+        pub on_enter(): Option[((Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult)].
 
-@compiler.intrinsic
-pub (receiver: StateObject) on_enter(): Option[((Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult)].
+        @compiler.intrinsic
+        pub on_retain(): Option[((Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult)].
 
-@compiler.intrinsic
-pub (receiver: StateObject) on_retain(): Option[((Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult)].
+        @compiler.intrinsic
+        pub on_exit(): Option[((Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult)].
 
-@compiler.intrinsic
-pub (receiver: StateObject) on_exit(): Option[((Transition[RouteMap, {from: JsString, to: JsString}], StateDeclaration) -> HookResult)].
+        @compiler.intrinsic
+        pub self(): StateDeclaration.
 
-@compiler.intrinsic
-pub (receiver: StateObject) self(): StateDeclaration.
+        /**
+         * Returns true if the provided parameter is the same state.
+         * 
+         * Compares the identity of the state against the passed value, which is either an object
+         * reference to the actual `State` instance, the original definition object passed to
+         * `app.router()`, or the fully-qualified name.
+         * 
+         * @param ref Can be one of (a) a `State` instance, (b) an object that was passed
+         *        into `app.router()`, (c) the fully-qualified name of a state as a string.
+         * @returns Returns `true` if `ref` matches the current `State` instance.
+         */
+        @compiler.intrinsic
+        pub is(ref: JsString | StateDeclaration | terlan.angular.declarations.types.router.state.state_object.StateObject): Bool.
 
-/**
- * Returns true if the provided parameter is the same state.
- *
- * Compares the identity of the state against the passed value, which is either an object
- * reference to the actual `State` instance, the original definition object passed to
- * `app.router()`, or the fully-qualified name.
- *
- * @param ref Can be one of (a) a `State` instance, (b) an object that was passed
- *        into `app.router()`, (c) the fully-qualified name of a state as a string.
- * @returns Returns `true` if `ref` matches the current `State` instance.
- */
-@compiler.intrinsic
-pub (receiver: StateObject) is(
-    ref: JsString | StateDeclaration | terlan.angular.declarations.types.router.state.state_object.StateObject,
-): Bool.
+        /**
+         * Fully qualified state name including all named ancestors.
+         */
+        @compiler.intrinsic
+        pub qualified_name(): JsString.
 
-/**
- * Fully qualified state name including all named ancestors.
- */
-@compiler.intrinsic
-pub (receiver: StateObject) qualified_name(): JsString.
+        /**
+         * Returns the root node of this state's tree.
+         * 
+         * @returns {StateObject} The root of this state's tree.
+         */
+        @compiler.intrinsic
+        pub root(): terlan.angular.declarations.types.router.state.state_object.StateObject.
 
-/**
- * Returns the root node of this state's tree.
- *
- * @returns {StateObject} The root of this state's tree.
- */
-@compiler.intrinsic
-pub (receiver: StateObject) root(): terlan.angular.declarations.types.router.state.state_object.StateObject.
+        /**
+         * Gets the state's `Param` objects
+         * 
+         * Gets the list of [[Param]] objects owned by the state.
+         * If `opts.inherit` is true, it also includes the ancestor states' [[Param]] objects.
+         * If `opts.matchingKeys` exists, returns only `Param`s whose `id` is a key on the `matchingKeys` object
+         * 
+         * @param {StateParamOptions} [opts] options
+         * @returns {Param[]} the list of [[Param]] objects
+         */
+        @compiler.intrinsic
+        pub parameters(opts: Option[StateParamOptions]): Array[Param].
 
-/**
- * Gets the state's `Param` objects
- *
- * Gets the list of [[Param]] objects owned by the state.
- * If `opts.inherit` is true, it also includes the ancestor states' [[Param]] objects.
- * If `opts.matchingKeys` exists, returns only `Param`s whose `id` is a key on the `matchingKeys` object
- *
- * @param {StateParamOptions} [opts] options
- * @returns {Param[]} the list of [[Param]] objects
- */
-@compiler.intrinsic
-pub (receiver: StateObject) parameters(opts: Option[StateParamOptions]): Array[Param].
+        /**
+         * Returns a single [[Param]] that is owned by the state
+         * 
+         * If `opts.inherit` is true, it also searches the ancestor states` [[Param]]s.
+         * @param {string} id the name of the [[Param]] to return
+         * @param {StateParamOptions} [opts] options
+         * @returns {Param | undefined} the [[Param]] object, or undefined if it does not exist
+         */
+        @compiler.intrinsic
+        pub parameter(id: JsString, opts: Option[StateParamOptions]): Option[Param].
 
-/**
- * Returns a single [[Param]] that is owned by the state
- *
- * If `opts.inherit` is true, it also searches the ancestor states` [[Param]]s.
- * @param {string} id the name of the [[Param]] to return
- * @param {StateParamOptions} [opts] options
- * @returns {Param | undefined} the [[Param]] object, or undefined if it does not exist
- */
-@compiler.intrinsic
-pub (receiver: StateObject) parameter(id: JsString, opts: Option[StateParamOptions]): Option[Param].
+        @compiler.intrinsic
+        pub to_string(): JsString.
 
-@compiler.intrinsic
-pub (receiver: StateObject) to_string(): JsString.
+        /**
+         * Gets the state's `Param` objects
+         * 
+         * Gets the list of [[Param]] objects owned by the state.
+         * If `opts.inherit` is true, it also includes the ancestor states' [[Param]] objects.
+         * If `opts.matchingKeys` exists, returns only `Param`s whose `id` is a key on the `matchingKeys` object
+         * 
+         * @param {StateParamOptions} [opts] options
+         * @returns {Param[]} the list of [[Param]] objects
+         */
+        @compiler.intrinsic
+        pub parameters_without_opts(): Array[Param].
 
-/**
- * Gets the state's `Param` objects
- *
- * Gets the list of [[Param]] objects owned by the state.
- * If `opts.inherit` is true, it also includes the ancestor states' [[Param]] objects.
- * If `opts.matchingKeys` exists, returns only `Param`s whose `id` is a key on the `matchingKeys` object
- *
- * @param {StateParamOptions} [opts] options
- * @returns {Param[]} the list of [[Param]] objects
- */
-@compiler.intrinsic
-pub (receiver: StateObject) parameters_without_opts(): Array[Param].
-
-/**
- * Returns a single [[Param]] that is owned by the state
- *
- * If `opts.inherit` is true, it also searches the ancestor states` [[Param]]s.
- * @param {string} id the name of the [[Param]] to return
- * @param {StateParamOptions} [opts] options
- * @returns {Param | undefined} the [[Param]] object, or undefined if it does not exist
- */
-@compiler.intrinsic
-pub (receiver: StateObject) parameter_without_opts(id: JsString): Option[Param].
+        /**
+         * Returns a single [[Param]] that is owned by the state
+         * 
+         * If `opts.inherit` is true, it also searches the ancestor states` [[Param]]s.
+         * @param {string} id the name of the [[Param]] to return
+         * @param {StateParamOptions} [opts] options
+         * @returns {Param | undefined} the [[Param]] object, or undefined if it does not exist
+         */
+        @compiler.intrinsic
+        pub parameter_without_opts(id: JsString): Option[Param].
+    }
+}.

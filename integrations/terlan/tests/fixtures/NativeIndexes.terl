@@ -3,16 +3,24 @@ module probe.NativeIndexes.
 import std.js.{Undefined}.
 import terlan.angular.ng.{NativeCapabilityEventName, NativeCapabilityEventPayload, NativeCapabilityMethodContract, NativeCapabilityMethodName, NativeCapabilityParameters, NativeCapabilityResult, NativeFileUploadParameters, NativeFileUploadProgress, NativeFileUploadResult}.
 
-type FileMethods = NativeCapabilityMethodName[Atom["files"]].
-type SharedMethods = NativeCapabilityMethodName[Atom["files"] | Atom["media"]].
-type SharedEvents = NativeCapabilityEventName[Atom["files"] | Atom["media"]].
-type UploadContract = NativeCapabilityMethodContract[Atom["files"], Atom["upload"]].
-type ProgressPayload = NativeCapabilityEventPayload[Atom["files"], Atom["progress"]].
+const BindingKey_files = "files".
+const BindingKey_media = "media".
+const BindingKey_upload = "upload".
+const BindingKey_progress = "progress".
+const BindingKey_status = "status".
+const BindingKey_platform = "platform".
+
+
+type FileMethods = NativeCapabilityMethodName[BindingKey_files].
+type SharedMethods = NativeCapabilityMethodName[BindingKey_files | BindingKey_media].
+type SharedEvents = NativeCapabilityEventName[BindingKey_files | BindingKey_media].
+type UploadContract = NativeCapabilityMethodContract[BindingKey_files, BindingKey_upload].
+type ProgressPayload = NativeCapabilityEventPayload[BindingKey_files, BindingKey_progress].
 
 pub upload_method(): FileMethods ->
-    Atom["upload"].
+    BindingKey_upload.
 
-pub shared_method(input: SharedMethods): Atom["status"] ->
+pub shared_method(input: SharedMethods): BindingKey_status ->
     input.
 
 pub shared_events(input: SharedEvents): Never ->
@@ -24,11 +32,11 @@ pub upload_params(value: UploadContract): NativeFileUploadParameters ->
 pub progress(value: ProgressPayload): NativeFileUploadProgress ->
     value.
 
-pub typed_upload_parameters(value: NativeCapabilityParameters[Atom["files"], Atom["upload"]]): NativeFileUploadParameters ->
+pub typed_upload_parameters(value: NativeCapabilityParameters[BindingKey_files, BindingKey_upload]): NativeFileUploadParameters ->
     value.
 
-pub typed_upload_result(value: NativeCapabilityResult[Atom["files"], Atom["upload"]]): NativeFileUploadResult ->
+pub typed_upload_result(value: NativeCapabilityResult[BindingKey_files, BindingKey_upload]): NativeFileUploadResult ->
     value.
 
-pub platform_status_input(value: NativeCapabilityParameters[Atom["platform"], Atom["status"]]): Undefined ->
+pub platform_status_input(value: NativeCapabilityParameters[BindingKey_platform, BindingKey_status]): Undefined ->
     value.

@@ -1,3 +1,4 @@
+import { literalKey } from "./literal-keys.mjs";
 import { createHash } from "node:crypto";
 import { mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -101,7 +102,7 @@ export function coverageReport(runtimeRoot, manifest) {
     manifest.outputs.map((output) => [output.module, output]),
   );
   const literalProgramPrefixes = Object.keys(manifest.typescript_literal_method_programs ?? {})
-    .map((name) => `std.js.TypeScript.Evaluate[Atom[${JSON.stringify(name)}], `);
+    .map((name) => `std.js.TypeScript.Evaluate[${literalKey(name)}, `);
   const counts = {
     types: sourceTypes.length,
     missingTypes: 0,

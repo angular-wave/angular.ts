@@ -2,95 +2,49 @@
 
 ## [Unreleased]
 
-- Added two-way `ng-open` bindings for native popovers, dialogs, and details.
-  Native dismissal and disclosure changes update the bound application state;
-  added opt-in `data-modal`, scope-owned cleanup, and stale-event protection.
-  Preserved existing one-way computed boolean bindings.
-- Preserved native `method="dialog"` and submit-button `formmethod="dialog"`
-  submissions while still committing model values and marking forms submitted.
-- Enforced `InjectionTokenMap` contracts for literal factory and service
-  registrations, dependency argument types, runtime recipe names, and canonical
-  public token values. Preserved custom tokens and legacy forwarding and added
-  compile-time rejection tests.
-- Added live typed state views for Scala and Gleam scopes. Fixed Gleam
-  `scope.set` to assign named properties through ordinary JavaScript scope
-  proxies instead of calling a nonexistent path-based setter.
+### Breaking changes
 
-- Updated vulnerable dependency chains in the build tools, VS Code extension,
-  and Java demo. Removed the unused Rollup resolver and its Deepmerge dependency;
-  migrated lint tooling to support patched Minimatch and Glob versions. CI now
-  audits all three JavaScript dependency lockfiles.
-- Updated Android Gradle Plugin to 9.5.0 across the integration and Maven
-  consumer. Reclaimed hosted-runner disk space and added an emulator capacity
-  check to prevent boot failures. Kept fatal lint and Gradle warning policies.
+- **`$http`** now uses Fetch options. Replace promise-based `timeout` with
+  `signal: controller.signal` and cancel with `controller.abort()`. Numeric
+  timeouts still use milliseconds. Replace `withCredentials: true` with
+  `credentials: "include"`. The default is `"same-origin"`, and `"omit"` is also
+  available. Read `transportStatus` instead of `xhrStatus` on responses and errors.
+  Use the returned promise for completion and failure. Both `eventHandlers` and
+  `uploadEventHandlers` were removed. Fetch does not report upload progress.
+- **HTML factories** for 29 obsolete elements, including `applet`, `blink`, and
+  `font`, were removed from ESM exports and language bindings. Use `tag()` for
+  legacy elements.
 
-- Enabled strict checking in 44 previously unchecked test suites and both
-  cookbook test runners using typed services, spies, fixtures, and checked DOM
-  queries. Removed permissive global DOM declarations and added a CI check
-  preventing test type bypasses from growing.
-- Corrected `$controller` locals to allow optional scope/element dependencies and
-  custom injection overrides. Deferred construction now returns a typed initializer.
-  Updated language binding generators to preserve optional arguments when
-  selecting callable overloads.
-- Corrected programmatic-view types for empty property values, event listener
-  objects, and native event bindings. Removed the compiler hook type cast.
+### Templates and runtime
 
-- Added model and view type parameters to form controls and validation pipelines.
-  Async validators receive a native cancellation signal; replacing a validation
-  run or destroying a linked control aborts obsolete work.
-- Added consumer cancellation to `$templateRequest` and connected it to includes
-  and router transitions. Shared template downloads remain available to other
-  consumers when one view cancels.
-- Replaced permissive expression AST shapes with discriminated node types and
-  exhaustive interpreter checks while preserving expression syntax.
+- `ng-open` now synchronizes native dialogs, popovers, and details elements with
+  assignable expressions. Use `data-modal` for modal dialogs. Native dialog
+  submissions still commit model values and mark the form submitted.
+- The opt-in `canvasModule` adds `ng-canvas` for sizing, redraws, suspension,
+  and cleanup. Added pointer event bindings and an interactive chart example.
+- Async validators receive an `AbortSignal` when validation starts. Replacing a
+  run or destroying the control cancels obsolete work. Includes and router
+  transitions can cancel their own `$templateRequest` without interrupting
+  other consumers of the same download.
+- Fixed `$location` history updates in HTML5 and hash modes, including
+  state-only changes, replacement navigation, and initial URL normalization.
+- Fixed computed object inputs in repeated components and duplicate updates
+  when values pass through reactive proxies.
+- Fixed `ng-options` object selection when expressions contain `" as "`,
+  dynamic option labels, and cleanup when options disappear.
 
-- Modernized `$location` URL normalization, deferred history writes, and listener
-  cleanup. Preserved router integration in HTML5 and hash modes; fixed state-only
-  updates, failed-write retries, router replacement navigation, and initial URL
-  normalization without adding a history entry or losing state.
+### Types and integrations
 
-- Updated vulnerable development dependencies across the framework, docs, and
-  VS Code extension. Hardened HarmonyOS bridge script serialization and audit
-  parsing; pinned CI to Ubuntu 24.04 and bootstrapped missing OpenHarmony build
-  tools.
-
-- Removed obsolete commented-out test suites and restored supported cases using
-  the current browser and reactive test harnesses. Fixed dynamic option labels,
-  validator expression updates, and cleanup of removed select options exposed
-  by the restored assertions.
-
-- Added controller binding type checks to directive registration, including
-  `bindToController` maps and `scope` bindings with `bindToController: true`.
-  Inferred controllers validate binding names and callable `&` properties;
-  independent scope bindings and existing binding syntax remain supported.
-
-- Simplified `ng-options` value parsing and fixed object selections when a
-  collection, grouping, or disabled expression contains `" as "`. Preserved
-  value mapping, grouping, disabled options, object iteration, and multiple
-  selection; documented ordinary `ng-repeat`/`ng-value` options for simple lists.
-
-- Component registration now infers controller types to check binding names and
-  callback properties. Preserved HTML binding syntax, optional bindings,
-  attribute aliases, and function-valued inputs, with typed callback locals in
-  controller code and programmatic views.
-
-- **Breaking:** Removed 29 obsolete named HTML factories, including `applet`,
-  `blink`, and `font`, from ESM exports and all generated language integrations.
-  Use generic `tag()` for legacy element names.
-
-- Added the opt-in `canvasModule` and `ng-canvas` directive for native canvas
-  sizing, redraw scheduling, retained-view suspension, and teardown. Added
-  pointer event bindings, an interactive chart example, and the Flappy Bird
-  concept with a reactive session machine and persisted preferences.
-
-- **Breaking:** Modernized `$http` around Fetch: use native `signal` cancellation,
-  numeric `timeout`, and `credentials` modes. Renamed response and error
-  `xhrStatus` to `transportStatus`; removed `eventHandlers` and
-  `uploadEventHandlers`. Updated HTTP directives, documentation, and language
-  bindings, and fixed cancellation during response-body reads.
-
-- Updated compiler and interpolation terminology for binding policies, including
-  the `bindingContext` parameter, documentation, examples, and language bindings.
+- TypeScript checks component and directive bindings against inferred
+  controllers, including callable `&` properties. Existing HTML syntax,
+  aliases, and optional bindings still work.
+- Added model and view types to form controls and validators. Tightened
+  `InjectionTokenMap` checks for services and factories, and corrected
+  `$controller` locals, deferred initialization, and native event types.
+- Added Terlan bindings generated from AngularTS declarations and a Todo
+  example. Scala and Gleam scopes now expose live typed state views.
+- Updated build dependencies, added npm audits for all three lockfiles,
+  hardened HarmonyOS bridge serialization, and improved Android emulator tests.
 
 ## [0.37.0] - 2026-10-06
 
