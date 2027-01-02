@@ -21,7 +21,7 @@ pub type MachineSnapshot[TContract] =
     terlan.angular.declarations.types.services.machine_.machine_.MachineSnapshot[TContract].
 
 @compiler.intrinsic
-pub state[TContract, TFieldValue, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_state, TFieldValue]](receiver: MachineSnapshot[TContract]): TFieldValue.
+pub state[TFieldValue, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_state, TFieldValue]](receiver: MachineSnapshot[TContract]): TFieldValue.
 
 @compiler.intrinsic
-pub data[TContract, TFieldValue, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: MachineSnapshot[TContract]): TFieldValue.
+pub data[TFieldValue, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: MachineSnapshot[TContract]): TFieldValue.

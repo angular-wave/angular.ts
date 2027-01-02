@@ -52,13 +52,13 @@ pub create_root_typechecks(receiver: AppContext, options: AppRootCreateOptions):
 pub attach_root_typechecks(receiver: AppContext, root_or_scope: AppRootRecord | Scope, options: AppRootAttachOptions): AppRootRecord ->
     receiver.attach_root(root_or_scope, options).
 
-pub register_model_typechecks[T: StringKeyed[T]](receiver: AppContext, name: JsString, factory: ModelStateFactory[T], options: Option[AppModelRegisterOptions]): Model[T] ->
+pub register_model_typechecks[T: StringKeyed](receiver: AppContext, name: JsString, factory: ModelStateFactory[T], options: Option[AppModelRegisterOptions]): Model[T] ->
     receiver.register_model(name, factory, options).
 
-pub get_model_typechecks[T: StringKeyed[T]](receiver: AppContext, name: JsString): Option[Model[T]] ->
+pub get_model_typechecks[T: StringKeyed](receiver: AppContext, name: JsString): Option[Model[T]] ->
     receiver.get_model(name).
 
-pub create_reactive_typechecks[T: StringKeyed[T]](receiver: AppContext, target_: T, options: Option[{injector: Option[InjectorService[Object]], name: Option[JsString]}]): Model[T] ->
+pub create_reactive_typechecks[T: StringKeyed](receiver: AppContext, target_: T, options: Option[{injector: Option[InjectorService[Object]], name: Option[JsString]}]): Model[T] ->
     receiver.create_reactive(target_, options).
 
 pub get_root_by_element_typechecks(receiver: AppContext, element: Document | Element): Option[AppRootRecord] ->
@@ -82,8 +82,8 @@ pub on_root_attach_typechecks(receiver: AppContext, callback: RootHook): (() -> 
 pub on_root_destroy_typechecks(receiver: AppContext, callback: RootHook): (() -> Unit) ->
     receiver.on_root_destroy(callback).
 
-pub register_model_without_options_typechecks[T: StringKeyed[T]](receiver: AppContext, name: JsString, factory: ModelStateFactory[T]): Model[T] ->
+pub register_model_without_options_typechecks[T: StringKeyed](receiver: AppContext, name: JsString, factory: ModelStateFactory[T]): Model[T] ->
     receiver.register_model_without_options(name, factory).
 
-pub create_reactive_without_options_typechecks[T: StringKeyed[T]](receiver: AppContext, target_: T): Model[T] ->
+pub create_reactive_without_options_typechecks[T: StringKeyed](receiver: AppContext, target_: T): Model[T] ->
     receiver.create_reactive_without_options(target_).

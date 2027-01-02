@@ -24,30 +24,30 @@ pub opaque type WebComponentService {
          * Define an options-backed application host custom element.
          */
         @compiler.intrinsic
-        pub define_app_component[T: ObjectLike[T]](name: JsString, options: AppComponentOptions[T]): CustomElementConstructor.
+        pub define_app_component[T: ObjectLike](name: JsString, options: AppComponentOptions[T]): CustomElementConstructor.
 
         /**
          * Define a native custom element backed by an AngularTS child scope.
          */
         @compiler.intrinsic
-        pub define_element[T: ObjectLike[T]](name: JsString, element_class: ScopeElementConstructor[T]): CustomElementConstructor.
+        pub define_element[T: ObjectLike](name: JsString, element_class: ScopeElementConstructor[T]): CustomElementConstructor.
 
         /**
          * Create and attach a normal AngularTS child scope for a custom element.
          */
         @compiler.intrinsic
-        pub create_element_scope[T: ObjectLike[T]](host: HTMLElement, initial_state: Option[T], options: Option[ElementScopeOptions]): Intersection[Scope, T].
+        pub create_element_scope[T: ObjectLike](host: HTMLElement, initial_state: Option[T], options: Option[ElementScopeOptions]): Intersection[Scope, T].
 
         /**
          * Create and attach a normal AngularTS child scope for a custom element.
          */
         @compiler.intrinsic
-        pub create_element_scope_without_options[T: ObjectLike[T]](host: HTMLElement, initial_state: Option[T]): Intersection[Scope, T].
+        pub create_element_scope_without_options[T: ObjectLike](host: HTMLElement, initial_state: Option[T]): Intersection[Scope, T].
 
         /**
          * Create and attach a normal AngularTS child scope for a custom element.
          */
         @compiler.intrinsic
-        pub create_element_scope_without_initial_state_and_options[T: ObjectLike[T]](host: HTMLElement): Intersection[Scope, T].
+        pub create_element_scope_without_initial_state_and_options[T: ObjectLike](host: HTMLElement): Intersection[Scope, T].
     }
 }.

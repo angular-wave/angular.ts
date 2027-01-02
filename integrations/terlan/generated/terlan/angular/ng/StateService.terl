@@ -44,19 +44,19 @@ pub current[TRouteMap](receiver: StateService[TRouteMap]): Option[StateDeclarati
  * Overload for typed route names and params.
  */
 @compiler.intrinsic
-pub go[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed[TValue] + RawValue[TValue]](receiver: StateService[TRouteMap], to: TRouteName, params: TValue, options: Option[TransitionOptions]): TransitionPromise.
+pub go[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed + RawValue](receiver: StateService[TRouteMap], to: TRouteName, params: TValue, options: Option[TransitionOptions]): TransitionPromise.
 
 /**
  * Prefetch lazy declarations and templates for a typed route.
  */
 @compiler.intrinsic
-pub prefetch[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed[TValue] + RawValue[TValue]](receiver: StateService[TRouteMap], state_or_name: TRouteName, params: TValue, options: Option[TransitionOptions]): Promise[Unit].
+pub prefetch[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed + RawValue](receiver: StateService[TRouteMap], state_or_name: TRouteName, params: TValue, options: Option[TransitionOptions]): Promise[Unit].
 
 /**
  * Overload for typed route names and params.
  */
 @compiler.intrinsic
-pub href[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed[TValue] + RawValue[TValue]](receiver: StateService[TRouteMap], state_or_name: TRouteName, params: TValue, options: Option[HrefOptions]): Option[JsString].
+pub href[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed + RawValue](receiver: StateService[TRouteMap], state_or_name: TRouteName, params: TValue, options: Option[HrefOptions]): Option[JsString].
 
 /**
  * Build a target that can be returned from a transition hook.
@@ -104,55 +104,55 @@ pub href_overload_2[TRouteMap, TArgument => std.js.TypeScript.Argument[BindingKe
  * Overload for typed route names and params.
  */
 @compiler.intrinsic
-pub go_overload_3[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](receiver: StateService[TRouteMap], to: TRouteName, params: Option[TValue], options: Option[TransitionOptions]): TransitionPromise.
+pub go_overload_3[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed + RawValue + NoRequiredFields](receiver: StateService[TRouteMap], to: TRouteName, params: Option[TValue], options: Option[TransitionOptions]): TransitionPromise.
 
 /**
  * Prefetch lazy declarations and templates for a typed route.
  */
 @compiler.intrinsic
-pub prefetch_overload_3[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](receiver: StateService[TRouteMap], state_or_name: TRouteName, params: Option[TValue], options: Option[TransitionOptions]): Promise[Unit].
+pub prefetch_overload_3[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed + RawValue + NoRequiredFields](receiver: StateService[TRouteMap], state_or_name: TRouteName, params: Option[TValue], options: Option[TransitionOptions]): Promise[Unit].
 
 /**
  * Overload for typed route names and params.
  */
 @compiler.intrinsic
-pub href_overload_3[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](receiver: StateService[TRouteMap], state_or_name: TRouteName, params: Option[TValue], options: Option[HrefOptions]): Option[JsString].
+pub href_overload_3[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed + RawValue + NoRequiredFields](receiver: StateService[TRouteMap], state_or_name: TRouteName, params: Option[TValue], options: Option[HrefOptions]): Option[JsString].
 
 /**
  * Overload for typed route names and params.
  */
 @compiler.intrinsic
-pub go_without_options[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed[TValue] + RawValue[TValue]](receiver: StateService[TRouteMap], to: TRouteName, params: TValue): TransitionPromise.
+pub go_without_options[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed + RawValue](receiver: StateService[TRouteMap], to: TRouteName, params: TValue): TransitionPromise.
 
 /**
  * Overload for typed route names and params.
  */
 @compiler.intrinsic
-pub go_without_params_and_options[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](receiver: StateService[TRouteMap], to: TRouteName): TransitionPromise.
+pub go_without_params_and_options[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed + RawValue + NoRequiredFields](receiver: StateService[TRouteMap], to: TRouteName): TransitionPromise.
 
 /**
  * Prefetch lazy declarations and templates for a typed route.
  */
 @compiler.intrinsic
-pub prefetch_without_options[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed[TValue] + RawValue[TValue]](receiver: StateService[TRouteMap], state_or_name: TRouteName, params: TValue): Promise[Unit].
+pub prefetch_without_options[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed + RawValue](receiver: StateService[TRouteMap], state_or_name: TRouteName, params: TValue): Promise[Unit].
 
 /**
  * Prefetch lazy declarations and templates for a typed route.
  */
 @compiler.intrinsic
-pub prefetch_without_params_and_options[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](receiver: StateService[TRouteMap], state_or_name: TRouteName): Promise[Unit].
+pub prefetch_without_params_and_options[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed + RawValue + NoRequiredFields](receiver: StateService[TRouteMap], state_or_name: TRouteName): Promise[Unit].
 
 /**
  * Overload for typed route names and params.
  */
 @compiler.intrinsic
-pub href_without_options[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed[TValue] + RawValue[TValue]](receiver: StateService[TRouteMap], state_or_name: TRouteName, params: TValue): Option[JsString].
+pub href_without_options[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed + RawValue](receiver: StateService[TRouteMap], state_or_name: TRouteName, params: TValue): Option[JsString].
 
 /**
  * Overload for typed route names and params.
  */
 @compiler.intrinsic
-pub href_without_params_and_options[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](receiver: StateService[TRouteMap], state_or_name: TRouteName): Option[JsString].
+pub href_without_params_and_options[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed + RawValue + NoRequiredFields](receiver: StateService[TRouteMap], state_or_name: TRouteName): Option[JsString].
 
 /**
  * Build a target that can be returned from a transition hook.
@@ -224,16 +224,16 @@ pub href_overload_2_without_params_and_options[TRouteMap, TArgument => std.js.Ty
  * Overload for typed route names and params.
  */
 @compiler.intrinsic
-pub go_overload_3_without_options[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](receiver: StateService[TRouteMap], to: TRouteName, params: Option[TValue]): TransitionPromise.
+pub go_overload_3_without_options[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed + RawValue + NoRequiredFields](receiver: StateService[TRouteMap], to: TRouteName, params: Option[TValue]): TransitionPromise.
 
 /**
  * Prefetch lazy declarations and templates for a typed route.
  */
 @compiler.intrinsic
-pub prefetch_overload_3_without_options[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](receiver: StateService[TRouteMap], state_or_name: TRouteName, params: Option[TValue]): Promise[Unit].
+pub prefetch_overload_3_without_options[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed + RawValue + NoRequiredFields](receiver: StateService[TRouteMap], state_or_name: TRouteName, params: Option[TValue]): Promise[Unit].
 
 /**
  * Overload for typed route names and params.
  */
 @compiler.intrinsic
-pub href_overload_3_without_options[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed[TValue] + RawValue[TValue] + NoRequiredFields[TValue]](receiver: StateService[TRouteMap], state_or_name: TRouteName, params: Option[TValue]): Option[JsString].
+pub href_overload_3_without_options[TRouteMap, TRouteName: FieldType[TRouteMap, TRouteName, TEntry] + StringKey[TRouteMap, TRouteName], TEntry: RecordPropertyType[TEntry, BindingKey_params, TValue], TValue: StringKeyed + RawValue + NoRequiredFields](receiver: StateService[TRouteMap], state_or_name: TRouteName, params: Option[TValue]): Option[JsString].

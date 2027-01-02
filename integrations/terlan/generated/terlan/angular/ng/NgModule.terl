@@ -201,7 +201,7 @@ pub controller(receiver: NgModule, name: JsString, ctl_fn: VariadicConstructorOf
  * @returns {NgModule}
  */
 @compiler.intrinsic
-pub model[T: StringKeyed[T]](receiver: NgModule, name: JsString, initial: ModelInitializer[T]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.
+pub model[T: StringKeyed](receiver: NgModule, name: JsString, initial: ModelInitializer[T]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.
 
 @compiler.intrinsic
 pub machine_[TContract => {data: Object, events: Object, state: MachineState}](receiver: NgModule, name: JsString, config: (() -> MachineConfig[TContract]) | MachineConfig[TContract] | AnnotatedFactory[() -> MachineConfig[TContract]]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.
@@ -236,7 +236,7 @@ pub workflow_overload_2[TContract => {data: Object, commands: Object, state: JsS
  * @returns {NgModule}
  */
 @compiler.intrinsic
-pub workflow_supervisor[TWorkflows: StringKeyed[TWorkflows]](receiver: NgModule, name: JsString, config: (() -> NamedWorkflowSupervisorConfig[TWorkflows]) | NamedWorkflowSupervisorConfig[TWorkflows] | AnnotatedFactory[() -> NamedWorkflowSupervisorConfig[TWorkflows]]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.
+pub workflow_supervisor[TWorkflows: StringKeyed](receiver: NgModule, name: JsString, config: (() -> NamedWorkflowSupervisorConfig[TWorkflows]) | NamedWorkflowSupervisorConfig[TWorkflows] | AnnotatedFactory[() -> NamedWorkflowSupervisorConfig[TWorkflows]]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.
 
 /**
  * Register a module-owned router state tree during module configuration.
@@ -392,7 +392,7 @@ pub web_transport(receiver: NgModule, name: JsString, url: JsString, config: Opt
  * @returns {NgModule}
  */
 @compiler.intrinsic
-pub app_component[T: ObjectLike[T]](receiver: NgModule, name: JsString, options: AppComponentOptions[T]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.
+pub app_component[T: ObjectLike](receiver: NgModule, name: JsString, options: AppComponentOptions[T]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.
 
 /**
  * Register a user-authored native custom element backed by an AngularTS scope.
@@ -405,7 +405,7 @@ pub app_component[T: ObjectLike[T]](receiver: NgModule, name: JsString, options:
  * @returns {NgModule}
  */
 @compiler.intrinsic
-pub web_component[T: ObjectLike[T]](receiver: NgModule, name: JsString, element_class: ScopeElementConstructor[T]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.
+pub web_component[T: ObjectLike](receiver: NgModule, name: JsString, element_class: ScopeElementConstructor[T]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.
 
 @compiler.intrinsic
 pub component_overload_3[TArgument => std.js.TypeScript.Argument[BindingKey_terlan_2e_angular_2e_declarations_2e_types_2e_core_2e_di_2e_ng_5f_module_2e_ng_5f_module_2e_NgModule_2e_CheckComponent, BindingKey_TArgument, {TArgument}]](receiver: NgModule, name: JsString, options: TArgument): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule.

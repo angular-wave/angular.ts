@@ -93,7 +93,7 @@ pub filter_typechecks[TRouteMap](receiver: RouterModule[TRouteMap], name: JsStri
 pub controller_typechecks[TRouteMap](receiver: RouterModule[TRouteMap], name: JsString, ctl_fn: VariadicConstructorOf[AnyArguments, terlan.angular.ng.Controller] | VariadicFunction[AnyArguments, UndefinedOr[terlan.angular.ng.Controller]] | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[terlan.angular.ng.Controller]] | VariadicFunction[AnyArguments, terlan.angular.ng.Controller]]): NgModule ->
     RouterModule.controller(receiver, name, ctl_fn).
 
-pub model_typechecks[TRouteMap, T: StringKeyed[T]](receiver: RouterModule[TRouteMap], name: JsString, initial: ModelInitializer[T]): NgModule ->
+pub model_typechecks[TRouteMap, T: StringKeyed](receiver: RouterModule[TRouteMap], name: JsString, initial: ModelInitializer[T]): NgModule ->
     RouterModule.model(receiver, name, initial).
 
 pub machine__typechecks[TRouteMap, TContract => {data: Object, events: Object, state: MachineState}](receiver: RouterModule[TRouteMap], name: JsString, config: (() -> MachineConfig[TContract]) | MachineConfig[TContract] | AnnotatedFactory[() -> MachineConfig[TContract]]): NgModule ->
@@ -105,7 +105,7 @@ pub workflow_typechecks[TRouteMap, TDefinition => terlan.angular.declarations.ty
 pub workflow_overload_2_typechecks[TRouteMap, TContract => {data: Object, commands: Object, state: JsString}](receiver: RouterModule[TRouteMap], name: JsString, config: (() -> NamedWorkflowConfig[TContract]) | (() -> WorkflowConfig[TContract]) | NamedWorkflowConfig[TContract] | WorkflowConfig[TContract] | AnnotatedFactory[() -> NamedWorkflowConfig[TContract]] | AnnotatedFactory[() -> WorkflowConfig[TContract]]): NgModule ->
     RouterModule.workflow_overload_2(receiver, name, config).
 
-pub workflow_supervisor_typechecks[TRouteMap, TWorkflows: StringKeyed[TWorkflows]](receiver: RouterModule[TRouteMap], name: JsString, config: (() -> NamedWorkflowSupervisorConfig[TWorkflows]) | NamedWorkflowSupervisorConfig[TWorkflows] | AnnotatedFactory[() -> NamedWorkflowSupervisorConfig[TWorkflows]]): NgModule ->
+pub workflow_supervisor_typechecks[TRouteMap, TWorkflows: StringKeyed](receiver: RouterModule[TRouteMap], name: JsString, config: (() -> NamedWorkflowSupervisorConfig[TWorkflows]) | NamedWorkflowSupervisorConfig[TWorkflows] | AnnotatedFactory[() -> NamedWorkflowSupervisorConfig[TWorkflows]]): NgModule ->
     RouterModule.workflow_supervisor(receiver, name, config).
 
 pub wasm_typechecks[TRouteMap](receiver: RouterModule[TRouteMap], name: JsString, config: VariadicFunction[NeverArguments, WasmLoadOptions] | WasmLoadOptions | AnnotatedFactory[VariadicFunction[NeverArguments, WasmLoadOptions]]): NgModule ->
@@ -132,10 +132,10 @@ pub websocket_typechecks[TRouteMap](receiver: RouterModule[TRouteMap], name: JsS
 pub web_transport_typechecks[TRouteMap](receiver: RouterModule[TRouteMap], name: JsString, url: JsString, config: Option[VariadicFunction[NeverArguments, WebTransportConfig] | WebTransportConfig | AnnotatedFactory[VariadicFunction[NeverArguments, WebTransportConfig]]]): NgModule ->
     RouterModule.web_transport(receiver, name, url, config).
 
-pub app_component_typechecks[TRouteMap, T: ObjectLike[T]](receiver: RouterModule[TRouteMap], name: JsString, options: AppComponentOptions[T]): NgModule ->
+pub app_component_typechecks[TRouteMap, T: ObjectLike](receiver: RouterModule[TRouteMap], name: JsString, options: AppComponentOptions[T]): NgModule ->
     RouterModule.app_component(receiver, name, options).
 
-pub web_component_typechecks[TRouteMap, T: ObjectLike[T]](receiver: RouterModule[TRouteMap], name: JsString, element_class: ScopeElementConstructor[T]): NgModule ->
+pub web_component_typechecks[TRouteMap, T: ObjectLike](receiver: RouterModule[TRouteMap], name: JsString, element_class: ScopeElementConstructor[T]): NgModule ->
     RouterModule.web_component(receiver, name, element_class).
 
 pub component_overload_3_typechecks[TRouteMap, TArgument => std.js.TypeScript.Argument[BindingKey_terlan_2e_angular_2e_declarations_2e_types_2e_core_2e_di_2e_ng_5f_module_2e_ng_5f_module_2e_RouterModule_2e_CheckComponent, BindingKey_TArgument, {TArgument}]](receiver: RouterModule[TRouteMap], name: JsString, options: TArgument): NgModule ->

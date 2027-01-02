@@ -85,7 +85,7 @@ pub filter_typechecks(receiver: NgModule, name: JsString, filter_fn: VariadicFun
 pub controller_typechecks(receiver: NgModule, name: JsString, ctl_fn: VariadicConstructorOf[AnyArguments, terlan.angular.ng.Controller] | VariadicFunction[AnyArguments, UndefinedOr[terlan.angular.ng.Controller]] | AnnotatedFactory[VariadicFunction[AnyArguments, UndefinedOr[terlan.angular.ng.Controller]] | VariadicFunction[AnyArguments, terlan.angular.ng.Controller]]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
     NgModule.controller(receiver, name, ctl_fn).
 
-pub model_typechecks[T: StringKeyed[T]](receiver: NgModule, name: JsString, initial: ModelInitializer[T]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+pub model_typechecks[T: StringKeyed](receiver: NgModule, name: JsString, initial: ModelInitializer[T]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
     NgModule.model(receiver, name, initial).
 
 pub machine__typechecks[TContract => {data: Object, events: Object, state: MachineState}](receiver: NgModule, name: JsString, config: (() -> MachineConfig[TContract]) | MachineConfig[TContract] | AnnotatedFactory[() -> MachineConfig[TContract]]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
@@ -97,7 +97,7 @@ pub workflow_typechecks[TDefinition => terlan.angular.declarations.types.core.di
 pub workflow_overload_2_typechecks[TContract => {data: Object, commands: Object, state: JsString}](receiver: NgModule, name: JsString, config: (() -> NamedWorkflowConfig[TContract]) | (() -> WorkflowConfig[TContract]) | NamedWorkflowConfig[TContract] | WorkflowConfig[TContract] | AnnotatedFactory[() -> NamedWorkflowConfig[TContract]] | AnnotatedFactory[() -> WorkflowConfig[TContract]]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
     NgModule.workflow_overload_2(receiver, name, config).
 
-pub workflow_supervisor_typechecks[TWorkflows: StringKeyed[TWorkflows]](receiver: NgModule, name: JsString, config: (() -> NamedWorkflowSupervisorConfig[TWorkflows]) | NamedWorkflowSupervisorConfig[TWorkflows] | AnnotatedFactory[() -> NamedWorkflowSupervisorConfig[TWorkflows]]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+pub workflow_supervisor_typechecks[TWorkflows: StringKeyed](receiver: NgModule, name: JsString, config: (() -> NamedWorkflowSupervisorConfig[TWorkflows]) | NamedWorkflowSupervisorConfig[TWorkflows] | AnnotatedFactory[() -> NamedWorkflowSupervisorConfig[TWorkflows]]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
     NgModule.workflow_supervisor(receiver, name, config).
 
 pub router_typechecks[TDeclaration: TypeScriptMethod[BindingKey_terlan_2e_angular_2e_declarations_2e_types_2e_core_2e_di_2e_ng_5f_module_2e_ng_5f_module_2e_NgModule_2e_router, NgModule, TDeclaration, BindingOutput], BindingOutput](receiver: NgModule, declaration: TDeclaration): BindingOutput ->
@@ -130,10 +130,10 @@ pub websocket_typechecks(receiver: NgModule, name: JsString, url: JsString, conf
 pub web_transport_typechecks(receiver: NgModule, name: JsString, url: JsString, config: Option[VariadicFunction[NeverArguments, WebTransportConfig] | WebTransportConfig | AnnotatedFactory[VariadicFunction[NeverArguments, WebTransportConfig]]]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
     NgModule.web_transport(receiver, name, url, config).
 
-pub app_component_typechecks[T: ObjectLike[T]](receiver: NgModule, name: JsString, options: AppComponentOptions[T]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+pub app_component_typechecks[T: ObjectLike](receiver: NgModule, name: JsString, options: AppComponentOptions[T]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
     NgModule.app_component(receiver, name, options).
 
-pub web_component_typechecks[T: ObjectLike[T]](receiver: NgModule, name: JsString, element_class: ScopeElementConstructor[T]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
+pub web_component_typechecks[T: ObjectLike](receiver: NgModule, name: JsString, element_class: ScopeElementConstructor[T]): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->
     NgModule.web_component(receiver, name, element_class).
 
 pub component_overload_3_typechecks[TArgument => std.js.TypeScript.Argument[BindingKey_terlan_2e_angular_2e_declarations_2e_types_2e_core_2e_di_2e_ng_5f_module_2e_ng_5f_module_2e_NgModule_2e_CheckComponent, BindingKey_TArgument, {TArgument}]](receiver: NgModule, name: JsString, options: TArgument): terlan.angular.declarations.types.core.di.ng_module.ng_module.NgModule ->

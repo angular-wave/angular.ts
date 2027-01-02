@@ -1,5 +1,5 @@
 import std.core.Option.
-import std.js.Dom.{AnimationEvent, ClipboardEvent, CompositionEvent, DragEvent, ErrorEvent, Event, EventListenerObject, FocusEvent, FormDataEvent, InputEvent, KeyboardEvent, MouseEvent, PointerEvent, ProgressEvent, SecurityPolicyViolationEvent, SubmitEvent, ToggleEvent, TouchEvent, TransitionEvent, UIEvent, WheelEvent}.
+import std.js.Dom.{AnimationEvent, ClipboardEvent, CompositionEvent, DragEvent, ErrorEvent, Event, EventListenerObject, EventTarget, FocusEvent, FormDataEvent, InputEvent, KeyboardEvent, MouseEvent, PointerEvent, ProgressEvent, SecurityPolicyViolationEvent, SubmitEvent, ToggleEvent, TouchEvent, TransitionEvent, UIEvent, WheelEvent}.
 import std.js.Unknown.
 
 /**
@@ -236,7 +236,7 @@ pub opaque type ProgrammaticViewEventProperties {
         pub onpointerup(): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
         @compiler.intrinsic
-        pub onprogress(): Option[((ProgressEvent) -> Unknown) | EventListenerObject].
+        pub onprogress(): Option[((ProgressEvent[EventTarget]) -> Unknown) | EventListenerObject].
 
         @compiler.intrinsic
         pub onratechange(): Option[((Event) -> Unknown) | EventListenerObject].

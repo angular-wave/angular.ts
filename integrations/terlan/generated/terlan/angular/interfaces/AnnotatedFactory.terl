@@ -23,4 +23,4 @@ module terlan.angular.interfaces.AnnotatedFactory.
 pub opaque type AnnotatedFactory[+TFunction].
 
 @compiler.intrinsic
-pub pack[TFunction: Callable[TFunction]](item_0: Array[JsString], item_1: TFunction): terlan.angular.interfaces.AnnotatedFactory[TFunction].
+pub pack[TFunction: Callable](item_0: Array[JsString], item_1: TFunction): terlan.angular.interfaces.AnnotatedFactory[TFunction].

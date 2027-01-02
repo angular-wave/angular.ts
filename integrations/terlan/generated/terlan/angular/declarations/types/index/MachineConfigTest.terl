@@ -22,22 +22,22 @@ const BindingKey_data = "data".
 const BindingKey_events = "events".
 const BindingKey_state = "state".
 
-pub data_typechecks[TContract, TFieldValue, TContract => {data: Object, events: Object, state: MachineState}: KeyDependentFieldType[TContract, BindingKey_data, TFieldValue]](receiver: MachineConfig[TContract]): TFieldValue ->
+pub data_typechecks[TFieldValue, TContract => {data: Object, events: Object, state: MachineState}: KeyDependentFieldType[TContract, BindingKey_data, TFieldValue]](receiver: MachineConfig[TContract]): TFieldValue ->
     MachineConfig.data(receiver).
 
-pub hooks_typechecks[TContract, TFieldValue, TFieldValue_, TFieldValue__, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_data, TFieldValue] + FieldType[TContract, BindingKey_events, TFieldValue_] + FieldType[TContract, BindingKey_state, TFieldValue__]](receiver: MachineConfig[TContract]): Option[MachineHooks[TFieldValue, TFieldValue_, TFieldValue__]] ->
+pub hooks_typechecks[TFieldValue, TFieldValue_, TFieldValue__, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_data, TFieldValue] + FieldType[TContract, BindingKey_events, TFieldValue_] + FieldType[TContract, BindingKey_state, TFieldValue__]](receiver: MachineConfig[TContract]): Option[MachineHooks[TFieldValue, TFieldValue_, TFieldValue__]] ->
     MachineConfig.hooks(receiver).
 
 pub id_typechecks[TContract](receiver: MachineConfig[TContract]): Option[JsString] ->
     MachineConfig.id(receiver).
 
-pub initial_typechecks[TContract, TFieldValue, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_state, TFieldValue]](receiver: MachineConfig[TContract]): TFieldValue ->
+pub initial_typechecks[TFieldValue, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_state, TFieldValue]](receiver: MachineConfig[TContract]): TFieldValue ->
     MachineConfig.initial(receiver).
 
 pub meta_typechecks[TContract](receiver: MachineConfig[TContract]): Option[ReadonlyDictionary[Unknown]] ->
     MachineConfig.meta(receiver).
 
-pub policy_typechecks[TContract, TFieldValue, TFieldValue_, TFieldValue__, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_data, TFieldValue] + FieldType[TContract, BindingKey_events, TFieldValue_] + FieldType[TContract, BindingKey_state, TFieldValue__]](receiver: MachineConfig[TContract]): Option[MachineTransitionPolicy[TFieldValue, TFieldValue_, TFieldValue__]] ->
+pub policy_typechecks[TFieldValue, TFieldValue_, TFieldValue__, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_data, TFieldValue] + FieldType[TContract, BindingKey_events, TFieldValue_] + FieldType[TContract, BindingKey_state, TFieldValue__]](receiver: MachineConfig[TContract]): Option[MachineTransitionPolicy[TFieldValue, TFieldValue_, TFieldValue__]] ->
     MachineConfig.policy(receiver).
 
 pub states_typechecks[TContract](receiver: MachineConfig[TContract]): MachineStateMap[TContract] ->

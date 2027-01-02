@@ -32,7 +32,7 @@ pub root_typechecks[T](receiver: WebComponentContext[T]): HTMLElement | ShadowRo
 pub shadow_root_typechecks[T](receiver: WebComponentContext[T]): Option[ShadowRoot] ->
     receiver.shadow_root().
 
-pub dispatch_typechecks[T](receiver: WebComponentContext[T], type_: JsString, detail: Option[Unknown], init: Option[CustomEventInit]): Bool ->
+pub dispatch_typechecks[T](receiver: WebComponentContext[T], type_: JsString, detail: Option[Unknown], init: Option[CustomEventInit[Unknown]]): Bool ->
     receiver.dispatch(type_, detail, init).
 
 pub dispatch_without_init_typechecks[T](receiver: WebComponentContext[T], type_: JsString, detail: Option[Unknown]): Bool ->

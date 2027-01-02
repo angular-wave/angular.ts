@@ -21,7 +21,7 @@ pub opaque type RealtimeProtocolEventDetail[T, TSource] {
         pub data(): Option[T].
 
         @compiler.intrinsic
-        pub event(): Option[Event | MessageEvent].
+        pub event(): Option[Event | MessageEvent[Unknown]].
 
         @compiler.intrinsic
         pub source(): Option[TSource].

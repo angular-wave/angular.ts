@@ -18,29 +18,29 @@ import terlan.angular.records.ReadonlyDictionary.
  */
 module terlan.angular.ng.MachineConfig.MachineTransitionPolicy.Context.CaseTest.
 
-pub machine_id_typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState, TKey, TPayload, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Case[TData, TEvents, TState, TKey, TPayload]): Option[JsString] ->
+pub machine_id_typechecks[TKey, TPayload, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Case[TData, TEvents, TState, TKey, TPayload]): Option[JsString] ->
     Case.machine_id(receiver).
 
-pub type__typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState, TKey, TPayload, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Case[TData, TEvents, TState, TKey, TPayload]): JsString ->
+pub type__typechecks[TKey, TPayload, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Case[TData, TEvents, TState, TKey, TPayload]): JsString ->
     Case.type_(receiver).
 
-pub from__typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState, TKey, TPayload, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Case[TData, TEvents, TState, TKey, TPayload]): TState ->
+pub from__typechecks[TKey, TPayload, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Case[TData, TEvents, TState, TKey, TPayload]): TState ->
     Case.from_(receiver).
 
-pub to_typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState, TKey, TPayload, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Case[TData, TEvents, TState, TKey, TPayload]): TState ->
+pub to_typechecks[TKey, TPayload, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Case[TData, TEvents, TState, TKey, TPayload]): TState ->
     Case.to(receiver).
 
-pub payload_typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState, TKey, TPayload, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Case[TData, TEvents, TState, TKey, TPayload]): TPayload ->
+pub payload_typechecks[TKey, TPayload, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Case[TData, TEvents, TState, TKey, TPayload]): TPayload ->
     Case.payload(receiver).
 
-pub data_typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState, TKey, TPayload, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Case[TData, TEvents, TState, TKey, TPayload]): ReadonlyRecord[TData] ->
+pub data_typechecks[TKey, TPayload, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Case[TData, TEvents, TState, TKey, TPayload]): ReadonlyRecord[TData] ->
     Case.data(receiver).
 
-pub machine__typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState, TKey, TPayload, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Case[TData, TEvents, TState, TKey, TPayload]): MachineReadonlyMachine[TData, TEvents, TState] ->
+pub machine__typechecks[TKey, TPayload, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Case[TData, TEvents, TState, TKey, TPayload]): MachineReadonlyMachine[TData, TEvents, TState] ->
     Case.machine_(receiver).
 
-pub operation_typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState, TKey, TPayload, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Case[TData, TEvents, TState, TKey, TPayload]): MachineTransitionPolicyContextOperation ->
+pub operation_typechecks[TKey, TPayload, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Case[TData, TEvents, TState, TKey, TPayload]): MachineTransitionPolicyContextOperation ->
     Case.operation(receiver).
 
-pub meta_typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState, TKey, TPayload, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Case[TData, TEvents, TState, TKey, TPayload]): Option[ReadonlyDictionary[Unknown]] ->
+pub meta_typechecks[TKey, TPayload, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Case[TData, TEvents, TState, TKey, TPayload]): Option[ReadonlyDictionary[Unknown]] ->
     Case.meta(receiver).

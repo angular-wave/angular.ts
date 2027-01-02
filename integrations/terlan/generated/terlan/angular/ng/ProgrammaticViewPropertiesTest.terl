@@ -1,5 +1,5 @@
 import std.core.{Option, Unit}.
-import std.js.Dom.{AnimationEvent, ChildNode, ClipboardEvent, CompositionEvent, DOMTokenList, Document, DragEvent, Element, ErrorEvent, Event, EventListenerObject, FocusEvent, FormDataEvent, HTMLCollection, HTMLElement, HTMLSlotElement, InputEvent, KeyboardEvent, MouseEvent, NamedNodeMap, NodeListOf, ParentNode, PointerEvent, ProgressEvent, SecurityPolicyViolationEvent, ShadowRoot, SubmitEvent, ToggleEvent, TouchEvent, TransitionEvent, UIEvent, WheelEvent}.
+import std.js.Dom.{AnimationEvent, ChildNode, ClipboardEvent, CompositionEvent, DOMTokenList, Document, DragEvent, Element, ErrorEvent, Event, EventListenerObject, EventTarget, FocusEvent, FormDataEvent, HTMLCollection, HTMLElement, HTMLSlotElement, InputEvent, KeyboardEvent, MouseEvent, NamedNodeMap, NodeListOf, ParentNode, PointerEvent, ProgressEvent, SecurityPolicyViolationEvent, ShadowRoot, SubmitEvent, ToggleEvent, TouchEvent, TransitionEvent, UIEvent, WheelEvent}.
 import std.js.Number.{JsNumber}.
 import std.js.String.{JsString}.
 import std.js.{BigInt, Null, ReadonlyArray, Undefined, Unknown}.
@@ -235,7 +235,7 @@ pub onpointerrawupdate_typechecks(receiver: ProgrammaticViewProperties): Option[
 pub onpointerup_typechecks(receiver: ProgrammaticViewProperties): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
     ProgrammaticViewProperties.onpointerup(receiver).
 
-pub onprogress_typechecks(receiver: ProgrammaticViewProperties): Option[((ProgressEvent) -> Unknown) | EventListenerObject] ->
+pub onprogress_typechecks(receiver: ProgrammaticViewProperties): Option[((ProgressEvent[EventTarget]) -> Unknown) | EventListenerObject] ->
     ProgrammaticViewProperties.onprogress(receiver).
 
 pub onratechange_typechecks(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject] ->
@@ -913,7 +913,7 @@ pub with_onpointerrawupdate_typechecks(value: ((Event) -> Unknown) | EventListen
 pub with_onpointerup_typechecks(value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties ->
     ProgrammaticViewProperties.with_onpointerup(value).
 
-pub with_onprogress_typechecks(value: ((ProgressEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties ->
+pub with_onprogress_typechecks(value: ((ProgressEvent[EventTarget]) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties ->
     ProgrammaticViewProperties.with_onprogress(value).
 
 pub with_onratechange_typechecks(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties ->

@@ -24,5 +24,5 @@ pub data_typechecks[T](receiver: ConnectionEvent[T]): T ->
 pub raw_data_typechecks[T](receiver: ConnectionEvent[T]): Unknown ->
     receiver.raw_data().
 
-pub event_typechecks[T](receiver: ConnectionEvent[T]): Event | MessageEvent ->
+pub event_typechecks[T](receiver: ConnectionEvent[T]): Event | MessageEvent[Unknown] ->
     receiver.event().

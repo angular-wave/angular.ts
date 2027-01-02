@@ -22,25 +22,25 @@ const BindingKey_state = "state".
 const BindingKey_input = "input".
 const BindingKey_output = "output".
 
-pub from__typechecks[TContract, TCommand, TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_state, TFieldValue], TCommand => {input: Unknown, output: Unknown}](receiver: WorkflowCommandDefinition[TContract, TCommand]): TFieldValue | ReadonlyArray[TFieldValue] ->
+pub from__typechecks[TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_state, TFieldValue], TCommand => {input: Unknown, output: Unknown}](receiver: WorkflowCommandDefinition[TContract, TCommand]): TFieldValue | ReadonlyArray[TFieldValue] ->
     receiver.from_().
 
-pub pending_typechecks[TContract, TCommand, TFieldValue, TFieldValue_, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_state, TFieldValue], TCommand => {input: Unknown, output: Unknown}: FieldType[TCommand, BindingKey_input, TFieldValue_]](receiver: WorkflowCommandDefinition[TContract, TCommand]): WorkflowLifecycleTarget[TFieldValue, WorkflowLifecycleContext[TContract, TFieldValue_]] ->
+pub pending_typechecks[TFieldValue, TFieldValue_, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_state, TFieldValue], TCommand => {input: Unknown, output: Unknown}: FieldType[TCommand, BindingKey_input, TFieldValue_]](receiver: WorkflowCommandDefinition[TContract, TCommand]): WorkflowLifecycleTarget[TFieldValue, WorkflowLifecycleContext[TContract, TFieldValue_]] ->
     receiver.pending().
 
 pub execute_typechecks[TContract, TCommand](receiver: WorkflowCommandDefinition[TContract, TCommand]): Option[WorkflowCommand[TContract, TCommand]] ->
     receiver.execute().
 
-pub success_typechecks[TContract, TCommand, TFieldValue, TFieldValue_, TFieldValue__, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_state, TFieldValue], TCommand => {input: Unknown, output: Unknown}: FieldType[TCommand, BindingKey_input, TFieldValue_] + FieldType[TCommand, BindingKey_output, TFieldValue__]](receiver: WorkflowCommandDefinition[TContract, TCommand]): WorkflowLifecycleTarget[TFieldValue, WorkflowSuccessContext[TContract, TFieldValue_, TFieldValue__]] ->
+pub success_typechecks[TFieldValue, TFieldValue_, TFieldValue__, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_state, TFieldValue], TCommand => {input: Unknown, output: Unknown}: FieldType[TCommand, BindingKey_input, TFieldValue_] + FieldType[TCommand, BindingKey_output, TFieldValue__]](receiver: WorkflowCommandDefinition[TContract, TCommand]): WorkflowLifecycleTarget[TFieldValue, WorkflowSuccessContext[TContract, TFieldValue_, TFieldValue__]] ->
     receiver.success().
 
-pub failure_typechecks[TContract, TCommand, TFieldValue, TFieldValue_, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_state, TFieldValue], TCommand => {input: Unknown, output: Unknown}: FieldType[TCommand, BindingKey_input, TFieldValue_]](receiver: WorkflowCommandDefinition[TContract, TCommand]): WorkflowLifecycleTarget[TFieldValue, WorkflowFailureContext[TContract, TFieldValue_]] ->
+pub failure_typechecks[TFieldValue, TFieldValue_, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_state, TFieldValue], TCommand => {input: Unknown, output: Unknown}: FieldType[TCommand, BindingKey_input, TFieldValue_]](receiver: WorkflowCommandDefinition[TContract, TCommand]): WorkflowLifecycleTarget[TFieldValue, WorkflowFailureContext[TContract, TFieldValue_]] ->
     receiver.failure().
 
-pub cancelled_typechecks[TContract, TCommand, TFieldValue, TFieldValue_, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_state, TFieldValue], TCommand => {input: Unknown, output: Unknown}: FieldType[TCommand, BindingKey_input, TFieldValue_]](receiver: WorkflowCommandDefinition[TContract, TCommand]): Option[WorkflowLifecycleTarget[TFieldValue, WorkflowFailureContext[TContract, TFieldValue_]]] ->
+pub cancelled_typechecks[TFieldValue, TFieldValue_, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_state, TFieldValue], TCommand => {input: Unknown, output: Unknown}: FieldType[TCommand, BindingKey_input, TFieldValue_]](receiver: WorkflowCommandDefinition[TContract, TCommand]): Option[WorkflowLifecycleTarget[TFieldValue, WorkflowFailureContext[TContract, TFieldValue_]]] ->
     receiver.cancelled().
 
-pub timeout_typechecks[TContract, TCommand, TFieldValue, TFieldValue_, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_state, TFieldValue], TCommand => {input: Unknown, output: Unknown}: FieldType[TCommand, BindingKey_input, TFieldValue_]](receiver: WorkflowCommandDefinition[TContract, TCommand]): Option[WorkflowLifecycleTarget[TFieldValue, WorkflowFailureContext[TContract, TFieldValue_]]] ->
+pub timeout_typechecks[TFieldValue, TFieldValue_, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_state, TFieldValue], TCommand => {input: Unknown, output: Unknown}: FieldType[TCommand, BindingKey_input, TFieldValue_]](receiver: WorkflowCommandDefinition[TContract, TCommand]): Option[WorkflowLifecycleTarget[TFieldValue, WorkflowFailureContext[TContract, TFieldValue_]]] ->
     receiver.timeout().
 
 pub concurrency_typechecks[TContract, TCommand](receiver: WorkflowCommandDefinition[TContract, TCommand]): Option[WorkflowConcurrencyMode] ->

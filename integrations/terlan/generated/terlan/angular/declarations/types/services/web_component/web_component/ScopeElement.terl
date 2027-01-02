@@ -70,7 +70,7 @@ pub opaque type ScopeElement[T] {
          * Dispatch a composed bubbling DOM event from this custom element.
          */
         @compiler.intrinsic
-        pub dispatch(type_: JsString, detail: Option[Unknown], init: Option[CustomEventInit]): Bool.
+        pub dispatch(type_: JsString, detail: Option[Unknown], init: Option[CustomEventInit[Unknown]]): Bool.
 
         /**
          * Dispatch a composed bubbling DOM event from this custom element.

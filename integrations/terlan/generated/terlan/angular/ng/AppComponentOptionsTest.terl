@@ -42,5 +42,5 @@ pub disconnected_typechecks[T](receiver: AppComponentOptions[T]): Option[(WebCom
 pub attribute_changed_typechecks[T](receiver: AppComponentOptions[T]): Option[(JsString, Null | JsString, Null | JsString, WebComponentContext[T]) -> Unit] ->
     AppComponentOptions.attribute_changed(receiver).
 
-pub construct_typechecks[T: ObjectLike[T]](template_: Option[JsString], shadow: Option[Bool | ShadowRootInit], scope: Option[(() -> T) | T], inputs: Option[WebComponentInputs], isolate: Option[Bool], connected: Option[(WebComponentContext[T]) -> ((() -> Unit) | Undefined)], disconnected: Option[(WebComponentContext[T]) -> Unit], attribute_changed: Option[(JsString, Null | JsString, Null | JsString, WebComponentContext[T]) -> Unit]): AppComponentOptions[T] ->
+pub construct_typechecks[T: ObjectLike](template_: Option[JsString], shadow: Option[Bool | ShadowRootInit], scope: Option[(() -> T) | T], inputs: Option[WebComponentInputs], isolate: Option[Bool], connected: Option[(WebComponentContext[T]) -> ((() -> Unit) | Undefined)], disconnected: Option[(WebComponentContext[T]) -> Unit], attribute_changed: Option[(JsString, Null | JsString, Null | JsString, WebComponentContext[T]) -> Unit]): AppComponentOptions[T] ->
     AppComponentOptions.construct(template_, shadow, scope, inputs, isolate, connected, disconnected, attribute_changed).

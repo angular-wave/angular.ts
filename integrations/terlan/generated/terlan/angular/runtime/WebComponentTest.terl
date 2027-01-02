@@ -16,10 +16,10 @@ import terlan.angular.runtime.WebComponent.
  */
 module terlan.angular.runtime.WebComponentTest.
 
-pub create_angular_element_typechecks[T: ObjectLike[T]](name: JsString, options: AngularElementOptions[T]): AngularElementDefinition ->
+pub create_angular_element_typechecks[T: ObjectLike](name: JsString, options: AngularElementOptions[T]): AngularElementDefinition ->
     WebComponent.create_angular_element(name, options).
 
-pub define_angular_element_typechecks[T: ObjectLike[T]](name: JsString, options: AngularElementOptions[T]): AngularElementDefinition ->
+pub define_angular_element_typechecks[T: ObjectLike](name: JsString, options: AngularElementOptions[T]): AngularElementDefinition ->
     WebComponent.define_angular_element(name, options).
 
 pub web_component_module_typechecks(): RuntimeModule ->

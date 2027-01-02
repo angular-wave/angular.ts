@@ -27,10 +27,10 @@ const BindingKey_input = "input".
 pub id_typechecks[TContract](receiver: Workflow[TContract]): JsString ->
     Workflow.id(receiver).
 
-pub state_typechecks[TContract, TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_state, TFieldValue]](receiver: Workflow[TContract]): TFieldValue ->
+pub state_typechecks[TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_state, TFieldValue]](receiver: Workflow[TContract]): TFieldValue ->
     Workflow.state(receiver).
 
-pub data_typechecks[TContract, TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: Workflow[TContract]): TFieldValue ->
+pub data_typechecks[TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: Workflow[TContract]): TFieldValue ->
     Workflow.data(receiver).
 
 pub diagnostics_typechecks[TContract](receiver: Workflow[TContract]): ReadonlyArray[WorkflowDiagnostic] ->
@@ -42,7 +42,7 @@ pub history_typechecks[TContract](receiver: Workflow[TContract]): ReadonlyArray[
 pub can_typechecks[TContract, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_commands, TFieldValue], TFieldValue: StringKey[TFieldValue, TRecordKey], TRecordKey](receiver: Workflow[TContract], command: TRecordKey): Bool ->
     Workflow.can(receiver, command).
 
-pub run_typechecks[TContract, TName, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_commands, TFieldValue], TFieldValue: FieldType[TFieldValue, TName, TEntry] + StringKey[TFieldValue, TName], TEntry: ConditionalFieldType[TEntry, {BindingKey_output, BindingKey_input}, TOutput] + ConditionalFieldType[TEntry, {BindingKey_input, BindingKey_output}, TPayload], TOutput: RawValue[TOutput], TPayload: RawValue[TPayload]](receiver: Workflow[TContract], command: TName, input: TPayload): Promise[WorkflowResult[TOutput]] ->
+pub run_typechecks[TContract, TName, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_commands, TFieldValue], TFieldValue: FieldType[TFieldValue, TName, TEntry] + StringKey[TFieldValue, TName], TEntry: ConditionalFieldType[TEntry, {BindingKey_output, BindingKey_input}, TOutput] + ConditionalFieldType[TEntry, {BindingKey_input, BindingKey_output}, TPayload], TOutput: RawValue, TPayload: RawValue](receiver: Workflow[TContract], command: TName, input: TPayload): Promise[WorkflowResult[TOutput]] ->
     Workflow.run(receiver, command, input).
 
 pub cancel_typechecks[TContract](receiver: Workflow[TContract]): JsNumber ->
@@ -57,5 +57,5 @@ pub snapshot_typechecks[TContract](receiver: Workflow[TContract]): WorkflowSnaps
 pub restore_typechecks[TContract](receiver: Workflow[TContract], snapshot: Unknown): Unit ->
     Workflow.restore(receiver, snapshot).
 
-pub run_without_input_typechecks[TContract, TName, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_commands, TFieldValue], TFieldValue: FieldType[TFieldValue, TName, TEntry] + StringKey[TFieldValue, TName], TEntry: ConditionalFieldType[TEntry, {BindingKey_output, BindingKey_input}, TOutput] + ConditionalFieldType[TEntry, {BindingKey_input, BindingKey_output}, TPayload], TOutput: RawValue[TOutput], TPayload: Omittable[TPayload]](receiver: Workflow[TContract], command: TName): Promise[WorkflowResult[TOutput]] ->
+pub run_without_input_typechecks[TContract, TName, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_commands, TFieldValue], TFieldValue: FieldType[TFieldValue, TName, TEntry] + StringKey[TFieldValue, TName], TEntry: ConditionalFieldType[TEntry, {BindingKey_output, BindingKey_input}, TOutput] + ConditionalFieldType[TEntry, {BindingKey_input, BindingKey_output}, TPayload], TOutput: RawValue, TPayload: Omittable](receiver: Workflow[TContract], command: TName): Promise[WorkflowResult[TOutput]] ->
     Workflow.run_without_input(receiver, command).

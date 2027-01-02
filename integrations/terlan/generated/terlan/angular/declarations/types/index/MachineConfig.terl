@@ -25,22 +25,22 @@ pub type MachineConfig[TContract] =
     terlan.angular.declarations.types.services.machine_.machine_.MachineConfig[TContract].
 
 @compiler.intrinsic
-pub data[TContract, TFieldValue, TContract => {data: Object, events: Object, state: MachineState}: KeyDependentFieldType[TContract, BindingKey_data, TFieldValue]](receiver: MachineConfig[TContract]): TFieldValue.
+pub data[TFieldValue, TContract => {data: Object, events: Object, state: MachineState}: KeyDependentFieldType[TContract, BindingKey_data, TFieldValue]](receiver: MachineConfig[TContract]): TFieldValue.
 
 @compiler.intrinsic
-pub hooks[TContract, TFieldValue, TFieldValue_, TFieldValue__, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_data, TFieldValue] + FieldType[TContract, BindingKey_events, TFieldValue_] + FieldType[TContract, BindingKey_state, TFieldValue__]](receiver: MachineConfig[TContract]): Option[MachineHooks[TFieldValue, TFieldValue_, TFieldValue__]].
+pub hooks[TFieldValue, TFieldValue_, TFieldValue__, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_data, TFieldValue] + FieldType[TContract, BindingKey_events, TFieldValue_] + FieldType[TContract, BindingKey_state, TFieldValue__]](receiver: MachineConfig[TContract]): Option[MachineHooks[TFieldValue, TFieldValue_, TFieldValue__]].
 
 @compiler.intrinsic
 pub id[TContract](receiver: MachineConfig[TContract]): Option[JsString].
 
 @compiler.intrinsic
-pub initial[TContract, TFieldValue, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_state, TFieldValue]](receiver: MachineConfig[TContract]): TFieldValue.
+pub initial[TFieldValue, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_state, TFieldValue]](receiver: MachineConfig[TContract]): TFieldValue.
 
 @compiler.intrinsic
 pub meta[TContract](receiver: MachineConfig[TContract]): Option[ReadonlyDictionary[Unknown]].
 
 @compiler.intrinsic
-pub policy[TContract, TFieldValue, TFieldValue_, TFieldValue__, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_data, TFieldValue] + FieldType[TContract, BindingKey_events, TFieldValue_] + FieldType[TContract, BindingKey_state, TFieldValue__]](receiver: MachineConfig[TContract]): Option[MachineTransitionPolicy[TFieldValue, TFieldValue_, TFieldValue__]].
+pub policy[TFieldValue, TFieldValue_, TFieldValue__, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_data, TFieldValue] + FieldType[TContract, BindingKey_events, TFieldValue_] + FieldType[TContract, BindingKey_state, TFieldValue__]](receiver: MachineConfig[TContract]): Option[MachineTransitionPolicy[TFieldValue, TFieldValue_, TFieldValue__]].
 
 @compiler.intrinsic
 pub states[TContract](receiver: MachineConfig[TContract]): MachineStateMap[TContract].

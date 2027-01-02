@@ -20,7 +20,7 @@ module terlan.angular.declarations.types.index.WorkflowCommandContextTest.
 
 const BindingKey_data = "data".
 
-pub data_typechecks[TContract, TInput, TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: WorkflowCommandContext[TContract, TInput]): ReadonlyRecord[TFieldValue] ->
+pub data_typechecks[TInput, TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: WorkflowCommandContext[TContract, TInput]): ReadonlyRecord[TFieldValue] ->
     WorkflowCommandContext.data(receiver).
 
 pub input_typechecks[TContract, TInput](receiver: WorkflowCommandContext[TContract, TInput]): TInput ->

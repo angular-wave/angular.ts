@@ -25,10 +25,10 @@ pub version_typechecks[TContract](receiver: WorkflowSnapshot[TContract]): Number
 pub id_typechecks[TContract](receiver: WorkflowSnapshot[TContract]): JsString ->
     receiver.id().
 
-pub state_typechecks[TContract, TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_state, TFieldValue]](receiver: WorkflowSnapshot[TContract]): TFieldValue ->
+pub state_typechecks[TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_state, TFieldValue]](receiver: WorkflowSnapshot[TContract]): TFieldValue ->
     receiver.state().
 
-pub data_typechecks[TContract, TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: WorkflowSnapshot[TContract]): TFieldValue ->
+pub data_typechecks[TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: WorkflowSnapshot[TContract]): TFieldValue ->
     receiver.data().
 
 pub diagnostics_typechecks[TContract](receiver: WorkflowSnapshot[TContract]): ReadonlyArray[WorkflowDiagnostic] ->

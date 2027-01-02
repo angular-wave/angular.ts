@@ -52,7 +52,7 @@ pub opaque type WebComponentContext[T] {
          * Dispatch a composed bubbling DOM event from the host.
          */
         @compiler.intrinsic
-        pub dispatch(type_: JsString, detail: Option[Unknown], init: Option[CustomEventInit]): Bool.
+        pub dispatch(type_: JsString, detail: Option[Unknown], init: Option[CustomEventInit[Unknown]]): Bool.
 
         /**
          * Dispatch a composed bubbling DOM event from the host.

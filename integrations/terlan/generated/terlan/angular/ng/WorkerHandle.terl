@@ -56,7 +56,7 @@ pub request[TSend, TReceive](receiver: WorkerHandle[TSend, TReceive], message: T
  * Adapt this handle to the standard model synchronization contract.
  */
 @compiler.intrinsic
-pub model[TSend, TReceive, T: StringKeyed[T]](receiver: WorkerHandle[TSend, TReceive], channel: Option[JsString]): ModelSyncTarget[T].
+pub model[TSend, TReceive, T: StringKeyed](receiver: WorkerHandle[TSend, TReceive], channel: Option[JsString]): ModelSyncTarget[T].
 
 /**
  * Subscribe to decoded worker messages.
@@ -98,4 +98,4 @@ pub request_without_options[TSend, TReceive](receiver: WorkerHandle[TSend, TRece
  * Adapt this handle to the standard model synchronization contract.
  */
 @compiler.intrinsic
-pub model_without_channel[TSend, TReceive, T: StringKeyed[T]](receiver: WorkerHandle[TSend, TReceive]): ModelSyncTarget[T].
+pub model_without_channel[TSend, TReceive, T: StringKeyed](receiver: WorkerHandle[TSend, TReceive]): ModelSyncTarget[T].

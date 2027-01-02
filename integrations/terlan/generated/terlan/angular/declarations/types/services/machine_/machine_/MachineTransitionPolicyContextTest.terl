@@ -32,7 +32,7 @@ pub to_typechecks[TData, TEvents, TPayload, TState](receiver: MachineTransitionP
 pub payload_typechecks[TData, TEvents, TPayload, TState](receiver: MachineTransitionPolicyContext[TData, TEvents, TPayload, TState]): TPayload ->
     receiver.payload().
 
-pub data_typechecks[TData, TEvents, TPayload, TState, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: MachineTransitionPolicyContext[TData, TEvents, TPayload, TState]): ReadonlyRecord[TData] ->
+pub data_typechecks[TPayload, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: MachineTransitionPolicyContext[TData, TEvents, TPayload, TState]): ReadonlyRecord[TData] ->
     receiver.data().
 
 pub machine__typechecks[TData, TEvents, TPayload, TState](receiver: MachineTransitionPolicyContext[TData, TEvents, TPayload, TState]): MachineReadonlyMachine[TData, TEvents, TState] ->

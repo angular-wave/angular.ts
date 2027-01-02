@@ -44,7 +44,7 @@ pub disconnected_typechecks[T](receiver: ScopeElement[T]): Unit ->
 pub attribute_changed_typechecks[T](receiver: ScopeElement[T], name: JsString, old_value: Option[JsString], new_value: Option[JsString]): Unit ->
     receiver.attribute_changed(name, old_value, new_value).
 
-pub dispatch_typechecks[T](receiver: ScopeElement[T], type_: JsString, detail: Option[Unknown], init: Option[CustomEventInit]): Bool ->
+pub dispatch_typechecks[T](receiver: ScopeElement[T], type_: JsString, detail: Option[Unknown], init: Option[CustomEventInit[Unknown]]): Bool ->
     receiver.dispatch(type_, detail, init).
 
 pub dispatch_without_init_typechecks[T](receiver: ScopeElement[T], type_: JsString, detail: Option[Unknown]): Bool ->

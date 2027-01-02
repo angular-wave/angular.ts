@@ -23,16 +23,16 @@ pub type Machine[TContract] =
     terlan.angular.declarations.types.services.machine_.machine_.Machine[TContract].
 
 @compiler.intrinsic
-pub state[TContract, TFieldValue, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_state, TFieldValue]](receiver: Machine[TContract]): TFieldValue.
+pub state[TFieldValue, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_state, TFieldValue]](receiver: Machine[TContract]): TFieldValue.
 
 @compiler.intrinsic
-pub data[TContract, TFieldValue, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: Machine[TContract]): TFieldValue.
+pub data[TFieldValue, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: Machine[TContract]): TFieldValue.
 
 @compiler.intrinsic
-pub send[TContract, TType, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_events, TFieldValue] + FieldType[TContract, BindingKey_state, TFieldValue_], TFieldValue: FieldType[TFieldValue, TType, TPayload] + StringKey[TFieldValue, TType], TFieldValue_, TPayload: RawValue[TPayload]](receiver: Machine[TContract], type_: TType, payload: TPayload): MachineSendResult[TFieldValue_].
+pub send[TContract, TType, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_events, TFieldValue] + FieldType[TContract, BindingKey_state, TFieldValue_], TFieldValue: FieldType[TFieldValue, TType, TPayload] + StringKey[TFieldValue, TType], TFieldValue_, TPayload: RawValue](receiver: Machine[TContract], type_: TType, payload: TPayload): MachineSendResult[TFieldValue_].
 
 @compiler.intrinsic
-pub can[TContract, TType, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_events, TFieldValue], TFieldValue: FieldType[TFieldValue, TType, TPayload] + StringKey[TFieldValue, TType], TPayload: RawValue[TPayload]](receiver: Machine[TContract], type_: TType, payload: TPayload): Bool.
+pub can[TContract, TType, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_events, TFieldValue], TFieldValue: FieldType[TFieldValue, TType, TPayload] + StringKey[TFieldValue, TType], TPayload: RawValue](receiver: Machine[TContract], type_: TType, payload: TPayload): Bool.
 
 @compiler.intrinsic
 pub matches[TContract, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_state, TFieldValue], TFieldValue](receiver: Machine[TContract], state: TFieldValue): Bool.
@@ -44,7 +44,7 @@ pub snapshot[TContract](receiver: Machine[TContract]): MachineSnapshot[TContract
 pub restore[TContract](receiver: Machine[TContract], snapshot: Unknown): Unit.
 
 @compiler.intrinsic
-pub send_without_payload[TContract, TType, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_events, TFieldValue] + FieldType[TContract, BindingKey_state, TFieldValue_], TFieldValue: FieldType[TFieldValue, TType, TPayload] + StringKey[TFieldValue, TType], TFieldValue_, TPayload: Omittable[TPayload]](receiver: Machine[TContract], type_: TType): MachineSendResult[TFieldValue_].
+pub send_without_payload[TContract, TType, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_events, TFieldValue] + FieldType[TContract, BindingKey_state, TFieldValue_], TFieldValue: FieldType[TFieldValue, TType, TPayload] + StringKey[TFieldValue, TType], TFieldValue_, TPayload: Omittable](receiver: Machine[TContract], type_: TType): MachineSendResult[TFieldValue_].
 
 @compiler.intrinsic
-pub can_without_payload[TContract, TType, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_events, TFieldValue], TFieldValue: FieldType[TFieldValue, TType, TPayload] + StringKey[TFieldValue, TType], TPayload: Omittable[TPayload]](receiver: Machine[TContract], type_: TType): Bool.
+pub can_without_payload[TContract, TType, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_events, TFieldValue], TFieldValue: FieldType[TFieldValue, TType, TPayload] + StringKey[TFieldValue, TType], TPayload: Omittable](receiver: Machine[TContract], type_: TType): Bool.

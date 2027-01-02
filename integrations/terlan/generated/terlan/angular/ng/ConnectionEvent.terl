@@ -27,4 +27,4 @@ pub data(receiver: ConnectionEvent): Unknown.
 pub raw_data(receiver: ConnectionEvent): Unknown.
 
 @compiler.intrinsic
-pub event(receiver: ConnectionEvent): Event | MessageEvent.
+pub event(receiver: ConnectionEvent): Event | MessageEvent[Unknown].

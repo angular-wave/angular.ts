@@ -32,4 +32,4 @@ pub command[TContract, TInput, TOutput](receiver: WorkflowSuccessContext[TContra
 pub input[TContract, TInput, TOutput](receiver: WorkflowSuccessContext[TContract, TInput, TOutput]): TInput.
 
 @compiler.intrinsic
-pub data[TContract, TInput, TOutput, TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: WorkflowSuccessContext[TContract, TInput, TOutput]): TFieldValue.
+pub data[TInput, TOutput, TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: WorkflowSuccessContext[TContract, TInput, TOutput]): TFieldValue.

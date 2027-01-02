@@ -26,7 +26,7 @@ module terlan.angular.runtime.WebComponent.
  * framework without calling `angular.bootstrap`.
  */
 @compiler.intrinsic
-pub create_angular_element[T: ObjectLike[T]](name: JsString, options: AngularElementOptions[T]): AngularElementDefinition.
+pub create_angular_element[T: ObjectLike](name: JsString, options: AngularElementOptions[T]): AngularElementDefinition.
 
 /**
  * Defines a standalone AngularTS-backed custom element.
@@ -37,7 +37,7 @@ pub create_angular_element[T: ObjectLike[T]](name: JsString, options: AngularEle
  * framework without calling `angular.bootstrap`.
  */
 @compiler.intrinsic
-pub define_angular_element[T: ObjectLike[T]](name: JsString, options: AngularElementOptions[T]): AngularElementDefinition.
+pub define_angular_element[T: ObjectLike](name: JsString, options: AngularElementOptions[T]): AngularElementDefinition.
 
 /**
  * Register scoped custom-element support in a custom AngularTS runtime.

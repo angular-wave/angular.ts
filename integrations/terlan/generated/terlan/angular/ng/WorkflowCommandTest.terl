@@ -19,5 +19,5 @@ module terlan.angular.ng.WorkflowCommandTest.
 const BindingKey_input = "input".
 const BindingKey_output = "output".
 
-pub call_typechecks[TContract, TCommand, TFieldValue: RawValue[TFieldValue], TFieldValue_: RawValue[TFieldValue_], TContract => {data: Object, commands: Object, state: JsString}, TCommand => {input: Unknown, output: Unknown}: FieldType[TCommand, BindingKey_input, TFieldValue] + FieldType[TCommand, BindingKey_output, TFieldValue_]](receiver: WorkflowCommand[TContract, TCommand], argument_1: WorkflowCommandContext[TContract, TFieldValue]): WorkflowCommandHandlerResult[TFieldValue_] ->
+pub call_typechecks[TContract, TCommand, TFieldValue: RawValue, TFieldValue_: RawValue, TContract => {data: Object, commands: Object, state: JsString}, TCommand => {input: Unknown, output: Unknown}: FieldType[TCommand, BindingKey_input, TFieldValue] + FieldType[TCommand, BindingKey_output, TFieldValue_]](receiver: WorkflowCommand[TContract, TCommand], argument_1: WorkflowCommandContext[TContract, TFieldValue]): WorkflowCommandHandlerResult[TFieldValue_] ->
     WorkflowCommand.call(receiver, argument_1).

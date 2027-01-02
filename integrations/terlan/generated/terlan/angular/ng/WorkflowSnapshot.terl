@@ -29,10 +29,10 @@ pub version[TContract](receiver: WorkflowSnapshot[TContract]): Number1.
 pub id[TContract](receiver: WorkflowSnapshot[TContract]): JsString.
 
 @compiler.intrinsic
-pub state[TContract, TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_state, TFieldValue]](receiver: WorkflowSnapshot[TContract]): TFieldValue.
+pub state[TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_state, TFieldValue]](receiver: WorkflowSnapshot[TContract]): TFieldValue.
 
 @compiler.intrinsic
-pub data[TContract, TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: WorkflowSnapshot[TContract]): TFieldValue.
+pub data[TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: WorkflowSnapshot[TContract]): TFieldValue.
 
 @compiler.intrinsic
 pub diagnostics[TContract](receiver: WorkflowSnapshot[TContract]): ReadonlyArray[WorkflowDiagnostic].

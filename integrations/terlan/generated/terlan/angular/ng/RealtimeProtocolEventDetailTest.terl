@@ -19,7 +19,7 @@ module terlan.angular.ng.RealtimeProtocolEventDetailTest.
 pub data_typechecks[T, TSource](receiver: RealtimeProtocolEventDetail[T, TSource]): Option[T] ->
     RealtimeProtocolEventDetail.data(receiver).
 
-pub event_typechecks[T, TSource](receiver: RealtimeProtocolEventDetail[T, TSource]): Option[Event | MessageEvent] ->
+pub event_typechecks[T, TSource](receiver: RealtimeProtocolEventDetail[T, TSource]): Option[Event | MessageEvent[Unknown]] ->
     RealtimeProtocolEventDetail.event(receiver).
 
 pub source_typechecks[T, TSource](receiver: RealtimeProtocolEventDetail[T, TSource]): Option[TSource] ->

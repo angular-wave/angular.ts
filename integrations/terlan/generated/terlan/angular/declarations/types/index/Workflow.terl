@@ -30,10 +30,10 @@ pub type Workflow[TContract] =
 pub id[TContract](receiver: Workflow[TContract]): JsString.
 
 @compiler.intrinsic
-pub state[TContract, TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_state, TFieldValue]](receiver: Workflow[TContract]): TFieldValue.
+pub state[TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_state, TFieldValue]](receiver: Workflow[TContract]): TFieldValue.
 
 @compiler.intrinsic
-pub data[TContract, TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: Workflow[TContract]): TFieldValue.
+pub data[TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: Workflow[TContract]): TFieldValue.
 
 @compiler.intrinsic
 pub diagnostics[TContract](receiver: Workflow[TContract]): ReadonlyArray[WorkflowDiagnostic].
@@ -45,7 +45,7 @@ pub history[TContract](receiver: Workflow[TContract]): ReadonlyArray[WorkflowHis
 pub can[TContract, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_commands, TFieldValue], TFieldValue: StringKey[TFieldValue, TRecordKey], TRecordKey](receiver: Workflow[TContract], command: TRecordKey): Bool.
 
 @compiler.intrinsic
-pub run[TContract, TName, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_commands, TFieldValue], TFieldValue: FieldType[TFieldValue, TName, TEntry] + StringKey[TFieldValue, TName], TEntry: ConditionalFieldType[TEntry, {BindingKey_output, BindingKey_input}, TOutput] + ConditionalFieldType[TEntry, {BindingKey_input, BindingKey_output}, TPayload], TOutput: RawValue[TOutput], TPayload: RawValue[TPayload]](receiver: Workflow[TContract], command: TName, input: TPayload): Promise[WorkflowResult[TOutput]].
+pub run[TContract, TName, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_commands, TFieldValue], TFieldValue: FieldType[TFieldValue, TName, TEntry] + StringKey[TFieldValue, TName], TEntry: ConditionalFieldType[TEntry, {BindingKey_output, BindingKey_input}, TOutput] + ConditionalFieldType[TEntry, {BindingKey_input, BindingKey_output}, TPayload], TOutput: RawValue, TPayload: RawValue](receiver: Workflow[TContract], command: TName, input: TPayload): Promise[WorkflowResult[TOutput]].
 
 @compiler.intrinsic
 pub cancel[TContract](receiver: Workflow[TContract]): JsNumber.
@@ -60,4 +60,4 @@ pub snapshot[TContract](receiver: Workflow[TContract]): WorkflowSnapshot[TContra
 pub restore[TContract](receiver: Workflow[TContract], snapshot: Unknown): Unit.
 
 @compiler.intrinsic
-pub run_without_input[TContract, TName, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_commands, TFieldValue], TFieldValue: FieldType[TFieldValue, TName, TEntry] + StringKey[TFieldValue, TName], TEntry: ConditionalFieldType[TEntry, {BindingKey_output, BindingKey_input}, TOutput] + ConditionalFieldType[TEntry, {BindingKey_input, BindingKey_output}, TPayload], TOutput: RawValue[TOutput], TPayload: Omittable[TPayload]](receiver: Workflow[TContract], command: TName): Promise[WorkflowResult[TOutput]].
+pub run_without_input[TContract, TName, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_commands, TFieldValue], TFieldValue: FieldType[TFieldValue, TName, TEntry] + StringKey[TFieldValue, TName], TEntry: ConditionalFieldType[TEntry, {BindingKey_output, BindingKey_input}, TOutput] + ConditionalFieldType[TEntry, {BindingKey_input, BindingKey_output}, TPayload], TOutput: RawValue, TPayload: Omittable](receiver: Workflow[TContract], command: TName): Promise[WorkflowResult[TOutput]].

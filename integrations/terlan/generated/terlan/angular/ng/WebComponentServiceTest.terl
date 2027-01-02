@@ -18,17 +18,17 @@ import terlan.angular.ng.{Scope, WebComponentService}.
  */
 module terlan.angular.ng.WebComponentServiceTest.
 
-pub define_app_component_typechecks[T: ObjectLike[T]](receiver: WebComponentService, name: JsString, options: AppComponentOptions[T]): CustomElementConstructor ->
+pub define_app_component_typechecks[T: ObjectLike](receiver: WebComponentService, name: JsString, options: AppComponentOptions[T]): CustomElementConstructor ->
     WebComponentService.define_app_component(receiver, name, options).
 
-pub define_element_typechecks[T: ObjectLike[T]](receiver: WebComponentService, name: JsString, element_class: ScopeElementConstructor[T]): CustomElementConstructor ->
+pub define_element_typechecks[T: ObjectLike](receiver: WebComponentService, name: JsString, element_class: ScopeElementConstructor[T]): CustomElementConstructor ->
     WebComponentService.define_element(receiver, name, element_class).
 
-pub create_element_scope_typechecks[T: ObjectLike[T]](receiver: WebComponentService, host: HTMLElement, initial_state: Option[T], options: Option[ElementScopeOptions]): Intersection[Scope, T] ->
+pub create_element_scope_typechecks[T: ObjectLike](receiver: WebComponentService, host: HTMLElement, initial_state: Option[T], options: Option[ElementScopeOptions]): Intersection[Scope, T] ->
     WebComponentService.create_element_scope(receiver, host, initial_state, options).
 
-pub create_element_scope_without_options_typechecks[T: ObjectLike[T]](receiver: WebComponentService, host: HTMLElement, initial_state: Option[T]): Intersection[Scope, T] ->
+pub create_element_scope_without_options_typechecks[T: ObjectLike](receiver: WebComponentService, host: HTMLElement, initial_state: Option[T]): Intersection[Scope, T] ->
     WebComponentService.create_element_scope_without_options(receiver, host, initial_state).
 
-pub create_element_scope_without_initial_state_and_options_typechecks[T: ObjectLike[T]](receiver: WebComponentService, host: HTMLElement): Intersection[Scope, T] ->
+pub create_element_scope_without_initial_state_and_options_typechecks[T: ObjectLike](receiver: WebComponentService, host: HTMLElement): Intersection[Scope, T] ->
     WebComponentService.create_element_scope_without_initial_state_and_options(receiver, host).

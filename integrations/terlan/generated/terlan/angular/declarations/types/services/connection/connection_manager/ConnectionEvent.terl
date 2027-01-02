@@ -26,6 +26,6 @@ pub opaque type ConnectionEvent[T] {
         pub raw_data(): Unknown.
 
         @compiler.intrinsic
-        pub event(): Event | MessageEvent.
+        pub event(): Event | MessageEvent[Unknown].
     }
 }.

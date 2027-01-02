@@ -31,7 +31,7 @@ pub protocols(receiver: WebSocketConfig): Option[Array[JsString]].
  * Called when a decoded message uses the realtime protocol shape.
  */
 @compiler.intrinsic
-pub on_protocol_message(receiver: WebSocketConfig): Option[(RealtimeProtocolMessage, Event | MessageEvent) -> Unit].
+pub on_protocol_message(receiver: WebSocketConfig): Option[(RealtimeProtocolMessage, Event | MessageEvent[Unknown]) -> Unit].
 
 /**
  * Called when the connection opens
@@ -43,7 +43,7 @@ pub on_open(receiver: WebSocketConfig): Option[(Event) -> Unit].
  * Called when a message is received
  */
 @compiler.intrinsic
-pub on_message(receiver: WebSocketConfig): Option[(Unknown, Event | MessageEvent) -> Unit].
+pub on_message(receiver: WebSocketConfig): Option[(Unknown, Event | MessageEvent[Unknown]) -> Unit].
 
 /**
  * Called with every registered connection message, including custom SSE event types
@@ -103,4 +103,4 @@ pub event_types(receiver: WebSocketConfig): Option[Array[JsString]].
 pub construct(on_reconnect: Option[(JsNumber) -> Unit], retry_delay: Option[JsNumber], max_retries: Option[JsNumber], heartbeat_timeout: Option[JsNumber]): WebSocketConfig.
 
 @compiler.intrinsic
-pub construct_2(protocols: Option[Array[JsString]], on_protocol_message: Option[(RealtimeProtocolMessage, Event | MessageEvent) -> Unit], on_open: Option[(Event) -> Unit], on_message: Option[(Unknown, Event | MessageEvent) -> Unit], on_event: Option[(ConnectionEvent[Unknown]) -> Unit], on_error: Option[(Event) -> Unit], on_close: Option[(CloseEvent) -> Unit], on_reconnect: Option[(JsNumber) -> Unit], retry_delay: Option[JsNumber], max_retries: Option[JsNumber], heartbeat_timeout: Option[JsNumber], transform_message: Option[(JsString) -> Unknown], event_types: Option[Array[JsString]]): WebSocketConfig.
+pub construct_2(protocols: Option[Array[JsString]], on_protocol_message: Option[(RealtimeProtocolMessage, Event | MessageEvent[Unknown]) -> Unit], on_open: Option[(Event) -> Unit], on_message: Option[(Unknown, Event | MessageEvent[Unknown]) -> Unit], on_event: Option[(ConnectionEvent[Unknown]) -> Unit], on_error: Option[(Event) -> Unit], on_close: Option[(CloseEvent) -> Unit], on_reconnect: Option[(JsNumber) -> Unit], retry_delay: Option[JsNumber], max_retries: Option[JsNumber], heartbeat_timeout: Option[JsNumber], transform_message: Option[(JsString) -> Unknown], event_types: Option[Array[JsString]]): WebSocketConfig.

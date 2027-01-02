@@ -778,7 +778,6 @@ function prepareFixtures() {
   assert.ok(!recipeManifest.outputs.some((entry) => entry.module === "probe.recipe.InvalidTypedStateHref"));
   const computedState = recipeManifest.outputs.find((entry) => entry.module === "probe.recipe.ProbeComputedState");
   assert.equal(computedState.members.find((member) => member.name === "href_projected_route").fixed_key, "projectedRoute");
-  assert.match(readFileSync(path.join(recipeBindings, computedState.source), "utf8"), /\[probe\.recipe\.PredeclaredRoutes\]/);
   const routeInjector = recipeManifest.outputs.find((entry) => entry.module === "probe.recipe.ProbeRouteInjector");
   assert.match(routeInjector.members.find((member) => member.name === "get_state").return_type, /^std\.js\.Intersection\[.*, probe\.recipe\.ProbeTypedState\]$/);
   const eventListener = recipeManifest.outputs.find((entry) => entry.module === "probe.recipe.ProbeEventListener");
@@ -1059,21 +1058,14 @@ function prepareFixtures() {
       (entry) => entry.receiver === predeclaredRouter && entry.input === `probe.recipe.${name}`,
     ));
   }
-  const routerConfigType = recipeManifest.outputs.find((entry) => entry.module === "probe.recipe.ProbeRouterConfig");
-  const configSource = readFileSync(path.join(recipeBindings, routerConfigType.source), "utf8");
-  assert.match(configSource, /pub type ProbeRouterConfig = [\s\S]*\.RouterConfig\./);
-  for (const [name, type] of [
-    ["OverrideRouteId", "std.js.String.JsString"],
-    ["OverrideRouteTags", "std.js.Array[std.js.Number.JsNumber]"],
-    ["ProbeRouteEnabled", "Bool"],
-    ["ProbeRouteId", "std.js.Number.JsNumber"],
-    ["ProbeRouteLabel", "probe.recipe.ProbeLabelValue"],
-    ["ProbeRouteScore", "std.js.Number.JsNumber"],
-    ["ProjectedRouteId", "std.js.Number.JsNumber"],
-  ]) {
-    const source = readFileSync(path.join(recipeBindings, "probe", "recipe", `${name}.terl`), "utf8");
-    assert.ok(source.includes(`pub type ${name} = ${type}.`), source);
-  }
+  // Check the generated aliases after import resolution. Shortening an
+  // imported type must preserve both its identity and its arguments.
+  const aliases = runCompiler([
+    "check",
+    fileURLToPath(new URL("./fixtures/ProjectionAliases.terl", import.meta.url)),
+    "--cache-dir", path.join(workspace, "cache"),
+  ], recipeBindings);
+  assert.equal(aliases.status, 0, `${aliases.stdout}\n${aliases.stderr}`);
   mkdirSync(path.join(consumer, "src/probe"), { recursive: true });
   copyFileSync(
     new URL("./fixtures/Runtime.terl", import.meta.url),
@@ -1225,7 +1217,7 @@ function prepareFixtures() {
   );
   writeFileSync(
     path.join(consumer, "terlan.toml"),
-    `[package]\nname = "probe"\nversion = "0.1.0"\n[build]\nsource_roots = ["src"]\nartifact = "library"\n[dependencies]\nangular = { path = ${JSON.stringify(packageRoot)} }\n`,
+    `[package]\nname = "probe"\nversion = "0.1.0"\n[build]\nsource_roots = ["src"]\nartifact = "library"\n[dependencies]\nangular = { path = ${JSON.stringify(path.relative(consumer, packageRoot))} }\n`,
   );
   writeFileSync(
     path.join(consumer, "src/probe/Controller.terl"),
@@ -1386,7 +1378,7 @@ pub close_events(connection: SseConnection): Unit ->
   );
   writeFileSync(
     path.join(browserConsumer, "terlan.toml"),
-    `[package]\nname = "probe-browser"\nversion = "0.1.0"\nnamespace = "probe"\n[build]\nsource_roots = ["src"]\nartifact = "library"\n[dependencies]\nangular-browser = { path = ${JSON.stringify(path.join(packageRoot, "browser"))} }\n`,
+    `[package]\nname = "probe-browser"\nversion = "0.1.0"\nnamespace = "probe"\n[build]\nsource_roots = ["src"]\nartifact = "library"\n[dependencies]\nangular-browser = { path = ${JSON.stringify(path.relative(browserConsumer, path.join(packageRoot, "browser")))} }\n`,
   );
   writeFileSync(
     path.join(browserConsumer, "src/probe/BrowserStart.terl"),

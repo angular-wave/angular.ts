@@ -38,10 +38,10 @@ pub as_type_angular_ts_worker_model_update[T](receiver: WorkerModelMessage[T]): 
 pub as_type_angular_ts_worker_model_snapshot[T](receiver: WorkerModelMessage[T]): Option[terlan.angular.ng.WorkerModelMessage.TypeAngularTsWorkerModelSnapshot[T]].
 
 @compiler.intrinsic
-pub from_type_angular_ts_worker_model_subscribe[T: StringKeyed[T] + RawValue[T]](channel: JsString): WorkerModelMessage[T].
+pub from_type_angular_ts_worker_model_subscribe[T: StringKeyed + RawValue](channel: JsString): WorkerModelMessage[T].
 
 @compiler.intrinsic
-pub from_type_angular_ts_worker_model_update[T: StringKeyed[T] + RawValue[T]](channel: JsString, snapshot: T, change: ModelChange): WorkerModelMessage[T].
+pub from_type_angular_ts_worker_model_update[T: StringKeyed + RawValue](channel: JsString, snapshot: T, change: ModelChange): WorkerModelMessage[T].
 
 @compiler.intrinsic
-pub from_type_angular_ts_worker_model_snapshot[T: StringKeyed[T] + RawValue[T]](channel: JsString, snapshot: T, options: Option[ModelRestoreOptions]): WorkerModelMessage[T].
+pub from_type_angular_ts_worker_model_snapshot[T: StringKeyed + RawValue](channel: JsString, snapshot: T, options: Option[ModelRestoreOptions]): WorkerModelMessage[T].

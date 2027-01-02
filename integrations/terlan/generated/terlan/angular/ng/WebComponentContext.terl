@@ -53,7 +53,7 @@ pub shadow_root[T](receiver: WebComponentContext[T]): Option[ShadowRoot].
  * Dispatch a composed bubbling DOM event from the host.
  */
 @compiler.intrinsic
-pub dispatch[T](receiver: WebComponentContext[T], type_: JsString, detail: Option[Unknown], init: Option[CustomEventInit]): Bool.
+pub dispatch[T](receiver: WebComponentContext[T], type_: JsString, detail: Option[Unknown], init: Option[CustomEventInit[Unknown]]): Bool.
 
 /**
  * Dispatch a composed bubbling DOM event from the host.

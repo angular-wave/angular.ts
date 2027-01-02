@@ -23,7 +23,7 @@ pub type WorkflowCommandContext[TContract, TInput] =
     terlan.angular.declarations.types.services.workflow.workflow.WorkflowCommandContext[TContract, TInput].
 
 @compiler.intrinsic
-pub data[TContract, TInput, TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: WorkflowCommandContext[TContract, TInput]): ReadonlyRecord[TFieldValue].
+pub data[TInput, TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: WorkflowCommandContext[TContract, TInput]): ReadonlyRecord[TFieldValue].
 
 @compiler.intrinsic
 pub input[TContract, TInput](receiver: WorkflowCommandContext[TContract, TInput]): TInput.

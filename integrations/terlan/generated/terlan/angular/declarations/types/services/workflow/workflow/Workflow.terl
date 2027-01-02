@@ -44,7 +44,7 @@ pub opaque type Workflow[TContract] {
         pub can[TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_commands, TFieldValue], TFieldValue: StringKey[TFieldValue, TRecordKey], TRecordKey](command: TRecordKey): Bool.
 
         @compiler.intrinsic
-        pub run[TName, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_commands, TFieldValue], TFieldValue: FieldType[TFieldValue, TName, TEntry] + StringKey[TFieldValue, TName], TEntry: ConditionalFieldType[TEntry, {BindingKey_output, BindingKey_input}, TOutput] + ConditionalFieldType[TEntry, {BindingKey_input, BindingKey_output}, TPayload], TOutput: RawValue[TOutput], TPayload: RawValue[TPayload]](command: TName, input: TPayload): Promise[WorkflowResult[TOutput]].
+        pub run[TName, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_commands, TFieldValue], TFieldValue: FieldType[TFieldValue, TName, TEntry] + StringKey[TFieldValue, TName], TEntry: ConditionalFieldType[TEntry, {BindingKey_output, BindingKey_input}, TOutput] + ConditionalFieldType[TEntry, {BindingKey_input, BindingKey_output}, TPayload], TOutput: RawValue, TPayload: RawValue](command: TName, input: TPayload): Promise[WorkflowResult[TOutput]].
 
         @compiler.intrinsic
         pub cancel(): JsNumber.
@@ -59,6 +59,6 @@ pub opaque type Workflow[TContract] {
         pub restore(snapshot: Unknown): Unit.
 
         @compiler.intrinsic
-        pub run_without_input[TName, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_commands, TFieldValue], TFieldValue: FieldType[TFieldValue, TName, TEntry] + StringKey[TFieldValue, TName], TEntry: ConditionalFieldType[TEntry, {BindingKey_output, BindingKey_input}, TOutput] + ConditionalFieldType[TEntry, {BindingKey_input, BindingKey_output}, TPayload], TOutput: RawValue[TOutput], TPayload: Omittable[TPayload]](command: TName): Promise[WorkflowResult[TOutput]].
+        pub run_without_input[TName, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_commands, TFieldValue], TFieldValue: FieldType[TFieldValue, TName, TEntry] + StringKey[TFieldValue, TName], TEntry: ConditionalFieldType[TEntry, {BindingKey_output, BindingKey_input}, TOutput] + ConditionalFieldType[TEntry, {BindingKey_input, BindingKey_output}, TPayload], TOutput: RawValue, TPayload: Omittable](command: TName): Promise[WorkflowResult[TOutput]].
     }
 }.

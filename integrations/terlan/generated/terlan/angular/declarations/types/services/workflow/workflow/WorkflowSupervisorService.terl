@@ -16,6 +16,6 @@ module terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupe
 pub opaque type WorkflowSupervisorService {
     impl {
         @compiler.intrinsic
-        pub call[TWorkflows: StringKeyed[TWorkflows]](config: WorkflowSupervisorConfig[TWorkflows]): WorkflowSupervisor[TWorkflows].
+        pub call[TWorkflows: StringKeyed](config: WorkflowSupervisorConfig[TWorkflows]): WorkflowSupervisor[TWorkflows].
     }
 }.

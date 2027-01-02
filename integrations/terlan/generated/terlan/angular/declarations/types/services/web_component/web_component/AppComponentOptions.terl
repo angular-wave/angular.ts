@@ -70,4 +70,4 @@ pub opaque type AppComponentOptions[T] {
 }.
 
 @compiler.intrinsic
-pub construct[T: ObjectLike[T]](template_: Option[JsString], shadow: Option[Bool | ShadowRootInit], scope: Option[(() -> T) | T], inputs: Option[WebComponentInputs], isolate: Option[Bool], connected: Option[(WebComponentContext[T]) -> ((() -> Unit) | Undefined)], disconnected: Option[(WebComponentContext[T]) -> Unit], attribute_changed: Option[(JsString, Null | JsString, Null | JsString, WebComponentContext[T]) -> Unit]): AppComponentOptions[T].
+pub construct[T: ObjectLike](template_: Option[JsString], shadow: Option[Bool | ShadowRootInit], scope: Option[(() -> T) | T], inputs: Option[WebComponentInputs], isolate: Option[Bool], connected: Option[(WebComponentContext[T]) -> ((() -> Unit) | Undefined)], disconnected: Option[(WebComponentContext[T]) -> Unit], attribute_changed: Option[(JsString, Null | JsString, Null | JsString, WebComponentContext[T]) -> Unit]): AppComponentOptions[T].

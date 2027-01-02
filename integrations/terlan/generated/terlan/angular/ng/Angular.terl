@@ -187,7 +187,7 @@ pub get_module_overload_2[TRouteMap => terlan.angular.declarations.types.router.
  * loaded model, or its injectable registration no longer resolves to a model.
  */
 @compiler.intrinsic
-pub get_model[T: StringKeyed[T]](receiver: Angular, name: JsString): Model[T].
+pub get_model[T: StringKeyed](receiver: Angular, name: JsString): Model[T].
 
 /**
  * Dispatches an invocation event to either an injectable service or a named scope.

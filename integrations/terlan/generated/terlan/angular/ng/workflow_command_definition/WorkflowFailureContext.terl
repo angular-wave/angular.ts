@@ -36,4 +36,4 @@ pub command[TContract, TInput](receiver: WorkflowFailureContext[TContract, TInpu
 pub input[TContract, TInput](receiver: WorkflowFailureContext[TContract, TInput]): TInput.
 
 @compiler.intrinsic
-pub data[TContract, TInput, TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: WorkflowFailureContext[TContract, TInput]): TFieldValue.
+pub data[TInput, TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: WorkflowFailureContext[TContract, TInput]): TFieldValue.

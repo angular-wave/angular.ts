@@ -15,5 +15,5 @@ import terlan.angular.ng.AnnotatedFactory.
  */
 module terlan.angular.ng.AnnotatedFactoryTest.
 
-pub pack_typechecks[T: Callable[T]](item_0: Array[JsString], item_1: T): terlan.angular.interfaces.AnnotatedFactory[T] ->
+pub pack_typechecks[T: Callable](item_0: Array[JsString], item_1: T): terlan.angular.interfaces.AnnotatedFactory[T] ->
     AnnotatedFactory.pack(item_0, item_1).

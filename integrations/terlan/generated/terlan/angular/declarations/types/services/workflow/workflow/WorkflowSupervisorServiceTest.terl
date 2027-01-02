@@ -13,5 +13,5 @@ import terlan.angular.declarations.types.services.workflow.workflow.{WorkflowSup
  */
 module terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorServiceTest.
 
-pub call_typechecks[TWorkflows: StringKeyed[TWorkflows]](receiver: WorkflowSupervisorService, config: WorkflowSupervisorConfig[TWorkflows]): WorkflowSupervisor[TWorkflows] ->
+pub call_typechecks[TWorkflows: StringKeyed](receiver: WorkflowSupervisorService, config: WorkflowSupervisorConfig[TWorkflows]): WorkflowSupervisor[TWorkflows] ->
     receiver.call(config).

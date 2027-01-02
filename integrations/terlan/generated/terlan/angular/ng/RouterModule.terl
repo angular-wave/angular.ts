@@ -215,7 +215,7 @@ pub controller[TRouteMap](receiver: RouterModule[TRouteMap], name: JsString, ctl
  * @returns {NgModule}
  */
 @compiler.intrinsic
-pub model[TRouteMap, T: StringKeyed[T]](receiver: RouterModule[TRouteMap], name: JsString, initial: ModelInitializer[T]): NgModule.
+pub model[TRouteMap, T: StringKeyed](receiver: RouterModule[TRouteMap], name: JsString, initial: ModelInitializer[T]): NgModule.
 
 @compiler.intrinsic
 pub machine_[TRouteMap, TContract => {data: Object, events: Object, state: MachineState}](receiver: RouterModule[TRouteMap], name: JsString, config: (() -> MachineConfig[TContract]) | MachineConfig[TContract] | AnnotatedFactory[() -> MachineConfig[TContract]]): NgModule.
@@ -250,7 +250,7 @@ pub workflow_overload_2[TRouteMap, TContract => {data: Object, commands: Object,
  * @returns {NgModule}
  */
 @compiler.intrinsic
-pub workflow_supervisor[TRouteMap, TWorkflows: StringKeyed[TWorkflows]](receiver: RouterModule[TRouteMap], name: JsString, config: (() -> NamedWorkflowSupervisorConfig[TWorkflows]) | NamedWorkflowSupervisorConfig[TWorkflows] | AnnotatedFactory[() -> NamedWorkflowSupervisorConfig[TWorkflows]]): NgModule.
+pub workflow_supervisor[TRouteMap, TWorkflows: StringKeyed](receiver: RouterModule[TRouteMap], name: JsString, config: (() -> NamedWorkflowSupervisorConfig[TWorkflows]) | NamedWorkflowSupervisorConfig[TWorkflows] | AnnotatedFactory[() -> NamedWorkflowSupervisorConfig[TWorkflows]]): NgModule.
 
 /**
  * Register a named WebAssembly module as an injectable resource.
@@ -376,7 +376,7 @@ pub web_transport[TRouteMap](receiver: RouterModule[TRouteMap], name: JsString, 
  * @returns {NgModule}
  */
 @compiler.intrinsic
-pub app_component[TRouteMap, T: ObjectLike[T]](receiver: RouterModule[TRouteMap], name: JsString, options: AppComponentOptions[T]): NgModule.
+pub app_component[TRouteMap, T: ObjectLike](receiver: RouterModule[TRouteMap], name: JsString, options: AppComponentOptions[T]): NgModule.
 
 /**
  * Register a user-authored native custom element backed by an AngularTS scope.
@@ -389,7 +389,7 @@ pub app_component[TRouteMap, T: ObjectLike[T]](receiver: RouterModule[TRouteMap]
  * @returns {NgModule}
  */
 @compiler.intrinsic
-pub web_component[TRouteMap, T: ObjectLike[T]](receiver: RouterModule[TRouteMap], name: JsString, element_class: ScopeElementConstructor[T]): NgModule.
+pub web_component[TRouteMap, T: ObjectLike](receiver: RouterModule[TRouteMap], name: JsString, element_class: ScopeElementConstructor[T]): NgModule.
 
 @compiler.intrinsic
 pub component_overload_3[TRouteMap, TArgument => std.js.TypeScript.Argument[BindingKey_terlan_2e_angular_2e_declarations_2e_types_2e_core_2e_di_2e_ng_5f_module_2e_ng_5f_module_2e_RouterModule_2e_CheckComponent, BindingKey_TArgument, {TArgument}]](receiver: RouterModule[TRouteMap], name: JsString, options: TArgument): NgModule.

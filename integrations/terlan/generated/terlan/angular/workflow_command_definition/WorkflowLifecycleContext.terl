@@ -29,4 +29,4 @@ pub command[TContract, TInput](receiver: WorkflowLifecycleContext[TContract, TIn
 pub input[TContract, TInput](receiver: WorkflowLifecycleContext[TContract, TInput]): TInput.
 
 @compiler.intrinsic
-pub data[TContract, TInput, TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: WorkflowLifecycleContext[TContract, TInput]): TFieldValue.
+pub data[TInput, TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: WorkflowLifecycleContext[TContract, TInput]): TFieldValue.

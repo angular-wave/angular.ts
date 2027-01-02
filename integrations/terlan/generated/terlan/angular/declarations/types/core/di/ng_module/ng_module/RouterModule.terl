@@ -214,7 +214,7 @@ pub opaque type RouterModule[TRouteMap] {
          * @returns {NgModule}
          */
         @compiler.intrinsic
-        pub model[T: StringKeyed[T]](name: JsString, initial: ModelInitializer[T]): NgModule.
+        pub model[T: StringKeyed](name: JsString, initial: ModelInitializer[T]): NgModule.
 
         @compiler.intrinsic
         pub machine_[TContract => {data: Object, events: Object, state: MachineState}](name: JsString, config: (() -> MachineConfig[TContract]) | MachineConfig[TContract] | AnnotatedFactory[() -> MachineConfig[TContract]]): NgModule.
@@ -249,7 +249,7 @@ pub opaque type RouterModule[TRouteMap] {
          * @returns {NgModule}
          */
         @compiler.intrinsic
-        pub workflow_supervisor[TWorkflows: StringKeyed[TWorkflows]](name: JsString, config: (() -> NamedWorkflowSupervisorConfig[TWorkflows]) | NamedWorkflowSupervisorConfig[TWorkflows] | AnnotatedFactory[() -> NamedWorkflowSupervisorConfig[TWorkflows]]): NgModule.
+        pub workflow_supervisor[TWorkflows: StringKeyed](name: JsString, config: (() -> NamedWorkflowSupervisorConfig[TWorkflows]) | NamedWorkflowSupervisorConfig[TWorkflows] | AnnotatedFactory[() -> NamedWorkflowSupervisorConfig[TWorkflows]]): NgModule.
 
         /**
          * Register a named WebAssembly module as an injectable resource.
@@ -375,7 +375,7 @@ pub opaque type RouterModule[TRouteMap] {
          * @returns {NgModule}
          */
         @compiler.intrinsic
-        pub app_component[T: ObjectLike[T]](name: JsString, options: AppComponentOptions[T]): NgModule.
+        pub app_component[T: ObjectLike](name: JsString, options: AppComponentOptions[T]): NgModule.
 
         /**
          * Register a user-authored native custom element backed by an AngularTS scope.
@@ -388,7 +388,7 @@ pub opaque type RouterModule[TRouteMap] {
          * @returns {NgModule}
          */
         @compiler.intrinsic
-        pub web_component[T: ObjectLike[T]](name: JsString, element_class: ScopeElementConstructor[T]): NgModule.
+        pub web_component[T: ObjectLike](name: JsString, element_class: ScopeElementConstructor[T]): NgModule.
 
         @compiler.intrinsic
         pub component_overload_3[TArgument => std.js.TypeScript.Argument[BindingKey_terlan_2e_angular_2e_declarations_2e_types_2e_core_2e_di_2e_ng_5f_module_2e_ng_5f_module_2e_RouterModule_2e_CheckComponent, BindingKey_TArgument, {TArgument}]](name: JsString, options: TArgument): NgModule.

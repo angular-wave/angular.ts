@@ -44,7 +44,7 @@ pub opaque type SseConfig {
          * Called when a message is received
          */
         @compiler.intrinsic
-        pub on_message(): Option[(Unknown, Event | MessageEvent) -> Unit].
+        pub on_message(): Option[(Unknown, Event | MessageEvent[Unknown]) -> Unit].
 
         /**
          * Called with every registered connection message, including custom SSE event types
@@ -106,4 +106,4 @@ pub opaque type SseConfig {
 pub construct(with_credentials: Option[Bool], params: Option[Record[Unknown]], on_reconnect: Option[(JsNumber) -> Unit], retry_delay: Option[JsNumber], max_retries: Option[JsNumber], heartbeat_timeout: Option[JsNumber]): SseConfig.
 
 @compiler.intrinsic
-pub construct_2(with_credentials: Option[Bool], params: Option[Record[Unknown]], on_open: Option[(Event) -> Unit], on_message: Option[(Unknown, Event | MessageEvent) -> Unit], on_event: Option[(ConnectionEvent[Unknown]) -> Unit], on_error: Option[(Event) -> Unit], on_close: Option[(CloseEvent) -> Unit], on_reconnect: Option[(JsNumber) -> Unit], retry_delay: Option[JsNumber], max_retries: Option[JsNumber], heartbeat_timeout: Option[JsNumber], transform_message: Option[(JsString) -> Unknown], event_types: Option[Array[JsString]]): SseConfig.
+pub construct_2(with_credentials: Option[Bool], params: Option[Record[Unknown]], on_open: Option[(Event) -> Unit], on_message: Option[(Unknown, Event | MessageEvent[Unknown]) -> Unit], on_event: Option[(ConnectionEvent[Unknown]) -> Unit], on_error: Option[(Event) -> Unit], on_close: Option[(CloseEvent) -> Unit], on_reconnect: Option[(JsNumber) -> Unit], retry_delay: Option[JsNumber], max_retries: Option[JsNumber], heartbeat_timeout: Option[JsNumber], transform_message: Option[(JsString) -> Unknown], event_types: Option[Array[JsString]]): SseConfig.

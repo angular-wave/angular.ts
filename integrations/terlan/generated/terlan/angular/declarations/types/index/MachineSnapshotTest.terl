@@ -18,8 +18,8 @@ module terlan.angular.declarations.types.index.MachineSnapshotTest.
 const BindingKey_state = "state".
 const BindingKey_data = "data".
 
-pub state_typechecks[TContract, TFieldValue, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_state, TFieldValue]](receiver: MachineSnapshot[TContract]): TFieldValue ->
+pub state_typechecks[TFieldValue, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_state, TFieldValue]](receiver: MachineSnapshot[TContract]): TFieldValue ->
     MachineSnapshot.state(receiver).
 
-pub data_typechecks[TContract, TFieldValue, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: MachineSnapshot[TContract]): TFieldValue ->
+pub data_typechecks[TFieldValue, TContract => {data: Object, events: Object, state: MachineState}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: MachineSnapshot[TContract]): TFieldValue ->
     MachineSnapshot.data(receiver).

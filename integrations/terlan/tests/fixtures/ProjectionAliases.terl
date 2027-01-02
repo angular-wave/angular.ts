@@ -1,0 +1,38 @@
+import probe.recipe.{OverrideRouteId, OverrideRouteTags, PredeclaredRoutes, ProbeComputedState, ProbeLabelValue, ProbeRouteEnabled, ProbeRouteId, ProbeRouteLabel, ProbeRouteScore, ProbeRouterConfig, ProjectedRouteId}.
+import std.js.Array.
+import std.js.Number.{JsNumber}.
+import std.js.String.{JsString}.
+import terlan.angular.ng.{RouterConfig, StateService}.
+
+/**
+ * Require assignability in both directions. Import organization must
+ * preserve the selected owner, its type arguments and each field type.
+ */
+module probe.ProjectionAliases.
+
+pub routes(actual: ProbeComputedState, expected: StateService[PredeclaredRoutes])
+    : {StateService[PredeclaredRoutes], ProbeComputedState} -> {actual, expected}.
+
+pub config(actual: ProbeRouterConfig, expected: RouterConfig): {RouterConfig, ProbeRouterConfig} ->
+    {actual, expected}.
+
+pub override_id(actual: OverrideRouteId, expected: JsString): {JsString, OverrideRouteId} ->
+    {actual, expected}.
+
+pub tags(actual: OverrideRouteTags, expected: Array[JsNumber]): {Array[JsNumber], OverrideRouteTags} ->
+    {actual, expected}.
+
+pub enabled(actual: ProbeRouteEnabled, expected: Bool): {Bool, ProbeRouteEnabled} ->
+    {actual, expected}.
+
+pub route_id(actual: ProbeRouteId, expected: JsNumber): {JsNumber, ProbeRouteId} ->
+    {actual, expected}.
+
+pub label(actual: ProbeRouteLabel, expected: ProbeLabelValue): {ProbeLabelValue, ProbeRouteLabel} ->
+    {actual, expected}.
+
+pub score(actual: ProbeRouteScore, expected: JsNumber): {JsNumber, ProbeRouteScore} ->
+    {actual, expected}.
+
+pub projected_id(actual: ProjectedRouteId, expected: JsNumber): {JsNumber, ProjectedRouteId} ->
+    {actual, expected}.

@@ -27,7 +27,7 @@ pub type StorageService =
  * persists deletions in addition to property assignments.
  */
 @compiler.intrinsic
-pub call[T: PropertyKeyed[T] + RawValue[T]](receiver: StorageService, target_: T, key: JsString, storage: StorageLike, options: Option[StorageServiceOptions[T]]): T.
+pub call[T: PropertyKeyed + RawValue](receiver: StorageService, target_: T, key: JsString, storage: StorageLike, options: Option[StorageServiceOptions[T]]): T.
 
 /**
  * Creates a proxy that automatically persists an object's state
@@ -37,4 +37,4 @@ pub call[T: PropertyKeyed[T] + RawValue[T]](receiver: StorageService, target_: T
  * persists deletions in addition to property assignments.
  */
 @compiler.intrinsic
-pub call_without_options[T: PropertyKeyed[T] + RawValue[T]](receiver: StorageService, target_: T, key: JsString, storage: StorageLike): T.
+pub call_without_options[T: PropertyKeyed + RawValue](receiver: StorageService, target_: T, key: JsString, storage: StorageLike): T.

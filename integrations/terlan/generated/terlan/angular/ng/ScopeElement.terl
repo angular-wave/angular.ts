@@ -68,7 +68,7 @@ pub attribute_changed[T](receiver: ScopeElement[T], name: JsString, old_value: O
  * Dispatch a composed bubbling DOM event from this custom element.
  */
 @compiler.intrinsic
-pub dispatch[T](receiver: ScopeElement[T], type_: JsString, detail: Option[Unknown], init: Option[CustomEventInit]): Bool.
+pub dispatch[T](receiver: ScopeElement[T], type_: JsString, detail: Option[Unknown], init: Option[CustomEventInit[Unknown]]): Bool.
 
 /**
  * Dispatch a composed bubbling DOM event from this custom element.

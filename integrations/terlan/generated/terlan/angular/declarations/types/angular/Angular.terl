@@ -190,7 +190,7 @@ pub opaque type Angular {
          * loaded model, or its injectable registration no longer resolves to a model.
          */
         @compiler.intrinsic
-        pub get_model[T: StringKeyed[T]](name: JsString): Model[T].
+        pub get_model[T: StringKeyed](name: JsString): Model[T].
 
         /**
          * Dispatches an invocation event to either an injectable service or a named scope.

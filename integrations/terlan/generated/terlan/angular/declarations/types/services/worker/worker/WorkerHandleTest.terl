@@ -34,7 +34,7 @@ pub post_typechecks[TSend, TReceive](receiver: WorkerHandle[TSend, TReceive], me
 pub request_typechecks[TSend, TReceive](receiver: WorkerHandle[TSend, TReceive], message: TSend, options: Option[WorkerRequestOptions]): Promise[TReceive] ->
     receiver.request(message, options).
 
-pub model_typechecks[TSend, TReceive, T: StringKeyed[T]](receiver: WorkerHandle[TSend, TReceive], channel: Option[JsString]): ModelSyncTarget[T] ->
+pub model_typechecks[TSend, TReceive, T: StringKeyed](receiver: WorkerHandle[TSend, TReceive], channel: Option[JsString]): ModelSyncTarget[T] ->
     receiver.model(channel).
 
 pub on_message_typechecks[TSend, TReceive](receiver: WorkerHandle[TSend, TReceive], listener: (TReceive, MessageEvent[Unknown]) -> Unit): (() -> Unit) ->
@@ -55,5 +55,5 @@ pub post_without_transfer_typechecks[TSend, TReceive](receiver: WorkerHandle[TSe
 pub request_without_options_typechecks[TSend, TReceive](receiver: WorkerHandle[TSend, TReceive], message: TSend): Promise[TReceive] ->
     receiver.request_without_options(message).
 
-pub model_without_channel_typechecks[TSend, TReceive, T: StringKeyed[T]](receiver: WorkerHandle[TSend, TReceive]): ModelSyncTarget[T] ->
+pub model_without_channel_typechecks[TSend, TReceive, T: StringKeyed](receiver: WorkerHandle[TSend, TReceive]): ModelSyncTarget[T] ->
     receiver.model_without_channel().

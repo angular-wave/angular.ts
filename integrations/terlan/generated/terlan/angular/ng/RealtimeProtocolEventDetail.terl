@@ -22,7 +22,7 @@ pub type RealtimeProtocolEventDetail[T, TSource] =
 pub data[T, TSource](receiver: RealtimeProtocolEventDetail[T, TSource]): Option[T].
 
 @compiler.intrinsic
-pub event[T, TSource](receiver: RealtimeProtocolEventDetail[T, TSource]): Option[Event | MessageEvent].
+pub event[T, TSource](receiver: RealtimeProtocolEventDetail[T, TSource]): Option[Event | MessageEvent[Unknown]].
 
 @compiler.intrinsic
 pub source[T, TSource](receiver: RealtimeProtocolEventDetail[T, TSource]): Option[TSource].

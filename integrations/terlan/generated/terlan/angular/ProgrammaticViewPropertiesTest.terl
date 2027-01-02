@@ -1,5 +1,5 @@
 import std.core.Option.
-import std.js.Dom.{AnimationEvent, ClipboardEvent, CompositionEvent, DragEvent, ErrorEvent, Event, EventListenerObject, FocusEvent, FormDataEvent, InputEvent, KeyboardEvent, MouseEvent, PointerEvent, ProgressEvent, SecurityPolicyViolationEvent, SubmitEvent, ToggleEvent, TouchEvent, TransitionEvent, UIEvent, WheelEvent}.
+import std.js.Dom.{AnimationEvent, ClipboardEvent, CompositionEvent, DragEvent, ErrorEvent, Event, EventListenerObject, EventTarget, FocusEvent, FormDataEvent, InputEvent, KeyboardEvent, MouseEvent, PointerEvent, ProgressEvent, SecurityPolicyViolationEvent, SubmitEvent, ToggleEvent, TouchEvent, TransitionEvent, UIEvent, WheelEvent}.
 import std.js.Unknown.
 import terlan.angular.ProgrammaticViewProperties.
 
@@ -231,7 +231,7 @@ pub onpointerrawupdate_typechecks[TElement](receiver: ProgrammaticViewProperties
 pub onpointerup_typechecks[TElement](receiver: ProgrammaticViewProperties[TElement]): Option[((PointerEvent) -> Unknown) | EventListenerObject] ->
     ProgrammaticViewProperties.onpointerup(receiver).
 
-pub onprogress_typechecks[TElement](receiver: ProgrammaticViewProperties[TElement]): Option[((ProgressEvent) -> Unknown) | EventListenerObject] ->
+pub onprogress_typechecks[TElement](receiver: ProgrammaticViewProperties[TElement]): Option[((ProgressEvent[EventTarget]) -> Unknown) | EventListenerObject] ->
     ProgrammaticViewProperties.onprogress(receiver).
 
 pub onratechange_typechecks[TElement](receiver: ProgrammaticViewProperties[TElement]): Option[((Event) -> Unknown) | EventListenerObject] ->

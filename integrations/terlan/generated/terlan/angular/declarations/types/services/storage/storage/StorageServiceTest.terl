@@ -16,8 +16,8 @@ import terlan.angular.records.StorageServiceOptions.
  */
 module terlan.angular.declarations.types.services.storage.storage.StorageServiceTest.
 
-pub call_typechecks[T: PropertyKeyed[T] + RawValue[T]](receiver: StorageService, target_: T, key: JsString, storage: StorageLike, options: Option[StorageServiceOptions[T]]): T ->
+pub call_typechecks[T: PropertyKeyed + RawValue](receiver: StorageService, target_: T, key: JsString, storage: StorageLike, options: Option[StorageServiceOptions[T]]): T ->
     receiver.call(target_, key, storage, options).
 
-pub call_without_options_typechecks[T: PropertyKeyed[T] + RawValue[T]](receiver: StorageService, target_: T, key: JsString, storage: StorageLike): T ->
+pub call_without_options_typechecks[T: PropertyKeyed + RawValue](receiver: StorageService, target_: T, key: JsString, storage: StorageLike): T ->
     receiver.call_without_options(target_, key, storage).

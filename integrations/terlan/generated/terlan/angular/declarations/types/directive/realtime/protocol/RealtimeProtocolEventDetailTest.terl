@@ -19,7 +19,7 @@ module terlan.angular.declarations.types.directive.realtime.protocol.RealtimePro
 pub data_typechecks[T, TSource](receiver: RealtimeProtocolEventDetail[T, TSource]): Option[T] ->
     receiver.data().
 
-pub event_typechecks[T, TSource](receiver: RealtimeProtocolEventDetail[T, TSource]): Option[Event | MessageEvent] ->
+pub event_typechecks[T, TSource](receiver: RealtimeProtocolEventDetail[T, TSource]): Option[Event | MessageEvent[Unknown]] ->
     receiver.event().
 
 pub source_typechecks[T, TSource](receiver: RealtimeProtocolEventDetail[T, TSource]): Option[TSource] ->

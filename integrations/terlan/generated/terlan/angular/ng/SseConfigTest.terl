@@ -27,7 +27,7 @@ pub params_typechecks(receiver: SseConfig): Option[Record[Unknown]] ->
 pub on_open_typechecks(receiver: SseConfig): Option[(Event) -> Unit] ->
     SseConfig.on_open(receiver).
 
-pub on_message_typechecks(receiver: SseConfig): Option[(Unknown, Event | MessageEvent) -> Unit] ->
+pub on_message_typechecks(receiver: SseConfig): Option[(Unknown, Event | MessageEvent[Unknown]) -> Unit] ->
     SseConfig.on_message(receiver).
 
 pub on_event_typechecks(receiver: SseConfig): Option[(ConnectionEvent[Unknown]) -> Unit] ->
@@ -60,5 +60,5 @@ pub event_types_typechecks(receiver: SseConfig): Option[Array[JsString]] ->
 pub construct_typechecks(with_credentials: Option[Bool], params: Option[Record[Unknown]], on_reconnect: Option[(JsNumber) -> Unit], retry_delay: Option[JsNumber], max_retries: Option[JsNumber], heartbeat_timeout: Option[JsNumber]): SseConfig ->
     SseConfig.construct(with_credentials, params, on_reconnect, retry_delay, max_retries, heartbeat_timeout).
 
-pub construct_2_typechecks(with_credentials: Option[Bool], params: Option[Record[Unknown]], on_open: Option[(Event) -> Unit], on_message: Option[(Unknown, Event | MessageEvent) -> Unit], on_event: Option[(ConnectionEvent[Unknown]) -> Unit], on_error: Option[(Event) -> Unit], on_close: Option[(CloseEvent) -> Unit], on_reconnect: Option[(JsNumber) -> Unit], retry_delay: Option[JsNumber], max_retries: Option[JsNumber], heartbeat_timeout: Option[JsNumber], transform_message: Option[(JsString) -> Unknown], event_types: Option[Array[JsString]]): SseConfig ->
+pub construct_2_typechecks(with_credentials: Option[Bool], params: Option[Record[Unknown]], on_open: Option[(Event) -> Unit], on_message: Option[(Unknown, Event | MessageEvent[Unknown]) -> Unit], on_event: Option[(ConnectionEvent[Unknown]) -> Unit], on_error: Option[(Event) -> Unit], on_close: Option[(CloseEvent) -> Unit], on_reconnect: Option[(JsNumber) -> Unit], retry_delay: Option[JsNumber], max_retries: Option[JsNumber], heartbeat_timeout: Option[JsNumber], transform_message: Option[(JsString) -> Unknown], event_types: Option[Array[JsString]]): SseConfig ->
     SseConfig.construct_2(with_credentials, params, on_open, on_message, on_event, on_error, on_close, on_reconnect, retry_delay, max_retries, heartbeat_timeout, transform_message, event_types).

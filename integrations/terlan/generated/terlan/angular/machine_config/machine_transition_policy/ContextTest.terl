@@ -20,29 +20,29 @@ import terlan.angular.records.ReadonlyDictionary.
  */
 module terlan.angular.MachineConfig.MachineTransitionPolicy.ContextTest.
 
-pub machine_id_typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Context[TData, TEvents, TState]): Option[JsString] ->
+pub machine_id_typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Context[TData, TEvents, TState]): Option[JsString] ->
     Context.machine_id(receiver).
 
-pub type__typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Context[TData, TEvents, TState]): JsString ->
+pub type__typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Context[TData, TEvents, TState]): JsString ->
     Context.type_(receiver).
 
-pub from__typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Context[TData, TEvents, TState]): TState ->
+pub from__typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Context[TData, TEvents, TState]): TState ->
     Context.from_(receiver).
 
-pub to_typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Context[TData, TEvents, TState]): TState ->
+pub to_typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Context[TData, TEvents, TState]): TState ->
     Context.to(receiver).
 
-pub data_typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Context[TData, TEvents, TState]): ReadonlyRecord[TData] ->
+pub data_typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Context[TData, TEvents, TState]): ReadonlyRecord[TData] ->
     Context.data(receiver).
 
-pub machine__typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Context[TData, TEvents, TState]): MachineReadonlyMachine[TData, TEvents, TState] ->
+pub machine__typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Context[TData, TEvents, TState]): MachineReadonlyMachine[TData, TEvents, TState] ->
     Context.machine_(receiver).
 
-pub operation_typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Context[TData, TEvents, TState]): MachineTransitionPolicyContextOperation ->
+pub operation_typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Context[TData, TEvents, TState]): MachineTransitionPolicyContextOperation ->
     Context.operation(receiver).
 
-pub meta_typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState, TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Context[TData, TEvents, TState]): Option[ReadonlyDictionary[Unknown]] ->
+pub meta_typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Context[TData, TEvents, TState]): Option[ReadonlyDictionary[Unknown]] ->
     Context.meta(receiver).
 
-pub as_type_typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState, TKey, TPayload: RawValue[TPayload], TData => std.js.Object, TEvents => std.js.Object: FieldType[TEvents, TKey, TPayload] + StringKey[TEvents, TKey], TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Context[TData, TEvents, TState], key: TKey): Option[Case[TData, TEvents, TState, TKey, TPayload]] ->
+pub as_type_typechecks[TData => std.js.Object, TEvents => std.js.Object, TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState, TKey, TPayload: RawValue, TData => std.js.Object, TEvents => std.js.Object: FieldType[TEvents, TKey, TPayload] + StringKey[TEvents, TKey], TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](receiver: Context[TData, TEvents, TState], key: TKey): Option[Case[TData, TEvents, TState, TKey, TPayload]] ->
     Context.as_type(receiver, key).

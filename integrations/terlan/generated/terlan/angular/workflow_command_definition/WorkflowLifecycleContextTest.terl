@@ -23,5 +23,5 @@ pub command_typechecks[TContract, TInput](receiver: WorkflowLifecycleContext[TCo
 pub input_typechecks[TContract, TInput](receiver: WorkflowLifecycleContext[TContract, TInput]): TInput ->
     WorkflowLifecycleContext.input(receiver).
 
-pub data_typechecks[TContract, TInput, TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: WorkflowLifecycleContext[TContract, TInput]): TFieldValue ->
+pub data_typechecks[TInput, TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: WorkflowLifecycleContext[TContract, TInput]): TFieldValue ->
     WorkflowLifecycleContext.data(receiver).

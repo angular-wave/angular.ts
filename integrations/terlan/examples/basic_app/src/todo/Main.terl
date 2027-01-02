@@ -54,7 +54,7 @@ add(scope: Scope, model: Model[TodoState], http: HttpService, title: Unknown): U
     let task = trim(Unknown.as_string(title).with_default(""));
     if {
         task == "" -> Unit;
-        true ->
+        _ ->
             let items = append(model.snapshot().items, Todo {task: task, done: false});
             persist(scope, model, http, {items: items}, true)
     }.
@@ -73,7 +73,7 @@ show_snapshot(scope: Scope, model: Model[TodoState], snapshot: TodoState, clear_
     model.restore(snapshot);
     if {
         clear_title -> scope.merge({newTodo: "", busy: false});
-        true -> scope.merge({busy: false})
+        _ -> scope.merge({busy: false})
     }.
 
 append(values: List[Todo], item: Todo): List[Todo] ->
@@ -87,7 +87,7 @@ toggle(values: List[Todo], index: Float): List[Todo] ->
         [] -> [];
         [first | rest] -> if {
             index == 0.0 -> [Todo {task: first.task, done: not first.done} | rest];
-            true -> [first | toggle(rest, index - 1.0)]
+            _ -> [first | toggle(rest, index - 1.0)]
         }
     }.
 
@@ -96,6 +96,6 @@ active(values: List[Todo]): List[Todo] ->
         [] -> [];
         [first | rest] -> if {
             first.done -> active(rest);
-            true -> [first | active(rest)]
+            _ -> [first | active(rest)]
         }
     }.

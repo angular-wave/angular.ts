@@ -1,5 +1,5 @@
 import std.core.{Option, Unit}.
-import std.js.Dom.{AnimationEvent, ChildNode, ClipboardEvent, CompositionEvent, DOMTokenList, Document, DragEvent, Element, ErrorEvent, Event, EventListenerObject, FocusEvent, FormDataEvent, HTMLCollection, HTMLElement, HTMLSlotElement, InputEvent, KeyboardEvent, MouseEvent, NamedNodeMap, NodeListOf, ParentNode, PointerEvent, ProgressEvent, SecurityPolicyViolationEvent, ShadowRoot, SubmitEvent, ToggleEvent, TouchEvent, TransitionEvent, UIEvent, WheelEvent}.
+import std.js.Dom.{AnimationEvent, ChildNode, ClipboardEvent, CompositionEvent, DOMTokenList, Document, DragEvent, Element, ErrorEvent, Event, EventListenerObject, EventTarget, FocusEvent, FormDataEvent, HTMLCollection, HTMLElement, HTMLSlotElement, InputEvent, KeyboardEvent, MouseEvent, NamedNodeMap, NodeListOf, ParentNode, PointerEvent, ProgressEvent, SecurityPolicyViolationEvent, ShadowRoot, SubmitEvent, ToggleEvent, TouchEvent, TransitionEvent, UIEvent, WheelEvent}.
 import std.js.Number.{JsNumber}.
 import std.js.String.{JsString}.
 import std.js.{BigInt, Null, ReadonlyArray, Undefined, Unknown}.
@@ -238,7 +238,7 @@ pub onpointerrawupdate(receiver: ProgrammaticViewProperties): Option[((Event) ->
 pub onpointerup(receiver: ProgrammaticViewProperties): Option[((PointerEvent) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
-pub onprogress(receiver: ProgrammaticViewProperties): Option[((ProgressEvent) -> Unknown) | EventListenerObject].
+pub onprogress(receiver: ProgrammaticViewProperties): Option[((ProgressEvent[EventTarget]) -> Unknown) | EventListenerObject].
 
 @compiler.intrinsic
 pub onratechange(receiver: ProgrammaticViewProperties): Option[((Event) -> Unknown) | EventListenerObject].
@@ -916,7 +916,7 @@ pub with_onpointerrawupdate(value: ((Event) -> Unknown) | EventListenerObject | 
 pub with_onpointerup(value: ((PointerEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
-pub with_onprogress(value: ((ProgressEvent) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
+pub with_onprogress(value: ((ProgressEvent[EventTarget]) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.
 
 @compiler.intrinsic
 pub with_onratechange(value: ((Event) -> Unknown) | EventListenerObject | Null | Undefined): ProgrammaticViewProperties.

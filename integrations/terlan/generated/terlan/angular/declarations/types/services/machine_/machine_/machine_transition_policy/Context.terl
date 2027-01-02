@@ -48,6 +48,6 @@ pub opaque type Context[TData => std.js.Object, TEvents => std.js.Object, TState
          * Returns the original record when `type` matches the supplied key.
          */
         @compiler.intrinsic
-        pub as_type[TKey, TPayload: RawValue[TPayload], TData => std.js.Object, TEvents => std.js.Object: FieldType[TEvents, TKey, TPayload] + StringKey[TEvents, TKey], TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](key: TKey): Option[terlan.angular.declarations.types.services.machine_.machine_.MachineTransitionPolicy.Context.Case[TData, TEvents, TState, TKey, TPayload]].
+        pub as_type[TKey, TPayload: RawValue, TData => std.js.Object, TEvents => std.js.Object: FieldType[TEvents, TKey, TPayload] + StringKey[TEvents, TKey], TState => terlan.angular.declarations.types.services.machine_.machine_.MachineState](key: TKey): Option[terlan.angular.declarations.types.services.machine_.machine_.MachineTransitionPolicy.Context.Case[TData, TEvents, TState, TKey, TPayload]].
     }
 }.

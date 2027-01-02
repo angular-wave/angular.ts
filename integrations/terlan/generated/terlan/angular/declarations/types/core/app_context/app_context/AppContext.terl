@@ -55,13 +55,13 @@ pub opaque type AppContext {
         pub attach_root(root_or_scope: AppRootRecord | Scope, options: AppRootAttachOptions): AppRootRecord.
 
         @compiler.intrinsic
-        pub register_model[T: StringKeyed[T]](name: JsString, factory: ModelStateFactory[T], options: Option[AppModelRegisterOptions]): Model[T].
+        pub register_model[T: StringKeyed](name: JsString, factory: ModelStateFactory[T], options: Option[AppModelRegisterOptions]): Model[T].
 
         @compiler.intrinsic
-        pub get_model[T: StringKeyed[T]](name: JsString): Option[Model[T]].
+        pub get_model[T: StringKeyed](name: JsString): Option[Model[T]].
 
         @compiler.intrinsic
-        pub create_reactive[T: StringKeyed[T]](target_: T, options: Option[{injector: Option[InjectorService[Object]], name: Option[JsString]}]): Model[T].
+        pub create_reactive[T: StringKeyed](target_: T, options: Option[{injector: Option[InjectorService[Object]], name: Option[JsString]}]): Model[T].
 
         @compiler.intrinsic
         pub get_root_by_element(element: Document | Element): Option[AppRootRecord].
@@ -85,9 +85,9 @@ pub opaque type AppContext {
         pub on_root_destroy(callback: RootHook): (() -> Unit).
 
         @compiler.intrinsic
-        pub register_model_without_options[T: StringKeyed[T]](name: JsString, factory: ModelStateFactory[T]): Model[T].
+        pub register_model_without_options[T: StringKeyed](name: JsString, factory: ModelStateFactory[T]): Model[T].
 
         @compiler.intrinsic
-        pub create_reactive_without_options[T: StringKeyed[T]](target_: T): Model[T].
+        pub create_reactive_without_options[T: StringKeyed](target_: T): Model[T].
     }
 }.

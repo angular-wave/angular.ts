@@ -21,7 +21,7 @@ module terlan.angular.ng.ConnectionConfigTest.
 pub on_open_typechecks(receiver: ConnectionConfig): Option[(Event) -> Unit] ->
     ConnectionConfig.on_open(receiver).
 
-pub on_message_typechecks(receiver: ConnectionConfig): Option[(Unknown, Event | MessageEvent) -> Unit] ->
+pub on_message_typechecks(receiver: ConnectionConfig): Option[(Unknown, Event | MessageEvent[Unknown]) -> Unit] ->
     ConnectionConfig.on_message(receiver).
 
 pub on_event_typechecks(receiver: ConnectionConfig): Option[(ConnectionEvent[Unknown]) -> Unit] ->
@@ -54,7 +54,7 @@ pub event_types_typechecks(receiver: ConnectionConfig): Option[Array[JsString]] 
 pub construct_typechecks(on_reconnect: Option[(JsNumber) -> Unit], retry_delay: Option[JsNumber], max_retries: Option[JsNumber], heartbeat_timeout: Option[JsNumber]): ConnectionConfig ->
     ConnectionConfig.construct(on_reconnect, retry_delay, max_retries, heartbeat_timeout).
 
-pub construct_2_typechecks(on_open: Option[(Event) -> Unit], on_message: Option[(Unknown, Event | MessageEvent) -> Unit], on_event: Option[(ConnectionEvent[Unknown]) -> Unit], on_error: Option[(Event) -> Unit], on_close: Option[(CloseEvent) -> Unit], on_reconnect: Option[(JsNumber) -> Unit], retry_delay: Option[JsNumber], max_retries: Option[JsNumber], heartbeat_timeout: Option[JsNumber], transform_message: Option[(JsString) -> Unknown], event_types: Option[Array[JsString]]): ConnectionConfig ->
+pub construct_2_typechecks(on_open: Option[(Event) -> Unit], on_message: Option[(Unknown, Event | MessageEvent[Unknown]) -> Unit], on_event: Option[(ConnectionEvent[Unknown]) -> Unit], on_error: Option[(Event) -> Unit], on_close: Option[(CloseEvent) -> Unit], on_reconnect: Option[(JsNumber) -> Unit], retry_delay: Option[JsNumber], max_retries: Option[JsNumber], heartbeat_timeout: Option[JsNumber], transform_message: Option[(JsString) -> Unknown], event_types: Option[Array[JsString]]): ConnectionConfig ->
     ConnectionConfig.construct_2(on_open, on_message, on_event, on_error, on_close, on_reconnect, retry_delay, max_retries, heartbeat_timeout, transform_message, event_types).
 
 pub set_retry_delay_typechecks(receiver: ConnectionConfig, value: Option[JsNumber]): Unit ->

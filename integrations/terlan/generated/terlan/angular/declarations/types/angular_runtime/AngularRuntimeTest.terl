@@ -77,7 +77,7 @@ pub get_module_typechecks(receiver: AngularRuntime, name: JsString): terlan.angu
 pub get_module_overload_2_typechecks[TRouteMap => terlan.angular.declarations.types.router.state.interface.RouteMap](receiver: AngularRuntime, name: JsString): RouterModule[TRouteMap] ->
     receiver.get_module_overload_2(name).
 
-pub get_model_typechecks[T: StringKeyed[T]](receiver: AngularRuntime, name: JsString): Model[T] ->
+pub get_model_typechecks[T: StringKeyed](receiver: AngularRuntime, name: JsString): Model[T] ->
     receiver.get_model(name).
 
 pub dispatch_event_typechecks(receiver: AngularRuntime, event: Event): Bool ->

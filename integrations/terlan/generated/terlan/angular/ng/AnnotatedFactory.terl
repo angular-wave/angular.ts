@@ -18,4 +18,4 @@ pub type AnnotatedFactory[+T] =
     terlan.angular.interfaces.AnnotatedFactory[T].
 
 @compiler.intrinsic
-pub pack[T: Callable[T]](item_0: Array[JsString], item_1: T): terlan.angular.interfaces.AnnotatedFactory[T].
+pub pack[T: Callable](item_0: Array[JsString], item_1: T): terlan.angular.interfaces.AnnotatedFactory[T].

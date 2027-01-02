@@ -30,5 +30,5 @@ pub command_typechecks[TContract, TInput](receiver: WorkflowFailureContext[TCont
 pub input_typechecks[TContract, TInput](receiver: WorkflowFailureContext[TContract, TInput]): TInput ->
     WorkflowFailureContext.input(receiver).
 
-pub data_typechecks[TContract, TInput, TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: WorkflowFailureContext[TContract, TInput]): TFieldValue ->
+pub data_typechecks[TInput, TFieldValue, TContract => {data: Object, commands: Object, state: JsString}: FieldType[TContract, BindingKey_data, TFieldValue]](receiver: WorkflowFailureContext[TContract, TInput]): TFieldValue ->
     WorkflowFailureContext.data(receiver).

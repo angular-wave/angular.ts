@@ -30,11 +30,11 @@ pub as_type_angular_ts_worker_model_update_typechecks[T](receiver: WorkerModelMe
 pub as_type_angular_ts_worker_model_snapshot_typechecks[T](receiver: WorkerModelMessage[T]): Option[TypeAngularTsWorkerModelSnapshot[T]] ->
     receiver.as_type_angular_ts_worker_model_snapshot().
 
-pub from_type_angular_ts_worker_model_subscribe_typechecks[T: StringKeyed[T] + RawValue[T]](channel: JsString): WorkerModelMessage[T] ->
+pub from_type_angular_ts_worker_model_subscribe_typechecks[T: StringKeyed + RawValue](channel: JsString): WorkerModelMessage[T] ->
     WorkerModelMessage.from_type_angular_ts_worker_model_subscribe(channel).
 
-pub from_type_angular_ts_worker_model_update_typechecks[T: StringKeyed[T] + RawValue[T]](channel: JsString, snapshot: T, change: ModelChange): WorkerModelMessage[T] ->
+pub from_type_angular_ts_worker_model_update_typechecks[T: StringKeyed + RawValue](channel: JsString, snapshot: T, change: ModelChange): WorkerModelMessage[T] ->
     WorkerModelMessage.from_type_angular_ts_worker_model_update(channel, snapshot, change).
 
-pub from_type_angular_ts_worker_model_snapshot_typechecks[T: StringKeyed[T] + RawValue[T]](channel: JsString, snapshot: T, options: Option[ModelRestoreOptions]): WorkerModelMessage[T] ->
+pub from_type_angular_ts_worker_model_snapshot_typechecks[T: StringKeyed + RawValue](channel: JsString, snapshot: T, options: Option[ModelRestoreOptions]): WorkerModelMessage[T] ->
     WorkerModelMessage.from_type_angular_ts_worker_model_snapshot(channel, snapshot, options).

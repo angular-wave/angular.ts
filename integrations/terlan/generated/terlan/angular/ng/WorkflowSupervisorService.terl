@@ -17,4 +17,4 @@ pub type WorkflowSupervisorService =
     terlan.angular.declarations.types.services.workflow.workflow.WorkflowSupervisorService.
 
 @compiler.intrinsic
-pub call[TWorkflows: StringKeyed[TWorkflows]](receiver: WorkflowSupervisorService, config: WorkflowSupervisorConfig[TWorkflows]): WorkflowSupervisor[TWorkflows].
+pub call[TWorkflows: StringKeyed](receiver: WorkflowSupervisorService, config: WorkflowSupervisorConfig[TWorkflows]): WorkflowSupervisor[TWorkflows].
